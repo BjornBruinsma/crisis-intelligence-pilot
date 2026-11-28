@@ -1,115 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-11-28T15:34:32.159314Z",
+  "last_attempt_utc": "2026-11-28T23:42:58.626111Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "active_total": 21,
-  "active_checked": 5,
+  "active_checked": 4,
   "direct_matches": 0,
   "contradictions": 0,
-  "requests_today": 6,
-  "model_requests_today": 2,
+  "requests_today": 9,
+  "model_requests_today": 3,
   "records": {
-    "64baf849840e16b39cd45ca3": {
-      "event_id": "64baf849840e16b39cd45ca3",
-      "checked_at": "2026-11-13T01:23:28.637875Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-          "original_document_title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-13T01:23:12.730731Z",
-          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "Niet voldoende specifiek: Algemeen reisadvies is geen directe bevestiging van een afzonderlijke gebeurtenis.",
-          "claim_validated_as_fact": false,
-          "specificity_check": "downgraded"
-        },
-        {
-          "source_url": "https://www.gov.uk/government/speeches/prime-ministers-oral-statement-on-iran-2-march-2026",
-          "original_document_title": "Prime Minister's Oral Statement on Iran: 2 March 2026 - GOV.UKGOV.UK",
-          "source_date": "2026-03-02T00:00:00+00:00",
-          "retrieved_at": "2026-11-13T01:23:13.709590Z",
-          "exact_quote": "Iran has lashed out across the region. It has launched hundreds of missiles and drones at countries which did not attack it",
-          "relation": "related_only",
-          "older_document_than_claim": true,
-          "reason_nl": "Ouder document: toont geen bewijs van nieuwe gebeurtenis. De bron vermeldt dat Iran honderden raketten en drones heeft gelanceerd, maar specificeert niet dat dit gericht was op Amerikaanse schepen.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "Gerelateerd officieel materiaal gevonden, maar geen specifieke bevestiging van deze nieuwsclaim.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-          "title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        },
-        {
-          "url": "https://www.gov.uk/government/speeches/prime-ministers-oral-statement-on-iran-2-march-2026",
-          "title": "Prime Minister's Oral Statement on Iran: 2 March 2026 - GOV.UKGOV.UK",
-          "source_publication_date": "2026-03-02T00:00:00+00:00",
-          "text_excerpt": "President Trump has expressed his disagreement with our decision not to join the initial strikes. But it is my duty to judge what is in Britain’s national interest, and that is the judgement I made. I stand by it."
-        }
-      ]
-    },
-    "6a22ed511ba3209cec3a5099": {
-      "event_id": "6a22ed511ba3209cec3a5099",
-      "checked_at": "2026-11-14T07:16:56.899918Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-          "original_document_title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-14T07:16:48.779947Z",
-          "exact_quote": "King Khalid International Airport was struck by a missile on 10 October 2026.",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage bevestigt dat er een raketaanval heeft plaatsgevonden op een luchthaven, maar biedt geen bewijs dat deze aanvallen de olieprijzen beïnvloeden.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De bron bevestigt een raketaanval op de luchthaven, maar er is geen directe link naar de olieprijzen of aanvallen op scheepvaart in de Straat van Hormuz.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Since 13 July, the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia. There is a heightened threat against airports, Saudi military and defence buildings, military bases, ports and energ"
-        },
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/iran",
-          "title": "Iran travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        }
-      ]
-    },
     "15ea6fdf8c80c909afed8168": {
       "event_id": "15ea6fdf8c80c909afed8168",
       "checked_at": "2026-11-13T01:23:28.637904Z",
@@ -3693,7 +3593,7 @@
     },
     "15e25b7baa727fe2a0443a66": {
       "event_id": "15e25b7baa727fe2a0443a66",
-      "checked_at": "2026-11-27T16:42:08.519053Z",
+      "checked_at": "2026-11-28T23:42:58.626081Z",
       "version": "official-original-document-v1",
       "research_status": "related_official_material",
       "verified_event": false,
@@ -3702,15 +3602,15 @@
           "source_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
           "original_document_title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
           "source_date": null,
-          "retrieved_at": "2026-11-27T16:42:00.008998Z",
-          "exact_quote": "the risk of sudden escalation is high.",
+          "retrieved_at": "2026-11-28T23:42:55.236808Z",
+          "exact_quote": "In addition to the threat from Houthi attacks, the wider context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high.",
           "relation": "related_only",
           "older_document_than_claim": false,
-          "reason_nl": "De passage verwijst naar de onvoorspelbaarheid in de regio, maar ondersteunt niet specifiek de claim over de stijging van Brent Crude.",
+          "reason_nl": "De passage verwijst naar de dreiging van Houthi-aanvallen, maar ondersteunt niet specifiek de claim over de stijging van Brent Crude.",
           "claim_validated_as_fact": false
         }
       ],
-      "summary_nl": "De documenten vermelden de dreiging van Houthi-aanvallen en de onvoorspelbaarheid in de regio, maar bieden geen bewijs voor de stijging van Brent Crude.",
+      "summary_nl": "De tekst verwijst naar de dreiging van Houthi-aanvallen, maar biedt geen bewijs voor de specifieke stijging van Brent Crude.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3984,6 +3884,79 @@
           "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
         }
       ]
+    },
+    "422f1a184faa514019523e60": {
+      "event_id": "422f1a184faa514019523e60",
+      "checked_at": "2026-11-28T23:42:58.626053Z",
+      "version": "official-original-document-v1",
+      "research_status": "primary_document_not_found",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 0,
+      "official_link_candidates": 6,
+      "search_errors": [
+        "document: ValueError",
+        "document: ValueError",
+        "document: ValueError",
+        "document: ValueError",
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": []
+    },
+    "fd83cd69afec7c17dac70497": {
+      "event_id": "fd83cd69afec7c17dac70497",
+      "checked_at": "2026-11-28T23:42:58.626072Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/government/speeches/budget-2026-speech",
+          "original_document_title": "Budget 2026 speech - GOV.UKGOV.UK",
+          "source_date": "2026-10-28T00:00:00+00:00",
+          "retrieved_at": "2026-11-28T23:42:53.598147Z",
+          "exact_quote": "Oil is up from around $70 a barrel to well over $100; and gas prices have nearly tripled since February.",
+          "relation": "related_only",
+          "older_document_than_claim": true,
+          "reason_nl": "Ouder document: toont geen bewijs van nieuwe gebeurtenis. De passage vermeldt een stijging van de olieprijs, maar geeft geen specifieke informatie over een aanval op een raffinaderij.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De officiële tekst bevestigt een stijging van de olieprijs, maar er is geen directe link naar een aanval op een raffinaderij.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 6,
+      "search_errors": [
+        "document: ValueError",
+        "document: ValueError",
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/government/speeches/budget-2026-speech",
+          "title": "Budget 2026 speech - GOV.UKGOV.UK",
+          "source_publication_date": "2026-10-28T00:00:00+00:00",
+          "text_excerpt": "Oil is up from around $70 a barrel to well over $100; and gas prices have nearly tripled since February."
+        },
+        {
+          "url": "https://www.gov.uk/make-a-sorn",
+          "title": "Register your vehicle as off the road (SORN) - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "You’ll get a refund for any full months of remaining tax. You cannot use the vehicle on the road until you tax it again."
+        }
+      ]
     }
   },
   "usage_by_day": {
@@ -3998,9 +3971,9 @@
       "model_tokens": 3358
     },
     "2026-11-28": {
-      "claims_checked": 6,
-      "model_requests": 2,
-      "model_tokens": 2575
+      "claims_checked": 9,
+      "model_requests": 3,
+      "model_tokens": 3933
     }
   },
   "last_error": null

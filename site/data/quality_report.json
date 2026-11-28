@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-11-28T15:34:32.293359+00:00",
+  "generated_at_utc": "2026-11-28T23:42:58.755910+00:00",
   "definition": "Automatische procescontrole, geen wetenschappelijke validatie van gebeurteniswaarheid.",
   "technical": {
-    "collected_articles": 5891,
-    "tentative_headline_groups": 573,
+    "collected_articles": 5965,
+    "tentative_headline_groups": 578,
     "daily_shortlist": 25,
     "ai_reviewed_shortlist": 25,
     "ai_headline_status": "complete",
@@ -15,26 +15,26 @@
     "ids_retained_without_duplicates": true,
     "official_sources_checked": 17,
     "official_sources_accessible": 14,
-    "official_exact_passage_matches": 17,
-    "potential_direct_support_matches": 4,
-    "potential_contradictions": 1,
-    "claim_research_checked_active": 5,
+    "official_exact_passage_matches": 1,
+    "potential_direct_support_matches": 0,
+    "potential_contradictions": 0,
+    "claim_research_checked_active": 4,
     "claim_research_status": "complete",
-    "claims_with_original_documents": 4,
+    "claims_with_original_documents": 3,
     "claims_with_unavailable_search": 0,
-    "govuk_search_requests_successful": 5,
+    "govuk_search_requests_successful": 4,
     "original_document_statements_located": 0,
     "original_document_conflicting_statements": 0,
     "verified_events": 0,
     "clustering_method": "ai_pairwise_double_review",
-    "proposed_merge_pairs": 5,
+    "proposed_merge_pairs": 3,
     "accepted_merge_connections": 3,
-    "rejected_merge_proposals": 2,
+    "rejected_merge_proposals": 0,
     "independent_auditor_ran": true,
     "auditor_approved_pairs": 3,
     "rule_rejected_pairs": 0,
     "rss_profiles_ok": 12,
-    "gdelt_queries_ok": 1
+    "gdelt_queries_ok": 0
   },
   "source_breakdown": [
     {
@@ -132,7 +132,7 @@
       "authority": "United Arab Emirates Ministry of Foreign Affairs",
       "id": "uae_mofa",
       "status": "ok",
-      "passages": 8,
+      "passages": 10,
       "links": 2
     },
     {
@@ -158,10 +158,8 @@
     }
   ],
   "research_status_breakdown": {
-    "potential_primary_text_match_needs_review": 4,
-    "related_official_material_only": 12,
-    "possible_official_contradiction_needs_review": 1,
-    "no_matching_primary_evidence": 4
+    "no_matching_primary_evidence": 20,
+    "related_official_material_only": 1
   },
   "uncertainty": {
     "true_cluster_precision": null,
@@ -171,6 +169,7 @@
     "reason": "Er ontbreekt een onafhankelijke, handmatig geannoteerde gouden testset; modelconsensus is geen grondwaarheid."
   },
   "warnings": [
+    "Geen specifieke officiële ondersteuning automatisch aangetroffen",
     "Officiële bronnen onvolledig: centcom_releases, pakistan_mofa, iran_mfa"
   ]
 }
