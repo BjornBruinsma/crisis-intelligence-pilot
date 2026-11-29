@@ -1,166 +1,70 @@
 {
-  "generated_at": "2026-11-28T16:31:07.524328Z",
+  "generated_at": "2026-11-29T00:54:27.435117Z",
   "search_model": "gpt-5-search-api",
   "responses_search_model": "gpt-6-luna",
   "verify_model": "gpt-4o-mini",
   "ai_configured": true,
-  "candidate_count": 4,
+  "candidate_count": 1,
   "recommendation_counts": {
-    "publish": 1,
-    "reserve": 3
+    "publish": 1
   },
   "stories": [
     {
-      "id": "f956a22858ab3a",
-      "editorial_score": 90,
+      "id": "32a0e48516e57a",
+      "editorial_score": 80,
       "editorial_decision": "reserve",
       "search_backend": "chat_completions_search",
       "search_model": "gpt-5-search-api",
-      "research_notes": "Here is a research note on the claim **“Dengue cases decline 67% in Brazil, but El Niño raises summer alert”**, based on recent official and independent sources:\n\n---\n\n## ✅ What the data confirms\n\n**1. The decline in dengue cases**\n\n- According to Brazil’s Ministry of Health, from **January through October 2026**, there were approximately **489,100 probable dengue cases**. This is a **67% reduction** compared to the same period in 2025, when about **1.5 million probable cases** were reported. ([gov.br](https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/minas-gerais/2026/novembro/ministerio-da-saude-promove-dia-d-de-combate-a-dengue-e-lanca-campanha-de-prevencao-as-arboviroses-em-minas-gerais?utm_source=openai))  \n- Earlier in the year, by **20 June 2026**, about **392,800 cases** had been recorded, representing a **73% decrease** relative to the same date in 2025. ([gov.br](https://www.gov.br/saude/pt-br/assuntos/noticias-ms/2026/julho/ministerio-da-saude-alerta-estados-e-municipios-sobre-possivel-aumento-de-arboviroses-no-pais-devido-ao-el-nino/?utm_source=openai))  \n\n**2. The alert around El Niño**\n\n- The Ministry of Health has warned that **El Niño**, expected to occur from the second half of 2026 onward, could increase the risk of arboviral outbreaks (including dengue), due to **higher temperatures** and **more rainfall** in some regions, or **drought in others** leading to increased water storage that could become mosquito breeding sites. ([gov.br](https://www.gov.br/saude/pt-br/assuntos/noticias-ms/2026/julho/ministerio-da-saude-alerta-estados-e-municipios-sobre-possivel-aumento-de-arboviroses-no-pais-devido-ao-el-nino/?utm_source=openai))  \n- As a response, Brazil updated its **National Contingency Plan** for dengue, Zika, and chikungunya, and is urging states and municipalities to intensify vector surveillance and control, especially given El Niño risks. ([gov.br](https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/minas-gerais/2026/novembro/ministerio-da-saude-promove-dia-d-de-combate-a-dengue-e-lanca-campanha-de-prevencao-as-arboviroses-em-minas-gerais?utm_source=openai))  \n\n---\n\n## ⚠️ What to note / Context & limitations\n\n- The data refers to **probable cases**, not just confirmed ones. “Probable cases” include suspected cases (clinical cases + epidemiological criteria), which may later be confirmed or ruled out. ([gov.br](https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/minas-gerais/2026/novembro/ministerio-da-saude-promove-dia-d-de-combate-a-dengue-e-lanca-campanha-de-prevencao-as-arboviroses-em-minas-gerais?utm_source=openai))  \n- The figures are compared year-to-year (2026 vs same periods in 2025). The drop is significant but is measured up to set cut-off points, not for the full year. ([gov.br](https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/minas-gerais/2026/novembro/ministerio-da-saude-promove-dia-d-de-combate-a-dengue-e-lanca-campanha-de-prevencao-as-arboviroses-em-minas-gerais?utm_source=openai))  \n- The warning about El Niño is anticipatory: it is a plan/forecast, not a measured increase yet. ([gov.br](https://www.gov.br/saude/pt-br/assuntos/noticias-ms/2026/julho/ministerio-da-saude-alerta-estados-e-municipios-sobre-possivel-aumento-de-arboviroses-no-pais-devido-ao-el-nino/?utm_source=openai))  \n\n---\n\n## 🔍 Independent verification and supporting evidence\n\n- A regional report from **PAHO / WHO** indicates that as of epidemiological week 32 in 2026, there was a **~58% decrease** in reported dengue cases in the Americas compared to the same period in 2025, and a **~65% decrease** relative to the five-year average. Brazil is among the countries leading these reductions. ([paho.org](https://www.paho.org/sites/default/files/2026/09/2026-cde-dengue-sitrep-americas-epi-week-32-sep.pdf?utm_source=openai))  \n- Independent data compilation from ENCLAI also shows large reductions in dengue case counts: ENCLAI reports ~395,326 cases in 2026 to date, down 72% compared to January–October 2025 (~1.42 million). ([enclai.net](https://enclai.net/disease/dengue-fever/bra?utm_source=openai))  \n\n---\n\n## 📊 Summary of Findings\n\n| Element | Verified Fact |\n|---|---|\n| **Decline in cases** | ~67% fewer probable dengue cases between Jan–Oct 2026 vs same period 2025 (489,100 vs ~1.5 million). ([gov.br](https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/minas-gerais/2026/novembro/ministerio-da-saude-promove-dia-d-de-combate-a-dengue-e-lanca-campanha-de-prevencao-as-arboviroses-em-minas-gerais?utm_source=openai)) |\n| **National trend** | Two years in a row of decreasing dengue trends at that scale. ([gov.br](https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/minas-gerais/2026/novembro/ministerio-da-saude-promove-dia-d-de-combate-a-dengue-e-lanca-campanha-de-prevencao-as-arboviroses-em-minas-gerais?utm_source=openai)) |\n| **El Niño warning** | El Niño forecasted to intensify risk; government is updating plans and urging preventive measures. ([gov.br](https://www.gov.br/saude/pt-br/assuntos/noticias-ms/2026/julho/ministerio-da-saude-alerta-estados-e-municipios-sobre-possivel-aumento-de-arboviroses-no-pais-devido-ao-el-nino/?utm_source=openai)) |\n| **Completed outcome** | The decline in probable case counts is an achieved outcome (measured through surveillance data). |\n| **Plan/forecast elements** | The increased risk tied to El Niño and the contingency planning are forward-looking. |\n\n---\n\n## ⚖️ Conclusion\n\nYes, the claim is substantiated: Brazil has experienced a measurable ~67% drop in probable dengue cases from January through October 2026 compared to the same period in 2025. This is a concrete outcome, not merely a pledge or announcement. However, the note about El Niño is not yet an outcome but a valid public health alert, as the Ministry has warned that conditions could shift and reverse progress.  \n\nIf you like, I can pull up more detailed regional breakdowns (by state) or look ahead to whether the summer period (Nov–Feb) is showing signs of reversal.",
+      "research_notes": "Here’s a factual research note based on verified sources about what actually happened in Tupanciretã (Rio Grande do Sul, Brazil) after the severe storm, especially regarding volunteer involvement in reconstructing homes and the hospital:\n\n---\n\n## What Happened\n\n- On **November 20, 2026**, a *severe storm (supercell with wind, hail, etc.)* hit Tupanciretã. It caused extensive damage: thousands of homes were destroyed or damaged; key public health infrastructure was affected. ([estado.rs.gov.br](https://estado.rs.gov.br/apos-tempestade-severa-maior-desafio-no-momento-em-tupancireta-e-a-limpeza-urbana?utm_source=openai))  \n- The **Hospital de Caridade Brasilina Terra**—the city’s hospital—was heavily damaged. About 70% of its roof was destroyed; water penetrated into critical areas (including surgical and sterilization units), damaging equipment. ([noticias.r7.com](https://noticias.r7.com/prisma/leo-saballa-jr/apos-temporal-que-devastou-parte-de-tupancireta-voluntarios-se-unem-para-reconstruir-telhado-de-hospital-em-ate-duas-semanas-25112026/?utm_source=openai))  \n\n---\n\n## Who Helped / Initiatives Launched\n\n- The **Instituto Cultural Floresta (ICF)** and the **Fire Department** mobilized together with around **20 volunteers** (from Tupanciretã and Porto Alegre) to fix the hospital roof. They purchased materials; work was expected to be complete in ~2 weeks, subject to material arrival. ([noticias.r7.com](https://noticias.r7.com/prisma/leo-saballa-jr/apos-temporal-que-devastou-parte-de-tupancireta-voluntarios-se-unem-para-reconstruir-telhado-de-hospital-em-ate-duas-semanas-25112026/?utm_source=openai))  \n- Volunteers, businesses, and organizations also gathered donations (construction materials, food, hygiene supplies) and supported clean-up efforts and home repair. ([metroa.com.br](https://metroa.com.br/guaruja/vila-zilda/noticia/apos-temporal-que-devastou-tupancireta-voluntarios-ajudam-na-reconstrucao-de-casas-e-hospital-no-rs-6657061?utm_source=openai))  \n- The **Defense Civil (Civil Defense)** at municipal and state levels coordinated volunteer registration and deployment for tasks such as tree removal, debris removal, clean-up. Key gathering points and coordination centers were set up. ([tupa.fm.br](https://www.tupa.fm.br/index.php/noticias-interna/defesa-civil-solicita-voluntarios-para-auxiliar-na-reconstrucao-de-tupancireta-23937?utm_source=openai))  \n\n---\n\n## Measured Outcomes vs Pledges / Plans\n\nThese are outcomes already achieved (completed or measurable), as well as plans or promises.\n\n| Measured Outcomes / Completed Actions | Pledges, Grants, Announcements, or Ongoing Plans |\n|----------------------------------------|--------------------------------------------------|\n| Clean-up has begun: ~500 homes have already been evaluated; nearly 12,000 tons of debris cleared; supplies delivered (telhas/roof tiles, wood etc.). ([metroa.com.br](https://metroa.com.br/guaruja/vila-zilda/noticia/apos-temporal-que-devastou-tupancireta-voluntarios-ajudam-na-reconstrucao-de-casas-e-hospital-no-rs-6657061?utm_source=openai)) | The roof repair at Hospital Brasilina Terra is *under way* with a planned 2-week completion (pending material delivery). ([noticias.r7.com](https://noticias.r7.com/prisma/leo-saballa-jr/apos-temporal-que-devastou-parte-de-tupancireta-voluntarios-se-unem-para-reconstruir-telhado-de-hospital-em-ate-duas-semanas-25112026/?utm_source=openai)) |\n| Two emergency health kits (medicines + supplies) were actually sent and can serve up to ~1,500 persons/month. ([gov.br](https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/governo-federal-envia-kits-emergenciais-a-tupancireta-com-capacidade-para-atender-ate-1-5-mil-pessoas-por-mes/?utm_source=openai)) | Federal/state budget allocations: e.g. R$ 16.6 million from Federal government allocated for broader restoration, R$ 5.92 million for health service recovery including hospital & primary care. ([gov.br](https://www.gov.br/mdr/pt-br/noticias/governo-federal-destina-r-16-6-milhoes-para-restabelecimento-e-reconstrucao-de-tupancireta/?utm_source=openai)) |\n| State govt committed R$ 3.4 million for the hospital’s restructuring; R$ 2.5 million for primary care & mental health (CAPS). ([www3.saude.rs.gov.br](https://www3.saude.rs.gov.br/estado-anuncia-recursos-extraordinarios-para-recuperacao-da-rede-de-saude-de-tupancireta?utm_source=openai)) | The State and Federal authorities also announced plans for building a new CAPS unit (mental health center) replacing the destroyed one. ([gov.br](https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/ministerio-da-saude-destina-r-3-milhoes-para-construcao-de-novo-caps-em-tupancireta-rs?utm_source=openai)) |\n\n---\n\n## Remaining Damage / Gaps to Be Addressed\n\n- The hospital’s surgical block remains non-functional; significant damage to infrastructure and equipment; full assessment of damage still ongoing. ([metroa.com.br](https://metroa.com.br/guaruja/vila-zilda/noticia/apos-temporal-que-devastou-tupancireta-voluntarios-ajudam-na-reconstrucao-de-casas-e-hospital-no-rs-6657061?utm_source=openai))  \n- The destroyed CAPS mental health center has to be rebuilt; meanwhile, services have been shifted to temporary/mobile units. ([www3.saude.rs.gov.br](https://www3.saude.rs.gov.br/estado-anuncia-recursos-extraordinarios-para-recuperacao-da-rede-de-saude-de-tupancireta?utm_source=openai))  \n- Though aid is in progress, many homes still without power; many remain displaced or without safe shelter; dozens (if not hundreds) of affected families awaiting full reconstruction. ([metroa.com.br](https://metroa.com.br/guaruja/vila-zilda/noticia/apos-temporal-que-devastou-tupancireta-voluntarios-ajudam-na-reconstrucao-de-casas-e-hospital-no-rs-6657061?utm_source=openai))  \n\n---\n\n## Sources\n\n- Original or official sources include: **Gov.br** (federal government communications), the **State Health Secretariats**, Municipal Civil Defense. ([gov.br](https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/governo-federal-mantem-forca-tarefa-para-apoiar-recuperacao-de-tupancireta-apos-tempestade/?utm_source=openai))  \n- Independent or third-party reporting: R7 Notícias, MetroA, Estado RS, Jornal O Sul etc. ([noticias.r7.com](https://noticias.r7.com/prisma/leo-saballa-jr/apos-temporal-que-devastou-parte-de-tupancireta-voluntarios-se-unem-para-reconstruir-telhado-de-hospital-em-ate-duas-semanas-25112026/?utm_source=openai))  \n\n---\n\nIf you like, I can prepare a timeline of what was delivered so far (dates & quantities), to see precisely how much reconstruction has been done vs how much is still just planned.",
       "citations": [
         {
-          "title": "Ministério da Saúde promove Dia D de combate à dengue e lança campanha de prevenção às arboviroses em Minas Gerais — Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/minas-gerais/2026/novembro/ministerio-da-saude-promove-dia-d-de-combate-a-dengue-e-lanca-campanha-de-prevencao-as-arboviroses-em-minas-gerais?utm_source=openai"
+          "title": "Após tempestade severa, maior desafio no momento em Tupanciretã é a limpeza urbana - Portal do Estado do Rio Grande do Sul",
+          "url": "https://estado.rs.gov.br/apos-tempestade-severa-maior-desafio-no-momento-em-tupancireta-e-a-limpeza-urbana?utm_source=openai"
         },
         {
-          "title": "Ministério da Saúde alerta estados e municípios sobre possível aumento de arboviroses no país devido ao El Niño — Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-ms/2026/julho/ministerio-da-saude-alerta-estados-e-municipios-sobre-possivel-aumento-de-arboviroses-no-pais-devido-ao-el-nino/?utm_source=openai"
+          "title": "Após temporal que devastou parte de Tupanciretã, voluntários vão reconstruir telhado de hospital – R7 Notícias",
+          "url": "https://noticias.r7.com/prisma/leo-saballa-jr/apos-temporal-que-devastou-parte-de-tupancireta-voluntarios-se-unem-para-reconstruir-telhado-de-hospital-em-ate-duas-semanas-25112026/?utm_source=openai"
         },
         {
-          "title": "Report on the epidemiological situation of dengue in endemic countries of the Americas",
-          "url": "https://www.paho.org/sites/default/files/2026/09/2026-cde-dengue-sitrep-americas-epi-week-32-sep.pdf?utm_source=openai"
+          "title": "Após temporal que devastou Tupanciretã, voluntários ajudam na reconstrução de casas e hospital no RS",
+          "url": "https://metroa.com.br/guaruja/vila-zilda/noticia/apos-temporal-que-devastou-tupancireta-voluntarios-ajudam-na-reconstrucao-de-casas-e-hospital-no-rs-6657061?utm_source=openai"
         },
         {
-          "title": "Dengue fever in Brazil: 2026 cases, trend | ENCLAI",
-          "url": "https://enclai.net/disease/dengue-fever/bra?utm_source=openai"
+          "title": "Defesa Civil solicita voluntários para auxiliar na reconstrução de Tupanciretã | Notícias - Rádio Tupã FM",
+          "url": "https://www.tupa.fm.br/index.php/noticias-interna/defesa-civil-solicita-voluntarios-para-auxiliar-na-reconstrucao-de-tupancireta-23937?utm_source=openai"
+        },
+        {
+          "title": "Governo Federal envia kits emergenciais a Tupanciretã com capacidade para atender até 1,5 mil pessoas por mês — Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/governo-federal-envia-kits-emergenciais-a-tupancireta-com-capacidade-para-atender-ate-1-5-mil-pessoas-por-mes/?utm_source=openai"
+        },
+        {
+          "title": "Governo Federal destina R$ 16,6 milhões para restabelecimento e reconstrução de Tupanciretã — Ministério da Integração e do Desenvolvimento Regional",
+          "url": "https://www.gov.br/mdr/pt-br/noticias/governo-federal-destina-r-16-6-milhoes-para-restabelecimento-e-reconstrucao-de-tupancireta/?utm_source=openai"
+        },
+        {
+          "title": "Estado anuncia recursos extraordinários para recuperação da rede de saúde em Tupanciretã - Secretaria da Saúde",
+          "url": "https://www3.saude.rs.gov.br/estado-anuncia-recursos-extraordinarios-para-recuperacao-da-rede-de-saude-de-tupancireta?utm_source=openai"
+        },
+        {
+          "title": "Ministério da Saúde destina R$ 3 milhões para construção de novo CAPS em Tupanciretã (RS) — Ministério da Saúde",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/ministerio-da-saude-destina-r-3-milhoes-para-construcao-de-novo-caps-em-tupancireta-rs?utm_source=openai"
+        },
+        {
+          "title": "Governo Federal mantém força-tarefa para apoiar recuperação de Tupanciretã após tempestade — Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/governo-federal-mantem-forca-tarefa-para-apoiar-recuperacao-de-tupancireta-apos-tempestade/?utm_source=openai"
         }
       ],
       "fallback_error": "",
       "search_error": "",
-      "support": "supported",
-      "outcome_status": "completed",
-      "evidence_quality": "high",
+      "support": "partially_supported",
+      "outcome_status": "measured_progress",
+      "evidence_quality": "medium",
       "independence": "multiple_independent",
       "significance": "high",
-      "verified_headline": "Dengue cases in Brazil decline by 67% in 2026",
-      "verified_summary": "Brazil has reported a 67% decline in probable dengue cases from January to October 2026 compared to the same period in 2025, according to the Ministry of Health. This significant reduction indicates a positive public health outcome.",
-      "verification_note": "The decline in dengue cases is substantiated by multiple independent sources, confirming a measurable public health improvement.",
+      "verified_headline": "Volunteers Aid in Rebuilding After Storm in Tupanciretã, Brazil",
+      "verified_summary": "Following a severe storm in Tupanciretã, volunteers have begun rebuilding efforts, including clearing debris from 500 homes and repairing the hospital roof. Emergency health kits have also been delivered to support the community.",
+      "verification_note": "While significant cleanup and rebuilding efforts are underway, some infrastructure remains damaged, and full restoration is ongoing.",
       "publish_recommendation": "publish"
-    },
-    {
-      "id": "adb0312d97482d",
-      "editorial_score": 90,
-      "editorial_decision": "reserve",
-      "search_backend": "chat_completions_search",
-      "search_model": "gpt-5-search-api",
-      "research_notes": "Here is what I found regarding claims about a “narrowing mortality gap” (or mortality-inequality) to assess what is actually proven versus what is proposed or announced:\n\n---\n\n## What the data actually show\n\n1. **Trends in global life expectancy and infant mortality inequalities (by country GDP)**  \n   A recent study in *J Epidemiology & Community Health* examined mortality inequalities across countries by GDP per capita between 1990–2022. ([jech.bmj.com](https://jech.bmj.com/content/early/2026/09/06/jech-2026-225914?utm_source=openai))  \n   Findings:  \n   - Life expectancy at birth: the absolute gap between high- and low-income countries fell from ~28.80 years in 1990 to ~19.88 years in 2022. ([jech.bmj.com](https://jech.bmj.com/content/early/2026/09/06/jech-2026-225914?utm_source=openai))  \n   - Infant mortality: the absolute difference dropped from ~117 deaths per 1,000 live births to ~48 per 1,000 in that period. ([jech.bmj.com](https://jech.bmj.com/content/early/2026/09/06/jech-2026-225914?utm_source=openai))  \n   - However, relative inequality (i.e. the ratio of poor to rich) for infant mortality increased (from ~6.8 times to ~11.4 times) between most vs least advantaged countries. ([jech.bmj.com](https://jech.bmj.com/content/early/2026/09/06/jech-2026-225914?utm_source=openai))\n\n2. **WHO / UN SDG & health statistics reports**  \n   The *World Health Organization*'s *World Health Statistics 2026* and UN Sustainable Development Goals (SDG) indicators report that:  \n   - Maternal mortality has fallen approximately 40% since 2000 but still is nearly three times higher than the SDG target. ([static1.squarespace.com](https://static1.squarespace.com/static/6206d0a428a8ea6a89ba619e/t/6a3bc8ef1a195e6089ffeb81/1782302959359/WHO%2BWorld%2BHealth%2BStatistics%2B2026%2B%E2%80%94%2BExecutive%2BSummary.pdf?utm_source=openai))  \n   - Child mortality (under age 5) declined ~51% since 2000, neonatal mortality ~43%, but the rate of reduction has slowed since 2015. ([unstats.un.org](https://unstats.un.org/sdgs/report/2026/goal-03/?utm_source=openai))  \n   - Inequalities in health outcomes between countries remain quite large, especially for maternal and child health. ([unstats.un.org](https://unstats.un.org/sdgs/report/2026/goal-03/?utm_source=openai))\n\n3. **Health-adjusted life span / morbidity gap**  \n   A study in *The Lancet Public Health* (Global Burden of Disease Study 2023) showed that although people are living longer, a growing proportion of life is spent in poor health. Between 1990 and 2023, the “morbidity gap” (years lived with poor health) increased globally, meaning improvements in mortality outpaced improvements in morbidity. ([pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/42480564/?utm_source=openai))\n\n---\n\n## What is NOT supported / common misunderstandings\n\n- There is **no clear primary source** confirming a universal, overall “narrowing mortality gap” for all populations or between all countries. The data show narrowing in *absolute* differences (especially life expectancy at birth and infant mortality) but not necessarily in *relative* terms. ([jech.bmj.com](https://jech.bmj.com/content/jech/early/2026/09/06/jech-2026-225914.full.pdf?utm_source=openai))  \n- For older age groups (life expectancy at age 60), inequalities *widened* over time in both absolute and relative terms. ([jech.bmj.com](https://jech.bmj.com/content/early/2026/09/06/jech-2026-225914?utm_source=openai))  \n- The notion of a “gap” narrowing is often tied to specific indicators (infant mortality, life expectancy at birth), rather than across all mortality measures or including non-fatal health loss (morbidity).  \n- Much of the progress is uneven: by region, income level, or based on whether a country is conflict-affected or fragile. Also, several reports note that while some metrics have improved, many SDG targets are still off-track. ([static1.squarespace.com](https://static1.squarespace.com/static/6206d0a428a8ea6a89ba619e/t/6a3bc8ef1a195e6089ffeb81/1782302959359/WHO%2BWorld%2BHealth%2BStatistics%2B2026%2B%E2%80%94%2BExecutive%2BSummary.pdf?utm_source=openai))\n\n---\n\n## Conclusion / Verified “Outcome”\n\n- It is accurate that **absolute mortality gaps** between richer and poorer countries have narrowed in terms of infant mortality and life expectancy at birth from 1990 to 2022.  \n- Relative inequalities for some measures (especially infant mortality) have *not narrowed*; in fact, they have widened.  \n- Progress is real but mixed: while some mortality disparities are decreasing, others (especially among older adults, or in relative terms) are not.  \n\n---\n\nIf your “narrowing mortality gap” headline refers to a specific region, population, or type of mortality (e.g. neonatal, maternal, racial), I can check whether there is origin data or a primary study that directly uses those terms.",
-      "citations": [
-        {
-          "title": "Trends in health inequalities across the world’s population: an analysis of mortality inequalities by country gross domestic product (GDP) between 1990 and 2022",
-          "url": "https://jech.bmj.com/content/early/2026/09/06/jech-2026-225914?utm_source=openai"
-        },
-        {
-          "title": "WHO World Health Statistics 2026 — Executive Summary",
-          "url": "https://static1.squarespace.com/static/6206d0a428a8ea6a89ba619e/t/6a3bc8ef1a195e6089ffeb81/1782302959359/WHO%2BWorld%2BHealth%2BStatistics%2B2026%2B%E2%80%94%2BExecutive%2BSummary.pdf?utm_source=openai"
-        },
-        {
-          "title": "— SDG Indicators",
-          "url": "https://unstats.un.org/sdgs/report/2026/goal-03/?utm_source=openai"
-        },
-        {
-          "title": "Global, regional, and national trends in the morbidity gap and contributing diseases, injuries, and risk factors, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42480564/?utm_source=openai"
-        },
-        {
-          "title": "Trends in health inequalities across the world’s population: an analysis of mortality inequalities by country gross domestic product (GDP) between 1990 and 2022",
-          "url": "https://jech.bmj.com/content/jech/early/2026/09/06/jech-2026-225914.full.pdf?utm_source=openai"
-        }
-      ],
-      "fallback_error": "",
-      "search_error": "",
-      "support": "partially_supported",
-      "outcome_status": "measured_progress",
-      "evidence_quality": "medium",
-      "independence": "multiple_independent",
-      "significance": "medium",
-      "verified_headline": "Mortality gap narrows for some health indicators",
-      "verified_summary": "Absolute mortality gaps between high- and low-income countries have narrowed since 1990, particularly in life expectancy and infant mortality. However, relative inequalities have widened for some measures, indicating mixed progress in health outcomes.",
-      "verification_note": "While there is evidence of narrowing absolute mortality gaps, relative inequalities have not improved uniformly, suggesting a complex health landscape.",
-      "publish_recommendation": "reserve"
-    },
-    {
-      "id": "5344da989988a4",
-      "editorial_score": 80,
-      "editorial_decision": "reserve",
-      "search_backend": "chat_completions_search",
-      "search_model": "gpt-5-search-api",
-      "research_notes": "Here is what the evidence shows about the recovery of Prospect Park’s forest after the November 2024 brush‐fire in Brooklyn. Some claims of “miraculous recovery” appear overstated; the picture is of progress with measurable work done, and long‐term recovery still underway.\n\n---\n\n## What Happened\n\n- On **November 8, 2024**, a two-alarm fire burned through about **2 acres** of the Ravine (“Brooklyn’s last remaining upland forest”), part of Prospect Park’s protected “Forever Wild” woodlands. ([newjersey.news12.com](https://newjersey.news12.com/2024/11/12/prospect-park-alliance-assesses-damage-left-in-wake-of-prospect-park-fire/7gXKO6A1CcJZcobTIeXE17?utm_source=openai))  \n- The area affected included damage across all three layers of the forest—ground/herbaceous cover, midstory (shrubs and smaller trees), and the canopy (larger trees). ([citymeetings.nyc](https://citymeetings.nyc/meetings/new-york-city-council/2025-01-30-0100-pm-committee-on-parks-and-recreation/chapter/testimony-by-leila-mougoui-bakhtiari-director-of-landscape-management-at-prospect-park-alliance/?utm_source=openai))  \n\n---\n\n## Recovery & Restoration Efforts (Measured Outcomes vs. Plans)\n\n### Completed and Ongoing Actions\n\n- **Soil stabilization & erosion control**: Immediately after the fire, steeper slopes within the damaged area were stabilized (using fabric or netting) to prevent soil erosion. ([cbsnews.com](https://www.cbsnews.com/newyork/news/prospect-park-brush-fire-restoration/?intcid=CNR-01-0623&utm_source=openai))  \n- **Reseeding groundcover**: During winter 2024-25, the affected hillside was reseeded to re-establish herbaceous groundcover. ([cbsnews.com](https://www.cbsnews.com/newyork/news/prospect-park-brush-fire-restoration/?intcid=CNR-01-0623&utm_source=openai))  \n- **Planting of native species**:  \n  • In 2024, the Prospect Park Alliance planted **16,691** native trees, shrubs, and herbaceous plants across the park’s natural areas—including damage-affected zones. ([yahoo.com](https://www.yahoo.com/news/may-years-prospect-park-wildlife-182436915.html?utm_source=openai))  \n  • As part of the endowment through the Leon Levy Foundation (announced October 2025), over **3,000 native plants and shrubs** are to be planted in the Ravine to support further recovery. ([leonlevyfoundation.org](https://leonlevyfoundation.org/prospect-park-receives-10m-endowment-to-support-brooklyns-only-forest/?utm_source=openai))  \n  • In October 2026, volunteers planted **382** native woody plants in the damaged woodland; the year prior volunteers helped seed the site and planted “nearly 3,000​” native plants and shrubs. ([boropark24.com](https://www.boropark24.com/news/prospect-park-still-recovering-two-years-after-devastating-brush-fire/?utm_source=openai))  \n\n- **Resource commitment**: A $10 million endowment was donated in late 2025 (Leon Levy Foundation, via Brooklyn Paper), enabling additional ecological zone gardeners and focused work in the Ravine and Lakeside natural areas. ([leonlevyfoundation.org](https://leonlevyfoundation.org/prospect-park-receives-10m-endowment-to-support-brooklyns-only-forest/?utm_source=openai))  \n\n### Outcomes vs. Ongoing Needs\n\n- **Forest “stabilized and partially reseeded”**: The Ravine is described in reports (October 2025) as “stabilized and partially reseeded” and “well on its way to recovery.” ([leonlevyfoundation.org](https://leonlevyfoundation.org/prospect-park-receives-10m-endowment-to-support-brooklyns-only-forest/?utm_source=openai))  \n- However, there is *no strong evidence yet* that the tree canopy layer has fully recovered to pre-fire levels or that the midstory is fully re-established. Larger trees damaged in the fire remain, but often survive with varying degrees of harm. ([yahoo.com](https://www.yahoo.com/news/may-years-prospect-park-wildlife-182436915.html?utm_source=openai))  \n\n- **Timeframe**: Officials estimate that full restoration (especially canopy, midstory layers, mature tree growth, wildlife return) will take *several years*. Some said as much as *three years* for planting and establishment, more for mature structure. ([yahoo.com](https://www.yahoo.com/news/may-years-prospect-park-wildlife-182436915.html?utm_source=openai))  \n\n---\n\n## Assessment: Does “Miraculous Recovery” Stand Up?\n\n- The recovery is **real and measurable**: soil stabilization, reseeding, planting thousands of native species, a sizable monetary endowment, volunteer engagement.  \n- But not yet completed: canopy restoration, mature tree regrowth, full habitat function (wildlife return, stable ecosystem functions) are still works in progress.  \n\n- Some publications refer to the Ravine being “well on its way to recovery” and “partially reseeded,” but phrases like “miraculous recovery” are more promotional than diagnostic. They tend to compress the recovery timeline and imply outcomes not yet verified.  \n\n---\n\n## Sources & Alerts\n\n- All reporting seems grounded in repeated references to the same fire event, the same damage metrics (2 acres, three forest layers), and the same restoration plan by Prospect Park Alliance. No strong evidence of contradictory data.  \n- No primary source (e.g., a peer-reviewed ecological monitoring report) yet confirming full recovery or biodiversity metrics over time; most of the reporting comes from park officials, local media, and nonprofit donors.  \n\n---\n\n## Conclusions\n\n- **Confirmed**: After the Nov. 2024 fire that burned 2 acres of Prospect Park’s Ravine, measurable recovery actions have occurred: soil stabilization, reseeding, planting of thousands of native species, substantial funding, and ongoing volunteer efforts.  \n- **Not yet confirmed**: That the ecosystem has “miraculously recovered” in the sense of full structural and functional restoration (canopy, wildlife, mature forest layers).  \n- Overall, the recovery is **in progress**, with positive signs and concrete milestones achieved—but ecological recovery will take more time.\n\n---\n\nIf you want, I can try to find scientific/monitoring data (e.g. satellite imagery, biodiversity surveys) to track how close the forest is to pre-fire health.",
-      "citations": [
-        {
-          "title": "News 12 | New Jersey | Prospect Park Alliance Assesses Damage Left In Wake Of Prospect Park Fire",
-          "url": "https://newjersey.news12.com/2024/11/12/prospect-park-alliance-assesses-damage-left-in-wake-of-prospect-park-fire/7gXKO6A1CcJZcobTIeXE17?utm_source=openai"
-        },
-        {
-          "title": "Testimony by Leila Mougoui Bakhtiari, Director of Landscape Management at Prospect Park Alliance | Committee on Parks and Recreation | New York City Council | January 30, 2025 | citymeetings.nyc",
-          "url": "https://citymeetings.nyc/meetings/new-york-city-council/2025-01-30-0100-pm-committee-on-parks-and-recreation/chapter/testimony-by-leila-mougoui-bakhtiari-director-of-landscape-management-at-prospect-park-alliance/?utm_source=openai"
-        },
-        {
-          "title": "Volunteers work to bring Prospect Park's burned hillside back to life, nearly a year after a brush fire - CBS New York",
-          "url": "https://www.cbsnews.com/newyork/news/prospect-park-brush-fire-restoration/?intcid=CNR-01-0623&utm_source=openai"
-        },
-        {
-          "title": "It may take years for Prospect Park wildlife to return after NYC brush fire: experts",
-          "url": "https://www.yahoo.com/news/may-years-prospect-park-wildlife-182436915.html?utm_source=openai"
-        },
-        {
-          "title": "Prospect Park receives $10M endowment to support Brooklyn’s only forest - Leon Levy Foundation",
-          "url": "https://leonlevyfoundation.org/prospect-park-receives-10m-endowment-to-support-brooklyns-only-forest/?utm_source=openai"
-        },
-        {
-          "title": "Prospect Park Still Recovering Two Years After Devastating Brush Fire | Boro Park 24",
-          "url": "https://www.boropark24.com/news/prospect-park-still-recovering-two-years-after-devastating-brush-fire/?utm_source=openai"
-        }
-      ],
-      "fallback_error": "",
-      "search_error": "",
-      "support": "partially_supported",
-      "outcome_status": "measured_progress",
-      "evidence_quality": "medium",
-      "independence": "multiple_independent",
-      "significance": "medium",
-      "verified_headline": "Prospect Park forest shows signs of recovery after fire",
-      "verified_summary": "Following a fire in November 2024, Prospect Park's forest has undergone measurable recovery efforts, including soil stabilization and planting of native species. However, full restoration of the ecosystem is still in progress and will take several years.",
-      "verification_note": "The recovery is ongoing with positive actions taken, but claims of 'miraculous recovery' are overstated as full ecosystem restoration is not yet achieved.",
-      "publish_recommendation": "reserve"
-    },
-    {
-      "id": "d587b611cceac0",
-      "editorial_score": 80,
-      "editorial_decision": "reserve",
-      "search_backend": "responses_web_search",
-      "search_model": "gpt-6-luna",
-      "research_notes": "### Research note — Con Dao, Vietnam\n\n**What happened:** On **November 28, 2026**, Ho Chi Minh City’s Department of Culture and Sports, Con Dao National Park and local authorities held the launch and related activities for the “For Green Seas and Islands” campaign. Post-event reports say divers, including participating pageant titleholders, attached coral fragments representing **12 hard-coral species** at **Bai Giong and Bai Cat Lon**, at depths of **4–12 metres**. The program also included a beach clean-up and an exhibition. ([baotintuc.vn](https://baotintuc.vn/hoa-hau-nghe-si-tham-gia-tuyen-truyen-bao-ton-san-ho-tai-con-dao-post1406683.html))\n\n**What the evidence does—and does not—show:** Coral planting and the launch are reported as completed activities. The government portal’s pre-event notice described the plan and said restored sites would be monitored; the reports reviewed provide **no measured post-planting survival or reef-recovery results**. So this supports a completed restoration activity, not a demonstrated ecological outcome. ([tphcm.baochinhphu.vn](https://tphcm.baochinhphu.vn/con-dao-trien-khai-chien-dich-phuc-hoi-ran-san-ho-bao-ve-moi-truong-bien-101261120093239943.htm))\n\n**Source check:** TTXVN and Ho Chi Minh City broadcaster HTV provide post-event accounts. The supplied Vietnam.vn headline appears to match a **Tuổi Trẻ** report; a version on Kinh tế & Đô thị explicitly credits Tuổi Trẻ and links to its original. Treat those matching stories as one reporting chain, not separate corroboration. ([baotintuc.vn](https://baotintuc.vn/hoa-hau-nghe-si-tham-gia-tuyen-truyen-bao-ton-san-ho-tai-con-dao-post1406683.html))",
-      "citations": [
-        {
-          "title": "Đông đảo hoa hậu, nghệ sĩ tham gia tuyên truyền bảo tồn, phục hồi san hô tại Côn Đảo",
-          "url": "https://baotintuc.vn/hoa-hau-nghe-si-tham-gia-tuyen-truyen-bao-ton-san-ho-tai-con-dao-post1406683.html"
-        },
-        {
-          "title": "Côn Đảo triển khai chiến dịch phục hồi rạn san hô, bảo vệ môi trường biển",
-          "url": "https://tphcm.baochinhphu.vn/con-dao-trien-khai-chien-dich-phuc-hoi-ran-san-ho-bao-ve-moi-truong-bien-101261120093239943.htm"
-        }
-      ],
-      "fallback_error": "RateLimitError: Error code: 429 - Rate limit reached for gpt-5-search-api in organization org-Q4QB9C28DqFQzywlTlW07Bb4 on tokens per min (TPM): Limit 45000, Used 45000, Requested 277. Please try again in 370ms. Visit https://platform.op",
-      "search_error": "",
-      "support": "partially_supported",
-      "outcome_status": "announcement",
-      "evidence_quality": "medium",
-      "independence": "multiple_independent",
-      "significance": "medium",
-      "verified_headline": "Marine protection and coral restoration campaign launched in Vietnam",
-      "verified_summary": "The 'For Green Seas and Islands' campaign was launched in Con Dao, Vietnam, involving coral planting and beach clean-up activities. However, there are no reported results on the survival or recovery of the coral planted.",
-      "verification_note": "The campaign launch is confirmed, but ecological outcomes remain unmeasured, limiting the support for significant impact.",
-      "publish_recommendation": "reserve"
     }
   ],
   "pilot_note": "Live-web verification pilot; cited search evidence is re-evaluated by a separate verifier model."
