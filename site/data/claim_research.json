@@ -1,79 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-11-29T07:29:58.405495Z",
+  "last_attempt_utc": "2026-11-29T20:33:42.180635Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "active_total": 23,
-  "active_checked": 5,
+  "active_checked": 4,
   "direct_matches": 0,
   "contradictions": 0,
-  "requests_today": 3,
-  "model_requests_today": 1,
+  "requests_today": 6,
+  "model_requests_today": 2,
   "records": {
-    "97796d41c18e915d39a213f6": {
-      "event_id": "97796d41c18e915d39a213f6",
-      "checked_at": "2026-11-13T07:30:47.115221Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "De documenten bevatten geen relevante informatie die de claim over de aanval op de radar in Bahrein ondersteunt of weerlegt.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-          "title": "Bahrain travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Detailed guidance, regulations and rules"
-        },
-        {
-          "url": "https://www.gov.uk/universal-credit",
-          "title": "Universal Credit: What Universal Credit is - GOV.UK\nGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Detailed guidance, regulations and rules"
-        }
-      ]
-    },
-    "2d04e7c0d6bb3bdc15768660": {
-      "event_id": "2d04e7c0d6bb3bdc15768660",
-      "checked_at": "2026-11-13T13:23:39.444847Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "Geen relevante officiële teksten gevonden die de claim ondersteunen of tegenspreken.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-          "title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Reports, analysis and official statistics"
-        },
-        {
-          "url": "https://www.gov.uk/universal-credit",
-          "title": "Universal Credit: What Universal Credit is - GOV.UK\nGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Reports, analysis and official statistics"
-        }
-      ]
-    },
     "a9a083444aa3ac9a87ff7893": {
       "event_id": "a9a083444aa3ac9a87ff7893",
       "checked_at": "2026-11-15T13:06:49.173190Z",
@@ -3338,7 +3274,7 @@
     },
     "aae0c9f8bd2b6ba01e7686d7": {
       "event_id": "aae0c9f8bd2b6ba01e7686d7",
-      "checked_at": "2026-11-28T01:29:37.008510Z",
+      "checked_at": "2026-11-29T20:33:42.180602Z",
       "version": "official-original-document-v1",
       "research_status": "primary_document_not_found",
       "verified_event": false,
@@ -3942,6 +3878,73 @@
           "text_excerpt": "if advised to take shelter, stay indoors or find the nearest safe building or designated shelter. An interior stairwell or a room with as few external walls or windows as possible may provide additional protection. The greatest risk is from falling d"
         }
       ]
+    },
+    "2f130780362dc0f8c531a59a": {
+      "event_id": "2f130780362dc0f8c531a59a",
+      "checked_at": "2026-11-29T20:33:42.180575Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim over de neergeschoten drone ondersteunen of tegenspreken.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 5,
+      "search_errors": [
+        "document: ValueError",
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
+          "title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
+          "source_publication_date": null,
+          "text_excerpt": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz"
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/iran",
+          "title": "Iran travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "British and British-Iranian dual nationals are at significant risk of arrest, questioning or detention. Having a British passport or connections to the UK can be reason enough for the Iranian authorities to detain you."
+        }
+      ]
+    },
+    "3cbaf608ad79ba8160c9cefa": {
+      "event_id": "3cbaf608ad79ba8160c9cefa",
+      "checked_at": "2026-11-29T20:33:42.180606Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim over de inflatie en prijsstijgingen in Iran ondersteunen of tegenspreken.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/universal-credit",
+          "title": "Universal Credit: What Universal Credit is - GOV.UK\nGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "To help us improve GOV.UK, we’d like to know more about your visit today. Please fill in this survey (opens in a new tab)."
+        },
+        {
+          "url": "https://www.gov.uk/check-uk-visa",
+          "title": "Check if you need a UK visa - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "To help us improve GOV.UK, we’d like to know more about your visit today. Please fill in this survey (opens in a new tab)."
+        }
+      ]
     }
   },
   "usage_by_day": {
@@ -3956,9 +3959,9 @@
       "model_tokens": 3933
     },
     "2026-11-29": {
-      "claims_checked": 3,
-      "model_requests": 1,
-      "model_tokens": 1339
+      "claims_checked": 6,
+      "model_requests": 2,
+      "model_tokens": 2774
     }
   },
   "last_error": null
