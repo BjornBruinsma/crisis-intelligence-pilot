@@ -1,30 +1,30 @@
 {
-  "last_attempt_utc": "2026-11-29T20:31:39.213523Z",
+  "last_attempt_utc": "2026-11-30T08:23:21.007358Z",
   "sources": {
     "google_news_rss": {
       "ok": 12,
       "total": 12
     },
     "gdelt_doc2": {
-      "ok": 0,
+      "ok": 1,
       "total": 2
     }
   },
   "profiles": {
     "military": {
       "status": "ok",
-      "articles": 22,
-      "new": 8
+      "articles": 45,
+      "new": 17
     },
     "diplomacy": {
       "status": "ok",
-      "articles": 16,
+      "articles": 17,
       "new": 6
     },
     "government": {
       "status": "ok",
-      "articles": 4,
-      "new": 1
+      "articles": 6,
+      "new": 3
     },
     "markets": {
       "status": "ok",
@@ -33,23 +33,23 @@
     },
     "energy": {
       "status": "ok",
-      "articles": 40,
-      "new": 9
+      "articles": 35,
+      "new": 8
     },
     "trade": {
       "status": "ok",
-      "articles": 13,
-      "new": 7
+      "articles": 9,
+      "new": 0
     },
     "business": {
       "status": "ok",
-      "articles": 3,
+      "articles": 0,
       "new": 0
     },
     "economy": {
       "status": "ok",
-      "articles": 1,
-      "new": 1
+      "articles": 3,
+      "new": 2
     },
     "iran-fa": {
       "status": "ok",
@@ -58,23 +58,23 @@
     },
     "china-zh": {
       "status": "ok",
-      "articles": 8,
-      "new": 2
+      "articles": 36,
+      "new": 22
     },
     "pakistan-en": {
       "status": "ok",
-      "articles": 9,
-      "new": 5
+      "articles": 7,
+      "new": 2
     },
     "gulf-ar": {
       "status": "ok",
-      "articles": 44,
-      "new": 19
+      "articles": 40,
+      "new": 15
     },
     "gdelt-iran": {
-      "status": "error",
-      "error": "HTTP 429 Too Many Requests",
-      "articles": 0
+      "status": "ok",
+      "articles": 40,
+      "new": 40
     },
     "gdelt-hormuz": {
       "status": "error",
@@ -83,12 +83,11 @@
     }
   },
   "errors": {
-    "gdelt-iran": "HTTP 429 Too Many Requests",
     "gdelt-hormuz": "HTTP 429 Too Many Requests"
   },
-  "new_urls": 58,
-  "retained_urls": 6095,
-  "queries_ok": 12,
+  "new_urls": 115,
+  "retained_urls": 6210,
+  "queries_ok": 13,
   "queries_total": 14,
   "status": "partial"
 }
