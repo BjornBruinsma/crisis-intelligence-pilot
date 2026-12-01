@@ -1,191 +1,70 @@
 {
-  "generated_at": "2026-11-30T10:42:41.760056Z",
+  "generated_at": "2026-12-01T04:19:03.082998Z",
   "search_model": "gpt-5-search-api",
   "responses_search_model": "gpt-6-luna",
   "verify_model": "gpt-4o-mini",
   "ai_configured": true,
-  "candidate_count": 5,
+  "candidate_count": 1,
   "recommendation_counts": {
-    "reserve": 3,
-    "reject": 2
+    "publish": 1
   },
   "stories": [
     {
-      "id": "06df6ec07aca94",
+      "id": "373410bee53687",
       "editorial_score": 80,
-      "editorial_decision": "publish",
-      "search_backend": "chat_completions_search",
-      "search_model": "gpt-5-search-api",
-      "research_notes": "Here is what the sources *do and do not* confirm about the claimed breakthrough:  \n\n---\n\n## What was announced / claimed\n\n1. At the **2026 World Life Science Conference** (Nov 28-30, Guangzhou), Chinese dairy company **Feihe (飞鹤)** reportedly unveiled a technology platform called the *“precision quantitative oral milk-derived exosome fresh-extraction purification technology system”*, along with a new ingredient “milk-derived cell active factor” based on that system. ([gmt8press.com](https://gmt8press.com/flash/detail/1634110?utm_source=openai))\n\n2. In the same announcement, Feihe claims that in a \"prospective study\" conducted in partnership with major universities (Peking University, Jinan University, Shenzhen University, Nanjing Medical University), such milk-derived exosomes showed **significant improvement** across **six** out of **ten** biological aging mechanisms (from the “hallmarks of aging” framework). The six observed improvements include:  \n     • genome stability  \n     • telomere length  \n     • cellular senescence  \n     • mitochondrial function  \n     • inflammatory aging  \n     • extracellular matrix integrity ([fx168news.com](https://www.fx168news.com/article/1120713?utm_source=openai))\n\n3. Another claimed effect: these exosomes are said to **penetrate the blood-brain barrier**, with potential in supporting neurodevelopment and suppressing neuroinflammation. ([fx168news.com](https://www.fx168news.com/article/1120713?utm_source=openai))\n\n4. Feihe is stating the evidence so far comes from **cell and organoid models**; animal or human studies are promised for the future. ([fx168news.com](https://www.fx168news.com/article/1120713?utm_source=openai))\n\n---\n\n## What is *not* yet established / verified\n\n- No animal model or human clinical trial data were cited in the sources confirming systemic effects in living organisms beyond cells/organoids. All confirmed results remain preclinical. ([fx168news.com](https://www.fx168news.com/article/1120713?utm_source=openai))  \n- Claims such as “first ever” or “first global” are assertions by the company or promotional materials; there is no independent peer-reviewed publication (so far found) presenting full methods and data confirming these breakthroughs.  \n- The doses, statistical significance, sample sizes, replicates, or detailed experimental protocols are not available in the sources reviewed.  \n- Safety, bioavailability (in humans), long-term effects, or regulatory approval status are not addressed in detail.\n\n---\n\n## Outcome vs. Planned / Marketing\n\n- The **technological system** and **ingredient launch** are completed or in launch phase—they were announced publicly at the conference. ([kandian.sina.cn](https://kandian.sina.cn/article_1557605344_5cd72be002701cabf.html?utm_source=openai))  \n- The **scientific findings** (six out of ten hallmarks improved in cell/organoid models) are reported results from preclinical experiments; these are *measured outcomes*, though not yet validated in vivo in animals/humans. ([fx168news.com](https://www.fx168news.com/article/1120713?utm_source=openai))  \n- However, full peer-reviewed publication of these findings is not evident; the evidence seems to come from conference announcements or press materials.  \n\n---\n\n## Independent corroboration or context\n\n- I found *no independent peer-reviewed study* confirming Feihe’s claims (as of now) beyond what the company itself or China-based media report.  \n- There are existing studies and reviews on *milk-derived exosomes* that document bioactive molecules (e.g. miRNAs, proteins), anti-inflammatory, antioxidant, immune modulation properties in cells and animal models. ([spgykj.com](https://www.spgykj.com/article/doi/10.13386/j.issn1002-0306.2024070432?utm_source=openai))  \n- There is also a patent (CN 115873786 B) for a *large-scale extraction method for exosomes from fresh milk*, which may be related to technology in this domain. ([patentimages.storage.googleapis.com](https://patentimages.storage.googleapis.com/7d/82/31/387074b86b527e/CN115873786B.pdf?utm_source=openai))\n\n---\n\n## Summary\n\n- Feihe has announced a **new technology platform** and ingredient, **preclinical evidence** of effects on aging hallmarks in vitro/organoid, and shown some neuro-protective potential.  \n- These data so far are **measured outcomes** in non-animal, non-human models.  \n- Key unresolved aspects include: **in vivo validation**, peer-reviewed detailed publication, safety, dose-response, human clinical trials.  \n\n---\n\nI can try to locate academic papers or detailed data in English or major journals to see whether any of these claims have been independently validated. Do you want me to check?",
-      "citations": [
-        {
-          "title": "GMT EIGHT - Latest - Feihe Global Premiere of Oral Milk-Derived Exosome Fresh-Extraction Purification Technology System",
-          "url": "https://gmt8press.com/flash/detail/1634110?utm_source=openai"
-        },
-        {
-          "title": "诺奖得主认可，飞鹤全球首发口服乳源外泌体鲜萃纯化技术体系！以乳蛋白营养探索健康长寿路径提供者FX168",
-          "url": "https://www.fx168news.com/article/1120713?utm_source=openai"
-        },
-        {
-          "title": "世界生命科学大会上的中国突破，飞鹤填补食品领域外泌体产业化空白",
-          "url": "https://kandian.sina.cn/article_1557605344_5cd72be002701cabf.html?utm_source=openai"
-        },
-        {
-          "title": "乳源外泌体的内外源效应及其调节肠道健康研究进展",
-          "url": "https://www.spgykj.com/article/doi/10.13386/j.issn1002-0306.2024070432?utm_source=openai"
-        },
-        {
-          "title": "(19)国家知识产权局",
-          "url": "https://patentimages.storage.googleapis.com/7d/82/31/387074b86b527e/CN115873786B.pdf?utm_source=openai"
-        }
-      ],
-      "fallback_error": "",
-      "search_error": "",
-      "support": "partially_supported",
-      "outcome_status": "measured_progress",
-      "evidence_quality": "medium",
-      "independence": "single_source",
-      "significance": "medium",
-      "verified_headline": "China's Feihe announces new food technology at conference",
-      "verified_summary": "Feihe unveiled a new technology platform for milk-derived exosomes, claiming improvements in biological aging mechanisms based on preclinical studies. However, independent validation and human trials are still pending.",
-      "verification_note": "The claims are based on preclinical studies without independent peer-reviewed validation. While there are reported improvements, further research is needed to confirm efficacy in humans.",
-      "publish_recommendation": "reserve"
-    },
-    {
-      "id": "8b33f6cdfcb8c4",
-      "editorial_score": 100,
       "editorial_decision": "reserve",
       "search_backend": "chat_completions_search",
       "search_model": "gpt-5-search-api",
-      "research_notes": "Here is a research note on the claim: “Student-led community service group to build 300 beds for kids,” based on sources found online as of 30 Nov 2026.\n\n---\n\n## What the Sources Say\n\n**Primary or near-primary source:**\n\n- **Florida State University (FSU) News** published on **November 10, 2026**, confirms a plan by FSU students along with students from Florida A&M University (FAMU) and Tallahassee State College (TSC) to build **300 beds** for children in need. This is to occur during *The Big Event Tallahassee (TBE)* on **February 20, 2027**. The project is in partnership with the nonprofit *Sleep in Heavenly Peace (SHP)*. ([news.fsu.edu](https://news.fsu.edu/news/students-campus-life/2026/11/10/fsu-students-join-community-partners-to-build-300-beds-for-children-during-the-big-event/?utm_source=openai))  \n- The same article says the organizers are aiming to recruit **500 volunteers** and to raise **$50,000** to cover costs of the beds, which are estimated at **$400 each**, including lumber, mattress, sheets, and pillows. ([news.fsu.edu](https://news.fsu.edu/news/students-campus-life/2026/11/10/fsu-students-join-community-partners-to-build-300-beds-for-children-during-the-big-event/?utm_source=openai))  \n- On TBE’s official “Sponsors & Community Partners” page, the initiative is presented as a *goal* (“working toward building and delivering 300 beds …”) and calls for business sponsorships and community donations. ([thebigevent.fsu.edu](https://thebigevent.fsu.edu/sponsors-community-partners?utm_source=openai))  \n\n**Independent / third-party sources:**\n\n- Local media *Tallahassee Local News* reposts similar information: that students from FSU, FAMU, and TSC plan to build **300 beds** on **February 20, 2027**, during The Big Event. It also confirms the targets of 500 volunteers and the $50,000 fundraising goal. ([tallahasseelocalnews.com](https://tallahasseelocalnews.com/news/?utm_source=openai))  \n- “Miami Select,” a curated news summary site, also republished the plan with the same numbers: 300 beds, 500 volunteers, cost estimates, and collaboration across SHP chapters in Florida and Georgia. ([miamiselect.com](https://miamiselect.com/takeaways-from-tallahassee-tallahassee-takes-two/?utm_source=openai))  \n\n---\n\n## What Has *Actually Happened* vs What Is Planned\n\nFrom the sources, here’s the breakdown of status:\n\n| Item | Status |\n|---|---|\n| Planning the bed build project (300 beds for children in need) | Confirmed: The plan is real and publicly announced. ([news.fsu.edu](https://news.fsu.edu/news/students-campus-life/2026/11/10/fsu-students-join-community-partners-to-build-300-beds-for-children-during-the-big-event/?utm_source=openai)) |\n| Target event date (Feb 20, 2027, during The Big Event Tallahassee) | Confirmed in multiple sources. ([news.fsu.edu](https://news.fsu.edu/news/students-campus-life/2026/11/10/fsu-students-join-community-partners-to-build-300-beds-for-children-during-the-big-event/?utm_source=openai)) |\n| Target volunteer recruitment (500 people) | Confirmed in announcements. ([news.fsu.edu](https://news.fsu.edu/news/students-campus-life/2026/11/10/fsu-students-join-community-partners-to-build-300-beds-for-children-during-the-big-event/?utm_source=openai)) |\n| Fundraising goal ($50,000) | Confirmed: to cover full costs including materials. ([news.fsu.edu](https://news.fsu.edu/news/students-campus-life/2026/11/10/fsu-students-join-community-partners-to-build-300-beds-for-children-during-the-big-event/?utm_source=openai)) |\n| Cost per bed ($400 each) | Confirmed: the estimate includes bed frame, mattress, bedding, pillows. ([news.fsu.edu](https://news.fsu.edu/news/students-campus-life/2026/11/10/fsu-students-join-community-partners-to-build-300-beds-for-children-during-the-big-event/?utm_source=openai)) |\n| Regions involved (FSU, FAMU, TSC students & seven SHP chapters in Florida & Georgia) | Confirmed. Seven SHP chapters will assist and distribute beds across those states. ([news.fsu.edu](https://news.fsu.edu/news/students-campus-life/2026/11/10/fsu-students-join-community-partners-to-build-300-beds-for-children-during-the-big-event/?utm_source=openai)) |\n\n**What has *not yet* been completed (as of 30 Nov 2026):**\n\n- The beds have **not yet been built or delivered** (that will occur in the future event in Feb 2027).  \n- There is no evidence in the current sources that the fundraising goal has yet been achieved.  \n- No documentation yet of actual bed deliveries or completed builds tied to this specific 300-bed plan.\n\n---\n\n## Conclusion\n\n- The story is *real* in terms of announcement: student groups (FSU, FAMU, TSC) in partnership with Sleep in Heavenly Peace plan to build **300 beds** for children in need during a community service event set for **February 20, 2027**.  \n- Key metrics (volunteers needed, cost, chapters involved) are well specified.  \n- However, **this is not yet a completed outcome**—the beds have not yet been built, delivered, or distributed; the effort is currently in planning and fundraising phase.\n\n---\n\nIf you like, I can follow up after the event to see whether the targets were met (e.g. all 300 beds built and delivered).",
+      "research_notes": "Here is a factual research note summarizing what is *measured* and *verifiable* as of late 2026 for India’s power sector expansion in solar, storage, nuclear and non-fossil generation. “Launch”, “pledge”, or “plan” elements are noted separately when relevant.\n\n---\n\n## What Actually Happened — Concrete Outcomes\n\nBased on government sources and independent data:\n\n### Non-fossil & Renewable Capacity Expansion\n\n- As of **31 July 2026**, India crossed **300.50 GW** of non-fossil electricity generation capacity, meaning generation sources excluding fossil fuels. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296782&lang=1&reg=1&utm_source=openai))  \n- Breakdown as of that date:  \n  • Solar: 164.59 GW  \n  • Wind: 58.14 GW  \n  • Hydro (large & small): 57.24 GW  \n  • Bio-power: 11.75 GW  \n  • Nuclear: 8.78 GW ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296782&lang=1&reg=1&utm_source=openai))  \n- By 30 September 2026, total installed capacity (fossil + non-fossil) stood at **558.9 GW**, of which non-fossil sources made up about **308.0 GW (≈55.1 %)**. Solar alone accounted for roughly **171.1 GW** of that non-fossil capacity. ([nrdc.org](https://www.nrdc.org/sites/default/files/2026-11/India_Country_Profile_Energy_Storage.pdf?utm_source=openai#page=2))  \n\n### Solar Capacity\n\n- In FY 2025-26, India added **44.61 GW** of solar capacity, nearly double the ~23.8 GW added in FY 2024-25. ([pib.gov.in](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160836&lang=1&reg=48&utm_source=openai))  \n- As of end-March 2026, cumulative installed solar capacity reached **150.26 GW**, including utility-scale, rooftop, and off-grid components. ([pib.gov.in](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=287612&utm_source=openai))  \n- As of 31 October 2026, solar capacity had increased further, with GM, rooftop, hybrid and off-grid components cumulatively totaling ~174.55 GW. ([mnre.gov.in](https://mnre.gov.in/documents/guidelines/physical-achievements-kzN2kTMtQWa?pageTitle=Physical-Achievements-2&utm_source=openai))  \n\n### Wind and Other Renewables\n\n- Wind capacity addition in FY 2025-26 reached **6.05 GW**, noted as the highest ever annual wind addition. ([pib.gov.in](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=287612&utm_source=openai))  \n- Renewable energy (excluding large hydro) cumulative installed capacity as of 31 October 2026 was ~**251.15 GW**, and total non-fossil including hydro and nuclear was ~**312.24 GW**. ([mnre.gov.in](https://mnre.gov.in/documents/guidelines/physical-achievements-kzN2kTMtQWa?pageTitle=Physical-Achievements-2&utm_source=openai))  \n\n### Nuclear Energy\n\n- Nuclear power capacity (around **8.78 GW**) remained more or less constant over this period. There were no large new nuclear additions noted in recent data; the civil-nuclear share remains a smaller part of non-fossil expansion. ([pib.gov.in](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160836&lang=1&reg=48&utm_source=openai))  \n\n### Energy Storage / Battery & Pumped Storage\n\n- In FY 2025-26, **2,668.54 MW** and **7,785.6 MWh** of Battery Energy Storage System (BESS) capacity was added in India. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2293896&lang=2&reg=48&utm_source=openai))  \n- As of August 2026, tenders had been issued for storage totaling **≈290 GWh**, comprising both pumped storage projects and BESS. ([energyandcleanair.org](https://energyandcleanair.org/quarterly-energy-snapshot-for-india-q2-2026-27/?utm_source=openai))  \n- Pumped storage capacity (large hydro type storage) was measured at **7.4 GW** in operation as of July 30, 2026. ([nrdc.org](https://www.nrdc.org/sites/default/files/2026-11/India_Country_Profile_Energy_Storage.pdf?utm_source=openai#page=2))  \n\n---\n\n## What Is *Planned, Pledged or in Early Phase*\n\n- The government is targeting **500 GW** of non-fossil capacity by **2030**, and as of July 2026, over 60% of that target has been met. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296782&lang=1&reg=1&utm_source=openai))  \n- In a Power Ministers’ Conference (Nov 2026), States committed to more than doubling India’s generation capacity to **1,297 GW by 2035-36**, alongside a large storage scale-up (both battery and pumped storage). ([pib.gov.in](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343436&lang=1&reg=3&utm_source=openai))  \n\n---\n\n## Distinguishing Measured Outcomes vs. Launches or Announcements\n\n- The figures above (capacity added, cumulative installed, storage added) are *measured, audited outcomes*.  \n- The 500 GW by 2030 and the 1,297 GW by 2035-36 targets are *plans/commitments*.  \n- The State’s commitment to accelerate feeder segregation and agricultural solarisation are announced strategies; whether those specific programs have completed measurable impact at scale is less clear from the data. ([pib.gov.in](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343436&lang=1&reg=3&utm_source=openai))  \n\n---\n\n## Are Multiple Articles Repeating the Same Press Release?\n\n- Many government media reports (SolarQuarter’s article, PIB press releases, MNRE updates) appear to derive from the same underlying official data — for example the annual capacity additions in FY 2025-26, the crossing of 300 GW non-fossil capacity, etc.  \n- Independent sources like IEEFA, NRDC, IRENA or IEA corroborate most of the measured outcomes (e.g., share of non-fossil, breakdown by source, storage added). ([iea.org](https://www.iea.org/reports/india-renewable-energy-market-report-2026/executive-summary?utm_source=openai))  \n\n---\n\n## Key Takeaways\n\n- India in FY 2025-26 added *record levels* of solar power (~44.6 GW) and non-fossil capacity (~55.29 GW). ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296782&lang=1&reg=1&utm_source=openai))  \n- As of mid-2026, non-fossil generation capacity constitutes over **50%** of India’s total installed power capacity. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296782&lang=1&reg=1&utm_source=openai))  \n- Storage (BESS + pumped) is growing, but absolute storage in operation remains relatively modest compared to capacity: several GW of BESS plus ~7.4 GW pumped storage. ([nrdc.org](https://www.nrdc.org/sites/default/files/2026-11/India_Country_Profile_Energy_Storage.pdf?utm_source=openai#page=2))  \n- Nuclear energy’s expansion is much more gradual — presently ~8.78 GW, with no large new nuclear projects reflected in the latest measured capacity data.  \n\n---\n\nIf you like, I can pull together a chart summarizing capacity growth rates by source, or look into the impact on emissions or reliability.",
       "citations": [
         {
-          "title": "FSU students join community partners to build 300 beds for children during The Big Event - Florida State University News",
-          "url": "https://news.fsu.edu/news/students-campus-life/2026/11/10/fsu-students-join-community-partners-to-build-300-beds-for-children-during-the-big-event/?utm_source=openai"
+          "title": "Press Release Page | Press Information Bureau",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296782&lang=1&reg=1&utm_source=openai"
         },
         {
-          "title": "Sponsors & Community Partners | The Big Event",
-          "url": "https://thebigevent.fsu.edu/sponsors-community-partners?utm_source=openai"
+          "title": "# I. ENERGY LANDSCAPE AND ENERGY RESOURCE MIX",
+          "url": "https://www.nrdc.org/sites/default/files/2026-11/India_Country_Profile_Energy_Storage.pdf?utm_source=openai#page=2"
         },
         {
-          "title": "Tallahassee News: City Hall, Schools, Police and Development",
-          "url": "https://tallahasseelocalnews.com/news/?utm_source=openai"
+          "title": "Press Note Details: Press Information Bureau",
+          "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160836&lang=1&reg=48&utm_source=openai"
         },
         {
-          "title": "Takeaways from Tallahassee — Tallahassee takes two - Miami Select",
-          "url": "https://miamiselect.com/takeaways-from-tallahassee-tallahassee-takes-two/?utm_source=openai"
+          "title": "English Releases",
+          "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=287612&utm_source=openai"
+        },
+        {
+          "title": "Physical Achievements | Ministry of New And Renewable Energy",
+          "url": "https://mnre.gov.in/documents/guidelines/physical-achievements-kzN2kTMtQWa?pageTitle=Physical-Achievements-2&utm_source=openai"
+        },
+        {
+          "title": "Press Release Page | Press Information Bureau",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2293896&lang=2&reg=48&utm_source=openai"
+        },
+        {
+          "title": "Quarterly energy snapshot for India: Q2 2026-27 – Centre for Research on Energy and Clean Air",
+          "url": "https://energyandcleanair.org/quarterly-energy-snapshot-for-india-q2-2026-27/?utm_source=openai"
+        },
+        {
+          "title": "Press Release: Press Information Bureau",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343436&lang=1&reg=3&utm_source=openai"
+        },
+        {
+          "title": "Executive summary - India Renewable Energy Market Report 2026 - IEA",
+          "url": "https://www.iea.org/reports/india-renewable-energy-market-report-2026/executive-summary?utm_source=openai"
         }
       ],
       "fallback_error": "",
       "search_error": "",
-      "support": "unsupported",
-      "outcome_status": "announcement",
+      "support": "supported",
+      "outcome_status": "completed",
       "evidence_quality": "high",
       "independence": "multiple_independent",
-      "significance": "medium",
-      "verified_headline": "Students Plan to Build 300 Beds for Children in Need",
-      "verified_summary": "Florida State University students, along with peers from FAMU and TSC, plan to build 300 beds for children in need during an event on February 20, 2027. The initiative is in partnership with Sleep in Heavenly Peace and aims to recruit 500 volunteers.",
-      "verification_note": "The project is announced and planned but has not yet been completed or measured for impact as the event is scheduled for February 2027.",
-      "publish_recommendation": "reserve"
-    },
-    {
-      "id": "b3eb003590454b",
-      "editorial_score": 100,
-      "editorial_decision": "reserve",
-      "search_backend": "responses_web_search",
-      "search_model": "gpt-6-luna",
-      "research_notes": "**Research note — not verified.** I could not locate the cited Warwickshire County Council announcement or an independent report confirming that Warwickshire had joined or launched the scheme.\n\nThe available evidence points to a scheme still being prepared, not an established one: a council document says Warwickshire County Council was preparing a Great Crested Newt District Licensing Scheme for Warwickshire, Coventry and Solihull. ([api.warwickshire.gov.uk](https://api.warwickshire.gov.uk/documents/WCCC-434952789-5747)) A Warwickshire planning document also states that no such district licensing scheme then operated in Warwickshire. ([planning.warwickshire.gov.uk](https://planning.warwickshire.gov.uk/swiftlg/MediaTemp/8356-25529.pdf))\n\nNatural England’s guidance, updated **20 March 2026**, lists areas where its and NatureSpace’s schemes operate; Warwickshire is not listed. The same guidance says there were then no local-planning-authority-led schemes in existence. ([gov.uk](https://www.gov.uk/government/publications/great-crested-newts-district-level-licensing-schemes-for-developers/developers-how-to-join-the-great-crested-newt-district-level-licensing-scheme))\n\n**Assessment:** The claimed “joins” event and any conservation outcome are unconfirmed. The material found supports a preparation/plan stage, not a completed launch or measured conservation result. No independent coverage was found to compare against the council source.",
-      "citations": [
-        {
-          "title": "WARWICKSHIRE COUNTY COUNCIL ",
-          "url": "https://api.warwickshire.gov.uk/documents/WCCC-434952789-5747"
-        },
-        {
-          "title": "IC PlanningDetailed Restoration Scheme",
-          "url": "https://planning.warwickshire.gov.uk/swiftlg/MediaTemp/8356-25529.pdf"
-        },
-        {
-          "title": "Developers: how to join the great crested newt district level licensing scheme - GOV.UK",
-          "url": "https://www.gov.uk/government/publications/great-crested-newts-district-level-licensing-schemes-for-developers/developers-how-to-join-the-great-crested-newt-district-level-licensing-scheme"
-        }
-      ],
-      "fallback_error": "RateLimitError: Error code: 429 - Rate limit reached for gpt-5-search-api in organization org-Q4QB9C28DqFQzywlTlW07Bb4 on tokens per min (TPM): Limit 45000, Used 45000, Requested 276. Please try again in 368ms. Visit https://platform.op",
-      "search_error": "",
-      "support": "unsupported",
-      "outcome_status": "unclear",
-      "evidence_quality": "low",
-      "independence": "single_source",
-      "significance": "medium",
-      "verified_headline": "Warwickshire County Council plans Great Crested Newt licensing scheme",
-      "verified_summary": "Warwickshire County Council is preparing a Great Crested Newt District Licensing Scheme, but it has not yet been launched or confirmed. No measurable conservation outcomes have been reported.",
-      "verification_note": "The evidence indicates that the scheme is still in preparation, with no confirmation of its launch or impact.",
-      "publish_recommendation": "reject"
-    },
-    {
-      "id": "2815ecfdfeec10",
-      "editorial_score": 100,
-      "editorial_decision": "reserve",
-      "search_backend": "chat_completions_search",
-      "search_model": "gpt-5-search-api",
-      "research_notes": "Here’s what I found on the claim that *“Epic Games CEO conserves North Carolina land”*. Most of the reports date from 2021 (and earlier) — I saw **no credible sign** of a *new* conservation deed as of Nov 2026 that matches that headline exactly. But the existing actions are real, substantial, and well documented. Below is a breakdown of what was done, when, and by whom, plus what's *measured outcome* vs what is *plan or intent*.\n\n---\n\n## What *has* been done — measured, completed outcomes\n\n1. **Donation of 7,500 acres to Southern Appalachian Highlands Conservancy (SAHC)**  \n   - In April 2021, Epic Games CEO **Tim Sweeney** *donated* ~7,500 acres of mountainous land on the Avery-Mitchell county border (in the Roan Highlands region of northwestern North Carolina). ([newsobserver.com](https://www.newsobserver.com/news/state/north-carolina/article250858984.html?utm_source=openai))  \n   - The land includes old growth forests, rare plant & animal species, six waterfalls, the nation’s largest American chestnut restoration project, and “rare heath balds” and boulder fields. ([newsobserver.com](https://www.newsobserver.com/news/state/north-carolina/article250858984.html?utm_source=openai))  \n   - Ownership was to be transferred over ~1 year (post-announcement) to SAHC, which will manage it as a nature preserve. ([newsobserver.com](https://www.newsobserver.com/news/state/north-carolina/article250858984.html?utm_source=openai))  \n\n2. **Box Creek Wilderness conservation easement**  \n   - In 2016, Sweeney donated a *conservation easement* covering ~7,000 acres in the Box Creek Wilderness to the U.S. Fish and Wildlife Service. This means the land remains in private hands but is legally protected against subdivision or development. ([gamedeveloper.com](https://www.gamedeveloper.com/business/epic-games-chief-pays-15m-to-protect-7-000-acres-of-north-carolina-wilderness?utm_source=openai))  \n\n3. **Conservation of Hutaff Island barrier island**  \n   - Also in 2021, Sweeney funded the purchase of about **1,300 acres** of Hutaff Island and surrounding marsh to be conserved, purchasing from private owners, via conservation groups (Audubon NC, Coastal Land Trust) so that it stays undeveloped. ([newsobserver.com](https://www.newsobserver.com/news/state/north-carolina/article250865714.html?utm_source=openai))  \n\n4. **Other land holdings and protections**  \n   - As of mid-2021, Sweeney was reported to own **~54,000 to 56,000 acres** of land in North Carolina, much of it intended for conservation, acquired through several entities, with more recent strategy focusing on getting these lands into *permanent conservation* or donating them. ([newsobserver.com](https://www.newsobserver.com/news/business/article305075426.html?mrfhud=true&utm_source=openai))  \n   - One example: In 2025, he sold 238 acres of high-elevation spruce-fir forest to the North Carolina Division of Parks and Recreation for **$3.59 million**, expanding Mount Mitchell State Park. ([newsobserver.com](https://www.newsobserver.com/news/business/article305075426.html?mrfhud=true&utm_source=openai))  \n\n---\n\n## What is a *launch, plan, pledge* — less concrete\n\n- Some articles describe **ongoing efforts** or intentions, such as acquiring land to hold until a conservancy or state can act, or shifting strategy toward “making lands permanently conserved.” ([newsobserver.com](https://www.newsobserver.com/news/business/article305075426.html?mrfhud=true&utm_source=openai))  \n- There are plans to expand protected land around various state parks and connect conservation corridors. These are intentions or in progress, not always yet fully completed. ([newsobserver.com](https://www.newsobserver.com/news/business/article305075426.html?mrfhud=true&utm_source=openai))  \n\n---\n\n## What *wasn't found* (as of November 30, 2026)\n\n- I **did not find a breaking‐news item** from 2026 stating a newly completed major conservation donation or deed by Tim Sweeney in North Carolina that matches exactly “Epic Games CEO conserves North Carolina land” beyond those earlier ones (2021 and before). If there is such, it either has not been widely reported or is still in planning.\n\n---\n\n## Primary source vs. independent sources\n\n- **Primary sources**:  \n  - Announcements by Southern Appalachian Highlands Conservancy (SAHC) and press releases in 2021 about the 7,500-acre gift. ([newsobserver.com](https://www.newsobserver.com/news/state/north-carolina/article250858984.html?utm_source=openai))  \n  - Public land deed / easement records (e.g. for Box Creek Wilderness easement). ([gamedeveloper.com](https://www.gamedeveloper.com/business/epic-games-chief-pays-15m-to-protect-7-000-acres-of-north-carolina-wilderness?utm_source=openai))  \n\n- **Independent/secondary sources**:  \n  - Various media outlets (News & Observer, Asheville Citizen-Times, AP News) covering the donations. ([newsobserver.com](https://www.newsobserver.com/news/state/north-carolina/article250858984.html?utm_source=openai))  \n  - Investigative / cumulative reports that compile his land holdings state-wide. ([newsobserver.com](https://www.newsobserver.com/news/business/article254466338.html?utm_source=openai))  \n\n---\n\n## Conclusion\n\n- The basic claim is **true**, in that Tim Sweeney *has* conserved significant acreage of land in North Carolina as of at least 2021, including **7,500 acres** in the Roan Highlands, ~**7,000 acres** in Box Creek, and **1,300 acres** of Hutaff Island. These are completed conservation deeds or easements.\n\n- As of Nov 30, 2026, there is **no verifiable report** of a *new* conservation action by him that matches that headline exactly beyond those earlier, already documented.\n\n- If you want, I can check very recent local NC news (for late 2026) to see if a fresh conservation action has been reported. Do you want me to do that?",
-      "citations": [
-        {
-          "title": "Epic Games’ CEO to give 7,500 acres in NC mountains for conservation | Raleigh News & Observer",
-          "url": "https://www.newsobserver.com/news/state/north-carolina/article250858984.html?utm_source=openai"
-        },
-        {
-          "title": "Epic Games chief pays $15M to protect 7,000 acres of North Carolina wilderness",
-          "url": "https://www.gamedeveloper.com/business/epic-games-chief-pays-15m-to-protect-7-000-acres-of-north-carolina-wilderness?utm_source=openai"
-        },
-        {
-          "title": "Fortnite developer funds NC barrier island conservation | Raleigh News & Observer",
-          "url": "https://www.newsobserver.com/news/state/north-carolina/article250865714.html?utm_source=openai"
-        },
-        {
-          "title": "Epic CEO Tim Sweeney discusses NC land conservation strategy | Raleigh News & Observer",
-          "url": "https://www.newsobserver.com/news/business/article305075426.html?mrfhud=true&utm_source=openai"
-        },
-        {
-          "title": "Where are Tim Sweeney’s largest NC land conservation efforts? | Raleigh News & Observer",
-          "url": "https://www.newsobserver.com/news/business/article254466338.html?utm_source=openai"
-        }
-      ],
-      "fallback_error": "",
-      "search_error": "",
-      "support": "partially_supported",
-      "outcome_status": "unclear",
-      "evidence_quality": "medium",
-      "independence": "multiple_independent",
-      "significance": "medium",
-      "verified_headline": "Epic Games CEO's land conservation efforts in North Carolina",
-      "verified_summary": "Tim Sweeney, CEO of Epic Games, has conserved significant land in North Carolina, including donations of 7,500 acres and 1,300 acres for conservation. However, there are no new conservation actions reported as of November 2026.",
-      "verification_note": "While past conservation efforts are documented, there is no recent evidence of new actions matching the claim. The significance is moderate due to the lack of new developments.",
-      "publish_recommendation": "reserve"
-    },
-    {
-      "id": "f7303d3e748af0",
-      "editorial_score": 80,
-      "editorial_decision": "reserve",
-      "search_backend": "responses_web_search",
-      "search_model": "gpt-6-luna",
-      "research_notes": "**Research note — India, November 30, 2026**\n\nThe underlying source is a Frontiers in Rehabilitation Sciences community case study, *“From awareness to participation: a Quintuple Helix community case study of occupational therapy-led autism advocacy in India,”* by Dhayanithi K. Frontiers lists it as published November 30, 2026; it was accepted October 26. ([frontiersin.org](https://www.frontiersin.org/journals/rehabilitation-sciences/articles/10.3389/fresc.2026.1958498/abstract))\n\nThe study describes a two-day program held April 28–29, 2026, at a shopping mall, public beach, and special school in southern India. Organizers estimated 300–500 contacts, but unique attendance was not verified. The paper proposes a **provisional** Participation-Centered Quintuple Helix framework; it reports no systematic campaign evaluation or pre–post, comparative, or participant-level outcome analysis. It therefore does not establish measured improvements in awareness, inclusion, or participation. ([frontiersin.org](https://www.frontiersin.org/journals/rehabilitation-sciences/articles/10.3389/fresc.2026.1958498/abstract))\n\n**Source assessment:** Frontiers is the primary source. I found no independent reporting on the case; the Bioengineer headline appears to refer to the same study, not independent corroboration.",
-      "citations": [
-        {
-          "title": "Frontiers | From awareness to participation: a Quintuple Helix community case study of occupational therapy-led autism advocacy in India",
-          "url": "https://www.frontiersin.org/journals/rehabilitation-sciences/articles/10.3389/fresc.2026.1958498/abstract"
-        }
-      ],
-      "fallback_error": "RateLimitError: Error code: 429 - Rate limit reached for gpt-5-search-api in organization org-Q4QB9C28DqFQzywlTlW07Bb4 on tokens per min (TPM): Limit 45000, Used 45000, Requested 266. Please try again in 355ms. Visit https://platform.op",
-      "search_error": "",
-      "support": "unsupported",
-      "outcome_status": "unclear",
-      "evidence_quality": "medium",
-      "independence": "single_source",
-      "significance": "medium",
-      "verified_headline": "Framework for Autism Outreach Proposed in India",
-      "verified_summary": "A study proposes a provisional Quintuple Helix framework for autism outreach in India, but lacks evidence of measurable outcomes or systematic evaluation.",
-      "verification_note": "The study does not provide evidence of improvements in awareness or participation, and is based solely on a single source without independent verification.",
-      "publish_recommendation": "reject"
+      "significance": "high",
+      "verified_headline": "India's power sector achieves major renewable energy milestones",
+      "verified_summary": "As of July 2026, India has surpassed 300.50 GW of non-fossil electricity generation capacity, with significant contributions from solar and wind energy. The country added a record 44.61 GW of solar capacity in FY 2025-26.",
+      "verification_note": "The evidence shows measurable outcomes in India's renewable energy sector, including substantial capacity additions and a significant share of non-fossil sources in total power generation.",
+      "publish_recommendation": "publish"
     }
   ],
   "pilot_note": "Live-web verification pilot; cited search evidence is re-evaluated by a separate verifier model."
