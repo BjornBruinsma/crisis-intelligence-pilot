@@ -1,70 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-11-30T08:25:33.120926Z",
+  "last_attempt_utc": "2026-12-01T02:07:08.206083Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 23,
-  "active_checked": 7,
+  "active_total": 21,
+  "active_checked": 5,
   "direct_matches": 0,
   "contradictions": 0,
   "requests_today": 3,
   "model_requests_today": 1,
   "records": {
-    "5cc83ce993f61c0ec5ae4a35": {
-      "event_id": "5cc83ce993f61c0ec5ae4a35",
-      "checked_at": "2026-11-15T01:20:44.417833Z",
-      "version": "official-original-document-v1",
-      "research_status": "conflicting_official_statement",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-          "original_document_title": "Bahrain travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-15T01:20:34.344012Z",
-          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt de intenties van Iran, maar bevestigt niet de claim over de drones of de aanval op de radar.",
-          "claim_validated_as_fact": false
-        },
-        {
-          "source_url": "https://www.gov.uk/government/speeches/middle-east-update-oral-statement",
-          "original_document_title": "Middle East Update Oral Statement - GOV.UKGOV.UK",
-          "source_date": "2026-03-09T18:00:00+00:00",
-          "retrieved_at": "2026-11-15T01:20:34.931438Z",
-          "exact_quote": "Iran still then struck multiple countries with drones and missiles, including Bahrain where 32 civilians were injured",
-          "relation": "conflicting_statement",
-          "older_document_than_claim": true,
-          "reason_nl": "Ouder document: toont geen bewijs van nieuwe gebeurtenis. Deze passage bevestigt dat Iran aanvallen heeft uitgevoerd, maar het is niet duidelijk of dit de claim over de drones van de VS ondersteunt.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De documenten vermelden aanvallen door Iran, maar bieden geen directe bevestiging van de claim over de neergeschoten drones of de aanval op de radar.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-          "title": "Bahrain travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        },
-        {
-          "url": "https://www.gov.uk/government/speeches/middle-east-update-oral-statement",
-          "title": "Middle East Update Oral Statement - GOV.UKGOV.UK",
-          "source_publication_date": "2026-03-09T18:00:00+00:00",
-          "text_excerpt": "Even after the Iranian President’s apology and promise to Gulf states over the weekend, Iran still then struck multiple countries with drones and missiles, including Bahrain where 32 civilians were injured in one attack and a desalination plant was h"
-        }
-      ]
-    },
     "b1ebe69d82a8c970b59be87a": {
       "event_id": "b1ebe69d82a8c970b59be87a",
       "checked_at": "2026-11-14T01:16:35.573021Z",
@@ -3161,7 +3106,7 @@
     },
     "aae0c9f8bd2b6ba01e7686d7": {
       "event_id": "aae0c9f8bd2b6ba01e7686d7",
-      "checked_at": "2026-11-29T20:33:42.180602Z",
+      "checked_at": "2026-12-01T02:07:08.206054Z",
       "version": "official-original-document-v1",
       "research_status": "primary_document_not_found",
       "verified_event": false,
@@ -3768,12 +3713,12 @@
     },
     "2f130780362dc0f8c531a59a": {
       "event_id": "2f130780362dc0f8c531a59a",
-      "checked_at": "2026-11-29T20:33:42.180575Z",
+      "checked_at": "2026-12-01T02:07:08.206022Z",
       "version": "official-original-document-v1",
       "research_status": "documents_found_unassessed",
       "verified_event": false,
       "official_matches": [],
-      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim over de neergeschoten drone ondersteunen of tegenspreken.",
+      "summary_nl": "Er zijn geen officiële verklaringen die de claim ondersteunen of tegenspreken over het neerschieten van een drone door het Iraanse leger.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3954,14 +3899,44 @@
           "text_excerpt": "The climate crisis is now a national security threat for countries around the world – as this summer of extreme heat, wildfires and floods has proved beyond doubt."
         }
       ]
+    },
+    "82d5151bd3885b768fb31479": {
+      "event_id": "82d5151bd3885b768fb31479",
+      "checked_at": "2026-12-01T02:07:08.206048Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "Er zijn geen officiële verklaringen die de claim ondersteunen of tegenspreken over de waarschuwing van Iran aan de VS.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 5,
+      "search_errors": [
+        "document: ValueError",
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+          "title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "read If you’re affected by a crisis abroad - GOV.UK. This includes guidance on “how to prepare for a crisis” with suggestions on what you might include in your emergency supplies and “what to do in a crisis”"
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "read If you’re affected by a crisis abroad - GOV.UK. This includes guidance on “how to prepare for a crisis” including suggested emergency supplies and “what to do in a crisis”"
+        }
+      ]
     }
   },
   "usage_by_day": {
-    "2026-11-28": {
-      "claims_checked": 9,
-      "model_requests": 3,
-      "model_tokens": 3933
-    },
     "2026-11-29": {
       "claims_checked": 6,
       "model_requests": 2,
@@ -3971,6 +3946,11 @@
       "claims_checked": 3,
       "model_requests": 1,
       "model_tokens": 2166
+    },
+    "2026-12-01": {
+      "claims_checked": 3,
+      "model_requests": 1,
+      "model_tokens": 1557
     }
   },
   "last_error": null

@@ -1,6 +1,6 @@
 {
   "description": "AI classification based on unverified headlines only; NOT event verification or risk scoring",
-  "last_attempt_utc": "2026-11-30T08:24:52.861383Z",
+  "last_attempt_utc": "2026-12-01T02:06:24.590197Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "prompt_version": "headline-evaluation-v1",
@@ -9703,13 +9703,121 @@
       "model": "gpt-4o-mini",
       "prompt_version": "headline-evaluation-v1",
       "assessed_at": "2026-11-30T08:24:51.861176Z"
+    },
+    "5075c31533e957": {
+      "id": "5075c31533e957",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "mixed",
+      "kind": "market_move",
+      "summary_nl": "De olieprijzen worden negatief beïnvloed door de recente aanvallen op tankers in de Golfregio.",
+      "claimed_event_nl": "Bearish waves drench oil market sentiment despite Gulf tanker attacks.",
+      "reason_nl": "De kop geeft aan dat de aanvallen op tankers de marktsentimenten beïnvloeden, wat relevant is voor de olieprijzen.",
+      "limitations_nl": "De claim is gebaseerd op een enkele bron zonder onafhankelijke bevestiging.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-01T02:06:18.602116Z"
+    },
+    "e5d09322887bd8": {
+      "id": "e5d09322887bd8",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Projectielen hebben een Saudische tanker en sleepboot in de Straat van Hormuz geraakt.",
+      "claimed_event_nl": "Projectiles Strike Saudi VLCC Dorra and Tug in Strait of Hormuz.",
+      "reason_nl": "De aanval op schepen in een strategische waterweg kan leiden tot escalatie in de regio.",
+      "limitations_nl": "De informatie komt uit een niet-geverifieerde bron.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-01T02:06:18.602143Z"
+    },
+    "49e8e02419c612": {
+      "id": "49e8e02419c612",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "neutral",
+      "kind": "market_move",
+      "summary_nl": "De olieprijzen hebben een stijging doorgemaakt door zorgen over de aanvoer.",
+      "claimed_event_nl": "Oil notches first weekly gain in November on supply fears.",
+      "reason_nl": "De stijging van de olieprijzen is relevant voor de economische situatie in de regio.",
+      "limitations_nl": "De claim is gebaseerd op een enkele bron zonder onafhankelijke bevestiging.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-01T02:06:18.602149Z"
+    },
+    "425aa049faa54b": {
+      "id": "425aa049faa54b",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "escalation",
+      "kind": "commentary",
+      "summary_nl": "De IEA-voorzitter waarschuwt dat de gasprijzen in Europa verder kunnen stijgen als de Straat van Hormuz gesloten blijft.",
+      "claimed_event_nl": "IEA chief warns European gas prices could climb further if Hormuz remains closed.",
+      "reason_nl": "De waarschuwing is relevant voor de energieprijzen en de economische impact in Europa.",
+      "limitations_nl": "De claim is gebaseerd op een enkele bron zonder onafhankelijke bevestiging.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-01T02:06:18.602152Z"
+    },
+    "ae297642980bb7": {
+      "id": "ae297642980bb7",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Iran waarschuwt de VS voor een grote economische crisis als Trump de oorlog herstart.",
+      "claimed_event_nl": "Iran warns US of greatest economic crisis of the century if Trump restarts war.",
+      "reason_nl": "Deze waarschuwing kan wijzen op een verhoogd risico op conflict en economische gevolgen.",
+      "limitations_nl": "De claim is afkomstig uit niet-geverifieerde bronnen.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-01T02:06:18.602155Z"
+    },
+    "d9b1347d6b765c": {
+      "id": "d9b1347d6b765c",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Iran's top security official claimt dat er een economische crisis zal worden veroorzaakt als de VS het conflict herstart.",
+      "claimed_event_nl": "Iran's top security official claimt een economische crisis te zullen veroorzaken bij herstart van conflict door de VS.",
+      "reason_nl": "Deze claim is relevant omdat het wijst op mogelijke escalatie van spanningen tussen Iran en de VS, wat economische gevolgen kan hebben.",
+      "limitations_nl": "De claim is niet onafhankelijk geverifieerd en komt van een enkele bron.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-01T02:06:23.589942Z"
+    },
+    "d1e19736856534": {
+      "id": "d1e19736856534",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "mixed",
+      "kind": "event_claim",
+      "summary_nl": "De US Central Command claimt dat de beweringen van een Iraanse commandant over in beslag genomen tankers en een carrier strike onjuist zijn.",
+      "claimed_event_nl": "US Central Command claimt dat de beweringen van een Iraanse commandant over in beslag genomen tankers en een carrier strike onjuist zijn.",
+      "reason_nl": "Deze claim is relevant omdat het de militaire spanningen in de regio weerspiegelt en kan bijdragen aan een onduidelijke situatie.",
+      "limitations_nl": "De claim is gebaseerd op een ontkenning en is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-01T02:06:23.589966Z"
     }
   },
   "usage_by_day": {
-    "2026-11-28": {
-      "requests": 5,
-      "total_tokens": 6826
-    },
     "2026-11-29": {
       "requests": 4,
       "total_tokens": 5385
@@ -9717,6 +9825,10 @@
     "2026-11-30": {
       "requests": 2,
       "total_tokens": 2646
+    },
+    "2026-12-01": {
+      "requests": 2,
+      "total_tokens": 2626
     }
   }
 }
