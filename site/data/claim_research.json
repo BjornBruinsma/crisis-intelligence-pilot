@@ -1,139 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-01T02:07:08.206083Z",
+  "last_attempt_utc": "2026-12-02T02:33:25.294369Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 21,
-  "active_checked": 5,
+  "active_total": 23,
+  "active_checked": 4,
   "direct_matches": 0,
   "contradictions": 0,
   "requests_today": 3,
   "model_requests_today": 1,
   "records": {
-    "b1ebe69d82a8c970b59be87a": {
-      "event_id": "b1ebe69d82a8c970b59be87a",
-      "checked_at": "2026-11-14T01:16:35.573021Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim over het neerschieten van Iraanse drones ondersteunen of ontkennen.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/check-state-pension",
-          "title": "Check your State Pension forecast - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "You might be able to pay voluntary contributions to fill in gaps in your National Insurance record (such as, from when you were not working or claiming benefits)."
-        },
-        {
-          "url": "https://www.gov.uk/universal-credit",
-          "title": "Universal Credit: What Universal Credit is - GOV.UK\nGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Do not include personal or financial information like your National Insurance number or credit card details."
-        }
-      ]
-    },
-    "4dd323927f3bf2d6c0931b25": {
-      "event_id": "4dd323927f3bf2d6c0931b25",
-      "checked_at": "2026-11-14T07:16:56.899895Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-          "original_document_title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-14T07:16:45.571140Z",
-          "exact_quote": "the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia.",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt dat de Houthis aanvallen uitvoeren met raketten en drones, maar specificeert niet dat Iran verantwoordelijk is voor deze aanvallen.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De bron vermeldt dat de Houthis raketten en drones hebben gelanceerd naar verschillende locaties in Saoedi-Arabië, maar er is geen bewijs dat Iran meer dan 7.000 raketten en drones heeft afgevuurd.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 6,
-      "search_errors": [
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Since 13 July, the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia. There is a heightened threat against airports, Saudi military and defence buildings, military bases, ports and energ"
-        },
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/israel",
-          "title": "Israel travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "If you are in Israel and Palestine, be aware that whilst the frequency of missile and drone attacks has decreased there is a risk of rocket and drone attacks throughout Israel. There is a risk of shrapnel from intercepted missiles falling across Isra"
-        }
-      ]
-    },
-    "085e9d01c68d5fa1d4f7afdd": {
-      "event_id": "085e9d01c68d5fa1d4f7afdd",
-      "checked_at": "2026-11-14T07:16:56.899925Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-          "original_document_title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-14T07:16:51.053222Z",
-          "exact_quote": "British nationals wishing to leave Saudi Arabia should consider travelling by land to a neighbouring country and flying from there.",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage geeft aan dat Britse onderdanen worden aangeraden om alternatieve reisroutes te overwegen, maar biedt geen specifieke details over de recente raketaanvallen.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De bron geeft advies aan Britse onderdanen over reizen uit Saoedi-Arabië, maar biedt geen specifieke informatie over de verscherpte reisadviezen na raketaanvallen.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "As an alternative to airports within Saudi Arabia, British nationals wishing to leave Saudi Arabia should consider travelling by land to a neighbouring country and flying from there. Plan your journey carefully, including checking the travel advice f"
-        },
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice",
-          "title": "Foreign travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Get advice and warnings about travel abroad, including entry requirements, safety and security, health risks and legal differences."
-        }
-      ]
-    },
     "6d199bdffa038667b82d065e": {
       "event_id": "6d199bdffa038667b82d065e",
       "checked_at": "2026-11-14T13:04:12.479615Z",
@@ -3934,14 +3810,116 @@
           "text_excerpt": "read If you’re affected by a crisis abroad - GOV.UK. This includes guidance on “how to prepare for a crisis” including suggested emergency supplies and “what to do in a crisis”"
         }
       ]
+    },
+    "377bc56ab6d7e9a4a20f8013": {
+      "event_id": "377bc56ab6d7e9a4a20f8013",
+      "checked_at": "2026-12-02T02:33:25.294261Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
+          "original_document_title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
+          "source_date": null,
+          "retrieved_at": "2026-12-02T02:33:16.653713Z",
+          "exact_quote": "IMO has verified more than 130 attacks on internationally-trading commercial vessels in the Strait of Hormuz since 28 February 2026.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "De passage vermeldt aanvallen op commerciële schepen in de Straat van Hormuz, maar bevestigt niet specifiek de vernietiging van een Iraanse drone door CENTCOM.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De officiële tekst vermeldt aanvallen op commerciële schepen in de Straat van Hormuz, maar biedt geen bewijs voor de claim over de vernietiging van een Iraanse drone.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
+          "title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
+          "source_publication_date": null,
+          "text_excerpt": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz"
+        },
+        {
+          "url": "https://www.gov.uk/guidance/uk-forces-operations-in-afghanistan",
+          "title": "UK forces: operations in Afghanistan - GOV.UKGOV.UK",
+          "source_publication_date": "2015-01-19T12:34:54Z",
+          "text_excerpt": "UK forces: operations in Afghanistan"
+        }
+      ]
+    },
+    "49ec715326ec735197162a83": {
+      "event_id": "49ec715326ec735197162a83",
+      "checked_at": "2026-12-02T02:33:25.294294Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "De tekst bevat geen relevante informatie die de claim over Iran's dreiging van een economische crisis ondersteunt of weerlegt.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/government/speeches/speech-by-sir-richard-moore-chief-of-sis-19-september-2025",
+          "title": "Speech by Sir Richard Moore, Chief of SIS, 19 September 2025 - GOV.UKGOV.UK",
+          "source_publication_date": "2025-09-19T00:00:00+01:00",
+          "text_excerpt": "History warns us never to underestimate a country fighting for its independence, and for its very survival. Greater powers than Russia have failed to subjugate weaker powers than Ukraine. In the end, if we hold our nerve, Putin will need to come to t"
+        },
+        {
+          "url": "https://www.gov.uk/government/speeches/pm-speech-at-unga-22-september-2026",
+          "title": "PM speech at UNGA: 22 September 2026 - GOV.UKGOV.UK",
+          "source_publication_date": "2026-09-22T19:30:00+01:00",
+          "text_excerpt": "The climate crisis is now a national security threat for countries around the world – as this summer of extreme heat, wildfires and floods has proved beyond doubt."
+        }
+      ]
+    },
+    "a9c5a3d6613dac73d06ab26d": {
+      "event_id": "a9c5a3d6613dac73d06ab26d",
+      "checked_at": "2026-12-02T02:33:25.294303Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "De officiële tekst bevestigt dat Iran aanvallen heeft aangekondigd op locaties gerelateerd aan de VS en Israël, wat de claim over de stijgende olieprijzen in verband met Iraanse aanvallen ondersteunt.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 1,
+      "official_link_candidates": 6,
+      "search_errors": [
+        "document: ValueError",
+        "document: ValueError",
+        "document: ValueError",
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+          "title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
+        }
+      ]
     }
   },
   "usage_by_day": {
-    "2026-11-29": {
-      "claims_checked": 6,
-      "model_requests": 2,
-      "model_tokens": 2774
-    },
     "2026-11-30": {
       "claims_checked": 3,
       "model_requests": 1,
@@ -3951,6 +3929,11 @@
       "claims_checked": 3,
       "model_requests": 1,
       "model_tokens": 1557
+    },
+    "2026-12-02": {
+      "claims_checked": 3,
+      "model_requests": 1,
+      "model_tokens": 1972
     }
   },
   "last_error": null
