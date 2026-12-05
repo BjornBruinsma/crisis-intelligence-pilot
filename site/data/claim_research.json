@@ -1,79 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-05T07:48:42.005486Z",
+  "last_attempt_utc": "2026-12-05T20:32:10.853179Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 20,
-  "active_checked": 8,
+  "active_total": 22,
+  "active_checked": 7,
   "direct_matches": 0,
   "contradictions": 1,
-  "requests_today": 3,
-  "model_requests_today": 1,
+  "requests_today": 6,
+  "model_requests_today": 2,
   "records": {
-    "eb439cb1796b205155fe84d0": {
-      "event_id": "eb439cb1796b205155fe84d0",
-      "checked_at": "2026-11-16T01:37:12.997634Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim ondersteunen of tegenspreken.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/universal-credit",
-          "title": "Universal Credit: What Universal Credit is - GOV.UK\nGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "You have accepted additional cookies. You can change your cookie settings at any time."
-        },
-        {
-          "url": "https://www.gov.uk/self-assessment-tax-returns",
-          "title": "Self Assessment tax returns: Overview - GOV.UK\nGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "You have accepted additional cookies. You can change your cookie settings at any time."
-        }
-      ]
-    },
-    "fd58dc8d1b811c2b9d89e404": {
-      "event_id": "fd58dc8d1b811c2b9d89e404",
-      "checked_at": "2026-11-16T08:58:47.885926Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim ondersteunen of tegenspreken.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/universal-credit",
-          "title": "Universal Credit: What Universal Credit is - GOV.UK\nGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "You have accepted additional cookies. You can change your cookie settings at any time."
-        },
-        {
-          "url": "https://www.gov.uk/self-assessment-tax-returns",
-          "title": "Self Assessment tax returns: Overview - GOV.UK\nGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "You have accepted additional cookies. You can change your cookie settings at any time."
-        }
-      ]
-    },
     "c50bdb5bad4a0a6848fbb537": {
       "event_id": "c50bdb5bad4a0a6848fbb537",
       "checked_at": "2026-11-16T08:58:47.885937Z",
@@ -3524,7 +3460,7 @@
     },
     "303c09d2714ac653200ce507": {
       "event_id": "303c09d2714ac653200ce507",
-      "checked_at": "2026-12-04T07:58:13.736676Z",
+      "checked_at": "2026-12-05T20:32:10.853154Z",
       "version": "official-original-document-v1",
       "research_status": "related_official_material",
       "verified_event": false,
@@ -3533,8 +3469,8 @@
           "source_url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
           "original_document_title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
           "source_date": null,
-          "retrieved_at": "2026-12-04T07:58:06.395883Z",
-          "exact_quote": "IMO has verified more than 130 attacks on internationally-trading commercial vessels in the Strait of Hormuz since 28 February 2026.",
+          "retrieved_at": "2026-12-05T20:32:04.498709Z",
+          "exact_quote": "more than 130 attacks on internationally-trading commercial vessels in the Strait of Hormuz since 28 February 2026.",
           "relation": "related_only",
           "older_document_than_claim": false,
           "reason_nl": "Niet voldoende specifiek: De officiële publicatiedatum ontbreekt voor deze specifieke gebeurtenisclaim.",
@@ -3884,6 +3820,106 @@
           "text_excerpt": "Since 13 July, the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia. There is a heightened threat against airports, Saudi military and defence buildings, military bases, ports and energ"
         }
       ]
+    },
+    "12b3cd1817b82846ec859564": {
+      "event_id": "12b3cd1817b82846ec859564",
+      "checked_at": "2026-12-05T20:32:10.853125Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "original_document_title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-05T20:32:00.107973Z",
+          "exact_quote": "the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "Niet voldoende specifiek: Algemeen reisadvies is geen directe bevestiging van een afzonderlijke gebeurtenis.",
+          "claim_validated_as_fact": false,
+          "specificity_check": "downgraded"
+        },
+        {
+          "source_url": "https://www.gov.uk/government/speeches/pm-statement-to-the-house-of-commons-12-october-2026",
+          "original_document_title": "PM statement to the House of Commons: 12 October 2026 - GOV.UKGOV.UK",
+          "source_date": "2026-10-12T00:00:00+01:00",
+          "retrieved_at": "2026-12-05T20:32:00.393262Z",
+          "exact_quote": "I condemn the appalling attacks on the King Khalid International Airport.",
+          "relation": "related_only",
+          "older_document_than_claim": true,
+          "reason_nl": "Ouder document: toont geen bewijs van nieuwe gebeurtenis. Deze verklaring verwijst naar aanvallen op een specifieke locatie in Saoedi-Arabië, maar biedt geen bewijs voor de steun van Trump aan Iran.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "Gerelateerd officieel materiaal gevonden, maar geen specifieke bevestiging van deze nieuwsclaim.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Since 13 July, the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia. There is a heightened threat against airports, Saudi military and defence buildings, military bases, ports and energ"
+        },
+        {
+          "url": "https://www.gov.uk/government/speeches/pm-statement-to-the-house-of-commons-12-october-2026",
+          "title": "PM statement to the House of Commons: 12 October 2026 - GOV.UKGOV.UK",
+          "source_publication_date": "2026-10-12T00:00:00+01:00",
+          "text_excerpt": "In my meeting with President Trump, we discussed the situation in the Middle East. I confirmed Britain’s decision to send air defence and a Voyager aircraft to Saudi Arabia to provide air-to-air refuelling support. I can confirm today it has already "
+        }
+      ]
+    },
+    "c8690381534674cf1c827b65": {
+      "event_id": "c8690381534674cf1c827b65",
+      "checked_at": "2026-12-05T20:32:10.853149Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+          "original_document_title": "Kuwait travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-05T20:32:02.549974Z",
+          "exact_quote": "the risk of sudden escalation is high.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "Deze passage verwijst naar de onvoorspelbaarheid van de situatie in het Midden-Oosten, maar ondersteunt de specifieke claim niet.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De teksten bevestigen dat Iran van plan is om doelwitten te treffen, maar bieden geen directe ondersteuning voor de verdediging van aanvallen op Arabische staten.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+          "title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+          "title": "Kuwait travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
+        }
+      ]
     }
   },
   "usage_by_day": {
@@ -3898,9 +3934,9 @@
       "model_tokens": 4060
     },
     "2026-12-05": {
-      "claims_checked": 3,
-      "model_requests": 1,
-      "model_tokens": 1588
+      "claims_checked": 6,
+      "model_requests": 2,
+      "model_tokens": 3921
     }
   },
   "last_error": null
