@@ -1,165 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-04T20:53:10.440971Z",
+  "last_attempt_utc": "2026-12-05T07:48:42.005486Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 23,
+  "active_total": 20,
   "active_checked": 8,
   "direct_matches": 0,
   "contradictions": 1,
-  "requests_today": 6,
-  "model_requests_today": 2,
+  "requests_today": 3,
+  "model_requests_today": 1,
   "records": {
-    "6eb69e6f93605d8874d0f76d": {
-      "event_id": "6eb69e6f93605d8874d0f76d",
-      "checked_at": "2026-11-18T13:28:27.473835Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/iran",
-          "original_document_title": "Iran travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-18T13:28:21.472008Z",
-          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt de intentie van Iran om locaties te targeten die geassocieerd zijn met de VS, maar geeft geen specifieke informatie over de impact op olieprijzen.",
-          "claim_validated_as_fact": false
-        },
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/israel",
-          "original_document_title": "Israel travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-18T13:28:22.135014Z",
-          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "Deze passage bevestigt de intenties van Iran, maar biedt geen bewijs dat de aanvallen hebben geleid tot een olieprijs shock.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De officiële teksten bevestigen de intenties van Iran, maar bieden geen bewijs dat de aanvallen hebben geleid tot een olieprijs shock.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 6,
-      "search_errors": [
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/iran",
-          "title": "Iran travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        },
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/israel",
-          "title": "Israel travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        }
-      ]
-    },
-    "2e622fa386df08e24fe1f178": {
-      "event_id": "2e622fa386df08e24fe1f178",
-      "checked_at": "2026-11-15T13:06:49.173167Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-          "original_document_title": "Bahrain travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-15T13:06:33.687246Z",
-          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt de intentie van Iran om locaties te targeten die geassocieerd zijn met de VS, maar bevestigt geen specifieke aanval op een luchtbasis.",
-          "claim_validated_as_fact": false
-        },
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-          "original_document_title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-15T13:06:34.493921Z",
-          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt de intentie van Iran om locaties te targeten die geassocieerd zijn met de VS, maar bevestigt geen specifieke aanval op een luchtbasis.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De documenten vermelden de intentie van Iran om locaties die met de VS zijn verbonden te targeten, maar er is geen bevestiging van een specifieke aanval op een luchtbasis in Bahrein.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-          "title": "Bahrain travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        },
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-          "title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        }
-      ]
-    },
-    "03833776d351cf021164aca7": {
-      "event_id": "03833776d351cf021164aca7",
-      "checked_at": "2026-11-15T13:06:49.173197Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "Er zijn geen relevante passages gevonden die de claim over olieprijzen en het Iran-blok ondersteunen.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 6,
-      "search_errors": [
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/pay-self-assessment-tax-bill",
-          "title": "Pay your Self Assessment tax bill: Overview - GOV.UK\nGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "31 July for your second payment on account"
-        },
-        {
-          "url": "https://www.gov.uk/vehicle-tax-refund",
-          "title": "Cancel your vehicle tax and get a refund - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "the rate for the second tax payment onwards"
-        }
-      ]
-    },
     "eb439cb1796b205155fe84d0": {
       "event_id": "eb439cb1796b205155fe84d0",
       "checked_at": "2026-11-16T01:37:12.997634Z",
@@ -3914,14 +3764,129 @@
           "text_excerpt": "You’ll usually be able to access your eVisa straight away if it has been linked to your UKVI account, but it can take up to 24 hours."
         }
       ]
+    },
+    "178c683f82f9d60748c4b4c5": {
+      "event_id": "178c683f82f9d60748c4b4c5",
+      "checked_at": "2026-12-05T07:48:42.005430Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
+          "original_document_title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
+          "source_date": null,
+          "retrieved_at": "2026-12-05T07:48:32.530777Z",
+          "exact_quote": "IMO has verified more than 130 attacks on internationally-trading commercial vessels in the Strait of Hormuz since 28 February 2026.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "Niet voldoende specifiek: De officiële publicatiedatum ontbreekt voor deze specifieke gebeurtenisclaim.",
+          "claim_validated_as_fact": false,
+          "specificity_check": "downgraded"
+        }
+      ],
+      "summary_nl": "Gerelateerd officieel materiaal gevonden, maar geen specifieke bevestiging van deze nieuwsclaim.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
+          "title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
+          "source_publication_date": null,
+          "text_excerpt": "​IMO has verified more than 130 attacks on internationally-trading commercial vessels in the Strait of Hormuz since 28 February 2026. At least 25 seafarers have lost their lives, with others missing or injured."
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/countering-drone-threats-to-shipping",
+          "title": "Countering drone threats to shipping - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Countering drone threats to shipping"
+        }
+      ]
+    },
+    "5bad0690f3963a61b6428001": {
+      "event_id": "5bad0690f3963a61b6428001",
+      "checked_at": "2026-12-05T07:48:42.005453Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim over mijnaanvallen op tankers door Iran ondersteunen.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/pakistan",
+          "title": "Pakistan travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Reports, analysis and official statistics"
+        },
+        {
+          "url": "https://www.gov.uk/sign-in-universal-credit",
+          "title": "Sign in to your Universal Credit account - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Reports, analysis and official statistics"
+        }
+      ]
+    },
+    "4c6a0c7d810563d400213979": {
+      "event_id": "4c6a0c7d810563d400213979",
+      "checked_at": "2026-12-05T07:48:42.005459Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "original_document_title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-05T07:48:35.832101Z",
+          "exact_quote": "Since 13 July, the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "De passage vermeldt aanvallen door de Houthis in Saudi-Arabië, maar bevestigt niet specifiek de claim over de dood van een Nepalese werknemer.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De tekst vermeldt aanvallen door de Houthis in Saudi-Arabië, maar biedt geen specifieke bevestiging van de claim over de doden.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 1,
+      "official_link_candidates": 6,
+      "search_errors": [
+        "document: ValueError",
+        "document: ValueError",
+        "document: ValueError",
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Since 13 July, the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia. There is a heightened threat against airports, Saudi military and defence buildings, military bases, ports and energ"
+        }
+      ]
     }
   },
   "usage_by_day": {
-    "2026-12-02": {
-      "claims_checked": 3,
-      "model_requests": 1,
-      "model_tokens": 1972
-    },
     "2026-12-03": {
       "claims_checked": 3,
       "model_requests": 1,
@@ -3931,6 +3896,11 @@
       "claims_checked": 6,
       "model_requests": 2,
       "model_tokens": 4060
+    },
+    "2026-12-05": {
+      "claims_checked": 3,
+      "model_requests": 1,
+      "model_tokens": 1588
     }
   },
   "last_error": null

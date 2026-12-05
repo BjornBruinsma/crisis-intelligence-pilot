@@ -1,46 +1,45 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-04T20:52:36.624122Z",
-  "fingerprint": "237689e283e94963062d0170",
+  "last_attempt_utc": "2026-12-05T07:48:22.558984Z",
+  "fingerprint": "f477c4832a5b8f1d37fac42b",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
-  "input_candidate_count": 24,
-  "event_candidate_count": 23,
+  "input_candidate_count": 22,
+  "event_candidate_count": 20,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
-    "model_pair_proposals": 1,
-    "accepted_pair_connections": 1,
-    "rejected_pair_proposals": 0,
-    "multi_claim_groups": 1,
-    "claims_in_multi_groups": 2,
+    "model_pair_proposals": 3,
+    "accepted_pair_connections": 2,
+    "rejected_pair_proposals": 1,
+    "multi_claim_groups": 2,
+    "claims_in_multi_groups": 4,
     "all_input_ids_retained": true,
-    "auditor_approved_pairs": 1,
+    "auditor_approved_pairs": 2,
     "rule_rejected_pairs": 0,
     "unreviewed_pair_proposals": 0,
     "veto_examples": [],
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-04T20:52:36.624122Z",
+    "recorded_at": "2026-12-05T07:48:22.558984Z",
     "groups": [
       {
         "ids": [
-          "e7b8686f00869f",
-          "9bcad1897a5d2a"
+          "fa8e72738b525e"
         ],
-        "label_nl": "Claim: CENTCOM forces destroy Iranian naval drone attempting to lay mines in the Strait of Hormuz - CiberCuba",
+        "label_nl": "Claim: US suffers greater losses around Hormuz than disclosed - NYT reports - Awani International",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
       },
       {
         "ids": [
-          "03dc859c9bb828"
+          "38e380eb1f1e20"
         ],
-        "label_nl": "Claim: Shafaq News..Pakistan renews commitment to mediation between US, Iran - شفق نيوز",
+        "label_nl": "Claim: Pakistan pushes to revive US-Iran ceasefire during Tehran visit - The New Arab",
         "actor": "",
         "action": "",
         "place": "",
@@ -71,17 +70,6 @@
       },
       {
         "ids": [
-          "664e7d61d7fcdb"
-        ],
-        "label_nl": "Claim: America’s Oil Cushion Is Back to 1982 Levels as Gulf Shipping Attacks Climb - Energy News Beat",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
           "2510532aad506f"
         ],
         "label_nl": "Claim: Strait Of Hormuz Attacks Outpace The 1980s Tanker War’s Worst Year - https://houseofsaud.com/",
@@ -104,9 +92,9 @@
       },
       {
         "ids": [
-          "7b0d71d2ff940a"
+          "aad6a82e970d84"
         ],
-        "label_nl": "Claim: Iran Threatens Gulf States For 4 Straight Days And Gets Silence - https://houseofsaud.com/",
+        "label_nl": "Claim: Iran Ready for Talks | US Iran Negotiations | Middle East Diplomacy | 10PM HEADLINES 04 DEC 2026 - Aaj English TV",
         "actor": "",
         "action": "",
         "place": "",
@@ -115,9 +103,21 @@
       },
       {
         "ids": [
-          "2766073a2bc28f"
+          "e7b8686f00869f",
+          "9bcad1897a5d2a"
         ],
-        "label_nl": "Claim: Pakistani premier renews commitment to mediation between US, Iran - Anadolu Ajansı",
+        "label_nl": "Claim: CENTCOM forces destroy Iranian naval drone attempting to lay mines in the Strait of Hormuz - CiberCuba",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
+      },
+      {
+        "ids": [
+          "f539b869365f85"
+        ],
+        "label_nl": "Claim: Iran Reports Three Tanker Mine Strikes as Pakistan Renews Mediation Efforts - Palestine Chronicle",
         "actor": "",
         "action": "",
         "place": "",
@@ -126,9 +126,9 @@
       },
       {
         "ids": [
-          "a5129fe3741e85"
+          "a9469cff17c746"
         ],
-        "label_nl": "Claim: Saudi coalition, Houthis trade strikes after evacuation warnings - The New Arab",
+        "label_nl": "Claim: Nepal Confirms 3rd Worker Killed By Houthis In Saudi Arabia - https://houseofsaud.com/",
         "actor": "",
         "action": "",
         "place": "",
@@ -137,25 +137,15 @@
       },
       {
         "ids": [
-          "31a7f772a40b53"
+          "31a7f772a40b53",
+          "53fb98c1dd65bf"
         ],
         "label_nl": "Claim: Oil prices extend gains on shipping attacks in Strait of Hormuz - Investify",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "46c8651927de83"
-        ],
-        "label_nl": "Claim: Four injured in Houthi attack on Riyadh as Gulf strikes continue - Quantum Commodity Intelligence",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
@@ -181,9 +171,9 @@
       },
       {
         "ids": [
-          "96367bf2710d2c"
+          "7b0d71d2ff940a"
         ],
-        "label_nl": "Claim: DW News. . Pakistan sent its latest contingent to Saudi Arabia with great ceremony – making their partnership more public than before. This as Iran-backed Houthis have intensified attacks on Riyadh. Pakist",
+        "label_nl": "Claim: Iran Threatens Gulf States For 4 Straight Days And Gets Silence - https://houseofsaud.com/",
         "actor": "",
         "action": "",
         "place": "",
@@ -192,31 +182,9 @@
       },
       {
         "ids": [
-          "950d451561e2c1"
+          "03dc859c9bb828"
         ],
-        "label_nl": "Claim: Iran Hardens Hormuz Demands as Trump Signals Israeli Strikes - Limapagi",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "7ac51a0cd985dd"
-        ],
-        "label_nl": "Claim: Houthi strike killed senior Syrian military officers in Saudi Arabia - Reuters - Iran International",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "a9469cff17c746"
-        ],
-        "label_nl": "Claim: Nepal Confirms 3rd Worker Killed By Houthis In Saudi Arabia - https://houseofsaud.com/",
+        "label_nl": "Claim: Shafaq News..Pakistan renews commitment to mediation between US, Iran - شفق نيوز",
         "actor": "",
         "action": "",
         "place": "",
@@ -236,9 +204,9 @@
       },
       {
         "ids": [
-          "53fb98c1dd65bf"
+          "664e7d61d7fcdb"
         ],
-        "label_nl": "Claim: UPDATE 8-Oil extends rally as mounting attacks on Gulf shipping raise supply concerns - Metrobank Wealth Insights",
+        "label_nl": "Claim: America’s Oil Cushion Is Back to 1982 Levels as Gulf Shipping Attacks Climb - Energy News Beat",
         "actor": "",
         "action": "",
         "place": "",
@@ -258,9 +226,9 @@
       },
       {
         "ids": [
-          "4f8c747150186a"
+          "96367bf2710d2c"
         ],
-        "label_nl": "Claim: 霍尔木兹危机升级，伊朗多次袭击船只，并击落美国无人机。 - Vietnam.vn",
+        "label_nl": "Claim: DW News. . Pakistan sent its latest contingent to Saudi Arabia with great ceremony – making their partnership more public than before. This as Iran-backed Houthis have intensified attacks on Riyadh. Pakist",
         "actor": "",
         "action": "",
         "place": "",
@@ -269,9 +237,9 @@
       },
       {
         "ids": [
-          "824b55127b4972"
+          "c0c189ee60500d"
         ],
-        "label_nl": "Claim: Iran Maintains Hormuz Demands as Trump Signals Israeli Strikes - Peradaban.id",
+        "label_nl": "Claim: US F-16 Fighter Jet Crashes Near Iranian Waters Amid Suspicions of Iranian Missile Strike - WANA News Agency",
         "actor": "",
         "action": "",
         "place": "",
@@ -280,34 +248,32 @@
       }
     ],
     "input_claim_ids": [
-      "e7b8686f00869f",
-      "03dc859c9bb828",
+      "fa8e72738b525e",
+      "38e380eb1f1e20",
       "1bc1b5c69416bd",
       "906080bdb2b577",
-      "664e7d61d7fcdb",
       "2510532aad506f",
       "d7cde0d77e408e",
-      "7b0d71d2ff940a",
-      "9bcad1897a5d2a",
-      "2766073a2bc28f",
-      "a5129fe3741e85",
+      "aad6a82e970d84",
+      "e7b8686f00869f",
+      "f539b869365f85",
+      "a9469cff17c746",
       "31a7f772a40b53",
-      "46c8651927de83",
       "e7653baff1573d",
       "6cf8aaab17e194",
-      "96367bf2710d2c",
-      "950d451561e2c1",
-      "7ac51a0cd985dd",
-      "a9469cff17c746",
+      "7b0d71d2ff940a",
+      "9bcad1897a5d2a",
+      "03dc859c9bb828",
       "8979a23b90a61f",
+      "664e7d61d7fcdb",
       "53fb98c1dd65bf",
       "739ea6dc7587f5",
-      "4f8c747150186a",
-      "824b55127b4972"
+      "96367bf2710d2c",
+      "c0c189ee60500d"
     ]
   },
   "official_sources_available": 14,
-  "direct_official_match_count": 1,
+  "direct_official_match_count": 0,
   "events": [
     {
       "id": "377bc56ab6d7e9a4a20f8013",
@@ -335,16 +301,38 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p6",
-        "exact_excerpt": "King Khalid International Airport was struck by a missile on 10 October 2026.",
-        "relation": "supports_specific_claim",
-        "reason_nl": "Deze passage ondersteunt de claim over aanvallen in de regio, specifiek met betrekking tot een aanval op een luchthaven.",
-        "automatic_match_only": true
-      },
-      "research_status": "potential_primary_text_match_needs_review",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "178c683f82f9d60748c4b4c5",
+      "label_nl": "Claim: Oil prices extend gains on shipping attacks in Strait of Hormuz - Investify",
+      "headline_claim_ids": [
+        "31a7f772a40b53",
+        "53fb98c1dd65bf"
+      ],
+      "headline_claims": [
+        "Oil prices extend gains on shipping attacks in Strait of Hormuz - Investify",
+        "UPDATE 8-Oil extends rally as mounting attacks on Gulf shipping raise supply concerns - Metrobank Wealth Insights"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc005dUhQVjhhYTU0aTRkU3YtWTZ1eGdTUG9XaXl3bXBzSEFXbFdXRU1DY2J0SS1fc1VjYnozSG1jUG1JN0poc1JFa1IzNDNRcFI2X2RhV2IwZFRYRF83THJqVUNLV2ZJbkZmb0V3YTFYWWhNel8zWFlESTZXQTAwdkxHZjYwcUZ2ZlpjQ2Zzd3JSZ183QVd6MWU4U0FnZG5EMGpEQmhkblFoUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeFhUMkhycU9xaEpKY0NvdmtONFVWVXBUaTNHWGJkME50NS00RmdYUENoSFByNGNEUVVWSVh2TnlPNUhqTmlwdzJVbGt4QUthbUc2c3ZPVUZ5dkNEUWl4b3o5UWp1azExdVpON2txeHlSM3FnSFVHWXVFVDBUOC11R093dXRpYVZaODJjMTNEMUdaVjA2OEdV?oc=5",
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMHFMeGpjYmdRSFRudHJhb0pieVpWYzdHV3BIMERuSnpLcm9QVXR3OUwySDJNR3lPWUgzMTVxRVdvSEFmQlIyTjBpWXdteWg4aVpXdWZwbi1GWlJrU0NiR1N3VFh5WFBSX1pDVXBCYXp0Y1VfTnZnbTB1QnkxbU1UOEZyOTBialRWTFFQeUlYY3FNTGVrOXFXVXhBUHZUWkZYa2FRTnMyZFo1NkVQcXU0SjNkaFlFWVZESXBHbnZpYWNoc1BYbmdTVnBR?oc=5"
+      ],
+      "article_group_count": 2,
+      "news_url_count": 3,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -370,16 +358,8 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.imo.org/en/mediacentre/pressbriefings/default.aspx",
-        "authority": "International Maritime Organization",
-        "evidence_id": "imo_shipping:p6",
-        "exact_excerpt": "Council condemns attacks on merchant shipping in the Red Sea and Black Sea",
-        "relation": "related_only",
-        "reason_nl": "Deze passage verwijst naar aanvallen op de scheepvaart, maar ondersteunt geen specifieke claim over olieprijzen.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -404,30 +384,22 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p9",
-        "exact_excerpt": "the wider context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high.",
-        "relation": "related_only",
-        "reason_nl": "Deze passage geeft een algemeen overzicht van de situatie in het Midden-Oosten, maar bevestigt geen specifieke claim over aanvallen.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
     {
-      "id": "21412be4bae6310ed3d13714",
-      "label_nl": "Claim: Iran Threatens Gulf States For 4 Straight Days And Gets Silence - https://houseofsaud.com/",
+      "id": "5bad0690f3963a61b6428001",
+      "label_nl": "Claim: Iran Reports Three Tanker Mine Strikes as Pakistan Renews Mediation Efforts - Palestine Chronicle",
       "headline_claim_ids": [
-        "7b0d71d2ff940a"
+        "f539b869365f85"
       ],
       "headline_claims": [
-        "Iran Threatens Gulf States For 4 Straight Days And Gets Silence - https://houseofsaud.com/"
+        "Iran Reports Three Tanker Mine Strikes as Pakistan Renews Mediation Efforts - Palestine Chronicle"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XNDRheXQ2c1JkVDQ1Mkh6OHZ3bFJEdlI0b25KeUVwQ0oyTm1heUw0VlVkU2tXc0s2d1I2V1R4bW9lNkJRbTVfSkpXMGlLd2VIdHUzdG9BVlBqc3dSM3RiMjJBMUVjalpxWkZScVY1OHpuVjNMM3Z5dA?oc=5"
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYzBNdlNIQUZnaldreTdDamlIaU5Zb0w1TDBwb1MtMUtTRmJVZWJMekF4TlZyWTVqeUNkUnlWS192NEFzQmM0bFRhcEFHU0VEeVMzYUZ6THItRHdyZG9taTgxV1hQOEZ2a2cxWV95RGo2d1BxZGgtVTc5S2FxNFVnSWVuOURkSkhhQVByX1dYOFJKUzU4d1RWd1JXMjlKTnFHLVVFcmxUUmE5aDFJSEtYTQ?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -438,153 +410,8 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p13",
-        "exact_excerpt": "The US and Israel have struck infrastructure across Iran.",
-        "relation": "related_only",
-        "reason_nl": "Deze passage betreft aanvallen op infrastructuur, maar bevestigt geen specifieke claim over dreigementen.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "303c09d2714ac653200ce507",
-      "label_nl": "Claim: Oil prices extend gains on shipping attacks in Strait of Hormuz - Investify",
-      "headline_claim_ids": [
-        "31a7f772a40b53"
-      ],
-      "headline_claims": [
-        "Oil prices extend gains on shipping attacks in Strait of Hormuz - Investify"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc005dUhQVjhhYTU0aTRkU3YtWTZ1eGdTUG9XaXl3bXBzSEFXbFdXRU1DY2J0SS1fc1VjYnozSG1jUG1JN0poc1JFa1IzNDNRcFI2X2RhV2IwZFRYRF83THJqVUNLV2ZJbkZmb0V3YTFYWWhNel8zWFlESTZXQTAwdkxHZjYwcUZ2ZlpjQ2Zzd3JSZ183QVd6MWU4U0FnZG5EMGpEQmhkblFoUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeFhUMkhycU9xaEpKY0NvdmtONFVWVXBUaTNHWGJkME50NS00RmdYUENoSFByNGNEUVVWSVh2TnlPNUhqTmlwdzJVbGt4QUthbUc2c3ZPVUZ5dkNEUWl4b3o5UWp1azExdVpON2txeHlSM3FnSFVHWXVFVDBUOC11R093dXRpYVZaODJjMTNEMUdaVjA2OEdV?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 2,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p8",
-        "exact_excerpt": "British nationals wishing to leave Saudi Arabia should consider travelling by land to a neighbouring country",
-        "relation": "related_only",
-        "reason_nl": "Deze passage geeft advies over reizen, maar bevestigt geen specifieke claim over evacuaties.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "3b0429529b578fa5c45603b1",
-      "label_nl": "Claim: Four injured in Houthi attack on Riyadh as Gulf strikes continue - Quantum Commodity Intelligence",
-      "headline_claim_ids": [
-        "46c8651927de83"
-      ],
-      "headline_claims": [
-        "Four injured in Houthi attack on Riyadh as Gulf strikes continue - Quantum Commodity Intelligence"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSjZ1dEMwNHhpbTdTZkhoRExDTEExMmE4X0U5VWZVaWM3Zko4WmwtUzMzWmU0ajNkckZ1bnh5RXhGRkFWb0xGZ3FBMVoxd09iOElwbmIwcExab0lpRnNtWGhHR0NEcGptUzBZMTNaaktGWExlenpiQnlzeVlROWJvd0NTS0EtVWIzSHBJTDlJeG0wVm0tblpZeVA0OTVEejk1ZTBiRjBCVHRjZ28?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "the risk of sudden escalation is high.",
-        "relation": "related_only",
-        "reason_nl": "Deze passage geeft een algemeen overzicht van de situatie in het Midden-Oosten, maar bevestigt geen specifieke claim.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "5ef5b04b98c6a49a69d4b483",
-      "label_nl": "Claim: Iran Hardens Hormuz Demands as Trump Signals Israeli Strikes - Limapagi",
-      "headline_claim_ids": [
-        "950d451561e2c1"
-      ],
-      "headline_claims": [
-        "Iran Hardens Hormuz Demands as Trump Signals Israeli Strikes - Limapagi"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xQVZtMFNNY3BJX0xxbGhfczBTYU9XNzJ3bzQzakRpa3BQT0x1M2QyU2UzS2xjSjRfMm9UejdaLVhhTzZZLUdqQ09NY0Rqbk9BQllNWkk4elBpbUtQRHBiUDR2T21fREJtRzVLYQ?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p24",
-        "exact_excerpt": "The border remains open visa-free for people travelling on UK or Iranian passports",
-        "relation": "related_only",
-        "reason_nl": "Deze passage geeft informatie over grensovergangen, maar bevestigt geen specifieke claim.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "afd0e9d77662555bc666569a",
-      "label_nl": "Claim: Houthi strike killed senior Syrian military officers in Saudi Arabia - Reuters - Iran International",
-      "headline_claim_ids": [
-        "7ac51a0cd985dd"
-      ],
-      "headline_claims": [
-        "Houthi strike killed senior Syrian military officers in Saudi Arabia - Reuters - Iran International"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zR3l1TVRxOGt2UHpHVGNubXpHcWM1UGlRTXpYWDJ2VEtSd0JnOVN4RjU0SmhJaU1JNWh2OHZubWRkczBJSTZIV2dWSGNDX3l3WXc?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p28",
-        "exact_excerpt": "To cross this border, you require special permission from the Turkmenistan authorities in advance.",
-        "relation": "related_only",
-        "reason_nl": "Deze passage betreft grensovergangen, maar ondersteunt geen specifieke claim over evacuaties.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -609,30 +436,22 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p12",
-        "exact_excerpt": "There is ongoing disruption to communications across Iran, with limitations on internet access.",
-        "relation": "related_only",
-        "reason_nl": "Deze passage betreft communicatieproblemen, maar bevestigt geen specifieke claim.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
     {
-      "id": "80a12db7034f8f0ab28c6ce7",
-      "label_nl": "Claim: UPDATE 8-Oil extends rally as mounting attacks on Gulf shipping raise supply concerns - Metrobank Wealth Insights",
+      "id": "21412be4bae6310ed3d13714",
+      "label_nl": "Claim: Iran Threatens Gulf States For 4 Straight Days And Gets Silence - https://houseofsaud.com/",
       "headline_claim_ids": [
-        "53fb98c1dd65bf"
+        "7b0d71d2ff940a"
       ],
       "headline_claims": [
-        "UPDATE 8-Oil extends rally as mounting attacks on Gulf shipping raise supply concerns - Metrobank Wealth Insights"
+        "Iran Threatens Gulf States For 4 Straight Days And Gets Silence - https://houseofsaud.com/"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMHFMeGpjYmdRSFRudHJhb0pieVpWYzdHV3BIMERuSnpLcm9QVXR3OUwySDJNR3lPWUgzMTVxRVdvSEFmQlIyTjBpWXdteWg4aVpXdWZwbi1GWlJrU0NiR1N3VFh5WFBSX1pDVXBCYXp0Y1VfTnZnbTB1QnkxbU1UOEZyOTBialRWTFFQeUlYY3FNTGVrOXFXVXhBUHZUWkZYa2FRTnMyZFo1NkVQcXU0SjNkaFlFWVZESXBHbnZpYWNoc1BYbmdTVnBR?oc=5"
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XNDRheXQ2c1JkVDQ1Mkh6OHZ3bFJEdlI0b25KeUVwQ0oyTm1heUw0VlVkU2tXc0s2d1I2V1R4bW9lNkJRbTVfSkpXMGlLd2VIdHUzdG9BVlBqc3dSM3RiMjJBMUVjalpxWkZScVY1OHpuVjNMM3Z5dA?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -643,84 +462,8 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "the risk of sudden escalation is high.",
-        "relation": "related_only",
-        "reason_nl": "Deze passage geeft een algemeen overzicht van de situatie in het Midden-Oosten, maar bevestigt geen specifieke claim.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "34cedbae60f5554026d81a78",
-      "label_nl": "Claim: Iran threatens 'economic crisis of the century' if Trump restarts war - Türkiye Today",
-      "headline_claim_ids": [
-        "739ea6dc7587f5"
-      ],
-      "headline_claims": [
-        "Iran threatens 'economic crisis of the century' if Trump restarts war - Türkiye Today"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMkQ0Z2JBSmpFYU4yVkpLcnVmMzRaZ1M4M2xqcjJhdk9sRWNqd3ZDcGNOd0ZsZ0tyTmQ0X3FNaXBudVJ5TVFRWEpsXzRHZmVGUWNjRmE4bWtvUzZjRmx3VXdxSFp2aDFvY25WVlFadU5Td2NMdWpmb2owaVJHd0FzRC0tTHBDX3VXRVRoVnFtenVxX1VnQm1Md2FMNmRic3gyRHFNemxQYlgzNVlQcnpr?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p18",
-        "exact_excerpt": "Entry requirements may change at short notice.",
-        "relation": "related_only",
-        "reason_nl": "Deze passage betreft invoereisen, maar ondersteunt geen specifieke claim over evacuaties.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "6c53c8cd4089e5696e81c259",
-      "label_nl": "Claim: 霍尔木兹危机升级，伊朗多次袭击船只，并击落美国无人机。 - Vietnam.vn",
-      "headline_claim_ids": [
-        "4f8c747150186a"
-      ],
-      "headline_claims": [
-        "霍尔木兹危机升级，伊朗多次袭击船只，并击落美国无人机。 - Vietnam.vn"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxORXFBWGxvOUdJdlpZZWxCWmg2TERIVWd0c0FiZWhEb2ZUMXVYbDB4QWF0NHFhTzhWelBmQ0dBWFpxUklDYnN1TlUxUndiOWFHeGN4TjE1UlR5SDBIbDBqZzhDamx2dHE3bTFIQlJEY1NVVDZ5b3REQzIxdE5FVGxYSXFMSlpvcXVUTXlRWnZjWmpMNVVNMDJTdjN3?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p12",
-        "exact_excerpt": "Air, sea and land routes are under the control of the Iranian authorities.",
-        "relation": "related_only",
-        "reason_nl": "Deze passage geeft informatie over de controle van routes, maar ondersteunt geen specifieke claim.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -751,16 +494,16 @@
       "probability_estimate": null
     },
     {
-      "id": "9554adbdcc9af099f47c4edb",
-      "label_nl": "Claim: Iran Maintains Hormuz Demands as Trump Signals Israeli Strikes - Peradaban.id",
+      "id": "34cedbae60f5554026d81a78",
+      "label_nl": "Claim: Iran threatens 'economic crisis of the century' if Trump restarts war - Türkiye Today",
       "headline_claim_ids": [
-        "824b55127b4972"
+        "739ea6dc7587f5"
       ],
       "headline_claims": [
-        "Iran Maintains Hormuz Demands as Trump Signals Israeli Strikes - Peradaban.id"
+        "Iran threatens 'economic crisis of the century' if Trump restarts war - Türkiye Today"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KVl9kTllmV2lWUUdjeWdrd1FOaUU5OHZ1bC1fODZPQk1WR3p0dkhYTzNiNGZSRHRfSGhpYTlUSjM2czk2QzdLdnUza2tyeDZKU1ktVDRmWElhbERPVWIyV1BBTDA4RVhu?oc=5"
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMkQ0Z2JBSmpFYU4yVkpLcnVmMzRaZ1M4M2xqcjJhdk9sRWNqd3ZDcGNOd0ZsZ0tyTmQ0X3FNaXBudVJ5TVFRWEpsXzRHZmVGUWNjRmE4bWtvUzZjRmx3VXdxSFp2aDFvY25WVlFadU5Td2NMdWpmb2owaVJHd0FzRC0tTHBDX3VXRVRoVnFtenVxX1VnQm1Md2FMNmRic3gyRHFNemxQYlgzNVlQcnpr?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -770,6 +513,189 @@
       "place_if_stated": null,
       "event_date_if_stated": null,
       "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "01f3a57ebf7e9240bd105802",
+      "label_nl": "Claim: US F-16 Fighter Jet Crashes Near Iranian Waters Amid Suspicions of Iranian Missile Strike - WANA News Agency",
+      "headline_claim_ids": [
+        "c0c189ee60500d"
+      ],
+      "headline_claims": [
+        "US F-16 Fighter Jet Crashes Near Iranian Waters Amid Suspicions of Iranian Missile Strike - WANA News Agency"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGc2X0Y5MGI2TTVFRWVQSlBUeUFlMTVLc21lTHFvbGVzM1FiSWY5WEUxT0hJdTVyZWdfRHdrdm83Z1dIU2hSLUJKVkg4NW4yX2hnWG54X3RFM1E3VXRpZWg0V05qQk9NMDJqNzJPTlJsZFc2UlZIUVRRbnEzazVJZzFSWXRCbGl2NGZyOVJLRzhPWndDWkd1UjBVZ1Q4WmVpMmhvdEM4NTdhMjV3eFE?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "f69e5fa7924c03b766c7b770",
+      "label_nl": "Claim: US suffers greater losses around Hormuz than disclosed - NYT reports - Awani International",
+      "headline_claim_ids": [
+        "fa8e72738b525e"
+      ],
+      "headline_claims": [
+        "US suffers greater losses around Hormuz than disclosed - NYT reports - Awani International"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeWdjanpGcks4aW5TLVUzZzdsYWxQeXlZTm9qcWsyUExSaWpSeU5RWGR2dFY2NEp1bkQwS2k3NmItOC1xaEVzQXN1Q2ZRbjVFTmVRQVMwSTN1aHYzR2FkbEx4S0k0VVotTGVkT1puWDBuY1A1VTNfWnpteUQ3NlZOOTFTV3U3S2FKNEVpc0tVWU1BVG9Ic2VVWWdrN1hWcHItdGNiT19tWG56dDZhbEVN?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYlZjeWNIM0VaelEyVHFiV3FnSnl5dWtMel9ndGhEQ0lyLXdmMEE2djRhRVRhSWlKRVBIZTl4ZnFrOWdvNmtKWUtBR3NhN05rMzZuY3dKWjcxYlBkSUpxOEF3MTdPSy1wTVdPNXlXWGFGZDJINjdqWl9MUGZVQTAxd1Y2V0lzOWw5OGtkSE9Gc3V4SjJSYVFuS21JQnBjM1RNN1NPcGFJdGgxTzlIRG45NmE0Q2JJQVJhVlE?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 2,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "c750805d974fffd64c50e33a",
+      "label_nl": "Claim: Pakistan pushes to revive US-Iran ceasefire during Tehran visit - The New Arab",
+      "headline_claim_ids": [
+        "38e380eb1f1e20"
+      ],
+      "headline_claims": [
+        "Pakistan pushes to revive US-Iran ceasefire during Tehran visit - The New Arab"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxNam9lN2hibjBmMlhfbFRlVFNZS0RXSm41UWkxalRwVm9KclFCNnB5ZDZQUGVWckFVUWtLYnRCWnJTWFNFOHEwWmZOdXpxOVVXWnVobVMzNHVXc0UzcDhZbFR6X3lYSG0xQzdkdERlOXpPVTFhRjhwamtCRXdUcGRNcTdQc0lpVGFtLXRmME1iUU43Y1RWVzNTRNIBmAFBVV95cUxNam9lN2hibjBmMlhfbFRlVFNZS0RXSm41UWkxalRwVm9KclFCNnB5ZDZQUGVWckFVUWtLYnRCWnJTWFNFOHEwWmZOdXpxOVVXWnVobVMzNHVXc0UzcDhZbFR6X3lYSG0xQzdkdERlOXpPVTFhRjhwamtCRXdUcGRNcTdQc0lpVGFtLXRmME1iUU43Y1RWVzNTRA?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "64f5402ac97fbdcf786bb398",
+      "label_nl": "Claim: Pentagon bills single mother nearly $3,000 for evacuation expenses after she and her daughter fled Iranian missile attacks in Bahrain: ‘Very traumatic’ - NewsBreak: Local News & Alerts",
+      "headline_claim_ids": [
+        "1bc1b5c69416bd"
+      ],
+      "headline_claims": [
+        "Pentagon bills single mother nearly $3,000 for evacuation expenses after she and her daughter fled Iranian missile attacks in Bahrain: ‘Very traumatic’ - NewsBreak: Local News & Alerts"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMisgJBVV95cUxQMmNHRUhDOEU0WFd4MUxPdXVyMGo2MTIyOHdtY2E2RXJmd0VJSDIwZ29lalJtWENiNHZKQnpqTGRNTDFIRl9lVGlVXzFkODNUaFZYem9KMHZxcEVybFZFSklNaXNIbXA5c2JEd1RsLTBkOUtuVjRmZy1jNGVpaElKLWdtc2EyRjk0aHB5XzVlZ1pFcjRIaVllWFlheE9Fbml2Y3RocTBhY3BfYmFEX2dQMUxLaVNmNkhfZFdPRGhjREJsYWZIeXVFc3pxUTFGTDlSVlUtMjRDbVNXTElXMEprR0szM2FGY3daQThtVjlCOXBSWlJpbG10RllTUTNTbWQzd2NWY0lUaW9abXNfTEJIdzVqOHQ4R0R1R21OdFRQeUk4dE1KdVQyeGVZZ1Y1NkJWNWc?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "58e1a8bc641501e291725b83",
+      "label_nl": "Claim: Exactly 100 days after the US imposed economic sanctions on Iran, how much longer can it hold out? - Vietnam.vn",
+      "headline_claim_ids": [
+        "d7cde0d77e408e"
+      ],
+      "headline_claims": [
+        "Exactly 100 days after the US imposed economic sanctions on Iran, how much longer can it hold out? - Vietnam.vn"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVW1xTUl6UHVDanJoVU1EbHRYYTF0VGZtWGdRdDFjN0FGNmhYRUtSbmYzNG9KbTc1TGZEX2REdlI1UGM3a0o3X3FNRGpqZlc3M2Ezb0M0bUs3VlA5amZPYXBjSnRYcE9nQVgzZ2lhQmtNZlc0b1BMa2RDbFZGYkxzMEpTS1BkS2RxMjhKZUp6a21CZ1AzZ01XaXhxcw?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "793db118878c00f52f89e477",
+      "label_nl": "Claim: Iran Ready for Talks | US Iran Negotiations | Middle East Diplomacy | 10PM HEADLINES 04 DEC 2026 - Aaj English TV",
+      "headline_claim_ids": [
+        "aad6a82e970d84"
+      ],
+      "headline_claims": [
+        "Iran Ready for Talks | US Iran Negotiations | Middle East Diplomacy | 10PM HEADLINES 04 DEC 2026 - Aaj English TV"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWENaMGJJTlhFT29xdW1XSU1nckZNZ3E4WEVINFdWak1GNExlUXh3T3c0b2I3cjdpeWFGLWEwUzM1NEFlWWw2cFpEU0pyVWpKWkZ3V0p2b1JpcC13NlFxTXJfbHhydVc2eTlQN0x2YXBkN1JPVTBxM1d5VTdEZ09BSEV5ejFBd3FYZkVHZ3BpR0Z3ZklpbERYNERuY3ROVlNoMF9aaFZyTmlUSmtCNk1yMmt1TnA2UlVNZ21iSkJvZXRmY0VSQ0k00gFTQVVfeXFMUDVnOGZVcU1hUzVCd2xiZ0xwZFZvQ2RNa0lKQWVWQ18xNUJQWFVUcjVoNDRJeW5OLXJEWF82YmxZeUxrNnVCVEJWOWdtSEVxZ3ktQjQ?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "388964717170c3e2cc4bbb4e",
+      "label_nl": "Claim: Shipping group Lila Global in talks to buy sanctioned tankers with US approval, chief says - Reuters",
+      "headline_claim_ids": [
+        "e7653baff1573d"
+      ],
+      "headline_claims": [
+        "Shipping group Lila Global in talks to buy sanctioned tankers with US approval, chief says - Reuters"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxPXzhTZFRJU1FqSkZqblFvZmlKeTliRFMzTVNld0loWFJPM3dFbVFGM21nMlRGam9GV0g4RHNHZ3F4QVY2VkxrSHV1S1htWFlzUExLREVSbnlkbTFfc3BFTGUwRWY5bzYyRlRlbTl1LXFvQmhqakhhOXBHNV9FSzZQcTl5S0taVGNRRXJ4R3lXS2w2VFVHdmxvZXNPTFZNN1JfUGlUSGFUVXhGWGtSNU8wTHNBSV92THV1WmZMQ0oyZFNTLTNfM2FBT3dnNGE?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
       "primary_evidence": null,
       "research_status": "no_matching_primary_evidence",
@@ -797,50 +723,8 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html",
-        "authority": "US Department of State",
-        "evidence_id": "us_advisories:l19",
-        "exact_excerpt": "Reconsider travel to Saudi Arabia due to risk of drone and missile targeting of American interests by Iran",
-        "relation": "related_only",
-        "reason_nl": "Deze passage vermeldt de risico's van reizen naar Saoedi-Arabië, maar bevestigt geen specifieke gebeurtenis.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "64f5402ac97fbdcf786bb398",
-      "label_nl": "Claim: Pentagon bills single mother nearly $3,000 for evacuation expenses after she and her daughter fled Iranian missile attacks in Bahrain: ‘Very traumatic’ - NewsBreak: Local News & Alerts",
-      "headline_claim_ids": [
-        "1bc1b5c69416bd"
-      ],
-      "headline_claims": [
-        "Pentagon bills single mother nearly $3,000 for evacuation expenses after she and her daughter fled Iranian missile attacks in Bahrain: ‘Very traumatic’ - NewsBreak: Local News & Alerts"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMisgJBVV95cUxQMmNHRUhDOEU0WFd4MUxPdXVyMGo2MTIyOHdtY2E2RXJmd0VJSDIwZ29lalJtWENiNHZKQnpqTGRNTDFIRl9lVGlVXzFkODNUaFZYem9KMHZxcEVybFZFSklNaXNIbXA5c2JEd1RsLTBkOUtuVjRmZy1jNGVpaElKLWdtc2EyRjk0aHB5XzVlZ1pFcjRIaVllWFlheE9Fbml2Y3RocTBhY3BfYmFEX2dQMUxLaVNmNkhfZFdPRGhjREJsYWZIeXVFc3pxUTFGTDlSVlUtMjRDbVNXTElXMEprR0szM2FGY3daQThtVjlCOXBSWlJpbG10RllTUTNTbWQzd2NWY0lUaW9abXNfTEJIdzVqOHQ4R0R1R21OdFRQeUk4dE1KdVQyeGVZZ1Y1NkJWNWc?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_bahrain:p1",
-        "exact_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high.",
-        "relation": "related_only",
-        "reason_nl": "Deze passage geeft een algemeen overzicht van de situatie in het Midden-Oosten, maar bevestigt geen specifieke claim over evacuaties.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -865,152 +749,8 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-        "authority": "US Energy Information Administration",
-        "evidence_id": "eia_energy:p5",
-        "exact_excerpt": "However, this data may be incomplete if the AIS signal has been manipulated or turned off",
-        "relation": "related_only",
-        "reason_nl": "Deze passage betreft de gegevens over olievoorraden, maar bevestigt geen specifieke claim over olieprijzen.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "58e1a8bc641501e291725b83",
-      "label_nl": "Claim: Exactly 100 days after the US imposed economic sanctions on Iran, how much longer can it hold out? - Vietnam.vn",
-      "headline_claim_ids": [
-        "d7cde0d77e408e"
-      ],
-      "headline_claims": [
-        "Exactly 100 days after the US imposed economic sanctions on Iran, how much longer can it hold out? - Vietnam.vn"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVW1xTUl6UHVDanJoVU1EbHRYYTF0VGZtWGdRdDFjN0FGNmhYRUtSbmYzNG9KbTc1TGZEX2REdlI1UGM3a0o3X3FNRGpqZlc3M2Ezb0M0bUs3VlA5amZPYXBjSnRYcE9nQVgzZ2lhQmtNZlc0b1BMa2RDbFZGYkxzMEpTS1BkS2RxMjhKZUp6a21CZ1AzZ01XaXhxcw?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://home.treasury.gov/news/press-releases",
-        "authority": "US Treasury",
-        "evidence_id": "us_treasury:p12",
-        "exact_excerpt": "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime",
-        "relation": "related_only",
-        "reason_nl": "Deze passage verwijst naar economische sancties, maar ondersteunt geen specifieke claim over de situatie.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "d6db37835fd1d5103e29c74d",
-      "label_nl": "Claim: Pakistani premier renews commitment to mediation between US, Iran - Anadolu Ajansı",
-      "headline_claim_ids": [
-        "2766073a2bc28f"
-      ],
-      "headline_claims": [
-        "Pakistani premier renews commitment to mediation between US, Iran - Anadolu Ajansı"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZHdnNDNlbWpEVVdxWWJwYmNSdVQ2a1lfbjN1S3BORlRXbXJNbjRRVEhQV1pwTEUzNmxNclA5OU1xdE1xSnNPSTQ1Ri1oS1h4UloteVNCSmZyWGNDSWJzQ3VwUGpIZ0Z3TWtCRGppREV6Z3dqajBKMVU0bTc5S1luNTZhTTlDeEpycE9RVjRLTFZqMHo0bEJNT1BobGlOUjM3M0dXeGp0T0pQWmtjVDlB?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p12",
-        "exact_excerpt": "Air, sea and land routes are under the control of the Iranian authorities.",
-        "relation": "related_only",
-        "reason_nl": "Deze passage geeft informatie over de controle van routes, maar ondersteunt geen specifieke claim over mediation.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "96c4e8d3af98662bfe9dd418",
-      "label_nl": "Claim: Saudi coalition, Houthis trade strikes after evacuation warnings - The New Arab",
-      "headline_claim_ids": [
-        "a5129fe3741e85"
-      ],
-      "headline_claims": [
-        "Saudi coalition, Houthis trade strikes after evacuation warnings - The New Arab"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRlVUajNzQk4yeHp4TmdKbXMyS1BhLTRIaXRuTjVFUmtwNTBxaURseVdPbDd2Z3ZEcWZnbGJEb2I4RFFJWVRIRGpGdHc0R3FWV0pSMjFiUDRHQUNkYTlfMm00Vml5T0UydmJ3UmxxcDNCWWo1WGlVVkhsYVVfNEV0d0ZJN2NXWHRxaGJaeGlRYlU2M3FoWGxN0gGcAUFVX3lxTE5zbkhON1Z4emN5ZDBKYWFWVFFEQ1dRZTY3Nl9JWTJ1WjdueU0xT2wxTUpFQmJXYjE2bjhWeTN1V0xheVE1ZmpsM2thSmVNajEwX2JzMmk1N3pkTmRBeE1iSk5ySTVUcVdZV0pjTmZ5Q2VvQTJOX3loQ0k1NVRoQ2pJQ0w1SXQ0RUZzM2ZfcHYzUnhFLXdWU1pOQmE3OQ?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p7",
-        "exact_excerpt": "the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia.",
-        "relation": "related_only",
-        "reason_nl": "Deze passage verwijst naar aanvallen door de Houthis, maar bevestigt geen specifieke claim over evacuaties.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "388964717170c3e2cc4bbb4e",
-      "label_nl": "Claim: Shipping group Lila Global in talks to buy sanctioned tankers with US approval, chief says - Reuters",
-      "headline_claim_ids": [
-        "e7653baff1573d"
-      ],
-      "headline_claims": [
-        "Shipping group Lila Global in talks to buy sanctioned tankers with US approval, chief says - Reuters"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxPXzhTZFRJU1FqSkZqblFvZmlKeTliRFMzTVNld0loWFJPM3dFbVFGM21nMlRGam9GV0g4RHNHZ3F4QVY2VkxrSHV1S1htWFlzUExLREVSbnlkbTFfc3BFTGUwRWY5bzYyRlRlbTl1LXFvQmhqakhhOXBHNV9FSzZQcTl5S0taVGNRRXJ4R3lXS2w2VFVHdmxvZXNPTFZNN1JfUGlUSGFUVXhGWGtSNU8wTHNBSV92THV1WmZMQ0oyZFNTLTNfM2FBT3dnNGE?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p18",
-        "exact_excerpt": "Iran’s borders with neighbouring countries may have restrictions for foreign travellers",
-        "relation": "related_only",
-        "reason_nl": "Deze passage betreft reisbeperkingen, maar ondersteunt geen specifieke claim over evacuaties.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -1035,16 +775,8 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p23",
-        "exact_excerpt": "To cross this border, FCDO must register your details with the Azerbaijani authorities in advance",
-        "relation": "related_only",
-        "reason_nl": "Deze passage betreft grensovergangen, maar ondersteunt geen specifieke claim over evacuaties.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -1069,25 +801,13 @@
       "event_date_if_stated": null,
       "editorial_importance": "low",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p21",
-        "exact_excerpt": "British nationals do not need a visa for Armenia for stays of up to 180 days per year.",
-        "relation": "related_only",
-        "reason_nl": "Deze passage geeft informatie over visumvereisten, maar bevestigt geen specifieke claim.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     }
   ],
   "usage_by_day": {
-    "2026-12-02": {
-      "requests": 3,
-      "total_tokens": 10163
-    },
     "2026-12-03": {
       "requests": 3,
       "total_tokens": 9238
@@ -1095,6 +815,10 @@
     "2026-12-04": {
       "requests": 6,
       "total_tokens": 18769
+    },
+    "2026-12-05": {
+      "requests": 3,
+      "total_tokens": 7966
     }
   }
 }
