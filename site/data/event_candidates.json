@@ -1,28 +1,28 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-05T20:31:32.783563Z",
-  "fingerprint": "64bd2b42fd25b321e88eae8c",
+  "last_attempt_utc": "2026-12-06T07:35:05.373902Z",
+  "fingerprint": "ac4b1999ae42e17e71d5be07",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
   "input_candidate_count": 22,
-  "event_candidate_count": 22,
+  "event_candidate_count": 19,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
     "model_pair_proposals": 4,
-    "accepted_pair_connections": 0,
-    "rejected_pair_proposals": 4,
-    "multi_claim_groups": 0,
-    "claims_in_multi_groups": 0,
+    "accepted_pair_connections": 3,
+    "rejected_pair_proposals": 1,
+    "multi_claim_groups": 2,
+    "claims_in_multi_groups": 5,
     "all_input_ids_retained": true,
-    "auditor_approved_pairs": 0,
+    "auditor_approved_pairs": 3,
     "rule_rejected_pairs": 0,
     "unreviewed_pair_proposals": 0,
     "veto_examples": [],
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-05T20:31:32.783563Z",
+    "recorded_at": "2026-12-06T07:35:05.373902Z",
     "groups": [
       {
         "ids": [
@@ -59,14 +59,16 @@
       },
       {
         "ids": [
-          "906080bdb2b577"
+          "906080bdb2b577",
+          "31a7f772a40b53",
+          "53fb98c1dd65bf"
         ],
         "label_nl": "Claim: Oil rises for a third day as Gulf shipping attacks increase supply worries - Arab News",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
@@ -136,17 +138,6 @@
       },
       {
         "ids": [
-          "31a7f772a40b53"
-        ],
-        "label_nl": "Claim: Oil prices extend gains on shipping attacks in Strait of Hormuz - Investify",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
           "e7653baff1573d"
         ],
         "label_nl": "Claim: Shipping group Lila Global in talks to buy sanctioned tankers with US approval, chief says - Reuters",
@@ -158,9 +149,9 @@
       },
       {
         "ids": [
-          "3fc1a2b03acc8e"
+          "bdb276804e9229"
         ],
-        "label_nl": "Claim: US-Iran war: F-16 fighter jet crashes near Strait of Hormuz, pilot rescued; Iran threatens regional oil exports - IBTimes India",
+        "label_nl": "Claim: هجوم ميناء فرسان يتسبب بأضرار محدودة وفق التحالف بقيادة السعودية - أخبار الغد",
         "actor": "",
         "action": "",
         "place": "",
@@ -224,17 +215,6 @@
       },
       {
         "ids": [
-          "53fb98c1dd65bf"
-        ],
-        "label_nl": "Claim: UPDATE 8-Oil extends rally as mounting attacks on Gulf shipping raise supply concerns - Metrobank Wealth Insights",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
           "6ca7c2d2305e67"
         ],
         "label_nl": "Claim: Oil prices touched their highest level in 4 years. What does it mean for shoppers? - ABC News - Breaking News, Latest News and Videos",
@@ -246,25 +226,15 @@
       },
       {
         "ids": [
-          "951efe5191fafa"
-        ],
-        "label_nl": "Claim: Day 281 | Trump backs Iran strikes as Houthis target Saudi Arabia - Roya News",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
+          "3fc1a2b03acc8e",
           "f338451d744f2f"
         ],
-        "label_nl": "Claim: US launches more strikes on Iran as standoff over Strait of Hormuz escalates - BreakingNews.ie",
+        "label_nl": "Claim: US-Iran war: F-16 fighter jet crashes near Strait of Hormuz, pilot rescued; Iran threatens regional oil exports - IBTimes India",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       }
     ],
     "input_claim_ids": [
@@ -280,7 +250,7 @@
       "1bc1b5c69416bd",
       "31a7f772a40b53",
       "e7653baff1573d",
-      "3fc1a2b03acc8e",
+      "bdb276804e9229",
       "4a34e781908677",
       "0422e0bfba235c",
       "a9469cff17c746",
@@ -288,13 +258,76 @@
       "664e7d61d7fcdb",
       "53fb98c1dd65bf",
       "6ca7c2d2305e67",
-      "951efe5191fafa",
+      "3fc1a2b03acc8e",
       "f338451d744f2f"
     ]
   },
   "official_sources_available": 14,
   "direct_official_match_count": 0,
   "events": [
+    {
+      "id": "b7dd3868a2a2e9f0f79f7287",
+      "label_nl": "Claim: Oil rises for a third day as Gulf shipping attacks increase supply worries - Arab News",
+      "headline_claim_ids": [
+        "906080bdb2b577",
+        "31a7f772a40b53",
+        "53fb98c1dd65bf"
+      ],
+      "headline_claims": [
+        "Oil rises for a third day as Gulf shipping attacks increase supply worries - Arab News",
+        "Oil prices extend gains on shipping attacks in Strait of Hormuz - Investify",
+        "UPDATE 8-Oil extends rally as mounting attacks on Gulf shipping raise supply concerns - Metrobank Wealth Insights"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjJobnRRRGQzNmdjYnBQUU9meWZMZ1VtUGVVaFNhM1BQM0lsN25ueXdJOWhHSWd1UDZtdEJXRzljWjdnZXNIUTZwUUZ3WHRUZXBTY0x3UHdGT29wU1BJMnVVYlkwOUQxQ1NxLVlodG1mTFdXaVRSUklyS0lNZzZ3LTMxd2szX2ZlTVBoTEZqU1hYWTFIOVI1cE5mS3hSWldoTEZHaWdLZ2JPZWwxdVhrNllBbnA?oc=5",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2FCXy1peE9PTXV2WmtkcXBjekFsN1FIU0M3blhaMDlkN2g0ZFhKQlBLb3NtUElNR280MEcteV9nZUZ2emgxWkJqcDlUUmNqakNWc0NvLVdOVExEaC1RTHlJNU5zaUVsZ3Z2QkI4ajc1TF8xZGcyUklURGJTMV92UWtLR0IzTHVU?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc005dUhQVjhhYTU0aTRkU3YtWTZ1eGdTUG9XaXl3bXBzSEFXbFdXRU1DY2J0SS1fc1VjYnozSG1jUG1JN0poc1JFa1IzNDNRcFI2X2RhV2IwZFRYRF83THJqVUNLV2ZJbkZmb0V3YTFYWWhNel8zWFlESTZXQTAwdkxHZjYwcUZ2ZlpjQ2Zzd3JSZ183QVd6MWU4U0FnZG5EMGpEQmhkblFoUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeFhUMkhycU9xaEpKY0NvdmtONFVWVXBUaTNHWGJkME50NS00RmdYUENoSFByNGNEUVVWSVh2TnlPNUhqTmlwdzJVbGt4QUthbUc2c3ZPVUZ5dkNEUWl4b3o5UWp1azExdVpON2txeHlSM3FnSFVHWXVFVDBUOC11R093dXRpYVZaODJjMTNEMUdaVjA2OEdV?oc=5",
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMHFMeGpjYmdRSFRudHJhb0pieVpWYzdHV3BIMERuSnpLcm9QVXR3OUwySDJNR3lPWUgzMTVxRVdvSEFmQlIyTjBpWXdteWg4aVpXdWZwbi1GWlJrU0NiR1N3VFh5WFBSX1pDVXBCYXp0Y1VfTnZnbTB1QnkxbU1UOEZyOTBialRWTFFQeUlYY3FNTGVrOXFXVXhBUHZUWkZYa2FRTnMyZFo1NkVQcXU0SjNkaFlFWVZESXBHbnZpYWNoc1BYbmdTVnBR?oc=5"
+      ],
+      "article_group_count": 3,
+      "news_url_count": 5,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "c6d16aec21ccb90c9bca9254",
+      "label_nl": "Claim: US-Iran war: F-16 fighter jet crashes near Strait of Hormuz, pilot rescued; Iran threatens regional oil exports - IBTimes India",
+      "headline_claim_ids": [
+        "3fc1a2b03acc8e",
+        "f338451d744f2f"
+      ],
+      "headline_claims": [
+        "US-Iran war: F-16 fighter jet crashes near Strait of Hormuz, pilot rescued; Iran threatens regional oil exports - IBTimes India",
+        "US launches more strikes on Iran as standoff over Strait of Hormuz escalates - BreakingNews.ie"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeVRRTzBjT3VoN3BlRmZCU1l0ZzNOeEdMZVpvUGM5M2FYVmxDaldFazA0UHFMd2J1U0I4cTBUc2hqQi1fRHBuSnJETzZPQ0ctOUFjVFcxbEtELWRUUFhIV01NNkFkNnZIaTlfWGtabEFMYjJWS2NIUnhqellWczhkazl0VnRxR245bWlGazduMjhQUDZQNEZGYmdaTTBGQlBJeHhLUjhTMFdzSWRpYU5TU24wbmdVTzBZaFpnUDRGbUozV0ZB?oc=5",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUWw4bVRjckpmR19td3NLd2NBTVgzejVHNnBiUF96M1VvMXZ0YjBubVd1NUlBblBUbTZSSmxDemd0SDJDLUNQbnB2dXdsUDRHR3hQb3BQZVdzSFotQkNXcjJVVUI5UV9NTHVqbDJ2ZkdrbTBRTEtZbXFiSkdXSTZzcjNRZE03VF9US2c3VmJPU1lYT1pCT2dPaVJNUEZFTFVOM0NNYTRHbW9YUFU4MDIzaUpWZ1hYR3J4dEV3R2hTQkQ?oc=5"
+      ],
+      "article_group_count": 2,
+      "news_url_count": 2,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
     {
       "id": "12b3cd1817b82846ec859564",
       "label_nl": "Claim: Day 281 | Trump backs Iran strikes as Houthis target Saudi Arabia - Roya News",
@@ -309,33 +342,6 @@
       ],
       "article_group_count": 1,
       "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "b213b4f1960e29d5fcd972dd",
-      "label_nl": "Claim: Oil rises for a third day as Gulf shipping attacks increase supply worries - Arab News",
-      "headline_claim_ids": [
-        "906080bdb2b577"
-      ],
-      "headline_claims": [
-        "Oil rises for a third day as Gulf shipping attacks increase supply worries - Arab News"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjJobnRRRGQzNmdjYnBQUU9meWZMZ1VtUGVVaFNhM1BQM0lsN25ueXdJOWhHSWd1UDZtdEJXRzljWjdnZXNIUTZwUUZ3WHRUZXBTY0x3UHdGT29wU1BJMnVVYlkwOUQxQ1NxLVlodG1mTFdXaVRSUklyS0lNZzZ3LTMxd2szX2ZlTVBoTEZqU1hYWTFIOVI1cE5mS3hSWldoTEZHaWdLZ2JPZWwxdVhrNllBbnA?oc=5",
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2FCXy1peE9PTXV2WmtkcXBjekFsN1FIU0M3blhaMDlkN2g0ZFhKQlBLb3NtUElNR280MEcteV9nZUZ2emgxWkJqcDlUUmNqakNWc0NvLVdOVExEaC1RTHlJNU5zaUVsZ3Z2QkI4ajc1TF8xZGcyUklURGJTMV92UWtLR0IzTHVU?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 2,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -385,59 +391,6 @@
       ],
       "related_news_links": [
         "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOUkhuY2R6MHFwY3hNU0pyVGRmbFU1VjF6Rk1UTjcxMnV1d0RZSDIyV3BwalA1Wmo3aGxUS1Axd3lsdEUwTUpfYmcxM1NpcUxiQWxGZE5UUzhfZVpWZ1E?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "303c09d2714ac653200ce507",
-      "label_nl": "Claim: Oil prices extend gains on shipping attacks in Strait of Hormuz - Investify",
-      "headline_claim_ids": [
-        "31a7f772a40b53"
-      ],
-      "headline_claims": [
-        "Oil prices extend gains on shipping attacks in Strait of Hormuz - Investify"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc005dUhQVjhhYTU0aTRkU3YtWTZ1eGdTUG9XaXl3bXBzSEFXbFdXRU1DY2J0SS1fc1VjYnozSG1jUG1JN0poc1JFa1IzNDNRcFI2X2RhV2IwZFRYRF83THJqVUNLV2ZJbkZmb0V3YTFYWWhNel8zWFlESTZXQTAwdkxHZjYwcUZ2ZlpjQ2Zzd3JSZ183QVd6MWU4U0FnZG5EMGpEQmhkblFoUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeFhUMkhycU9xaEpKY0NvdmtONFVWVXBUaTNHWGJkME50NS00RmdYUENoSFByNGNEUVVWSVh2TnlPNUhqTmlwdzJVbGt4QUthbUc2c3ZPVUZ5dkNEUWl4b3o5UWp1azExdVpON2txeHlSM3FnSFVHWXVFVDBUOC11R093dXRpYVZaODJjMTNEMUdaVjA2OEdV?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 2,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "c5b133c663acbe5d501100fc",
-      "label_nl": "Claim: US-Iran war: F-16 fighter jet crashes near Strait of Hormuz, pilot rescued; Iran threatens regional oil exports - IBTimes India",
-      "headline_claim_ids": [
-        "3fc1a2b03acc8e"
-      ],
-      "headline_claims": [
-        "US-Iran war: F-16 fighter jet crashes near Strait of Hormuz, pilot rescued; Iran threatens regional oil exports - IBTimes India"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeVRRTzBjT3VoN3BlRmZCU1l0ZzNOeEdMZVpvUGM5M2FYVmxDaldFazA0UHFMd2J1U0I4cTBUc2hqQi1fRHBuSnJETzZPQ0ctOUFjVFcxbEtELWRUUFhIV01NNkFkNnZIaTlfWGtabEFMYjJWS2NIUnhqellWczhkazl0VnRxR245bWlGazduMjhQUDZQNEZGYmdaTTBGQlBJeHhLUjhTMFdzSWRpYU5TU24wbmdVTzBZaFpnUDRGbUozV0ZB?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -506,118 +459,6 @@
       "probability_estimate": null
     },
     {
-      "id": "80a12db7034f8f0ab28c6ce7",
-      "label_nl": "Claim: UPDATE 8-Oil extends rally as mounting attacks on Gulf shipping raise supply concerns - Metrobank Wealth Insights",
-      "headline_claim_ids": [
-        "53fb98c1dd65bf"
-      ],
-      "headline_claims": [
-        "UPDATE 8-Oil extends rally as mounting attacks on Gulf shipping raise supply concerns - Metrobank Wealth Insights"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMHFMeGpjYmdRSFRudHJhb0pieVpWYzdHV3BIMERuSnpLcm9QVXR3OUwySDJNR3lPWUgzMTVxRVdvSEFmQlIyTjBpWXdteWg4aVpXdWZwbi1GWlJrU0NiR1N3VFh5WFBSX1pDVXBCYXp0Y1VfTnZnbTB1QnkxbU1UOEZyOTBialRWTFFQeUlYY3FNTGVrOXFXVXhBUHZUWkZYa2FRTnMyZFo1NkVQcXU0SjNkaFlFWVZESXBHbnZpYWNoc1BYbmdTVnBR?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "3abe3c5e9b4c3d66a594f116",
-      "label_nl": "Claim: Day 281 | Trump backs Iran strikes as Houthis target Saudi Arabia - Roya News",
-      "headline_claim_ids": [
-        "951efe5191fafa"
-      ],
-      "headline_claims": [
-        "Day 281 | Trump backs Iran strikes as Houthis target Saudi Arabia - Roya News"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKLWxjbTV5bTJzM2lYaTljV2FRTXdwLVZCZXI1QmpwWmIyS1JSQW8zc09oYjhRcDhuVkJsRVJiTGhiUTN5el9ldQ?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "1e4368c44df32ed4254a278c",
-      "label_nl": "Claim: US launches more strikes on Iran as standoff over Strait of Hormuz escalates - BreakingNews.ie",
-      "headline_claim_ids": [
-        "f338451d744f2f"
-      ],
-      "headline_claims": [
-        "US launches more strikes on Iran as standoff over Strait of Hormuz escalates - BreakingNews.ie"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUWw4bVRjckpmR19td3NLd2NBTVgzejVHNnBiUF96M1VvMXZ0YjBubVd1NUlBblBUbTZSSmxDemd0SDJDLUNQbnB2dXdsUDRHR3hQb3BQZVdzSFotQkNXcjJVVUI5UV9NTHVqbDJ2ZkdrbTBRTEtZbXFiSkdXSTZzcjNRZE03VF9US2c3VmJPU1lYT1pCT2dPaVJNUEZFTFVOM0NNYTRHbW9YUFU4MDIzaUpWZ1hYR3J4dEV3R2hTQkQ?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "58e1a8bc641501e291725b83",
-      "label_nl": "Claim: Exactly 100 days after the US imposed economic sanctions on Iran, how much longer can it hold out? - Vietnam.vn",
-      "headline_claim_ids": [
-        "d7cde0d77e408e"
-      ],
-      "headline_claims": [
-        "Exactly 100 days after the US imposed economic sanctions on Iran, how much longer can it hold out? - Vietnam.vn"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVW1xTUl6UHVDanJoVU1EbHRYYTF0VGZtWGdRdDFjN0FGNmhYRUtSbmYzNG9KbTc1TGZEX2REdlI1UGM3a0o3X3FNRGpqZlc3M2Ezb0M0bUs3VlA5amZPYXBjSnRYcE9nQVgzZ2lhQmtNZlc0b1BMa2RDbFZGYkxzMEpTS1BkS2RxMjhKZUp6a21CZ1AzZ01XaXhxcw?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://home.treasury.gov/news/press-releases/sb0701/",
-        "authority": "US Treasury",
-        "evidence_id": "us_treasury:l6",
-        "exact_excerpt": "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime",
-        "relation": "related_only",
-        "reason_nl": "De passage verwijst naar de economische sancties tegen Iran, wat relevant is voor de claim over de duur van de sancties.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
       "id": "f69e5fa7924c03b766c7b770",
       "label_nl": "Claim: US suffers greater losses around Hormuz than disclosed - NYT reports - Awani International",
       "headline_claim_ids": [
@@ -655,6 +496,32 @@
       ],
       "related_news_links": [
         "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKenFGRlh6aEZvWkpONmZXYlZNMk5sYnRVM1lfMV9tVGFxM3lmakxWVHRkUXgyWGRQdl9CMTdlTUxGLUhFR2Vyak5SYnN1NEpaWFVz?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "58e1a8bc641501e291725b83",
+      "label_nl": "Claim: Exactly 100 days after the US imposed economic sanctions on Iran, how much longer can it hold out? - Vietnam.vn",
+      "headline_claim_ids": [
+        "d7cde0d77e408e"
+      ],
+      "headline_claims": [
+        "Exactly 100 days after the US imposed economic sanctions on Iran, how much longer can it hold out? - Vietnam.vn"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVW1xTUl6UHVDanJoVU1EbHRYYTF0VGZtWGdRdDFjN0FGNmhYRUtSbmYzNG9KbTc1TGZEX2REdlI1UGM3a0o3X3FNRGpqZlc3M2Ezb0M0bUs3VlA5amZPYXBjSnRYcE9nQVgzZ2lhQmtNZlc0b1BMa2RDbFZGYkxzMEpTS1BkS2RxMjhKZUp6a21CZ1AzZ01XaXhxcw?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -759,6 +626,32 @@
       ],
       "related_news_links": [
         "https://news.google.com/rss/articles/CBMizAFBVV95cUxPXzhTZFRJU1FqSkZqblFvZmlKeTliRFMzTVNld0loWFJPM3dFbVFGM21nMlRGam9GV0g4RHNHZ3F4QVY2VkxrSHV1S1htWFlzUExLREVSbnlkbTFfc3BFTGUwRWY5bzYyRlRlbTl1LXFvQmhqakhhOXBHNV9FSzZQcTl5S0taVGNRRXJ4R3lXS2w2VFVHdmxvZXNPTFZNN1JfUGlUSGFUVXhGWGtSNU8wTHNBSV92THV1WmZMQ0oyZFNTLTNfM2FBT3dnNGE?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "b528bee6884bcc9990f98586",
+      "label_nl": "Claim: هجوم ميناء فرسان يتسبب بأضرار محدودة وفق التحالف بقيادة السعودية - أخبار الغد",
+      "headline_claim_ids": [
+        "bdb276804e9229"
+      ],
+      "headline_claims": [
+        "هجوم ميناء فرسان يتسبب بأضرار محدودة وفق التحالف بقيادة السعودية - أخبار الغد"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMimwJBVV95cUxQRkJCZ3BZUDdwaDdIMWJQOFdmWkJQYTVrUW4tc1hVQWFnb0pZdTZyM0dsSkp4cE5QRDFDRXZsSlR5MHJTSXdMUUtOTnVMdEdtS0w1Q0tGMWFPaWl0UkZUMFAyaW9OZDVxUTQ4WXNNblFnZ0xWUTVHMWxJMVF5X0VRZmMtcm1ZakNWMFZ6VzNYS1hEeW5iMWE3Ry1sYWw4alV5TEEyckE4M0U1MUgwaDlKVzVMNFVEOWFaWE5TdEFjeGhzR0doeHpOOURQVkVhRkt2dlJZWlluekdJTzAyTUhaamZJcTVWVmJFOWVNcG5vZkgxX0xjLWplX25FajR1OE95S25ocG1zZ3U2VC13NkhvODV6d0ZUX1lxTGg4?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -880,10 +773,6 @@
     }
   ],
   "usage_by_day": {
-    "2026-12-03": {
-      "requests": 3,
-      "total_tokens": 9238
-    },
     "2026-12-04": {
       "requests": 6,
       "total_tokens": 18769
@@ -891,6 +780,10 @@
     "2026-12-05": {
       "requests": 6,
       "total_tokens": 17922
+    },
+    "2026-12-06": {
+      "requests": 3,
+      "total_tokens": 9737
     }
   }
 }
