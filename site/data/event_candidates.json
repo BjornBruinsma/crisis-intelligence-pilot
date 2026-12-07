@@ -1,28 +1,28 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-06T20:33:26.991465Z",
-  "fingerprint": "6e85f9229dcc8e4f5db829a5",
+  "last_attempt_utc": "2026-12-07T08:14:06.024479Z",
+  "fingerprint": "0023d70128b4b45d76deae50",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
-  "input_candidate_count": 22,
-  "event_candidate_count": 22,
+  "input_candidate_count": 24,
+  "event_candidate_count": 21,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
-    "model_pair_proposals": 3,
-    "accepted_pair_connections": 0,
+    "model_pair_proposals": 6,
+    "accepted_pair_connections": 3,
     "rejected_pair_proposals": 3,
-    "multi_claim_groups": 0,
-    "claims_in_multi_groups": 0,
+    "multi_claim_groups": 3,
+    "claims_in_multi_groups": 6,
     "all_input_ids_retained": true,
-    "auditor_approved_pairs": 0,
+    "auditor_approved_pairs": 3,
     "rule_rejected_pairs": 0,
     "unreviewed_pair_proposals": 0,
     "veto_examples": [],
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-06T20:33:26.991465Z",
+    "recorded_at": "2026-12-07T08:14:06.024479Z",
     "groups": [
       {
         "ids": [
@@ -37,9 +37,21 @@
       },
       {
         "ids": [
-          "dfa41c464ace2f"
+          "efec24af4b39a0",
+          "5e1aa72d52769c"
         ],
-        "label_nl": "Claim: Saudi Arabia, Egypt, Türkiye back Pakistan-Qatar mediation efforts at Doha talks - Arab News PK",
+        "label_nl": "Claim: Tehran never leaves negotiating table, ready to engage in talks if US shows sincerity: Iranian FM - Social News XYZ",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
+      },
+      {
+        "ids": [
+          "ad871791c7d36b"
+        ],
+        "label_nl": "Claim: Is it safe to travel to Saudi Arabia? The latest advice as Houthis strike Riyadh's Al Faisaliah Tower - Condé Nast Traveller Middle East",
         "actor": "",
         "action": "",
         "place": "",
@@ -48,119 +60,21 @@
       },
       {
         "ids": [
-          "3486cde842c749"
-        ],
-        "label_nl": "Claim: Houthis Tell Aramco HQ Staff To Evacuate And Fire At Riyadh Again - https://houseofsaud.com/",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "906080bdb2b577"
+          "906080bdb2b577",
+          "53fb98c1dd65bf"
         ],
         "label_nl": "Claim: Oil rises for a third day as Gulf shipping attacks increase supply worries - Arab News",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
-          "484a4f7fb2fe4b"
+          "27ea7db0044d90"
         ],
-        "label_nl": "Claim: Drone Strike in Egypt Sparks Security Concerns About Suez Oil Exports - EnergyNow.com",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "a3207f15a7cdb7"
-        ],
-        "label_nl": "Claim: Oil tanker strikes naval mine after ignoring warnings, catches fire in Hormuz: Iran - The Economic Times",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "314da1010d8e4c"
-        ],
-        "label_nl": "Claim: Saudi Arabia on alert as Houthis threaten Aramco, Riyadh tower - The Siasat Daily",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "d7cde0d77e408e"
-        ],
-        "label_nl": "Claim: Exactly 100 days after the US imposed economic sanctions on Iran, how much longer can it hold out? - Vietnam.vn",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "8c8fe615ff81e0"
-        ],
-        "label_nl": "Claim: Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis - PBS",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "a78e7ad401e452"
-        ],
-        "label_nl": "Claim: Iran claims US missile hit its own F-16, says it seized American naval drone in Strait of Hormuz - myRepublica",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "4591877bd02a0a"
-        ],
-        "label_nl": "Claim: Araghchi announces Iran's desire to end the war in Lebanon within a temporary agreement with the United States - شبكة تواصل الإخبارية",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "bb5bd56c8edb89"
-        ],
-        "label_nl": "Claim: Saudi-led coalition launches response as Houthis threaten Riyadh sites - The Straits Times",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "31a7f772a40b53"
-        ],
-        "label_nl": "Claim: Oil prices extend gains on shipping attacks in Strait of Hormuz - Investify",
+        "label_nl": "Claim: Oil Futures: Crude higher after fresh wave of tanker strikes - Quantum Commodity Intelligence",
         "actor": "",
         "action": "",
         "place": "",
@@ -180,9 +94,9 @@
       },
       {
         "ids": [
-          "1532c569504cb5"
+          "868673f19809dc"
         ],
-        "label_nl": "Claim: Houthis Tell Airlines Saudi Skies Are Unsafe Except Over Mecca And Medina - https://houseofsaud.com/",
+        "label_nl": "Claim: Are Saudi Strikes On Sanaa Choosing The Houthis’ Targets In Riyadh? - https://houseofsaud.com/",
         "actor": "",
         "action": "",
         "place": "",
@@ -191,9 +105,9 @@
       },
       {
         "ids": [
-          "e87733c487f39f"
+          "dfc052399a084e"
         ],
-        "label_nl": "Claim: Saudi-led coalition urges civilians to evacuate oil facility in Houthi-controlled Sanaa - The Economic Times",
+        "label_nl": "Claim: Hurt by Iran war, Bangladesh's colossal clothing industry pushes for solar energy - The Korea Times",
         "actor": "",
         "action": "",
         "place": "",
@@ -202,9 +116,9 @@
       },
       {
         "ids": [
-          "4dff343acf3bb8"
+          "4da9af21104eae"
         ],
-        "label_nl": "Claim: Hormuz ablaze as Iran strikes 5 tankers and US F-16 downs another F-16 in friendly fire - Bankingnews",
+        "label_nl": "Claim: 美国私下释放谈判信号，伊朗开出两大条件 - 焦点新闻",
         "actor": "",
         "action": "",
         "place": "",
@@ -213,20 +127,21 @@
       },
       {
         "ids": [
-          "41aadd64717aac"
+          "ad6f4abccb8741",
+          "04ec4d4efb893a"
         ],
-        "label_nl": "Claim: Iran asks Britain to help strike peace deal with Trump as war drags on: report - inkl",
+        "label_nl": "Claim: Iran Issues NOTAM Warning of Civil Aircraft Misidentification Near Strait of Hormuz as IRGC Unveils Upgraded Paveh Cruise Missile - Avi-Go",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
-          "ff32f1c706a964"
+          "3486cde842c749"
         ],
-        "label_nl": "Claim: Day 281 | Trump backs Iran strikes as Houthis target Saudi Arabia - Roya News",
+        "label_nl": "Claim: Houthis Tell Aramco HQ Staff To Evacuate And Fire At Riyadh Again - https://houseofsaud.com/",
         "actor": "",
         "action": "",
         "place": "",
@@ -246,9 +161,86 @@
       },
       {
         "ids": [
+          "484a4f7fb2fe4b"
+        ],
+        "label_nl": "Claim: Drone Strike in Egypt Sparks Security Concerns About Suez Oil Exports - EnergyNow.com",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
           "e7653baff1573d"
         ],
         "label_nl": "Claim: Shipping group Lila Global in talks to buy sanctioned tankers with US approval, chief says - Reuters",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "314da1010d8e4c"
+        ],
+        "label_nl": "Claim: Saudi Arabia on alert as Houthis threaten Aramco, Riyadh tower - The Siasat Daily",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "45265605fe8289"
+        ],
+        "label_nl": "Claim: Pakistan Puts Chinese HQ-9 Missiles In Saudi Arabia And China Says Nothing - https://houseofsaud.com/",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "a3207f15a7cdb7"
+        ],
+        "label_nl": "Claim: Oil tanker strikes naval mine after ignoring warnings, catches fire in Hormuz: Iran - The Economic Times",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "bb5bd56c8edb89"
+        ],
+        "label_nl": "Claim: Saudi-led coalition launches response as Houthis threaten Riyadh sites - The Straits Times",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "8979a23b90a61f"
+        ],
+        "label_nl": "Claim: Iran threatens an immediate and wide response to any attack and oil markets are on alert - المتداول العربي",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "e1cb583a8d37f3"
+        ],
+        "label_nl": "Claim: Iran targets Gulf countries' energy infrastructure after Israeli strike on gas field - ABC News - Breaking News, Latest News and Videos",
         "actor": "",
         "action": "",
         "place": "",
@@ -269,80 +261,80 @@
     ],
     "input_claim_ids": [
       "fa8e72738b525e",
-      "dfa41c464ace2f",
-      "3486cde842c749",
+      "efec24af4b39a0",
+      "ad871791c7d36b",
       "906080bdb2b577",
-      "484a4f7fb2fe4b",
-      "a3207f15a7cdb7",
-      "314da1010d8e4c",
-      "d7cde0d77e408e",
-      "8c8fe615ff81e0",
-      "a78e7ad401e452",
-      "4591877bd02a0a",
-      "bb5bd56c8edb89",
-      "31a7f772a40b53",
+      "27ea7db0044d90",
       "2510532aad506f",
-      "1532c569504cb5",
-      "e87733c487f39f",
-      "4dff343acf3bb8",
-      "41aadd64717aac",
-      "ff32f1c706a964",
+      "868673f19809dc",
+      "dfc052399a084e",
+      "4da9af21104eae",
+      "ad6f4abccb8741",
+      "5e1aa72d52769c",
+      "3486cde842c749",
       "fc0058d3b91de6",
+      "484a4f7fb2fe4b",
       "e7653baff1573d",
+      "314da1010d8e4c",
+      "45265605fe8289",
+      "04ec4d4efb893a",
+      "a3207f15a7cdb7",
+      "bb5bd56c8edb89",
+      "8979a23b90a61f",
+      "e1cb583a8d37f3",
+      "53fb98c1dd65bf",
       "c8350d682281a5"
     ]
   },
   "official_sources_available": 14,
-  "direct_official_match_count": 4,
+  "direct_official_match_count": 0,
   "events": [
     {
-      "id": "526321da7dabab59434deb7f",
-      "label_nl": "Claim: Houthis Tell Aramco HQ Staff To Evacuate And Fire At Riyadh Again - https://houseofsaud.com/",
+      "id": "9d2e0c2680a4d3663e2419a1",
+      "label_nl": "Claim: Oil rises for a third day as Gulf shipping attacks increase supply worries - Arab News",
       "headline_claim_ids": [
-        "3486cde842c749"
+        "906080bdb2b577",
+        "53fb98c1dd65bf"
       ],
       "headline_claims": [
-        "Houthis Tell Aramco HQ Staff To Evacuate And Fire At Riyadh Again - https://houseofsaud.com/"
+        "Oil rises for a third day as Gulf shipping attacks increase supply worries - Arab News",
+        "UPDATE 8-Oil extends rally as mounting attacks on Gulf shipping raise supply concerns - Metrobank Wealth Insights"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ock54V205U2gzc2FIZmN1SGh2SGp1ZXFadkpLRDVCdE5KQ3BfODRkeEFqUGloN01Fa1R5emk4R1VRVUVHVG5YVFA0bjdvTEVJTHNMM21wb0pCZUhWbHc?oc=5"
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjJobnRRRGQzNmdjYnBQUU9meWZMZ1VtUGVVaFNhM1BQM0lsN25ueXdJOWhHSWd1UDZtdEJXRzljWjdnZXNIUTZwUUZ3WHRUZXBTY0x3UHdGT29wU1BJMnVVYlkwOUQxQ1NxLVlodG1mTFdXaVRSUklyS0lNZzZ3LTMxd2szX2ZlTVBoTEZqU1hYWTFIOVI1cE5mS3hSWldoTEZHaWdLZ2JPZWwxdVhrNllBbnA?oc=5",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2FCXy1peE9PTXV2WmtkcXBjekFsN1FIU0M3blhaMDlkN2g0ZFhKQlBLb3NtUElNR280MEcteV9nZUZ2emgxWkJqcDlUUmNqakNWc0NvLVdOVExEaC1RTHlJNU5zaUVsZ3Z2QkI4ajc1TF8xZGcyUklURGJTMV92UWtLR0IzTHVU?oc=5",
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMHFMeGpjYmdRSFRudHJhb0pieVpWYzdHV3BIMERuSnpLcm9QVXR3OUwySDJNR3lPWUgzMTVxRVdvSEFmQlIyTjBpWXdteWg4aVpXdWZwbi1GWlJrU0NiR1N3VFh5WFBSX1pDVXBCYXp0Y1VfTnZnbTB1QnkxbU1UOEZyOTBialRWTFFQeUlYY3FNTGVrOXFXVXhBUHZUWkZYa2FRTnMyZFo1NkVQcXU0SjNkaFlFWVZESXBHbnZpYWNoc1BYbmdTVnBR?oc=5"
       ],
-      "article_group_count": 1,
-      "news_url_count": 1,
+      "article_group_count": 2,
+      "news_url_count": 3,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
       "place_if_stated": null,
       "event_date_if_stated": null,
       "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p6",
-        "exact_excerpt": "King Khalid International Airport was struck by a missile on 10 October 2026.",
-        "relation": "supports_specific_claim",
-        "reason_nl": "Deze passage bevestigt een specifieke aanval op een luchthaven in Saudi-Arabië.",
-        "automatic_match_only": true
-      },
-      "research_status": "potential_primary_text_match_needs_review",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
     {
-      "id": "b213b4f1960e29d5fcd972dd",
-      "label_nl": "Claim: Oil rises for a third day as Gulf shipping attacks increase supply worries - Arab News",
+      "id": "8e386633409079d6a6353208",
+      "label_nl": "Claim: Iran Issues NOTAM Warning of Civil Aircraft Misidentification Near Strait of Hormuz as IRGC Unveils Upgraded Paveh Cruise Missile - Avi-Go",
       "headline_claim_ids": [
-        "906080bdb2b577"
+        "ad6f4abccb8741",
+        "04ec4d4efb893a"
       ],
       "headline_claims": [
-        "Oil rises for a third day as Gulf shipping attacks increase supply worries - Arab News"
+        "Iran Issues NOTAM Warning of Civil Aircraft Misidentification Near Strait of Hormuz as IRGC Unveils Upgraded Paveh Cruise Missile - Avi-Go",
+        "Iran warns civilian planes could be mistaken for military aircraft as new missile debuts - Fox News"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjJobnRRRGQzNmdjYnBQUU9meWZMZ1VtUGVVaFNhM1BQM0lsN25ueXdJOWhHSWd1UDZtdEJXRzljWjdnZXNIUTZwUUZ3WHRUZXBTY0x3UHdGT29wU1BJMnVVYlkwOUQxQ1NxLVlodG1mTFdXaVRSUklyS0lNZzZ3LTMxd2szX2ZlTVBoTEZqU1hYWTFIOVI1cE5mS3hSWldoTEZHaWdLZ2JPZWwxdVhrNllBbnA?oc=5",
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2FCXy1peE9PTXV2WmtkcXBjekFsN1FIU0M3blhaMDlkN2g0ZFhKQlBLb3NtUElNR280MEcteV9nZUZ2emgxWkJqcDlUUmNqakNWc0NvLVdOVExEaC1RTHlJNU5zaUVsZ3Z2QkI4ajc1TF8xZGcyUklURGJTMV92UWtLR0IzTHVU?oc=5"
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QWVVTbGU2ZXRrVndyZmJmNHJfT1R2bTdaZjl0LUx5elJTRGRkaEJoRlhNcDh0eG9qRG5QV3BFQnRvNlRrMzM3ZHNzWFlZcVNkdnN5SGNTNmVnOTV3RVh1VkNYNmVaUHp4Mk9UbkdvUVU3eDA?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWHNVTWZvVWItUktaLWtwVUZfbTF2V1NpVDQ5MUlHcTRnUXF6LXR4TXp1MDNSeTFlTTZRWWl5Q3B1aWt0N2VIRnhMS0QwWngxZGpvdG8zYzdoNnRENjI2ZUxUbjRjVXBaUWJYZEFHRGRzS0t3SGZCVGt6MVdlc1FYRjMzWWlyb3RqODZSZU9sRzlUb1lDSW9DVTlGZUlxbEd3SDh5YzN4MG10R0xr0gGyAUFVX3lxTFBHRnNxX3pPSkRfNXBQQU9WYmwwTGh5NGtxckZuUmplb1lVdWdwVjF3RzZweVN4RWVrXzExaWZMSHM4eEFyRnFINjJNazdqaHN2QVZPWTFqbjAzVnZpR2dDU29DNl9GQVIyWTI4YmRONl9pV3doLUpaRXJsOGpEZ09OVGktdGJ3SVNwVnVoemJwRHAzOTNkaS1Zek8wUTVORlh6ak9ZM3RtLTRuYU10VEw2cUE?oc=5"
       ],
-      "article_group_count": 1,
+      "article_group_count": 2,
       "news_url_count": 2,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
@@ -350,31 +342,23 @@
       "place_if_stated": null,
       "event_date_if_stated": null,
       "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p9",
-        "exact_excerpt": "the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Isr",
-        "relation": "related_only",
-        "reason_nl": "Deze passage verwijst naar de bredere context van de situatie in het Midden-Oosten, maar bevestigt geen specifieke claim over olieprijzen.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
     {
-      "id": "74919b5387cc5b372afa5654",
-      "label_nl": "Claim: Oil tanker strikes naval mine after ignoring warnings, catches fire in Hormuz: Iran - The Economic Times",
+      "id": "ad86bbd3fbc746708f450722",
+      "label_nl": "Claim: Is it safe to travel to Saudi Arabia? The latest advice as Houthis strike Riyadh's Al Faisaliah Tower - Condé Nast Traveller Middle East",
       "headline_claim_ids": [
-        "a3207f15a7cdb7"
+        "ad871791c7d36b"
       ],
       "headline_claims": [
-        "Oil tanker strikes naval mine after ignoring warnings, catches fire in Hormuz: Iran - The Economic Times"
+        "Is it safe to travel to Saudi Arabia? The latest advice as Houthis strike Riyadh's Al Faisaliah Tower - Condé Nast Traveller Middle East"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMzBsM3Z0Y1BhTEM2eFJ5RHVTU1dvNG0waW1TSTNDTk1USXdoNW1YcmJkSXkxcmwtWHloMlc5MWcwWUFBUHVRWUFKNmFLYzR1bzlRMmhTeWZ1X0lZMEE2SU9tWTk1eHk3dTYwd3hEVE9zYURSbHd3TXZTeFdkZGtSVF91UWtaaHF0N1BDalloZXJGeDdCdGVpRWRzRDZzNG8tQTFNMFlpSFVoVUtveG42TThtRFdseXVqZ3ZYWG91NHdEZHJuY2kwY2tOVmxwb0dtb3JfSWVQdWtRcnFLNE14WGxR0gHnAUFVX3lxTE9kSThUdzNGWUFIQXBvblFiYVMtc3pZVWlBUFNuV3dNVVZmQVRUOFhSNHF2bTU2T1hyVnJJUEJQaU9laklkSUdlRlU3Slh4VFV0M2ZJYUdFRmVHT0pCWmJhQWJPb244Mk9VQjlKWjRqX2kyQ1N1Y1FnTUU2OEh1aWp4b2U1RjNOMDRTakF6MW10akI2bmJqQXZRVy1xb2cxSXl3NEgxLXlrQk4tSExhdndIYkZXZHYtOVpVc1pwMVlKQ1FnY0ZtbkdlbDJJNGJQQTItc2RaZzBiUzR6ZUVwMFhUbVY0TEF1dw?oc=5"
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV2lpbUY5LTFqc0RVVlJ6NlBDT1JWbnZRTWdMRkM5aDltUU0yX1lxYnVnNzVzdUpxUHpmaTJwYVh5YTJkeXZXam1UZjkwZVduc05lWElLcVBLOXFUQ2RQd0pGNG1oRjdBQWFXUHRRWDJuUmJmOXZNRktJLUFPZXEtS0pGaDAzS3Q0a0V6LUF3Z0VVdnFYQ0NFdHk4ZzRLTUdxM1VFcnI2WWx2ZmN2emRjMUFwNllGc1FnczZtNUx6Z1N0VFNhWTlhSHVaVl8xdlhJ?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -385,30 +369,22 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p6",
-        "exact_excerpt": "King Khalid International Airport was struck by a missile on 10 October 2026.",
-        "relation": "related_only",
-        "reason_nl": "Deze passage bevestigt een aanval, maar niet specifiek over een olie tanker die een mijn raakt.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
     {
-      "id": "500dfe32588c8291aebf3b65",
-      "label_nl": "Claim: Saudi Arabia on alert as Houthis threaten Aramco, Riyadh tower - The Siasat Daily",
+      "id": "2c7feb56faa0e7f328f84819",
+      "label_nl": "Claim: Oil Futures: Crude higher after fresh wave of tanker strikes - Quantum Commodity Intelligence",
       "headline_claim_ids": [
-        "314da1010d8e4c"
+        "27ea7db0044d90"
       ],
       "headline_claims": [
-        "Saudi Arabia on alert as Houthis threaten Aramco, Riyadh tower - The Siasat Daily"
+        "Oil Futures: Crude higher after fresh wave of tanker strikes - Quantum Commodity Intelligence"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVRUWno3VXBJbkpDenN6RVVRdzRCVUt3S2NMczlxMU9ndEdNWm0td2M3RFBmbGdWaFV1V3FfNW1MUFFIanljSDhOVlhRaThNdF81eGp4UXdocXluMlh5UHpuS0hoLVJhQWRGdzlpamtycmsyQTgzOFVJS1p2VzZLbzNtQjg5M1RmWEhoUVdRa2ZMcDBFY19OS9IBngFBVV95cUxNVDliTmVPVjNMYlBzbGhwTG9LYTZWSENvVGJ0WUFOUGhibFVkTWdINzllWDNPSTcwV1hVRmhYLWlQcTBXRl9PQ04zZElIZVF1d0dlek83M0JWbkY1b0o4TzdpWkp2aTgyVzg3ZHNlT3hGU1VCMU10WlFwT2RqMmZSSUtJSE5LSjNPaFVtcUltRVctMk9vZlUxV2xqOGJudw?oc=5"
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNTlZZW5faF83R1NPb1NkUUZNVWtrOGc4bngtMTg4c2Y0bmk1aUUtd3A1aHJQeERub0RjYzVsRmdVVGdLWTFTWUtERVZid3BNR01jUnRiZkpuVVBnQjJBNXE2aDk1SnRjWkhFRWRUajlQOUR5Rk1CWlVIZmY3QzZDLTdCRmp6aHpzYW9LVlVuYTY0clJxbTNYcjQ1QkJXNDFVdnRxRA?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -419,84 +395,8 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p9",
-        "exact_excerpt": "the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Isr",
-        "relation": "related_only",
-        "reason_nl": "Deze passage verwijst naar de bredere context van de situatie in het Midden-Oosten, maar bevestigt geen specifieke claim over Saudi-Arabië dat in alarmtoestand is.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "9fac5a2ae2111d58b9d0d7ea",
-      "label_nl": "Claim: Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis - PBS",
-      "headline_claim_ids": [
-        "8c8fe615ff81e0"
-      ],
-      "headline_claims": [
-        "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis - PBS"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZzhsZkJ3ajUwQ3lHSUpVLVpoNlAzVjhrRkZ6c3FXdUNySTE2RWZPS2NQdS1venJhTlBCUjVEUTlkMGV1U212bkdfOXpWeElZNnFjUkJzb1hZNkdMU3BVNFFyUnBKczVyeGZ2ZFVaVWFHdzh6RVNjeDI0OENRT2RKZ2djMmdIYnJqTVRsTFR3aG1nd1l5d3pUUlN4R1NtYTJ5X3Jta19kT29UYUJNQ0gtc09RQ1VWazIzZWfSAb8BQVVfeXFMTjBqMW0zSGE0WTROZmtoZUlFMTNSTVFDTWNaRjdaMW1sNV9JQnpsMnNHbWpzTmIta29HRVpjSThVYWJISnFoMEJBWkZibzQxRXJFaXVrTmJYWVBlOGFzanVXc2pjRW05N0FtQTBpNEFzcmg3d1k1UzUtakl2SUo0RVZkczNieGdxUnBGUVIyZlJTLXUweUUxVk1JYTVmOVg1LVpQQXB2ZG5XRmpxVmh4MWt4empMdW10U0tsNDhqNjg?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p6",
-        "exact_excerpt": "King Khalid International Airport was struck by a missile on 10 October 2026.",
-        "relation": "supports_specific_claim",
-        "reason_nl": "Deze passage bevestigt een specifieke aanval op een luchthaven in Saudi-Arabië.",
-        "automatic_match_only": true
-      },
-      "research_status": "potential_primary_text_match_needs_review",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "8dc3e60e8328eecc59b15cc4",
-      "label_nl": "Claim: Iran claims US missile hit its own F-16, says it seized American naval drone in Strait of Hormuz - myRepublica",
-      "headline_claim_ids": [
-        "a78e7ad401e452"
-      ],
-      "headline_claims": [
-        "Iran claims US missile hit its own F-16, says it seized American naval drone in Strait of Hormuz - myRepublica"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU2ZKOTIzckthb2liRUdOTUV0cG1NNWxFR0dCVnQtRjlUdU5ZRTJWUDhGYzI1eDV6Q3VtWUZaX3VvZ2Z0bnRZbzkwNXRGQzNSeHVWVWR4dWZuQ1ZMSlJUd2dTeW96cHhEUDRKZk9IcU1ONHltMlRFaUctWWdadE1IU3JhVTNOS2g0QWkwc1lrdktFTVZ0SkNXcDNPRndTdFFWOVY0YkxhY3JJYW43ZW1iMEhqY25DbmNJVThZcE5LRl9IOUR4Mk43dThB?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Isr",
-        "relation": "related_only",
-        "reason_nl": "Deze passage verwijst naar de bredere context van de situatie in het Midden-Oosten, maar bevestigt geen specifieke claim over een Amerikaanse raket die een F-16 raakt.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -521,30 +421,22 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p9",
-        "exact_excerpt": "the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Isr",
-        "relation": "related_only",
-        "reason_nl": "Deze passage verwijst naar de bredere context van de situatie in het Midden-Oosten, maar bevestigt geen specifieke claim over aanvallen in de Straat van Hormuz.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
     {
-      "id": "a5358e9a660c59a4ea1b9e88",
-      "label_nl": "Claim: Hormuz ablaze as Iran strikes 5 tankers and US F-16 downs another F-16 in friendly fire - Bankingnews",
+      "id": "526321da7dabab59434deb7f",
+      "label_nl": "Claim: Houthis Tell Aramco HQ Staff To Evacuate And Fire At Riyadh Again - https://houseofsaud.com/",
       "headline_claim_ids": [
-        "4dff343acf3bb8"
+        "3486cde842c749"
       ],
       "headline_claims": [
-        "Hormuz ablaze as Iran strikes 5 tankers and US F-16 downs another F-16 in friendly fire - Bankingnews"
+        "Houthis Tell Aramco HQ Staff To Evacuate And Fire At Riyadh Again - https://houseofsaud.com/"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZnZiZUsxaS1KeV90V2tac0sxcGNRMUxHQ09pc1lwUmh0emt3VjF3aUhEU3A2YmlVVExTTmk3b2ZxMlUyWF90ZU5TQWRsd293d3VWUkwwVV9PVE1QdldLZ09Oa0dibTdWLTNwRTdRWS1tSmtna1VESFN4emxLMEVSQldsRjlUNXVPOU5GZ1ptZUZWTXpLaEp4MHFvMExaM3BNdUl0SDFuMmhHbDFSMVdENmZfcm9KZEpMSFB5ajZBSkR2NXZkWFF2XzlPRXVsLXRPbFJEWA?oc=5"
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ock54V205U2gzc2FIZmN1SGh2SGp1ZXFadkpLRDVCdE5KQ3BfODRkeEFqUGloN01Fa1R5emk4R1VRVUVHVG5YVFA0bjdvTEVJTHNMM21wb0pCZUhWbHc?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -555,30 +447,22 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p9",
-        "exact_excerpt": "the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Isr",
-        "relation": "related_only",
-        "reason_nl": "Deze passage verwijst naar de bredere context van de situatie in het Midden-Oosten, maar bevestigt geen specifieke claim over aanvallen op tankers.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
     {
-      "id": "12b3cd1817b82846ec859564",
-      "label_nl": "Claim: Day 281 | Trump backs Iran strikes as Houthis target Saudi Arabia - Roya News",
+      "id": "500dfe32588c8291aebf3b65",
+      "label_nl": "Claim: Saudi Arabia on alert as Houthis threaten Aramco, Riyadh tower - The Siasat Daily",
       "headline_claim_ids": [
-        "ff32f1c706a964"
+        "314da1010d8e4c"
       ],
       "headline_claims": [
-        "Day 281 | Trump backs Iran strikes as Houthis target Saudi Arabia - Roya News"
+        "Saudi Arabia on alert as Houthis threaten Aramco, Riyadh tower - The Siasat Daily"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa3RldFRuNkhYSGNENWhFV0NocEpMTkRPUGFOTHNkSzVHVjBuajVQeVoxM1pXeGVHMHR3eWNPUk9MZWstaFZlYTlQQ2dHbzYtY0c4VWwtdFlFSHFINmJoV0plSnd4SmpWM1FoUUlqVGNCRHBYTWJBWnVOOXRqWE4zYlg2UDFaaFFXcFhocTNzYnJpWkViUDFWMkltamVrWkExUXFR?oc=5"
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVRUWno3VXBJbkpDenN6RVVRdzRCVUt3S2NMczlxMU9ndEdNWm0td2M3RFBmbGdWaFV1V3FfNW1MUFFIanljSDhOVlhRaThNdF81eGp4UXdocXluMlh5UHpuS0hoLVJhQWRGdzlpamtycmsyQTgzOFVJS1p2VzZLbzNtQjg5M1RmWEhoUVdRa2ZMcDBFY19OS9IBngFBVV95cUxNVDliTmVPVjNMYlBzbGhwTG9LYTZWSENvVGJ0WUFOUGhibFVkTWdINzllWDNPSTcwV1hVRmhYLWlQcTBXRl9PQ04zZElIZVF1d0dlek83M0JWbkY1b0o4TzdpWkp2aTgyVzg3ZHNlT3hGU1VCMU10WlFwT2RqMmZSSUtJSE5LSjNPaFVtcUltRVctMk9vZlUxV2xqOGJudw?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -589,34 +473,25 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Isr",
-        "relation": "related_only",
-        "reason_nl": "Deze passage verwijst naar de bredere context van de situatie in het Midden-Oosten, maar bevestigt geen specifieke claim over de acties van de Houthis.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
     {
-      "id": "303c09d2714ac653200ce507",
-      "label_nl": "Claim: Oil prices extend gains on shipping attacks in Strait of Hormuz - Investify",
+      "id": "74919b5387cc5b372afa5654",
+      "label_nl": "Claim: Oil tanker strikes naval mine after ignoring warnings, catches fire in Hormuz: Iran - The Economic Times",
       "headline_claim_ids": [
-        "31a7f772a40b53"
+        "a3207f15a7cdb7"
       ],
       "headline_claims": [
-        "Oil prices extend gains on shipping attacks in Strait of Hormuz - Investify"
+        "Oil tanker strikes naval mine after ignoring warnings, catches fire in Hormuz: Iran - The Economic Times"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc005dUhQVjhhYTU0aTRkU3YtWTZ1eGdTUG9XaXl3bXBzSEFXbFdXRU1DY2J0SS1fc1VjYnozSG1jUG1JN0poc1JFa1IzNDNRcFI2X2RhV2IwZFRYRF83THJqVUNLV2ZJbkZmb0V3YTFYWWhNel8zWFlESTZXQTAwdkxHZjYwcUZ2ZlpjQ2Zzd3JSZ183QVd6MWU4U0FnZG5EMGpEQmhkblFoUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeFhUMkhycU9xaEpKY0NvdmtONFVWVXBUaTNHWGJkME50NS00RmdYUENoSFByNGNEUVVWSVh2TnlPNUhqTmlwdzJVbGt4QUthbUc2c3ZPVUZ5dkNEUWl4b3o5UWp1azExdVpON2txeHlSM3FnSFVHWXVFVDBUOC11R093dXRpYVZaODJjMTNEMUdaVjA2OEdV?oc=5"
+        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMzBsM3Z0Y1BhTEM2eFJ5RHVTU1dvNG0waW1TSTNDTk1USXdoNW1YcmJkSXkxcmwtWHloMlc5MWcwWUFBUHVRWUFKNmFLYzR1bzlRMmhTeWZ1X0lZMEE2SU9tWTk1eHk3dTYwd3hEVE9zYURSbHd3TXZTeFdkZGtSVF91UWtaaHF0N1BDalloZXJGeDdCdGVpRWRzRDZzNG8tQTFNMFlpSFVoVUtveG42TThtRFdseXVqZ3ZYWG91NHdEZHJuY2kwY2tOVmxwb0dtb3JfSWVQdWtRcnFLNE14WGxR0gHnAUFVX3lxTE9kSThUdzNGWUFIQXBvblFiYVMtc3pZVWlBUFNuV3dNVVZmQVRUOFhSNHF2bTU2T1hyVnJJUEJQaU9laklkSUdlRlU3Slh4VFV0M2ZJYUdFRmVHT0pCWmJhQWJPb244Mk9VQjlKWjRqX2kyQ1N1Y1FnTUU2OEh1aWp4b2U1RjNOMDRTakF6MW10akI2bmJqQXZRVy1xb2cxSXl3NEgxLXlrQk4tSExhdndIYkZXZHYtOVpVc1pwMVlKQ1FnY0ZtbkdlbDJJNGJQQTItc2RaZzBiUzR6ZUVwMFhUbVY0TEF1dw?oc=5"
       ],
       "article_group_count": 1,
-      "news_url_count": 2,
+      "news_url_count": 1,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -624,6 +499,88 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "bbff5cfe804bd34d4571bd27",
+      "label_nl": "Claim: Iran threatens an immediate and wide response to any attack and oil markets are on alert - المتداول العربي",
+      "headline_claim_ids": [
+        "8979a23b90a61f"
+      ],
+      "headline_claims": [
+        "Iran threatens an immediate and wide response to any attack and oil markets are on alert - المتداول العربي"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRHJJTGZvUUhZWDFaMy1yS2lRa3VYMUdlMzBUbzE0QlRhZDFzNEVXcWppczlvaGJnQUdKMGNjWWJyNkNNZlhLV3pkQzBnUEdZQlZPV280REpNaXNJQVFmWjM4VUhGal9Da2tvaFI1TFNYa2IxS2pPYzhwSEFkNHBvRTZXQk9PQi1fa2dFNU1DTDZaaHNNTVJxTlhJTEhlaW9pdmg2X3l2elFieVlGV1dpS001NVJMdWp4UjZBdUVCTFFSNGtjbmpDTmhpdlg4czFIcjhDOHNSMWJadlFS?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "ca6c38f7b385e9f9af4515bd",
+      "label_nl": "Claim: Iran targets Gulf countries' energy infrastructure after Israeli strike on gas field - ABC News - Breaking News, Latest News and Videos",
+      "headline_claim_ids": [
+        "e1cb583a8d37f3"
+      ],
+      "headline_claims": [
+        "Iran targets Gulf countries' energy infrastructure after Israeli strike on gas field - ABC News - Breaking News, Latest News and Videos"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMXdXYnRzQjhrelUzSGk2YV9CTFJjSm4tU1d5WVI1ZHI3ZHNIUkRVOV9DZU5PSGY0QThIanBjQWV0cDJLSGJqRGVNbmFCeW53a19OQkd5WFBCSmhiNElncFlfbk1QNTFjNUYwOEZJRHVWay1ZSmo3QmkycVZvQW5pYzN2dDZjMlV5cnhyWnhCdEQyREFEVkcyOGlpMHJBckI2ZFM4SVU2d0JaTGJNODhuaHFuSFA4cjg?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "4a3d1ac96d51164ecf8a6152",
+      "label_nl": "Claim: Tehran never leaves negotiating table, ready to engage in talks if US shows sincerity: Iranian FM - Social News XYZ",
+      "headline_claim_ids": [
+        "efec24af4b39a0",
+        "5e1aa72d52769c"
+      ],
+      "headline_claims": [
+        "Tehran never leaves negotiating table, ready to engage in talks if US shows sincerity: Iranian FM - Social News XYZ",
+        "Iranian Foreign Minister: Willing to Talk Despite US Attacks, 'Ball is in US Court' - news.sbs.co.kr"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMnkyYnFBZUZxYnRSS2lnYndIZ2xXY1BzYmhPTy1aOXB6aFBoR1IzcEJfc0JnNmZtaEkyZkxpM29KVGNKaTRZYm03RXVFSFdnMWJxZW1BOHlDUHJRQTh2aGNBUG5KNUxQZ1ZkbnhPWjVZTThycHgwMk9KQ1JXWjB1eHpTZFNvOGpZazFhdjR3V2lwUGh6am5yQUE2SEpsbTlWN2pfSlpVeS05QjFLYjVKaTBVdW54d2JXbUEzRk9MV2pRUG1CTWlCWlk5TTE3OW_SAc8BQVVfeXFMTzJ5MmJxQWVGcWJ0UktpZ2J3SGdsV2NQc2JoT08tWjlwemhQaEdSM3BCX3NCZzZmbWhJMmZMaTNvSlRjSmk0WWJtN0V1RUhXZzFicWVtQTh5Q1ByUUE4dmhjQVBuSjVMUGdWZG54T1o1WU04cnB4MDJPSkNSV1owdXh6U2RTbzhqWWsxYXY0d1dpcFBoempuckFBNkhKbG05VjdqX0paVXktOUIxS2I1SmkwVXVueHdiV21BM0ZPTFdqUVBtQk1pQlpZOU0xNzlv?oc=5",
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRFFDWm1sVnFSbjVJS1VOVUw4ZC1WaUJfTDVwWXllX05KWEVVMndrWTJWeUloMkRuZGhsRktpRUFPT3pVVWs2WTNCNGhQTEhKc0xZaDdoNGlDZmxlNDlQWUhxTkRKV0F6QWNIUnBjOEVyZzljazlSZGxHclJEcTlJSG1XZGJyMTF1YU1KVG1Sdkp0dXNqaTRHcFVldjhMVzlOZDFCUkZ2VlNDc09pNGJtUHVOOUVuUk5rZWdNVjdoSGN5b2xHR2twb2hVQWgydU5SZ1ZMTzYyOWRva183MlRubdIB5gFBVV95cUxPWC1tTDZNQXFwMTFkd1B4eE1WbmJJdTVwOHI4SGFDT1FYdDc4a2ZiYjdLYXUteVpjQk1pWGNjcUZkXy0tX1V6Qi1QODROTDE0Wi1QRjg1d2pjeE1GMXpIbkNRR2xxNVZwWFNZc1MxS3VYcmJGRGNKM2VLbWhVMlM0bE9BWU1SNlhPRUxHTzdONnllU2NZMTZldmExYV9lSmFLX3cxWFBvbm9ZMFhWRlVDX212SlZyb3hzdW9KcEd5MXJmajBnMnZGTE43bnpXRlExTDltamdmaENDRnk4U3FQMGZCcDN0QQ?oc=5",
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJNk9QUUllNml6NWRHM09xV1FsMjd6MHFzcWowSTFsWlhoSGNfS2RJckZfM1hMSjZTbDQtdmxYQU9OLVpaa09VbFhwY2gtei12a3FSWnJjQ3VCTTd0LTVNYTZXaGRmNGxLQ0kzX0JR?oc=5"
+      ],
+      "article_group_count": 2,
+      "news_url_count": 3,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
       "primary_evidence": null,
       "research_status": "no_matching_primary_evidence",
       "verified_event": false,
@@ -651,30 +608,22 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p6",
-        "exact_excerpt": "King Khalid International Airport was struck by a missile on 10 October 2026.",
-        "relation": "supports_specific_claim",
-        "reason_nl": "Deze passage bevestigt een specifieke aanval op een luchthaven in Saudi-Arabië.",
-        "automatic_match_only": true
-      },
-      "research_status": "potential_primary_text_match_needs_review",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
     {
-      "id": "9c48cd2e67f3e92b6cf4b127",
-      "label_nl": "Claim: Drone Strike in Egypt Sparks Security Concerns About Suez Oil Exports - EnergyNow.com",
+      "id": "b6d50728bafe27adbb7f8851",
+      "label_nl": "Claim: Are Saudi Strikes On Sanaa Choosing The Houthis’ Targets In Riyadh? - https://houseofsaud.com/",
       "headline_claim_ids": [
-        "484a4f7fb2fe4b"
+        "868673f19809dc"
       ],
       "headline_claims": [
-        "Drone Strike in Egypt Sparks Security Concerns About Suez Oil Exports - EnergyNow.com"
+        "Are Saudi Strikes On Sanaa Choosing The Houthis’ Targets In Riyadh? - https://houseofsaud.com/"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxORXl4NE9CYThNR3hEN296SGFXVS0xRmItUjFHSGV0OGEtdG9PMXlMQVpzZGJYVzFUX05HWFZva2pSakNiUWdSbzVFUzJ0Qjc0U0I3THVBbGVrU1Z1TV91d2FVYXp6Z25KYzRmbTJtdTlyNUl3TU82TGRZdFhuWk11UXJLUzRLYjNzTGY0Mkl4ZXhndkdxVTJ5bjNWdUF0VVplZ1E?oc=5"
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DM0tGallGeF85MVRCV3VMMV8zNTJqd2JGVnRqdHlXMkVvaURZSE9XcVoxT1R3RDhfUTc1NEhOQUxYVHpmcmE0VnNYdlFrdzdFLXFQOWVYVGY1R3ZmMU01bEowVUpoZDJfOEE?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -685,30 +634,22 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Isr",
-        "relation": "related_only",
-        "reason_nl": "Deze passage verwijst naar de bredere context van de situatie in het Midden-Oosten, maar bevestigt geen specifieke claim over een drone-aanval in Egypte.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
     {
-      "id": "58e1a8bc641501e291725b83",
-      "label_nl": "Claim: Exactly 100 days after the US imposed economic sanctions on Iran, how much longer can it hold out? - Vietnam.vn",
+      "id": "2d22094176d9ec30d865b12c",
+      "label_nl": "Claim: Hurt by Iran war, Bangladesh's colossal clothing industry pushes for solar energy - The Korea Times",
       "headline_claim_ids": [
-        "d7cde0d77e408e"
+        "dfc052399a084e"
       ],
       "headline_claims": [
-        "Exactly 100 days after the US imposed economic sanctions on Iran, how much longer can it hold out? - Vietnam.vn"
+        "Hurt by Iran war, Bangladesh's colossal clothing industry pushes for solar energy - The Korea Times"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVW1xTUl6UHVDanJoVU1EbHRYYTF0VGZtWGdRdDFjN0FGNmhYRUtSbmYzNG9KbTc1TGZEX2REdlI1UGM3a0o3X3FNRGpqZlc3M2Ezb0M0bUs3VlA5amZPYXBjSnRYcE9nQVgzZ2lhQmtNZlc0b1BMa2RDbFZGYkxzMEpTS1BkS2RxMjhKZUp6a21CZ1AzZ01XaXhxcw?oc=5"
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWWI0SlpvbnY2ZG5DMmlzamtFeHlHLThQLThoMkhVRENVeVNKWGZtR0E2WF9RcGpqRU4waFExOTM0LVh2aWt5VklwUzduaUFMdG15WC0zRGtwQTBFSVlLT29vZG9sODZfQk11RlgxME5NYkhSWUY5RjdMX18zZHZsLV8wTXRKaHFGWEs0X1hIamZYRHZNREZMV2dUR0tjVENrMHJZZTloZ1VHeWNIVHlVUkxjeEpLejRKT1dtWThUY1HSAcYBQVVfeXFMTl9YZHdfRnE4U2xuR1MwTE1UV0VSc2ttTUxQMkFxMkF6UXp5SzE4Z3c0MVhRSlFzUXd4V3huVjFNVHZRbVlhSHhiSzNUM1FUMVM5WWVHM21PZHdfNlpOanZUSHd1MUdsMG5JUjBpWGN5cHdYc2w1U05qejhxMndvRDRQaDdIMWE2dG5pYXVkNXRhRXJDbnpEU09CTFZGOWhCck1wQlJPUUFzS0VOR3l6cjY0VTQ5SmhJVThuajZwUE9sb3YxNS1R?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -719,30 +660,22 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://home.treasury.gov/news/press-releases",
-        "authority": "US Treasury",
-        "evidence_id": "us_treasury:p12",
-        "exact_excerpt": "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime",
-        "relation": "related_only",
-        "reason_nl": "Deze passage verwijst naar de economische sancties, maar bevestigt geen specifieke claim over de tijdsduur van de sancties.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
     {
-      "id": "7f985a05f1687a492671c2a7",
-      "label_nl": "Claim: Araghchi announces Iran's desire to end the war in Lebanon within a temporary agreement with the United States - شبكة تواصل الإخبارية",
+      "id": "cdfb5c813fcc3b870277fa7b",
+      "label_nl": "Claim: 美国私下释放谈判信号，伊朗开出两大条件 - 焦点新闻",
       "headline_claim_ids": [
-        "4591877bd02a0a"
+        "4da9af21104eae"
       ],
       "headline_claims": [
-        "Araghchi announces Iran's desire to end the war in Lebanon within a temporary agreement with the United States - شبكة تواصل الإخبارية"
+        "美国私下释放谈判信号，伊朗开出两大条件 - 焦点新闻"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKenFGRlh6aEZvWkpONmZXYlZNMk5sYnRVM1lfMV9tVGFxM3lmakxWVHRkUXgyWGRQdl9CMTdlTUxGLUhFR2Vyak5SYnN1NEpaWFVz?oc=5"
+        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9USmk2ZHd4cm1mSmVTclJMbURUNjFUY19NcG11YW15SDhTQ2U0NGMxakFiaC13VXJURW5IaDJjV1g4TnRuejZxQ3BaMmNJa0hXb3lkUjJyOW9OcUlrelhLeml0NUFuZw?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -753,118 +686,8 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Isr",
-        "relation": "related_only",
-        "reason_nl": "Deze passage verwijst naar de bredere context van de situatie in het Midden-Oosten, maar bevestigt geen specifieke claim over een tijdelijke overeenkomst.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "0fb580b2f13467e61c2774e1",
-      "label_nl": "Claim: Saudi-led coalition launches response as Houthis threaten Riyadh sites - The Straits Times",
-      "headline_claim_ids": [
-        "bb5bd56c8edb89"
-      ],
-      "headline_claims": [
-        "Saudi-led coalition launches response as Houthis threaten Riyadh sites - The Straits Times"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcEtsb3JsVmx0ZW1LdkZwcnRWX0V1WTU2dzNLTTFaNFpzYTRXc3R2ekVGV2JWRTBIcDk1eFYxWTJCMHpvd2lJTHhXR1RGNFdKLVdvTDFHeXJmRm5UQXdBSUJZc3ZvUTV4R1BBb0ZoX2dTMHh2RV9sblhHRmtjVU0zTTg2eVdYUEIyOWN4U0VndHBBZHViNGxoV3RyNXRXNEVNLTZ5eFpxTXhqbEFkcDByZElB?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p6",
-        "exact_excerpt": "King Khalid International Airport was struck by a missile on 10 October 2026.",
-        "relation": "supports_specific_claim",
-        "reason_nl": "Deze passage bevestigt een specifieke aanval op een luchthaven in Saudi-Arabië.",
-        "automatic_match_only": true
-      },
-      "research_status": "potential_primary_text_match_needs_review",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "b53b2257fdb42557372a3573",
-      "label_nl": "Claim: Houthis Tell Airlines Saudi Skies Are Unsafe Except Over Mecca And Medina - https://houseofsaud.com/",
-      "headline_claim_ids": [
-        "1532c569504cb5"
-      ],
-      "headline_claims": [
-        "Houthis Tell Airlines Saudi Skies Are Unsafe Except Over Mecca And Medina - https://houseofsaud.com/"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMieEFVX3lxTE92aFJybWpqUW5GV0Uyb3BsUnRSN2VnWUNWSXV1cHdIZmhIUWJEWEZfdi1uNEl3bkgzTU5ubmFOcjZ4QVAyb09NUE12cnNGWmQ5el9RM1VVVVNfZWlnMlNNRmxsUXRGb1djQUpVbG1aSERrUTM3MmRXQw?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p9",
-        "exact_excerpt": "the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Isr",
-        "relation": "related_only",
-        "reason_nl": "Deze passage verwijst naar de bredere context van de situatie in het Midden-Oosten, maar bevestigt geen specifieke claim over de veiligheid van luchtvaartmaatschappijen.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "843625525e5e666a3df3cc8f",
-      "label_nl": "Claim: Iran asks Britain to help strike peace deal with Trump as war drags on: report - inkl",
-      "headline_claim_ids": [
-        "41aadd64717aac"
-      ],
-      "headline_claims": [
-        "Iran asks Britain to help strike peace deal with Trump as war drags on: report - inkl"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVnYyUXJ2a0lPcVU2S0lERGQwWHJXOWtSc3dTdDFackVKZDV5djRLNU5YMXh4T1k1SEFkLTkxZ1ItVXFIeEN3NGVydkJXUGtmVU5EYTZYYmt1MF9YTlpZT1BkQnZPdzlsNURBS0NMOG54NDFMWlJjcl9yeHpRNjZyLXR3eGZ0RzVfamJqLTcyQ2Q3SnZvX01Nb19BSmExYlBxQkV4WDlR?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Isr",
-        "relation": "related_only",
-        "reason_nl": "Deze passage verwijst naar de bredere context van de situatie in het Midden-Oosten, maar bevestigt geen specifieke claim over een verzoek van Iran aan Groot-Brittannië.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -889,16 +712,34 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p9",
-        "exact_excerpt": "the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Isr",
-        "relation": "related_only",
-        "reason_nl": "Deze passage verwijst naar de bredere context van de situatie in het Midden-Oosten, maar bevestigt geen specifieke claim over gasprijzen.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "9c48cd2e67f3e92b6cf4b127",
+      "label_nl": "Claim: Drone Strike in Egypt Sparks Security Concerns About Suez Oil Exports - EnergyNow.com",
+      "headline_claim_ids": [
+        "484a4f7fb2fe4b"
+      ],
+      "headline_claims": [
+        "Drone Strike in Egypt Sparks Security Concerns About Suez Oil Exports - EnergyNow.com"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxORXl4NE9CYThNR3hEN296SGFXVS0xRmItUjFHSGV0OGEtdG9PMXlMQVpzZGJYVzFUX05HWFZva2pSakNiUWdSbzVFUzJ0Qjc0U0I3THVBbGVrU1Z1TV91d2FVYXp6Z25KYzRmbTJtdTlyNUl3TU82TGRZdFhuWk11UXJLUzRLYjNzTGY0Mkl4ZXhndkdxVTJ5bjNWdUF0VVplZ1E?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -923,16 +764,60 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p9",
-        "exact_excerpt": "the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Isr",
-        "relation": "related_only",
-        "reason_nl": "Deze passage verwijst naar de bredere context van de situatie in het Midden-Oosten, maar bevestigt geen specifieke claim over gesprekken over gesanctioneerde tankers.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "10ac4dfa2e3672f94124b192",
+      "label_nl": "Claim: Pakistan Puts Chinese HQ-9 Missiles In Saudi Arabia And China Says Nothing - https://houseofsaud.com/",
+      "headline_claim_ids": [
+        "45265605fe8289"
+      ],
+      "headline_claims": [
+        "Pakistan Puts Chinese HQ-9 Missiles In Saudi Arabia And China Says Nothing - https://houseofsaud.com/"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RaTZ5QlNFVVpJR25FRjhMeXVtblh5X0ZFeklGR1lFTXJlOEVmSzF6WnJrcWlCcmJPUzNNR085U3JwUTkyYmpKQnp0bWxBYWNGanh2VlJRNkJkV0lWN29ZeDV4cmU?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "0fb580b2f13467e61c2774e1",
+      "label_nl": "Claim: Saudi-led coalition launches response as Houthis threaten Riyadh sites - The Straits Times",
+      "headline_claim_ids": [
+        "bb5bd56c8edb89"
+      ],
+      "headline_claims": [
+        "Saudi-led coalition launches response as Houthis threaten Riyadh sites - The Straits Times"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcEtsb3JsVmx0ZW1LdkZwcnRWX0V1WTU2dzNLTTFaNFpzYTRXc3R2ekVGV2JWRTBIcDk1eFYxWTJCMHpvd2lJTHhXR1RGNFdKLVdvTDFHeXJmRm5UQXdBSUJZc3ZvUTV4R1BBb0ZoX2dTMHh2RV9sblhHRmtjVU0zTTg2eVdYUEIyOWN4U0VndHBBZHViNGxoV3RyNXRXNEVNLTZ5eFpxTXhqbEFkcDByZElB?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -957,66 +842,6 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p9",
-        "exact_excerpt": "the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Isr",
-        "relation": "related_only",
-        "reason_nl": "Deze passage verwijst naar de bredere context van de situatie in het Midden-Oosten, maar bevestigt geen specifieke claim over de impact van de oorlog op energieprijzen.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "8ff017261f207c863df3642b",
-      "label_nl": "Claim: Saudi Arabia, Egypt, Türkiye back Pakistan-Qatar mediation efforts at Doha talks - Arab News PK",
-      "headline_claim_ids": [
-        "dfa41c464ace2f"
-      ],
-      "headline_claims": [
-        "Saudi Arabia, Egypt, Türkiye back Pakistan-Qatar mediation efforts at Doha talks - Arab News PK"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN2hLVUdtS19mTTBpdktwY2g3M21hODFDYi1XMk5jT1I2eThrUEVhcVBEZ2pvSl9OV1dOYXVPelgzUEhsSVZyZTBzLUlVbzVqSU0wRmJEWVVodVNPd2NIbEY1VlJ6bGFWUnVoOU45MnM4QVlqenJJUzM3cWFHX0RRdWJOQTVKWUVDeFI3b1J5emZrMU5VWTAxQ1dLWnlDLUo5ZmJlSWJqTHZXelZPNWtJWjY5SnJWSG5NcEpmSlp5MHF6Zw?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "a317a22948d49370e7324c0e",
-      "label_nl": "Claim: Saudi-led coalition urges civilians to evacuate oil facility in Houthi-controlled Sanaa - The Economic Times",
-      "headline_claim_ids": [
-        "e87733c487f39f"
-      ],
-      "headline_claims": [
-        "Saudi-led coalition urges civilians to evacuate oil facility in Houthi-controlled Sanaa - The Economic Times"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPV2pTR000UlcxUU1qajhfVHdFT191RmtvQW5OV1FxdE9DNlh2SWNzT0Y1dnZlY1NZM2J2Vm5QaXV3Smw0TzM4UmFrRTg1QUplMUVvOHVRS1lqR3hhdlQ2bmlSQVVhMDFDN28ya2ZLQ0pGR2VXemFtUTlRNjZCbU9yNHlsQ2pveXZyV3J6ZmFteE96Y3d0dFJ2cmg1TzI2RUdhVzF5QmhEblJnNllCZmNSSnY0Q1NueHJ4bWxSNWtIUExKbkdOcHc0djNOeUVrMkx2aGZsX1dnMm1WdmdpdEVBaXFyT0JaV0UwU2fSAe8BQVVfeXFMT0hHMmJLMXpDUWhxX1ZyOFRfTVhuZnJZNkVPRF9UZXFpeWZNSDBxQWxub3kyNmZUNzgyZTZXcmMwcWRkTUVvZDl1clN0bUREakVSLWpMaURuemMzTlMzRnY5QU5fc1BheV9NV18tcEEzR2NSZVYzVTBhOEtNa2Z4N0RZUmNMSTZVY2E1UWNKSV9ZSG5RZnRzOC0ta2t1VHViOGh3RmVPdjE1MHY2NndjTkJDZ1Y3SnhaZTlaN25Wczhlb2YwVU8tQ2xXb25tQVhXYVh5LWQzTENiVjM0WjRVb3RadTZBM2lNQkdscU5tbGc?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
       "primary_evidence": null,
       "research_status": "no_matching_primary_evidence",
       "verified_event": false,
@@ -1024,10 +849,6 @@
     }
   ],
   "usage_by_day": {
-    "2026-12-04": {
-      "requests": 6,
-      "total_tokens": 18769
-    },
     "2026-12-05": {
       "requests": 6,
       "total_tokens": 17922
@@ -1035,6 +856,10 @@
     "2026-12-06": {
       "requests": 6,
       "total_tokens": 19427
+    },
+    "2026-12-07": {
+      "requests": 3,
+      "total_tokens": 10248
     }
   }
 }
