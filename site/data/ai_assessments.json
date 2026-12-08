@@ -1,11 +1,11 @@
 {
   "description": "AI classification based on unverified headlines only; NOT event verification or risk scoring",
-  "last_attempt_utc": "2026-12-07T08:13:57.795702Z",
-  "status": "complete",
+  "last_attempt_utc": "2026-12-08T02:02:29.345220Z",
+  "status": "partial",
   "model": "gpt-4o-mini",
   "prompt_version": "headline-evaluation-v1",
-  "last_error": null,
-  "active_reviewed": 25,
+  "last_error": "TimeoutError: The read operation timed out",
+  "active_reviewed": 15,
   "active_total": 25,
   "assessments": {
     "3c0f42514e3161": {
@@ -11178,10 +11178,6 @@
     }
   },
   "usage_by_day": {
-    "2026-12-05": {
-      "requests": 5,
-      "total_tokens": 6761
-    },
     "2026-12-06": {
       "requests": 4,
       "total_tokens": 5193
@@ -11189,6 +11185,10 @@
     "2026-12-07": {
       "requests": 3,
       "total_tokens": 3964
+    },
+    "2026-12-08": {
+      "requests": 1,
+      "total_tokens": 0
     }
   }
 }

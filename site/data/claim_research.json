@@ -1,59 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-07T08:14:50.143903Z",
+  "last_attempt_utc": "2026-12-08T02:02:54.490063Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 21,
-  "active_checked": 6,
-  "direct_matches": 0,
+  "active_total": 24,
+  "active_checked": 4,
+  "direct_matches": 1,
   "contradictions": 0,
   "requests_today": 3,
   "model_requests_today": 1,
   "records": {
-    "c56873dbb18771702b4dab33": {
-      "event_id": "c56873dbb18771702b4dab33",
-      "checked_at": "2026-11-17T07:33:42.066231Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
-          "original_document_title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
-          "source_date": null,
-          "retrieved_at": "2026-11-17T07:33:29.398599Z",
-          "exact_quote": "IMO has verified more than 130 attacks on internationally-trading commercial vessels in the Strait of Hormuz since 28 February 2026.",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt dat er meer dan 130 aanvallen zijn geverifieerd, maar ondersteunt niet specifiek de claim over een tankerbrand na een mijnaanval.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De officiële tekst bevestigt dat er veel aanvallen op commerciële schepen zijn geweest in de Straat van Hormuz, maar biedt geen specifieke details over de brand op de tanker.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
-          "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
-          "source_publication_date": "Oct. 25, 2026",
-          "text_excerpt": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week"
-        },
-        {
-          "url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
-          "title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
-          "source_publication_date": null,
-          "text_excerpt": "The Secretary-General of the International Maritime Organization (IMO) Mr. Arsenio Dominguez has called for stronger action from IMO Member States to enforce maritime safety and security regulations in and around the Strait of Hormuz. Amid continued "
-        }
-      ]
-    },
     "7868c9e4e0791bc00ba93062": {
       "event_id": "7868c9e4e0791bc00ba93062",
       "checked_at": "2026-11-17T07:33:42.066262Z",
@@ -3381,25 +3337,24 @@
     },
     "a6f2779d60402dbd68c616cd": {
       "event_id": "a6f2779d60402dbd68c616cd",
-      "checked_at": "2026-12-06T07:35:42.162537Z",
+      "checked_at": "2026-12-08T02:02:54.490033Z",
       "version": "official-original-document-v1",
-      "research_status": "related_official_material",
+      "research_status": "official_statement_located",
       "verified_event": false,
       "official_matches": [
         {
-          "source_url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
-          "original_document_title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
-          "source_date": null,
-          "retrieved_at": "2026-12-06T07:35:36.020772Z",
-          "exact_quote": "IMO has verified more than 130 attacks on internationally-trading commercial vessels in the Strait of Hormuz since 28 February 2026.",
-          "relation": "related_only",
+          "source_url": "https://www.gov.uk/government/speeches/attacks-on-civilian-seafarers-and-shipping-are-unacceptable-and-those-responsible-should-be-held-to-account-uk-statement-at-the-un-security-council",
+          "original_document_title": "Attacks on civilian seafarers and shipping are unacceptable, and those responsible should be held to account: UK statement at the UN Security Council - GOV.UKGOV.UK",
+          "source_date": "2026-12-03T10:00:00+00:00",
+          "retrieved_at": "2026-12-08T02:02:48.448827Z",
+          "exact_quote": "Iran has attacked against international shipping",
+          "relation": "direct_statement",
           "older_document_than_claim": false,
-          "reason_nl": "Niet voldoende specifiek: De officiële publicatiedatum ontbreekt voor deze specifieke gebeurtenisclaim.",
-          "claim_validated_as_fact": false,
-          "specificity_check": "downgraded"
+          "reason_nl": "Deze passage bevestigt dat Iran aanvallen heeft uitgevoerd op internationale scheepvaart, wat de claim over aanvallen in de Straat van Hormuz ondersteunt.",
+          "claim_validated_as_fact": false
         }
       ],
-      "summary_nl": "Gerelateerd officieel materiaal gevonden, maar geen specifieke bevestiging van deze nieuwsclaim.",
+      "summary_nl": "De officiële verklaring bevestigt dat Iran aanvallen heeft uitgevoerd op internationale scheepvaart in de Straat van Hormuz, wat de claim over de aanvallen ondersteunt.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3754,12 +3709,12 @@
     },
     "526321da7dabab59434deb7f": {
       "event_id": "526321da7dabab59434deb7f",
-      "checked_at": "2026-12-06T20:34:01.487680Z",
+      "checked_at": "2026-12-08T02:02:54.490038Z",
       "version": "official-original-document-v1",
       "research_status": "documents_found_unassessed",
       "verified_event": false,
       "official_matches": [],
-      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim ondersteunen of tegenspreken.",
+      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim over de evacuatie van Aramco personeel of aanvallen op Riyadh ondersteunen.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3951,14 +3906,55 @@
           "text_excerpt": "Get advice and warnings about travel abroad, including entry requirements, safety and security, health risks and legal differences."
         }
       ]
+    },
+    "a5358e9a660c59a4ea1b9e88": {
+      "event_id": "a5358e9a660c59a4ea1b9e88",
+      "checked_at": "2026-12-08T02:02:54.490006Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/iran",
+          "original_document_title": "Iran travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-08T02:02:44.733527Z",
+          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "De passage vermeldt de intentie van Iran om locaties te targeten, maar bevestigt niet specifiek de aanval op tankers of de betrokkenheid van de VS.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De officiële tekst vermeldt de intentie van Iran om locaties te targeten die geassocieerd zijn met de VS en Israël, maar biedt geen bewijs voor de specifieke aanvallen op tankers of de friendly fire.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 4,
+      "search_errors": [
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/iran",
+          "title": "Iran travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/jordan",
+          "title": "Jordan travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
+        }
+      ]
     }
   },
   "usage_by_day": {
-    "2026-12-05": {
-      "claims_checked": 6,
-      "model_requests": 2,
-      "model_tokens": 3921
-    },
     "2026-12-06": {
       "claims_checked": 6,
       "model_requests": 2,
@@ -3968,6 +3964,11 @@
       "claims_checked": 3,
       "model_requests": 1,
       "model_tokens": 2040
+    },
+    "2026-12-08": {
+      "claims_checked": 3,
+      "model_requests": 1,
+      "model_tokens": 1760
     }
   },
   "last_error": null
