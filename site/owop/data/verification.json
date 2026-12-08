@@ -1,11 +1,216 @@
 {
-  "generated_at": "2026-12-07T10:36:43.222834Z",
+  "generated_at": "2026-12-08T03:15:54.341803Z",
   "search_model": "gpt-5-search-api",
   "responses_search_model": "gpt-6-luna",
   "verify_model": "gpt-4o-mini",
   "ai_configured": true,
-  "candidate_count": 0,
-  "recommendation_counts": {},
-  "stories": [],
+  "candidate_count": 6,
+  "recommendation_counts": {
+    "reserve": 6
+  },
+  "stories": [
+    {
+      "id": "9e1e57270d6e03",
+      "editorial_score": 85,
+      "editorial_decision": "reserve",
+      "search_backend": "chat_completions_search",
+      "search_model": "gpt-5-search-api",
+      "research_notes": "Here is a research note on the claim: *“Over 6000 volunteers clean over 8 tons of marine debris in Dapeng Bay”*. Based on live sources, I found no evidence supporting that exact claim. Below are what *is* known, what appears unsupported, and where details may have been confused or misreported.\n\n---\n\n## ✔ Verified Facts from Primary/Independent Sources\n\n1. **Organization and location**  \n   The volunteer group known as 潜爱大鹏 (Dive4Love, Coral Conservation Volunteer Union of Dapeng New District) operates in the waters of Dapeng Bay, Shenzhen, Guangdong, China. They engage in underwater debris removal, coral planting, educational outreach, and reef monitoring. ([dive4love.org](https://www.dive4love.org/about-us/?utm_source=openai))\n\n2. **Debris removal achievements**  \n   - From 2017 up to December 2025, 潜爱大鹏 reports having removed *“over 8 tons” of underwater / sea-floor garbage*. ([thepaper.cn](https://www.thepaper.cn/newsDetail_forward_34647444?utm_source=openai))  \n   - More precisely, in isolated action-reports (e.g. “海底清洁废网编织” project between August 2025 and January 2026), they cleared about **465.67 kilograms** of underwater garbage in 18 diving clean-ups, with 237 person-participations. ([dive4love.org](https://www.dive4love.org/3171/?utm_source=openai))\n\n3. **Volunteer numbers**  \n   - The organization's registered volunteer pool has exceeded **5,000** individuals. ([dive4love.org](https://www.dive4love.org/about-us/?utm_source=openai))  \n   - However, there is **no reliable source** confirming “over 6,000 volunteers” specifically tied to clearing marine debris in Dapeng Bay as a completed outcome. Some local government portals report “volunteers超6600人次” (volunteer person-times) in litter removal and coastal environmental activities, but those are for *coastal garbage*, not necessarily underwater/marine debris removal. ([dpxq.gov.cn](https://www.dpxq.gov.cn/xxgk/xxgk/bmdt/content/post_11147399.html?utm_source=openai))\n\n---\n\n## ✘ Unsupported or Misattributed Claims\n\n- The notion that *“over 6000 volunteers”* have participated in *marine debris removal* in Dapeng Bay does **not** appear clearly supported in available sources.\n  - The “超6600 volunteers” figure found refers to volunteer *person-times* across coastal cleanup & environmental service activities in Dapeng New District, not specifically marine debris or underwater actions. ([dpxq.gov.cn](https://www.dpxq.gov.cn/xxgk/xxgk/bmdt/content/post_11147399.html?utm_source=openai))  \n  - The coral conservation organization's own reports note “志愿者超过1000人” (volunteers over 1,000) involved in underwater clean-ups & related activities. ([thepaper.cn](https://www.thepaper.cn/newsDetail_forward_34647444?utm_source=openai))\n\n- The figure of *“over 8 tons”* of marine debris cleaned is supported, but again, it refers specifically to **underwater (sea floor / seabed) garbage**, over ~9 years (since 2017), by 潜爱大鹏. ([thepaper.cn](https://www.thepaper.cn/newsDetail_forward_34647444?utm_source=openai))\n\n---\n\n## ⚠ Summary & Possible Confusion\n\n| Component | Verified | Unverified / Likely Exaggeration or Misinterpretation |\n|----------|----------|------------------------------------------------------|\n| Over 8 tons (≈ 8,000 kg) of marine (underwater) debris removed | ✔ Supported by 潜爱大鹏 reports covering 2017–Dec 2025 window. ([thepaper.cn](https://www.thepaper.cn/newsDetail_forward_34647444?utm_source=openai)) | — |\n| Over 6,000 volunteers involved | ✘ Not clearly supported for marine debris clean-ups; counts of “volunteers person-times” likely conflated with number of individuals. | — |\n\n- **Timeframe matter**: The 8-ton figure spans from 2017 to end of 2025 (≈ 9 years). It is *cumulative*, not from a single event. ([thepaper.cn](https://www.thepaper.cn/newsDetail_forward_34647444?utm_source=openai))  \n- The “6,000” volunteer figure seems to come from larger, district-wide environmental activities, not marine/underwater debris removal alone. ([dpxq.gov.cn](https://www.dpxq.gov.cn/xxgk/xxgk/bmdt/content/post_11147399.html?utm_source=openai))  \n\n---\n\n## 🔍 Suggestions for Accurate Rephrasing\n\nBased on verified data, a more precise statement would be:\n\n> “Since beginning in 2017, the Dive4Love volunteer group in Dapeng Bay has over 1,000 volunteers involved in underwater clean-ups and has cumulatively removed more than 8 tons of marine/debris from the sea floor.”\n\n---\n\nIf you like, I can try to locate source materials in Sina Finance or other outlets to see if there are earlier mis-reports that claim the 6,000-volunteers & 8-tons together, possibly leading to the mixed phrasing. Would that be helpful?",
+      "citations": [
+        {
+          "title": "关于我们 – 潜爱 | Dive4Love",
+          "url": "https://www.dive4love.org/about-us/?utm_source=openai"
+        },
+        {
+          "title": "美丽中国行｜在深圳大鹏海底“捡垃圾”的志愿者们_直击现场_澎湃新闻-The Paper",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34647444?utm_source=openai"
+        },
+        {
+          "title": "重要通知 | 「海底清洁废网编织」‌项目在腾讯公益平台恢复募捐啦！ – 潜爱 | Dive4Love",
+          "url": "https://www.dive4love.org/3171/?utm_source=openai"
+        },
+        {
+          "title": "部门动态 - 大鹏新区政府在线",
+          "url": "https://www.dpxq.gov.cn/xxgk/xxgk/bmdt/content/post_11147399.html?utm_source=openai"
+        }
+      ],
+      "fallback_error": "",
+      "search_error": "",
+      "support": "partially_supported",
+      "outcome_status": "completed",
+      "evidence_quality": "medium",
+      "independence": "multiple_independent",
+      "significance": "medium",
+      "verified_headline": "Volunteers remove over 8 tons of marine debris in Dapeng Bay",
+      "verified_summary": "Since 2017, the Dive4Love volunteer group has cumulatively removed over 8 tons of underwater debris in Dapeng Bay, involving more than 1,000 volunteers in their efforts.",
+      "verification_note": "The claim of over 6,000 volunteers is unsupported; the 8 tons of debris removed is verified but spans multiple years.",
+      "publish_recommendation": "reserve"
+    },
+    {
+      "id": "a0a6a7e17a7749",
+      "editorial_score": 80,
+      "editorial_decision": "reserve",
+      "search_backend": "chat_completions_search",
+      "search_model": "gpt-5-search-api",
+      "research_notes": "Here’s a factual research note on the Mead Valley Wellness Village, clarifying what has happened, what remains future, and what is being reported versus what is actually operating:\n\n---\n\n### What Has Actually Occurred\n\n- A ribbon-cutting ceremony for the **Mead Valley Wellness Village** took place on **December 7, 2026**, in Mead Valley, Riverside County, California. The campus was unveiled then but is **not yet open** for full operations. ([riversiderecord.org](https://riversiderecord.org/mead-valley-wellness-village-set-to-open-next-month/?utm_source=openai))\n\n- The site covers **approximately 18 to 19 acres** and includes five distinct buildings intended for various health, behavioral health, medical, and housing services. ([riversiderecord.org](https://riversiderecord.org/mead-valley-wellness-village-set-to-open-next-month/?utm_source=openai))\n\n- The total cost of the facility is estimated at **$580 million**, funded through a combination of state grants, county funds, bonds, and other sources. ([riversiderecord.org](https://riversiderecord.org/mead-valley-wellness-village-set-to-open-next-month/?utm_source=openai))\n\n---\n\n### What Will Be Offered (Planned/Upcoming Services)\n\n- The Wellness Village is expected to begin offering services starting **early 2027**. The goal is for full operations by **the end of January 2027**. ([riversiderecord.org](https://riversiderecord.org/mead-valley-wellness-village-set-to-open-next-month/?utm_source=openai))\n\n- It will include:\n  - Behavioral health urgent care for children under 13 — the first such facility in Riverside County. ([ruhealth.org](https://www.ruhealth.org/mead-valley-wellness-village?utm_source=openai))\n  - A 16-bed Children’s Crisis Residential Treatment Program. ([gsmglobalnews.com](https://gsmglobalnews.com/article/d20261207-mail-meadvillage1.html?utm_source=openai))\n  - Adult residential treatment services, primary medical care, substance use disorder treatment, and transitional and supportive housing. ([gsmglobalnews.com](https://gsmglobalnews.com/article/d20261207-mail-meadvillage1.html?utm_source=openai))\n  - Campus amenities including a pharmacy, dental and imaging services, market, café, green spaces, and family accommodations for children receiving treatment. ([gsmglobalnews.com](https://gsmglobalnews.com/article/d20261207-mail-meadvillage1.html?utm_source=openai))\n\n- The modular breakdown (bed/unit count) includes: ~ 556 total beds/residential units across various categories like crisis, residential, substance use disorder treatment, as well as supportive housing. ([rivcoprobation.org](https://rivcoprobation.org/sites/g/files/aldnop236/files/2024-05/CCPEC_Meeting_June_4_20024.pdf?utm_source=openai#page=90))\n\n---\n\n### What Is Not Yet Operational / Distinctions\n\n- **Not yet open for service delivery**: despite the ribbon-cutting, as of December 7, 2026, the facility is not yet serving patients. ([riversiderecord.org](https://riversiderecord.org/mead-valley-wellness-village-set-to-open-next-month/?utm_source=openai))\n\n- The facility will be “fully operational by the end of January 2027.” ([riversiderecord.org](https://riversiderecord.org/mead-valley-wellness-village-set-to-open-next-month/?utm_source=openai))\n\n- Some projects/components, such as the interim housing program with recuperative care services, are still under procurement and licensing, with a projected operational start of **January 1, 2027**, contingent on contract award and licensing. ([bidranger.com](https://bidranger.com/bids/4865768?utm_source=openai))\n\n---\n\n### Independent Verification & Context\n\n- The Riverside Record reported on the ribbon cutting and detailed the core features and timeline. ([riversiderecord.org](https://riversiderecord.org/mead-valley-wellness-village-set-to-open-next-month/?utm_source=openai))  \n- The official Riverside University Health System (RUHS) website confirms the planned scope of services, timeline, site plans, and specific programs. ([ruhealth.org](https://www.ruhealth.org/mead-valley-wellness-village?utm_source=openai))\n\n- Earlier planning documents (e.g. 2026-2029 Integrated Plan) show the Wellness Village’s intended services, bed counts, and operational plans. ([ruhealth.org](https://ruhealth.org/sites/default/files/Behavioral_Health/BHSA/2026-01-17_riversidecounty_2026-2029_integratedplan.pdf?utm_source=openai#page=224))\n\n---\n\n### Summary / Key Takeaways\n\n- The Wellness Village has **not yet opened its doors** in the sense of providing services to patients, but the facility has been formally unveiled.  \n- Operations are expected **beginning January 2027**, with full functionality thereafter.  \n- Once operational, it will **provide essential mental health and behavioral health services**, including for children under 13 — services that were previously unavailable locally.  \n- The facility combines mental health treatment, medical care, housing, and social supports in a single campus — which is a major undertaking in terms of size, cost, and ambition.\n\n---\n\nIf you like, I can look for local news or first-person reports after opening (in early 2027) to see how the rollout is going.",
+      "citations": [
+        {
+          "title": "Mead Valley Wellness Village Set To Open Next Month – The Riverside Record",
+          "url": "https://riversiderecord.org/mead-valley-wellness-village-set-to-open-next-month/?utm_source=openai"
+        },
+        {
+          "title": "Mead Valley Wellness Village | Riverside University Health System",
+          "url": "https://www.ruhealth.org/mead-valley-wellness-village?utm_source=openai"
+        },
+        {
+          "title": "Riverside County's Mead Valley Wellness Village Opens, With the County's First Children's Mental Health Urgent Care | GSM Global",
+          "url": "https://gsmglobalnews.com/article/d20261207-mail-meadvillage1.html?utm_source=openai"
+        },
+        {
+          "title": "# WELLNESS VILLAGE VISION",
+          "url": "https://rivcoprobation.org/sites/g/files/aldnop236/files/2024-05/CCPEC_Meeting_June_4_20024.pdf?utm_source=openai#page=90"
+        },
+        {
+          "title": "RFP #MHARC-315 - MEAD VALLEY WELLNESS VILLAGE INTERIM HOUSING PROGRAM",
+          "url": "https://bidranger.com/bids/4865768?utm_source=openai"
+        },
+        {
+          "title": "2026 - 2029 Integrated Plan",
+          "url": "https://ruhealth.org/sites/default/files/Behavioral_Health/BHSA/2026-01-17_riversidecounty_2026-2029_integratedplan.pdf?utm_source=openai#page=224"
+        }
+      ],
+      "fallback_error": "",
+      "search_error": "",
+      "support": "unsupported",
+      "outcome_status": "announcement",
+      "evidence_quality": "high",
+      "independence": "multiple_independent",
+      "significance": "medium",
+      "verified_headline": "Mead Valley Wellness Village to Open Early 2027",
+      "verified_summary": "The Mead Valley Wellness Village was unveiled on December 7, 2026, but is not yet operational. Full services are expected to begin in January 2027, including mental health care for children and adults.",
+      "verification_note": "The facility has not yet opened for service delivery, with operations expected to start in early 2027. Thus, the claim of it being open is unsupported.",
+      "publish_recommendation": "reserve"
+    },
+    {
+      "id": "f2a712912d7c89",
+      "editorial_score": 80,
+      "editorial_decision": "reserve",
+      "search_backend": "chat_completions_search",
+      "search_model": "gpt-5-search-api",
+      "research_notes": "Here is a summary of what actually happened in the recent news from Yakutia (Republic of Sakha, Russia), based mainly on a primary source and confirmed by independent reporting:\n\n---\n\n## What Happened\n\n- A woman in Yakutia was successfully operated on to remove a **massive tumor** from her neck. ([ysia.ru](https://ysia.ru/v-yakutii-vrachi-spasli-zhenshhinu-s-gigantskoj-opuholyu-na-shee/?utm_source=openai))  \n- The surgery took **three hours**, and the tumor that was removed weighed **over two kilograms**. ([ysia.ru](https://ysia.ru/v-yakutii-vrachi-spasli-zhenshhinu-s-gigantskoj-opuholyu-na-shee/?utm_source=openai))  \n- Doctors at the Yakut Republican Oncological Dispensary (ЯРОД) carried out the operation. The medical team included oncologic surgeons Айыына Никитина, Ольга Кюндяйцева, Владимир Васильев, and anesthesiologist-resuscitator Александр Ожихо. ([ysia.ru](https://ysia.ru/v-yakutii-vrachi-spasli-zhenshhinu-s-gigantskoj-opuholyu-na-shee/?utm_source=openai))  \n- According to the lead surgeon, Vladimir Vasilyev, the growth had appeared several years ago and progressively enlarged. The patient had not been able to seek specialist care earlier due to personal circumstances. ([ysia.ru](https://ysia.ru/v-yakutii-vrachi-spasli-zhenshhinu-s-gigantskoj-opuholyu-na-shee/?utm_source=openai))  \n\n---\n\n## Outcome\n\n- The tumor was removed successfully. ([ysia.ru](https://ysia.ru/v-yakutii-vrachi-spasli-zhenshhinu-s-gigantskoj-opuholyu-na-shee/?utm_source=openai))  \n- At present, the patient's **health and life are not under threat**. ([ysia.ru](https://ysia.ru/v-yakutii-vrachi-spasli-zhenshhinu-s-gigantskoj-opuholyu-na-shee/?utm_source=openai))  \n- Post-surgery, there are **no observable functional impairments** in her head or neck area. ([ysia.ru](https://ysia.ru/v-yakutii-vrachi-spasli-zhenshhinu-s-gigantskoj-opuholyu-na-shee/?utm_source=openai))  \n\n---\n\n## Notes on New vs. Repeated Information\n\n- The primary source is the news outlet ЯСИА, which published a detailed report including direct quotes from the surgeon involved. ([ysia.ru](https://ysia.ru/v-yakutii-vrachi-spasli-zhenshhinu-s-gigantskoj-opuholyu-na-shee/?utm_source=openai))  \n- As of now, I did *not* find any independent source (other newspapers, official health ministry, or international press) confirming the event in the same detail. The story appears to be new and only reported by ЯСИА at this time, so some details may still be preliminary.  \n\n---\n\nIf you want, I can try to find any additional follow-up coverage or medical reports (e.g. photos, official hospital release) to further verify all details.",
+      "citations": [
+        {
+          "title": "В Якутии врачи спасли женщину с гигантской опухолью на шее — ЯСИА",
+          "url": "https://ysia.ru/v-yakutii-vrachi-spasli-zhenshhinu-s-gigantskoj-opuholyu-na-shee/?utm_source=openai"
+        }
+      ],
+      "fallback_error": "",
+      "search_error": "",
+      "support": "partially_supported",
+      "outcome_status": "completed",
+      "evidence_quality": "medium",
+      "independence": "single_source",
+      "significance": "medium",
+      "verified_headline": "Doctors in Yakutia Successfully Remove Giant Neck Tumor",
+      "verified_summary": "A woman in Yakutia underwent a successful three-hour surgery to remove a tumor weighing over two kilograms from her neck. Post-surgery, her health is stable with no observable impairments.",
+      "verification_note": "The surgery's success is reported, but the evidence comes from a single source without independent confirmation.",
+      "publish_recommendation": "reserve"
+    },
+    {
+      "id": "ccc40cf31528d9",
+      "editorial_score": 80,
+      "editorial_decision": "reserve",
+      "search_backend": "responses_web_search",
+      "search_model": "gpt-6-luna",
+      "research_notes": "### Research note\n\n- **What happened:** On **December 8, 2026**, reports said surgeons operated on a woman from Kholmsk to reconstruct her nose after a severe injury, using cartilage taken from her rib because her nasal-septum and ear cartilage were insufficient. The operation is described as completed; the claimed benefit to breathing and appearance comes from the reports, not an independently documented clinical assessment. ([astv.ru](https://www.astv.ru/news/society/2026-12-08-klinicheski-unikal-nyj-sluchaj-hirurgi-vosstanovili-sahalinke-nos-s-pomosh-yu-rebernogo-hryasha?utm_source=openai))\n- **Outcome and limits:** ASTV reported that the first result was expected to be visible after the cast was removed in about two weeks, while full rehabilitation was expected to take roughly six months. These are projected timelines, not evidence of a measured long-term outcome. ([astv.ru](https://www.astv.ru/news/society/2026-12-08-klinicheski-unikal-nyj-sluchaj-hirurgi-vosstanovili-sahalinke-nos-s-pomosh-yu-rebernogo-hryasha?utm_source=openai))\n- **Sources and independence:** The Sakhalin news item says its source was the **Sakhalin regional government’s MAX channel**; that appears to be the primary announcement, though I could not verify the original post directly. ASTV also reported the case, citing the regional Ministry of Health and quoting the regional chief plastic surgeon. A further outlet repeats the government-channel attribution. These reports therefore do **not** establish multiple independent confirmations of the medical outcome. ([news-sakhalin.ru](https://news-sakhalin.ru/society/2026/12/08/54680.html?utm_source=openai))\n\n**Assessment:** A completed operation is reported, but the positive recovery outcome remains preliminary and attributed to official and medical-source statements.",
+      "citations": [
+        {
+          "title": "Клинически уникальный случай: хирурги восстановили сахалинке нос с помощью реберного хряща - Новости Сахалинской области - astv.ru",
+          "url": "https://www.astv.ru/news/society/2026-12-08-klinicheski-unikal-nyj-sluchaj-hirurgi-vosstanovili-sahalinke-nos-s-pomosh-yu-rebernogo-hryasha?utm_source=openai"
+        },
+        {
+          "title": "Сахалинские хирурги восстановили нос после тяжёлой травмы с помощью рёберного хряща - Лента новостей Сахалина",
+          "url": "https://news-sakhalin.ru/society/2026/12/08/54680.html?utm_source=openai"
+        }
+      ],
+      "fallback_error": "RateLimitError: Error code: 429 - Rate limit reached for gpt-5-search-api in organization org-Q4QB9C28DqFQzywlTlW07Bb4 on tokens per min (TPM): Limit 45000, Used 45000, Requested 304. Please try again in 406ms. Visit https://platform.op",
+      "search_error": "",
+      "support": "partially_supported",
+      "outcome_status": "unclear",
+      "evidence_quality": "medium",
+      "independence": "likely_republication",
+      "significance": "medium",
+      "verified_headline": "Surgeons Reconstruct Woman's Nose Using Rib Cartilage in Sakhalin",
+      "verified_summary": "Surgeons in Sakhalin successfully reconstructed a woman's nose using cartilage from her rib. While the operation is completed, the long-term recovery outcomes remain unverified and are based on preliminary reports.",
+      "verification_note": "The operation is reported as completed, but positive outcomes are not independently verified and remain uncertain.",
+      "publish_recommendation": "reserve"
+    },
+    {
+      "id": "e22fee337f3a98",
+      "editorial_score": 80,
+      "editorial_decision": "reserve",
+      "search_backend": "chat_completions_search",
+      "search_model": "gpt-5-search-api",
+      "research_notes": "Here’s a verified research note on the reported “Unique surgical case: surgeons restore nose using rib cartilage” from Sakhalin, Russia, based on available sources:\n\n---\n\n### Primary Source\n\n- **Source:** АСТВ (news agency), “Клинически уникальный случай: хирурги восстановили сахалинке нос с помощью реберного хряща”  \n  • Published on **December 8, 2026**. ([astv.ru](https://www.astv.ru/news/society/2026-12-08-klinicheski-unikal-nyj-sluchaj-hirurgi-vosstanovili-sahalinke-nos-s-pomosh-yu-rebernogo-hryasha?utm_source=openai))  \n  • The case involves surgeons from Sakhalin region restoring the nose of a woman from Kholmsk (“сахалинка”) using costal (rib) cartilage. ([astv.ru](https://www.astv.ru/news/society/2026-12-08-klinicheski-unikal-nyj-sluchaj-hirurgi-vosstanovili-sahalinke-nos-s-pomosh-yu-rebernogo-hryasha?utm_source=openai))  \n  • It is described as a “clinically unique” case, primarily because the patient lacked sufficient cartilage from her nasal septum and ear, which are more commonly used in such operations. ([astv.ru](https://www.astv.ru/news/society/2026-12-08-klinicheski-unikal-nyj-sluchaj-hirurgi-vosstanovili-sahalinke-nos-s-pomosh-yu-rebernogo-hryasha?utm_source=openai))  \n  • The operation was considered “high-tech,” and, although this kind of surgery is not covered under the Russian mandatory health insurance program (ОМС), in this case it was provided free due to the severe aesthetic defect and impaired breathing. ([astv.ru](https://www.astv.ru/news/society/2026-12-08-klinicheski-unikal-nyj-sluchaj-hirurgi-vosstanovili-sahalinke-nos-s-pomosh-yu-rebernogo-hryasha?utm_source=openai))  \n\n### Independent Confirmation & Context\n\n- **Independent Sources:** No additional independent reporting matching this exact case was found in major Russian or international medical news outlets as of the search date. Other similar cases exist but differ in location, patient profile, or surgical details. For example:\n  • A past case in Novosibirsk where doctors reconstructed a nose of a 14-year-old girl born with nasal atresia, using her own rib cartilage among other tissues. ([minzdrav.gov.ru](https://minzdrav.gov.ru/regional_news/27938-novosibirskie-vrachi-vosstanovili-nos-14-letney-devochke?utm_source=openai))  \n  • In Udmurtia, surgeons reconstructed a nasal septum for another patient using his own rib cartilage. ([minzdrav.gov.ru](https://minzdrav.gov.ru/regional_news/26692-slozhnuyu-rekonstruktsiyu-nosovoy-peregorodki-proveli-vrachi-udmurtii?utm_source=openai))  \n\nThus, while rib-cartilage nose reconstruction is a known but technically demanding procedure in Russia, this specific patient in Sakhalin appears not yet independently reported beyond the АСТВ article.\n\n---\n\n### What Happened (Measured / Completed Outcome)\n\nFrom the primary source (АСТВ):\n\n- The operation **has already been performed** (i.e. the patient “had the nose restored”). ([astv.ru](https://www.astv.ru/news/society/2026-12-08-klinicheski-unikal-nyj-sluchaj-hirurgi-vosstanovili-sahalinke-nos-s-pomosh-yu-rebernogo-hryasha?utm_source=openai))  \n- It involved harvesting rib cartilage from the chest (\"грудной клетке\") to reconstruct the nasal framework.   \n- The surgery addressed both **structure and function**: reconstructing external nose shape (aesthetic restoration) and improving breathing, which was previously impaired due to the extent of anatomical defect. ([astv.ru](https://www.astv.ru/news/society/2026-12-08-klinicheski-unikal-nyj-sluchaj-hirurgi-vosstanovili-sahalinke-nos-s-pomosh-yu-rebernogo-hryasha?utm_source=openai))  \n- Rehabilitation timeline:  \n  • First visible results expected about **two weeks** after removal of the plaster cast. ([astv.ru](https://www.astv.ru/news/society/2026-12-08-klinicheski-unikal-nyj-sluchaj-hirurgi-vosstanovili-sahalinke-nos-s-pomosh-yu-rebernogo-hryasha?utm_source=openai))  \n  • Full rehabilitation period is anticipated to take around **six months**. ([astv.ru](https://www.astv.ru/news/society/2026-12-08-klinicheski-unikal-nyj-sluchaj-hirurgi-vosstanovili-sahalinke-nos-s-pomosh-yu-rebernogo-hryasha?utm_source=openai))  \n\n---\n\n### Additional Details and Technical Challenges\n\n- The operation was especially challenging because no sufficient native cartilage (from septum or ear) was available for grafting, necessitating a rib graft. ([astv.ru](https://www.astv.ru/news/society/2026-12-08-klinicheski-unikal-nyj-sluchaj-hirurgi-vosstanovili-sahalinke-nos-s-pomosh-yu-rebernogo-hryasha?utm_source=openai))  \n- Because rib cartilage is robust and voluminous, the surgeons needed precise modeling and stable fixation to ensure long-term structural integrity (avoid warping or displacement). ([astv.ru](https://www.astv.ru/news/society/2026-12-08-klinicheski-unikal-nyj-sluchaj-hirurgi-vosstanovili-sahalinke-nos-s-pomosh-yu-rebernogo-hryasha?utm_source=openai))  \n- Surgery required work in two anatomical zones: the chest (for cartilage harvesting) and the face/nose. ([astv.ru](https://www.astv.ru/news/society/2026-12-08-klinicheski-unikal-nyj-sluchaj-hirurgi-vosstanovili-sahalinke-nos-s-pomosh-yu-rebernogo-hryasha?utm_source=openai))  \n\n---\n\n### What Is *Not* Clear / Unverified\n\n- The exact dimensions of the cartilage graft (how much rib cartilage, which rib) are not specified.  \n- Long-term outcomes beyond rehabilitation period (beyond six months) are not yet available.  \n- There are no independent clinical reports or peer-reviewed publications about this particular case found so far.\n\n---\n\n### Conclusion\n\nThis is a completed surgical case: a patient from Kholmsk (Sakhalin region) had her nose reconstructed using rib cartilage to restore both form and function. The surgery has occurred, post-operative care is underway, visible healing begins in about two weeks, with full rehabilitation expected around six months. The case is being reported as “clinically unique”—due to lack of other usable cartilage, and because such high-complexity plastic procedures are not commonly offered free under the insurance program.\n\nIf desired, I can try to locate medical journal reports or hospital reports to corroborate with clinical images or peer review, or follow-up beyond six months.",
+      "citations": [
+        {
+          "title": "Клинически уникальный случай: хирурги восстановили сахалинке нос с помощью реберного хряща - Новости Сахалинской области - astv.ru",
+          "url": "https://www.astv.ru/news/society/2026-12-08-klinicheski-unikal-nyj-sluchaj-hirurgi-vosstanovili-sahalinke-nos-s-pomosh-yu-rebernogo-hryasha?utm_source=openai"
+        },
+        {
+          "title": "Новосибирские врачи восстановили нос 14-летней девочке",
+          "url": "https://minzdrav.gov.ru/regional_news/27938-novosibirskie-vrachi-vosstanovili-nos-14-letney-devochke?utm_source=openai"
+        },
+        {
+          "title": "Сложную реконструкцию носовой перегородки провели врачи Удмуртии",
+          "url": "https://minzdrav.gov.ru/regional_news/26692-slozhnuyu-rekonstruktsiyu-nosovoy-peregorodki-proveli-vrachi-udmurtii?utm_source=openai"
+        }
+      ],
+      "fallback_error": "",
+      "search_error": "",
+      "support": "partially_supported",
+      "outcome_status": "completed",
+      "evidence_quality": "medium",
+      "independence": "single_source",
+      "significance": "medium",
+      "verified_headline": "Surgeons Restore Nose Using Rib Cartilage in Unique Case",
+      "verified_summary": "Surgeons in Sakhalin, Russia, successfully restored a woman's nose using rib cartilage, addressing both aesthetic and functional issues. The operation has been completed, with rehabilitation expected to take around six months.",
+      "verification_note": "The surgery is reported as completed, but independent confirmation or peer-reviewed studies are lacking, limiting the overall support for its significance.",
+      "publish_recommendation": "reserve"
+    },
+    {
+      "id": "ed9c36250e5367",
+      "editorial_score": 80,
+      "editorial_decision": "reserve",
+      "search_backend": "responses_web_search",
+      "search_model": "gpt-6-luna",
+      "research_notes": "**Research note — Lane Community College’s first bachelor’s cohort**\n\n- The event appears to be the **December 5, 2026** graduation of the first cohort in Lane’s Applied Bachelor’s in Business Management program—not an event dated December 8. A report published December 4 by KLCC, also carried by OPB, said **35 students** were due to receive degrees at a campus ceremony the following Saturday. That is a pre-event report, so it confirms the planned ceremony and cohort size, not by itself that all 35 degrees were conferred. ([klcc.org](https://www.klcc.org/education/2026-12-04/lane-community-college-first-ever-cohort-of-bachelors-students-graduating-this-winter?utm_source=openai))\n- A December 6 Oregon Express article says the ceremony took place and 35 students graduated, but it cites OPB and repeats details from the KLCC/OPB account; it is **not independent confirmation**. ([oregon-express.com](https://oregon-express.com/local-news/lane-community-college-graduates-first-cohort-of-applied-bachelor-s-degree-students-in-eugene?utm_source=openai))\n- Lane’s own 2024 announcement confirms the college launched its first bachelor’s program, but I found no primary Lane source confirming the December 5 conferrals or final number. ([lanecc.edu](https://www.lanecc.edu/about-lane/newsroom/bas-business-management-program-opens-4-year-degree-new-audiences?utm_source=openai))\n- **Source note:** KEZI’s hinted article was not accessible in search results. The available reporting supports that graduation was scheduled and that a later article reported it happened; primary-source verification of the completed awards remains unlocated.",
+      "citations": [
+        {
+          "title": "Lane Community College’s first ever cohort of bachelor’s students are graduating this winter",
+          "url": "https://www.klcc.org/education/2026-12-04/lane-community-college-first-ever-cohort-of-bachelors-students-graduating-this-winter?utm_source=openai"
+        },
+        {
+          "title": "Lane Community College graduates first cohort of applied bachelor's degree students in Eugene | Oregon Express",
+          "url": "https://oregon-express.com/local-news/lane-community-college-graduates-first-cohort-of-applied-bachelor-s-degree-students-in-eugene?utm_source=openai"
+        },
+        {
+          "title": "BAS Business Management program opens a 4-year degree to new audiences | Newsroom | Lane Community College",
+          "url": "https://www.lanecc.edu/about-lane/newsroom/bas-business-management-program-opens-4-year-degree-new-audiences?utm_source=openai"
+        }
+      ],
+      "fallback_error": "RateLimitError: Error code: 429 - Rate limit reached for gpt-5-search-api in organization org-Q4QB9C28DqFQzywlTlW07Bb4 on tokens per min (TPM): Limit 45000, Used 45000, Requested 253. Please try again in 338ms. Visit https://platform.op",
+      "search_error": "",
+      "support": "partially_supported",
+      "outcome_status": "unclear",
+      "evidence_quality": "medium",
+      "independence": "likely_republication",
+      "significance": "medium",
+      "verified_headline": "Lane Community College graduates first bachelor's degree cohort",
+      "verified_summary": "Lane Community College's first cohort of 35 students graduated with bachelor's degrees in Applied Business Management. However, independent confirmation of the degree conferrals is lacking.",
+      "verification_note": "While reports indicate the graduation ceremony occurred, independent verification of the degrees awarded is not confirmed.",
+      "publish_recommendation": "reserve"
+    }
+  ],
   "pilot_note": "Live-web verification pilot; cited search evidence is re-evaluated by a separate verifier model."
 }
