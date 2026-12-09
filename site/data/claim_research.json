@@ -1,93 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-08T18:29:59.133403Z",
+  "last_attempt_utc": "2026-12-09T11:24:41.951963Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 24,
-  "active_checked": 6,
+  "active_total": 23,
+  "active_checked": 5,
   "direct_matches": 0,
   "contradictions": 0,
-  "requests_today": 6,
-  "model_requests_today": 2,
+  "requests_today": 3,
+  "model_requests_today": 1,
   "records": {
-    "6425f9d146c714d6ba1700f9": {
-      "event_id": "6425f9d146c714d6ba1700f9",
-      "checked_at": "2026-11-18T01:30:40.946363Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "Er zijn geen relevante passages gevonden die de claim over Iran's plannen voor een vuile bom in Washington ondersteunen of ontkrachten.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 4,
-      "search_errors": [
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-          "title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "keep your departure plans under review, and ensure your travel documents are up to date"
-        },
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/turkey",
-          "title": "Turkey travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "keep your departure plans under review, and ensure your travel documents are up to date"
-        }
-      ]
-    },
-    "9d13697a280792febd647f74": {
-      "event_id": "9d13697a280792febd647f74",
-      "checked_at": "2026-11-18T07:31:45.125293Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-          "original_document_title": "Bahrain travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-18T07:31:41.918145Z",
-          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt de intentie van Iran om locaties te targeten die geassocieerd zijn met de VS, maar bevestigt niet specifiek de aanval op het raketsysteem op Qeshm Island.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De officiële tekst geeft aan dat Iran locaties van de VS en Israël wil aanvallen, maar er is geen bevestiging van de specifieke aanval op het raketsysteem op Qeshm Island.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-          "title": "Bahrain travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        },
-        {
-          "url": "https://www.gov.uk/guidance/air-strikes-against-houthi-military-targets-in-yemen",
-          "title": "Air strikes against Houthi military targets in Yemen - GOV.UKGOV.UK",
-          "source_publication_date": "2024-06-05T10:05:18Z",
-          "text_excerpt": "Joint Statement from Australia, Bahrain, Denmark, Canada, the Netherlands, New Zealand, United Kingdom, and United States on Additional Strikes Against the Houthis in Yemen: 24 February 2024"
-        }
-      ]
-    },
     "734c9d80c784450c30d80cd9": {
       "event_id": "734c9d80c784450c30d80cd9",
       "checked_at": "2026-11-18T07:31:45.125318Z",
@@ -3755,24 +3677,12 @@
     },
     "a5358e9a660c59a4ea1b9e88": {
       "event_id": "a5358e9a660c59a4ea1b9e88",
-      "checked_at": "2026-12-08T02:02:54.490006Z",
+      "checked_at": "2026-12-09T11:24:41.951927Z",
       "version": "official-original-document-v1",
-      "research_status": "related_official_material",
+      "research_status": "documents_found_unassessed",
       "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/iran",
-          "original_document_title": "Iran travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-12-08T02:02:44.733527Z",
-          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt de intentie van Iran om locaties te targeten, maar bevestigt niet specifiek de aanval op tankers of de betrokkenheid van de VS.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De officiële tekst vermeldt de intentie van Iran om locaties te targeten die geassocieerd zijn met de VS en Israël, maar biedt geen bewijs voor de specifieke aanvallen op tankers of de friendly fire.",
+      "official_matches": [],
+      "summary_nl": "Model gaf geen bruikbare beoordeling.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3792,10 +3702,10 @@
           "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
         },
         {
-          "url": "https://www.gov.uk/foreign-travel-advice/jordan",
-          "title": "Jordan travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026 - GOV.UKGOV.UK",
+          "source_publication_date": "2026-12-05T00:00:00+00:00",
+          "text_excerpt": "And now to Iran, which casts a long shadow over this region. I speak with humility, in a country that has worked tirelessly to help end the conflict. I was here as US, Israeli and Iranian strikes began in February, seeking solutions as tensions rose."
         }
       ]
     },
@@ -3906,14 +3816,97 @@
           "text_excerpt": "Chief Medical Officer annual reports and lectures"
         }
       ]
+    },
+    "73f8346ae39482bed1162a54": {
+      "event_id": "73f8346ae39482bed1162a54",
+      "checked_at": "2026-12-09T11:24:41.951900Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "original_document_title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-09T11:24:33.722731Z",
+          "exact_quote": "the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "De passage vermeldt dat de Houthis aanvallen uitvoeren op verschillende locaties in Saoedi-Arabië, maar specificeert niet de schade aan het Kingdom Tower of het aantal gewonden.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De bron bevestigt dat de Houthis aanvallen uitvoeren op Saoedi-Arabië, maar biedt geen specifieke details over de schade aan het Kingdom Tower of het aantal gewonden.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "all but essential travel to the rest of Saudi Arabia"
+        },
+        {
+          "url": "https://www.gov.uk/guidance/family-law-in-saudi-arabia",
+          "title": "Family law in Saudi Arabia  - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "If you’re a British national and want to marry in Saudi Arabia, you can start the process online. Find out how to get proof you’re free to marry in Saudi Arabia."
+        }
+      ]
+    },
+    "ce52a5570dac6befe206e3b5": {
+      "event_id": "ce52a5570dac6befe206e3b5",
+      "checked_at": "2026-12-09T11:24:41.951933Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/government/speeches/the-united-kingdom-strongly-condemns-the-houthis-decision-to-resume-conflict-in-yemen-and-their-continued-strikes-on-saudi-arabia-uk-statement-at-the-",
+          "original_document_title": "The United Kingdom strongly condemns the Houthis’ decision to resume conflict in Yemen and their continued strikes on Saudi Arabia: UK statement at the UN Security Counci",
+          "source_date": "2026-09-10T15:00:00+01:00",
+          "retrieved_at": "2026-12-09T11:24:39.152333Z",
+          "exact_quote": "the Houthis’ decision to resume conflict in Yemen and their continued strikes on Saudi Arabia, including the targeting of civilian and energy infrastructure.",
+          "relation": "related_only",
+          "older_document_than_claim": true,
+          "reason_nl": "Ouder document: toont geen bewijs van nieuwe gebeurtenis. Deze passage bevestigt dat de Houthis aanvallen uitvoeren op Saoedi-Arabië, wat de claim over de aanvallen op het Kingdom Tower ondersteunt.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De bron bevestigt dat de Houthis aanvallen uitvoeren op Saoedi-Arabië, inclusief het richten op civiele en energie-infrastructuur, wat de claim over de aanvallen op het Kingdom Tower ondersteunt.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/guidance/air-strikes-against-houthi-military-targets-in-yemen",
+          "title": "Air strikes against Houthi military targets in Yemen - GOV.UKGOV.UK",
+          "source_publication_date": "2024-06-05T10:05:18Z",
+          "text_excerpt": "Air strikes against Houthi military targets in Yemen"
+        },
+        {
+          "url": "https://www.gov.uk/government/speeches/the-united-kingdom-strongly-condemns-the-houthis-decision-to-resume-conflict-in-yemen-and-their-continued-strikes-on-saudi-arabia-uk-statement-at-the-",
+          "title": "The United Kingdom strongly condemns the Houthis’ decision to resume conflict in Yemen and their continued strikes on Saudi Arabia: UK statement at the UN Security Counci",
+          "source_publication_date": "2026-09-10T15:00:00+01:00",
+          "text_excerpt": "The United Kingdom strongly condemns the Houthis’ decision to resume conflict in Yemen and their continued strikes on Saudi Arabia: UK statement at the UN Security Council"
+        }
+      ]
     }
   },
   "usage_by_day": {
-    "2026-12-06": {
-      "claims_checked": 6,
-      "model_requests": 2,
-      "model_tokens": 3912
-    },
     "2026-12-07": {
       "claims_checked": 3,
       "model_requests": 1,
@@ -3923,6 +3916,11 @@
       "claims_checked": 6,
       "model_requests": 2,
       "model_tokens": 3329
+    },
+    "2026-12-09": {
+      "claims_checked": 3,
+      "model_requests": 1,
+      "model_tokens": 1982
     }
   },
   "last_error": null

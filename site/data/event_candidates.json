@@ -1,17 +1,17 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-08T18:29:16.676350Z",
-  "fingerprint": "908ccfd8bc06c2c2db6e80d1",
+  "last_attempt_utc": "2026-12-09T11:24:25.070792Z",
+  "fingerprint": "f4c75a63cc7669cda97769db",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
-  "input_candidate_count": 25,
-  "event_candidate_count": 24,
+  "input_candidate_count": 24,
+  "event_candidate_count": 23,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
-    "model_pair_proposals": 2,
+    "model_pair_proposals": 4,
     "accepted_pair_connections": 1,
-    "rejected_pair_proposals": 1,
+    "rejected_pair_proposals": 3,
     "multi_claim_groups": 1,
     "claims_in_multi_groups": 2,
     "all_input_ids_retained": true,
@@ -22,7 +22,7 @@
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-08T18:29:16.676350Z",
+    "recorded_at": "2026-12-09T11:24:25.070792Z",
     "groups": [
       {
         "ids": [
@@ -48,9 +48,9 @@
       },
       {
         "ids": [
-          "7aaa363896fb74"
+          "0fd8cfa0ba6e06"
         ],
-        "label_nl": "Claim: Dubai and Middle East flight disruption: the latest airline route suspensions following more attacks on Riyadh - Condé Nast Traveller Middle East",
+        "label_nl": "Claim: Riyadh's Iconic Kingdom Tower Targeted In Houthi Strikes, Indian Embassy Issues Alert | Video - News18",
         "actor": "",
         "action": "",
         "place": "",
@@ -81,9 +81,9 @@
       },
       {
         "ids": [
-          "97a4cf9f8e3472"
+          "913bc30f4b2a58"
         ],
-        "label_nl": "Claim: UAE residents' updates: US sanctions on Iran, Saudi gas station attack, Qatar tanker strike - Gulf News",
+        "label_nl": "Claim: Houthi Drone Hits Saudi Gas Station, Qatari LNG Tanker Damaged in Gulf as Regional Flight Disruptions Continue - Avi-Go",
         "actor": "",
         "action": "",
         "place": "",
@@ -103,9 +103,9 @@
       },
       {
         "ids": [
-          "eaf04236930532"
+          "ed3679b36a12be"
         ],
-        "label_nl": "Claim: Iran admits the U.S. blockade is 'more hostile, more vicious and more ugly' than war - Fortune",
+        "label_nl": "Claim: US Treasury Secy Bessent says Iran's economy in \"acceleration phase\" of collapse amid fresh sanctions pressure - Big News Network.com",
         "actor": "",
         "action": "",
         "place": "",
@@ -125,9 +125,21 @@
       },
       {
         "ids": [
-          "8b0e5db0ab8782"
+          "b5af16b206657d",
+          "3e5c87b7783b0d"
         ],
-        "label_nl": "Claim: Middle East latest: Four injured in Houthi drone attack on gas facility in Saudi Arabia - The National",
+        "label_nl": "Claim: Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack - The National",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
+      },
+      {
+        "ids": [
+          "197234e506ee4f"
+        ],
+        "label_nl": "Claim: Iran negotiator says he ordered US warship strike amid Vance talks: 'Target immediately' - Fox News",
         "actor": "",
         "action": "",
         "place": "",
@@ -136,20 +148,9 @@
       },
       {
         "ids": [
-          "0619cdff573b7e"
+          "79ee6faa30b98a"
         ],
-        "label_nl": "Claim: 'No fatwa': Iran FM says path to bomb no longer blocked - Israel Hayom",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "ad871791c7d36b"
-        ],
-        "label_nl": "Claim: Is it safe to travel to Saudi Arabia? The latest advice as Houthis strike Riyadh's Al Faisaliah Tower - Condé Nast Traveller Middle East",
+        "label_nl": "Claim: Kingdom Tower Hit: Missile Rocks Riyadh Hours After Houthi Evacuation Warning - Republic World",
         "actor": "",
         "action": "",
         "place": "",
@@ -169,21 +170,20 @@
       },
       {
         "ids": [
-          "0971f612fd435d",
-          "41f68711d5213d"
+          "0971f612fd435d"
         ],
         "label_nl": "Claim: Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
       },
       {
         "ids": [
-          "2f7fb0a102db41"
+          "97a4cf9f8e3472"
         ],
-        "label_nl": "Claim: Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount - WSJ",
+        "label_nl": "Claim: UAE residents' updates: US sanctions on Iran, Saudi gas station attack, Qatar tanker strike - Gulf News",
         "actor": "",
         "action": "",
         "place": "",
@@ -203,9 +203,9 @@
       },
       {
         "ids": [
-          "dfc052399a084e"
+          "eaf04236930532"
         ],
-        "label_nl": "Claim: Hurt by Iran war, Bangladesh's colossal clothing industry pushes for solar energy - The Korea Times",
+        "label_nl": "Claim: Iran admits the U.S. blockade is 'more hostile, more vicious and more ugly' than war - Fortune",
         "actor": "",
         "action": "",
         "place": "",
@@ -214,9 +214,9 @@
       },
       {
         "ids": [
-          "ab8f08179bdb2e"
+          "562a05900f1814"
         ],
-        "label_nl": "Claim: Germany Stops Waiting For A Ceasefire And Calls Saudi Arabia To Berlin - https://houseofsaud.com/",
+        "label_nl": "Claim: Khalid bin Salman Visited Tehran, Then Pledged No Attacks On Iran, Report Says - https://houseofsaud.com/",
         "actor": "",
         "action": "",
         "place": "",
@@ -225,9 +225,9 @@
       },
       {
         "ids": [
-          "76be25f78a94dc"
+          "be741374e91270"
         ],
-        "label_nl": "Claim: Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas - Military.com",
+        "label_nl": "Claim: Iran says it halted direct contacts with US but remains open to talks with Vance - Muslim Network TV",
         "actor": "",
         "action": "",
         "place": "",
@@ -236,31 +236,9 @@
       },
       {
         "ids": [
-          "d307698e67f399"
+          "7aaa363896fb74"
         ],
-        "label_nl": "Claim: Iran’s Nuclear Chief Says No Talks With US And Dares It To Strike Fordow - https://houseofsaud.com/",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "3486cde842c749"
-        ],
-        "label_nl": "Claim: Houthis Tell Aramco HQ Staff To Evacuate And Fire At Riyadh Again - https://houseofsaud.com/",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "b582d9601bd68e"
-        ],
-        "label_nl": "Claim: Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Iran Signals Hormuz Offer, Bessent Flags Zero Iran Oil Revenue— TOL, BKV, LULU in Focus (UPDATED) - NewsBreak: Local News & Alerts",
+        "label_nl": "Claim: Dubai and Middle East flight disruption: the latest airline route suspensions following more attacks on Riyadh - Condé Nast Traveller Middle East",
         "actor": "",
         "action": "",
         "place": "",
@@ -280,9 +258,20 @@
       },
       {
         "ids": [
-          "f6370e9780f486"
+          "2f7fb0a102db41"
         ],
-        "label_nl": "Claim: Iran Closes Schools, Offices Amid Energy Crisis - Sada Elbalad English",
+        "label_nl": "Claim: Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount - WSJ",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "dfc052399a084e"
+        ],
+        "label_nl": "Claim: Hurt by Iran war, Bangladesh's colossal clothing industry pushes for solar energy - The Korea Times",
         "actor": "",
         "action": "",
         "place": "",
@@ -293,150 +282,47 @@
     "input_claim_ids": [
       "4dff343acf3bb8",
       "efec24af4b39a0",
-      "7aaa363896fb74",
+      "0fd8cfa0ba6e06",
       "fc0058d3b91de6",
       "828dc20110db98",
-      "97a4cf9f8e3472",
+      "913bc30f4b2a58",
       "868673f19809dc",
-      "eaf04236930532",
+      "ed3679b36a12be",
       "c97268167a31a7",
-      "8b0e5db0ab8782",
-      "0619cdff573b7e",
-      "ad871791c7d36b",
+      "b5af16b206657d",
+      "197234e506ee4f",
+      "79ee6faa30b98a",
       "b4fa93bdc66da0",
       "0971f612fd435d",
-      "2f7fb0a102db41",
+      "97a4cf9f8e3472",
       "314da1010d8e4c",
-      "dfc052399a084e",
-      "ab8f08179bdb2e",
-      "76be25f78a94dc",
-      "d307698e67f399",
-      "3486cde842c749",
-      "b582d9601bd68e",
+      "eaf04236930532",
+      "562a05900f1814",
+      "3e5c87b7783b0d",
+      "be741374e91270",
+      "7aaa363896fb74",
       "9c91a22734c82d",
-      "41f68711d5213d",
-      "f6370e9780f486"
+      "2f7fb0a102db41",
+      "dfc052399a084e"
     ]
   },
   "official_sources_available": 14,
   "direct_official_match_count": 0,
   "events": [
     {
-      "id": "9fc1aa0596a5cde8d6607b79",
-      "label_nl": "Claim: Dubai and Middle East flight disruption: the latest airline route suspensions following more attacks on Riyadh - Condé Nast Traveller Middle East",
+      "id": "73f8346ae39482bed1162a54",
+      "label_nl": "Claim: Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack - The National",
       "headline_claim_ids": [
-        "7aaa363896fb74"
+        "b5af16b206657d",
+        "3e5c87b7783b0d"
       ],
       "headline_claims": [
-        "Dubai and Middle East flight disruption: the latest airline route suspensions following more attacks on Riyadh - Condé Nast Traveller Middle East"
+        "Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack - The National",
+        "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions - CNBC"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQalV5U3M4dVNMRW1PcTcwVVpSR0NnejZacllOenBYZUdHT0ZIX2hjcU9CSlVLSGQzTkUzMjVlZlppQWhzOWdhNUxCci1tQ29RdlQ5QkNTM3UzMXprYkk5RkJwVW0zRkRKVEYySUh4OXQ2cEZTaHUzcTgwNld6WjM3NWhYMlRCUGhOMVVYaEs3YkJyMGZMdjFPTFM4WmhueXQ3cEZSdnVQcy1YbEptSE9vdzRmeHM3NDhCMXFCN19XNmZYc2VmTG5wNkFKZ1hHX2lhTVBmd016bTIzTlg3c1E?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_bahrain:p2",
-        "exact_excerpt": "should be prepared for possible flight cancellations, airspace closures",
-        "relation": "related_only",
-        "reason_nl": "De passage spreekt over mogelijke vluchtannuleringen en luchtruimsluitingen, maar bevestigt geen specifieke verstoring van vluchten.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "66a4ba9f1950980dff95b59b",
-      "label_nl": "Claim: UAE residents' updates: US sanctions on Iran, Saudi gas station attack, Qatar tanker strike - Gulf News",
-      "headline_claim_ids": [
-        "97a4cf9f8e3472"
-      ],
-      "headline_claims": [
-        "UAE residents' updates: US sanctions on Iran, Saudi gas station attack, Qatar tanker strike - Gulf News"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTmNvbGx0ZTRZM3BJY3ZDdVdzUUVaaG5rVGFfSV9CdXo0NWJJZ1Jobjl1dk5FVGwycFA1dkl1S1FsMkhDVTMyNFJXZDV6Szg3M0gyZEc5Vk1ocThxS1JLb1U5Y25QRkx2QXU2UElONnFLY0lfSDRhUjVMb1BlWFZIbDJyblFlNzA3QnJwM3RDaEtTWW9WSk10MnN6dlJBV3FtdmQzS2Z4QUdObGFDWW5WeGhLWjZJbUxDbDVpSENDOXk0Z9IB1AFBVV95cUxPNER0Z2hocUxrSWc0OTVKemxKVUp4QnVDSjI1NVpRU2xiRWJzV2ZHb3Q2SzFoaGZ0Qm5Oajg2OElRYS11eTFtVDNCMFFlbWgxdnh6LWIybEpXX3pJLXNCek0xMXBkVVZzSlNBMjJLVE1SYzFPcElIRmhyWmZ3OEdqaTVhaUg1Z2I3dW9hbmdqellhWnlPTWlZenAzUWwxazRwQVhOdVctc2NKajNMb2R6Q1ZSblRjZ19JbUJ3OU1LZ2JUeWtDQ2VGRDZfb2h6NGNNUXBfag?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p7",
-        "exact_excerpt": "the Houthis (a military group in Yemen) have launched missiles",
-        "relation": "related_only",
-        "reason_nl": "De passage bevestigt de dreiging van Houthi-aanvallen, maar niet specifiek de aanvallen op Saudi gasstations of Qatar.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "ee4d25257d61d5d869719488",
-      "label_nl": "Claim: Iran’s Nuclear Chief Says No Talks With US And Dares It To Strike Fordow - https://houseofsaud.com/",
-      "headline_claim_ids": [
-        "d307698e67f399"
-      ],
-      "headline_claims": [
-        "Iran’s Nuclear Chief Says No Talks With US And Dares It To Strike Fordow - https://houseofsaud.com/"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaNjgzUDhoWHZwZ1laS1E5V0xGZEczYUVMUTVzczE5bHZUd0dWZWVjd21ZM3RwUXRuMjBJaWVwRllxZGk4UjJveWR3VmhxN3pmUVNlbENjb3Y1eHJLNEp5ajFiUWRxcHRBYVE?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p3",
-        "exact_excerpt": "FCDO advises against all travel to Iran.",
-        "relation": "related_only",
-        "reason_nl": "De passage geeft reisadvies voor Iran, maar bevestigt geen specifieke uitspraak van de nucleaire chef.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "530ff3c8d1f1f70ff39cadd8",
-      "label_nl": "Claim: Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
-      "headline_claim_ids": [
-        "0971f612fd435d",
-        "41f68711d5213d"
-      ],
-      "headline_claims": [
-        "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
-        "LNG tanker catches fire after a Strait of Hormuz strike as Vance rules out major combat - MLQ.ai"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTVkS0RPSHd3RE81OHJXX1MzTVp5ZTZhZWVoZUQtU2xZR1ZwV3c1Z1lIS0pEZXpTeTJZc2ZzMjFoWWV6Yy03NnZsTk5DMnFRTXJIRUJST1d4T0Q0bEdZS2VfTldlaHEyUVhHOGxiMFlUYWQtWjFGTUpRUVVGV3lxZVJJeTBJVzY1TGtoVjZXVzdPdFlDT0p4aWhRRUpobHIwME5XRmx5OWx6Y0N0TXpZT0V4SdIBuAFBVV95cUxNT0hlOVZTZDV2NkZSTnZIOWJtTjhiOVE0M29rUEx3YUFyOGIzWkxPcHgzc2dlVDB0VWFUSFFiSHlyekdwNC02TkUyeGVobGtLZndMVGlNSXRtYU9ub2pwVGc2YTlWSG9QNmtoendQNmNvNnlnZWJUNm1ZZGxndGU5MlJLcWdIdkRUeG1RM2xoMW9SazBJb2U4Mk5lbWJvbjNtZXdmaEhSRUNzSTZjcVNXbXpsQTZvLUNF?oc=5",
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaURCcTBtdkNSdG9pQ21IaUx3cnNCaFRqa2pLN0FrcE1SdXNGbWMycUZmTkE4aDZPenRUYlNrcEFkb3R4SnJCaVV3U3hra3hENVNKUE56ZTJZVGJoenREWjE4TmlNQmlBZnlaallJcFRDQVpsTnVaQUZWY1JhUUZNRDNTOFo0b1dvMXMxMkprSWd4bk5CeHJ5b1p2aVI1LTZQakJldlNSa0dIOU5ZWlVCTm9mTU5xUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUYxcHFySVd4MkgtbDVMeDFNOWhMR09NdVpURHdPVXdvTDhmVnNvc1BHc1daeFFPQWdiUmh1M2VqTjFCVEpkQS0zTE8xT0k5LXVNYXpDNnh2bjNBazJOWlg3Y0oyOU8wa0gxRzZDNGdPRmhKVlZrN2IwQmxkbXBYaVM5a0ZORl9PeUY2ZU5Fb2lWaXBFNXU0?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOdVlDVFJmSWMwblZfQkFUcENjMmdNdHNac0ZOYmJrNS1ScWhyMHRhSGxKTkJGRlQyOXJaVVlXZ1YyTkd6RU5INnhPSUQ5TDJITE1DaFBCQ3dWUlEtR210OUluRExTaFV1ZHRnbHdjNNIBdEFVX3lxTE1qUGQ3MkVrOTk4aVVxVDU2b0lUM0hud3ZpeW5wbWNCRFVvUHlyWmw1d2dObE8xQU9kb19KS1FNbTE2TDRnMEVPbDI2Q3dqdDZELTZZVkhBR0FDQm01MmJFWWhoNTAzU3djTHN6Z3Fkbk9BNDN2?oc=5"
       ],
       "article_group_count": 2,
       "news_url_count": 2,
@@ -480,6 +366,58 @@
       "probability_estimate": null
     },
     {
+      "id": "ce52a5570dac6befe206e3b5",
+      "label_nl": "Claim: Riyadh's Iconic Kingdom Tower Targeted In Houthi Strikes, Indian Embassy Issues Alert | Video - News18",
+      "headline_claim_ids": [
+        "0fd8cfa0ba6e06"
+      ],
+      "headline_claims": [
+        "Riyadh's Iconic Kingdom Tower Targeted In Houthi Strikes, Indian Embassy Issues Alert | Video - News18"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZlBWV2otaU95TUUta3FrNlV4bXNXYk1NRnY4RFhOVFRDdUk1UTlhMXE5X1ppTW02UFJSc09DblVqZTYzbFBab3JfeTl0d2NaSDhaRjRKRDJxWDNmODdRTjZsRUxLRWd5Z2xMMll3VDFCYW1fT3B5VlI0ZTZIS0NWdjVuamJmWXRpUFd4V2JxWjJfSlVkYmFvTUZGVUxPN3BvVjF3YkpkZGFtc29sek9HejlHYlY3d3ZESGkxdVQwQzlTMUNicnN0b0pBOEpDZFYtV3F30gHYAUFVX3lxTFBWcVgwQUxrSEJtUHY4TFMyWGhBR3BTVl9UQ2ZZa2FxSElvLUJzNE5fa1FoMUdseXlHRkRnSVg5bnZOUU9RS0x5WEtZU3gtdmszZU1XZ0NnY051Rm1RRFllMFA4ZndQTmVTYTRReXIxeWxjUjlReDdlNms4UkhqVlJkWFA3VVdUV3BLLU55enMyVzQyMDV2T2dTU0F5MzZwR19mZ2xxWEItd096UE5wS0FFZUtTWlpNNmJCaWc5ZmZOVUhZNk43bkJUUk1DekQ3cFI2NU5mdGtnOA?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "457b53352131f36b4daf94e7",
+      "label_nl": "Claim: Houthi Drone Hits Saudi Gas Station, Qatari LNG Tanker Damaged in Gulf as Regional Flight Disruptions Continue - Avi-Go",
+      "headline_claim_ids": [
+        "913bc30f4b2a58"
+      ],
+      "headline_claims": [
+        "Houthi Drone Hits Saudi Gas Station, Qatari LNG Tanker Damaged in Gulf as Regional Flight Disruptions Continue - Avi-Go"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pNHNtbVpVRmd6R0FLV1owWGJidWstTTNTZGxQV09SWEZjSUVfV0dwOFRqZ0hFMDNkaUNwd3Z2aWo2d3dTUC1PdllqdXF1eXRYeWdzSnR1a0F1R2ZiZkFUMGJYdkdRRzFBMFl2OEI0VTBUVk0?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
       "id": "da4a450b565256bd2733dad6",
       "label_nl": "Claim: Saudi envoy confronts Iran at Doha Forum as Houthi drone hits Riyadh tower - Investing.com Australia",
       "headline_claim_ids": [
@@ -507,42 +445,16 @@
       "probability_estimate": null
     },
     {
-      "id": "b80ec677fa24680e44271673",
-      "label_nl": "Claim: Middle East latest: Four injured in Houthi drone attack on gas facility in Saudi Arabia - The National",
+      "id": "1c2b62cf8ffefd42c3c9e85e",
+      "label_nl": "Claim: Kingdom Tower Hit: Missile Rocks Riyadh Hours After Houthi Evacuation Warning - Republic World",
       "headline_claim_ids": [
-        "8b0e5db0ab8782"
+        "79ee6faa30b98a"
       ],
       "headline_claims": [
-        "Middle East latest: Four injured in Houthi drone attack on gas facility in Saudi Arabia - The National"
+        "Kingdom Tower Hit: Missile Rocks Riyadh Hours After Houthi Evacuation Warning - Republic World"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXZ1bVlXblF6bWo1cmpCWk8tV25fVWR4Yk81cDR3dlNJdWNsRG9ibHdkWU9hcHhWRUJEbXhUdTh2TzV2NzZHU2hnYUptanZTanBhdmh1U2t5b0gxcmpPYVR6WUNRNVQ0eTl4SmhHSFdmbnhtZGd2YkJpZklMeUkyZXdWSXZYLUs5M0dNNS05MFVURU0?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "ad86bbd3fbc746708f450722",
-      "label_nl": "Claim: Is it safe to travel to Saudi Arabia? The latest advice as Houthis strike Riyadh's Al Faisaliah Tower - Condé Nast Traveller Middle East",
-      "headline_claim_ids": [
-        "ad871791c7d36b"
-      ],
-      "headline_claims": [
-        "Is it safe to travel to Saudi Arabia? The latest advice as Houthis strike Riyadh's Al Faisaliah Tower - Condé Nast Traveller Middle East"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV2lpbUY5LTFqc0RVVlJ6NlBDT1JWbnZRTWdMRkM5aDltUU0yX1lxYnVnNzVzdUpxUHpmaTJwYVh5YTJkeXZXam1UZjkwZVduc05lWElLcVBLOXFUQ2RQd0pGNG1oRjdBQWFXUHRRWDJuUmJmOXZNRktJLUFPZXEtS0pGaDAzS3Q0a0V6LUF3Z0VVdnFYQ0NFdHk4ZzRLTUdxM1VFcnI2WWx2ZmN2emRjMUFwNllGc1FnczZtNUx6Z1N0VFNhWTlhSHVaVl8xdlhJ?oc=5"
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTm5SWV9Lc3A4ZHp0RVA3OV9EWmFZWVB5VDR0aTV5YUJiSWVYd3BoTHdsU19tb3pLSzRjbTB4am5BcWdwYWVQYmtoa3JsZllia3o3U25WTUl4akw0ZEx3Qmtxa3JONGlOa2loNE5rR1AyWTVxdWZIZ3Vuanh1NFNXU3d2cjFxWURDQmJMelpUN09YRXVGWDFBU19BWlNubE9KenJ0cDVIMmhLVWNRTGpINzFMT091VEZKcDNySzlvZmd4TDJRWE5EaFRhYzNrQW41OGfSAdcBQVVfeXFMUFppdVlWcXVoMW9QT0txN1pkbEtpcWUtX2lJbXM2WTI1a3R2dHg4ekhtRGxHcDlQZDdLbzdpQVdUWkdMSjQzQXBJS2hMeEsxenFSYkF6QWpLUm83TGk4WVI5d0tLS0UzWHQ3ODJYeDk1cDN4cDFBS19JUzFsaHU1OGJ3SVc0QjI2aDBzdy1BTjlzaXJxOTg4aVByV2g4d2VqcWNaN2pHaEdrMWpGdlFSbFItZnc1X08xMzdza2paZTlMMHRUc3ZQRTZzcXV1XzRVZlFSbFpGMU0?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -568,7 +480,34 @@
         "Oil prices rise as Hormuz shipping risk outweighs surplus concern - Yahoo Finance"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFJsX1loOVMzM2dMSzBLZkR1alEtMXpJZTZXTzhET0l2WDY2aWVUa1QzS2d5YU95Y1g1eGZVWHZhUHVaY2p0RDh3SkdsNk9JVUlxZHdTb1B0cktVcW55cEw1YjJCMFBHOE1xLXlDVnczZEF0X0dmRXQxYUF3M2tDSlgwNTRhLTlSU1dDLWwzUm5NOVZ6bEZz?oc=5"
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFJsX1loOVMzM2dMSzBLZkR1alEtMXpJZTZXTzhET0l2WDY2aWVUa1QzS2d5YU95Y1g1eGZVWHZhUHVaY2p0RDh3SkdsNk9JVUlxZHdTb1B0cktVcW55cEw1YjJCMFBHOE1xLXlDVnczZEF0X0dmRXQxYUF3M2tDSlgwNTRhLTlSU1dDLWwzUm5NOVZ6bEZz?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSTFKelV5ODFoVzZLVl9uZWtkQVYxY19qV0Rlclc4bm5HQlFxbWtUQmhRd19IQm5UWFV2V0c2amlCanJISklwVXpEUGxqSXhiemJoSDlfSDhHQWVTRWZKRmd2STNvUzdwQWMxaUFWR1hmRHdBZElZUnpMbG5mcnkwYmNVT29OSHJOcDZNVUJmZERQZXAyWUpvdWh1MWRUYlVxMV9LNDJ1TFg0SXPSAVZBVV95cUxNaWxxdTNpbTBEblprMG95d1NXRHYwMUl3d2NQUzJySy04Ui1KbWRhWmZ4NTd5Vk9vWElmQmc0alI4UG1mN21hNGtWamlwbTNYcTVaTjZhZw?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 2,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "6f194880e00abd3b16adfb60",
+      "label_nl": "Claim: Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
+      "headline_claim_ids": [
+        "0971f612fd435d"
+      ],
+      "headline_claims": [
+        "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz - Crude Oil Prices Today | OilPrice.com"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTVkS0RPSHd3RE81OHJXX1MzTVp5ZTZhZWVoZUQtU2xZR1ZwV3c1Z1lIS0pEZXpTeTJZc2ZzMjFoWWV6Yy03NnZsTk5DMnFRTXJIRUJST1d4T0Q0bEdZS2VfTldlaHEyUVhHOGxiMFlUYWQtWjFGTUpRUVVGV3lxZVJJeTBJVzY1TGtoVjZXVzdPdFlDT0p4aWhRRUpobHIwME5XRmx5OWx6Y0N0TXpZT0V4SdIBuAFBVV95cUxNT0hlOVZTZDV2NkZSTnZIOWJtTjhiOVE0M29rUEx3YUFyOGIzWkxPcHgzc2dlVDB0VWFUSFFiSHlyekdwNC02TkUyeGVobGtLZndMVGlNSXRtYU9ub2pwVGc2YTlWSG9QNmtoendQNmNvNnlnZWJUNm1ZZGxndGU5MlJLcWdIdkRUeG1RM2xoMW9SazBJb2U4Mk5lbWJvbjNtZXdmaEhSRUNzSTZjcVNXbXpsQTZvLUNF?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -585,16 +524,16 @@
       "probability_estimate": null
     },
     {
-      "id": "3336ec46654a2b701815352b",
-      "label_nl": "Claim: Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount - WSJ",
+      "id": "66a4ba9f1950980dff95b59b",
+      "label_nl": "Claim: UAE residents' updates: US sanctions on Iran, Saudi gas station attack, Qatar tanker strike - Gulf News",
       "headline_claim_ids": [
-        "2f7fb0a102db41"
+        "97a4cf9f8e3472"
       ],
       "headline_claims": [
-        "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount - WSJ"
+        "UAE residents' updates: US sanctions on Iran, Saudi gas station attack, Qatar tanker strike - Gulf News"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaVRqY09mRE90SU5sVFV4OTdwakVvUlA4dkIwRUtzaXlTTkZqX3pYaFVycjV1RFFMS2lXSUJTaVc1cloxV0daN05GaFo3QS1uWE1Mcm9KZG1OSlN2WUxTaHdrbUx2Vk9jNTYzbWNNQ3VSS3RJWXBZVTE1UTNxaVJOMzdtWDQ1YkxzOVJodVJkSlZPYzhvd2J0aGZURUdSdG1OVnQ5dDVUZlhjdWY5QW1TcTlvQWplZw?oc=5"
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTmNvbGx0ZTRZM3BJY3ZDdVdzUUVaaG5rVGFfSV9CdXo0NWJJZ1Jobjl1dk5FVGwycFA1dkl1S1FsMkhDVTMyNFJXZDV6Szg3M0gyZEc5Vk1ocThxS1JLb1U5Y25QRkx2QXU2UElONnFLY0lfSDRhUjVMb1BlWFZIbDJyblFlNzA3QnJwM3RDaEtTWW9WSk10MnN6dlJBV3FtdmQzS2Z4QUdObGFDWW5WeGhLWjZJbUxDbDVpSENDOXk0Z9IB1AFBVV95cUxPNER0Z2hocUxrSWc0OTVKemxKVUp4QnVDSjI1NVpRU2xiRWJzV2ZHb3Q2SzFoaGZ0Qm5Oajg2OElRYS11eTFtVDNCMFFlbWgxdnh6LWIybEpXX3pJLXNCek0xMXBkVVZzSlNBMjJLVE1SYzFPcElIRmhyWmZ3OEdqaTVhaUg1Z2I3dW9hbmdqellhWnlPTWlZenAzUWwxazRwQVhOdVctc2NKajNMb2R6Q1ZSblRjZ19JbUJ3OU1LZ2JUeWtDQ2VGRDZfb2h6NGNNUXBfag?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -637,16 +576,16 @@
       "probability_estimate": null
     },
     {
-      "id": "cfb857f66be84438911f1d23",
-      "label_nl": "Claim: Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas - Military.com",
+      "id": "9fc1aa0596a5cde8d6607b79",
+      "label_nl": "Claim: Dubai and Middle East flight disruption: the latest airline route suspensions following more attacks on Riyadh - Condé Nast Traveller Middle East",
       "headline_claim_ids": [
-        "76be25f78a94dc"
+        "7aaa363896fb74"
       ],
       "headline_claims": [
-        "Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas - Military.com"
+        "Dubai and Middle East flight disruption: the latest airline route suspensions following more attacks on Riyadh - Condé Nast Traveller Middle East"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNTBTc25YOWsyMzlmMUltVDVUaUYxek4zQ0tjRjlmdzNHcE9BWE1fZXEwZnJ5M3d2Y2dTVmRQcG1NMUF4VXRwUnRfdWVKUkxaS2F0OTkzTWJDcWVOOE5MRFVfajVVQ3pVNEJOZTNILXN0NWpybEJ1YkRuZmF5dV9obUs2eGg2Qm1MdVNRUmFQekVBQQ?oc=5"
+        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQalV5U3M4dVNMRW1PcTcwVVpSR0NnejZacllOenBYZUdHT0ZIX2hjcU9CSlVLSGQzTkUzMjVlZlppQWhzOWdhNUxCci1tQ29RdlQ5QkNTM3UzMXprYkk5RkJwVW0zRkRKVEYySUh4OXQ2cEZTaHUzcTgwNld6WjM3NWhYMlRCUGhOMVVYaEs3YkJyMGZMdjFPTFM4WmhueXQ3cEZSdnVQcy1YbEptSE9vdzRmeHM3NDhCMXFCN19XNmZYc2VmTG5wNkFKZ1hHX2lhTVBmd016bTIzTlg3c1E?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -663,16 +602,16 @@
       "probability_estimate": null
     },
     {
-      "id": "526321da7dabab59434deb7f",
-      "label_nl": "Claim: Houthis Tell Aramco HQ Staff To Evacuate And Fire At Riyadh Again - https://houseofsaud.com/",
+      "id": "3336ec46654a2b701815352b",
+      "label_nl": "Claim: Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount - WSJ",
       "headline_claim_ids": [
-        "3486cde842c749"
+        "2f7fb0a102db41"
       ],
       "headline_claims": [
-        "Houthis Tell Aramco HQ Staff To Evacuate And Fire At Riyadh Again - https://houseofsaud.com/"
+        "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount - WSJ"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ock54V205U2gzc2FIZmN1SGh2SGp1ZXFadkpLRDVCdE5KQ3BfODRkeEFqUGloN01Fa1R5emk4R1VRVUVHVG5YVFA0bjdvTEVJTHNMM21wb0pCZUhWbHc?oc=5"
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaVRqY09mRE90SU5sVFV4OTdwakVvUlA4dkIwRUtzaXlTTkZqX3pYaFVycjV1RFFMS2lXSUJTaVc1cloxV0daN05GaFo3QS1uWE1Mcm9KZG1OSlN2WUxTaHdrbUx2Vk9jNTYzbWNNQ3VSS3RJWXBZVTE1UTNxaVJOMzdtWDQ1YkxzOVJodVJkSlZPYzhvd2J0aGZURUdSdG1OVnQ5dDVUZlhjdWY5QW1TcTlvQWplZw?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -711,152 +650,8 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p3",
-        "exact_excerpt": "FCDO advises against all travel to Iran.",
-        "relation": "related_only",
-        "reason_nl": "De passage geeft reisadvies voor Iran, maar bevestigt geen specifieke onderhandeling of uitspraak van de Iraanse minister.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "b6d50728bafe27adbb7f8851",
-      "label_nl": "Claim: Are Saudi Strikes On Sanaa Choosing The Houthis’ Targets In Riyadh? - https://houseofsaud.com/",
-      "headline_claim_ids": [
-        "868673f19809dc"
-      ],
-      "headline_claims": [
-        "Are Saudi Strikes On Sanaa Choosing The Houthis’ Targets In Riyadh? - https://houseofsaud.com/"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DM0tGallGeF85MVRCV3VMMV8zNTJqd2JGVnRqdHlXMkVvaURZSE9XcVoxT1R3RDhfUTc1NEhOQUxYVHpmcmE0VnNYdlFrdzdFLXFQOWVYVGY1R3ZmMU01bEowVUpoZDJfOEE?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p9",
-        "exact_excerpt": "the risk of sudden escalation is high.",
-        "relation": "related_only",
-        "reason_nl": "De passage spreekt over de onvoorspelbaarheid in de regio, maar bevestigt geen specifieke aanval of confrontatie.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "6b5478b020f9038c159d871d",
-      "label_nl": "Claim: Iran admits the U.S. blockade is 'more hostile, more vicious and more ugly' than war - Fortune",
-      "headline_claim_ids": [
-        "eaf04236930532"
-      ],
-      "headline_claims": [
-        "Iran admits the U.S. blockade is 'more hostile, more vicious and more ugly' than war - Fortune"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeEY2Ym5XR2V3UTBNWHJpMm1YU01kcmZfd0g1T2ZZV0xYaVJ5NTFBWkxCNVhLaEJ4amFfX2ZrRmNhUEhiOC1OTF9YWFEzNTFhNHZaX0dNd2lsQ3V2TGpYZjdCU2F1UUNaNFJlb3hPYi1ESU9oRGxlbWhiNVNLSkpKRHRKeEM0UmhMblBZSDJER0ZMQ19QU0M3UndmVjduOHlLeHZBU2tn?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p3",
-        "exact_excerpt": "FCDO advises against all travel to Iran.",
-        "relation": "related_only",
-        "reason_nl": "De passage geeft reisadvies voor Iran, maar bevestigt geen specifieke uitspraak van de Iraanse nucleaire chef.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "6379d6a75da8bbad63cf9820",
-      "label_nl": "Claim: 'No fatwa': Iran FM says path to bomb no longer blocked - Israel Hayom",
-      "headline_claim_ids": [
-        "0619cdff573b7e"
-      ],
-      "headline_claims": [
-        "'No fatwa': Iran FM says path to bomb no longer blocked - Israel Hayom"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVEo5aGJhUlpPXzVPSmFIMmliWDVSUFdfU3JidjJGMmdXZ0NFWGFXYk5pQVZpOThFTUpvcHVpTF9oM1pYVUYtNXd2LUhoOFFLTTNiU3cxV3lNbXBkS0xjOE5UVTZQc2ZzcTNoNlotNnVXNVpnUWVuRkJid1A5TkZVdmJaWTA?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p3",
-        "exact_excerpt": "FCDO advises against all travel to Iran.",
-        "relation": "related_only",
-        "reason_nl": "De passage geeft reisadvies voor Iran, maar bevestigt geen specifieke uitspraak over een fatwa.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "7f15f58df8571463dfb46a9a",
-      "label_nl": "Claim: Iran Closes Schools, Offices Amid Energy Crisis - Sada Elbalad English",
-      "headline_claim_ids": [
-        "f6370e9780f486"
-      ],
-      "headline_claims": [
-        "Iran Closes Schools, Offices Amid Energy Crisis - Sada Elbalad English"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qWWRJQnNReExiV29QZzZ1QXc5OVVvb1hsazRNQkhJamtlY2pPUnFwTXd6TGpaYkN3SnFFTWtJR0JXc3d5Vi1yQno0N1dZUTE5aTY5TjJnM3VNNFZmSlEtb3Brd2JmTTIwNWZhTF9MRms?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p3",
-        "exact_excerpt": "FCDO advises against all travel to Iran.",
-        "relation": "related_only",
-        "reason_nl": "De passage geeft reisadvies voor Iran, maar bevestigt geen specifieke sluitingen van scholen of kantoren.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -913,43 +708,16 @@
       "probability_estimate": null
     },
     {
-      "id": "2d22094176d9ec30d865b12c",
-      "label_nl": "Claim: Hurt by Iran war, Bangladesh's colossal clothing industry pushes for solar energy - The Korea Times",
+      "id": "b6d50728bafe27adbb7f8851",
+      "label_nl": "Claim: Are Saudi Strikes On Sanaa Choosing The Houthis’ Targets In Riyadh? - https://houseofsaud.com/",
       "headline_claim_ids": [
-        "dfc052399a084e"
+        "868673f19809dc"
       ],
       "headline_claims": [
-        "Hurt by Iran war, Bangladesh's colossal clothing industry pushes for solar energy - The Korea Times"
+        "Are Saudi Strikes On Sanaa Choosing The Houthis’ Targets In Riyadh? - https://houseofsaud.com/"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWWI0SlpvbnY2ZG5DMmlzamtFeHlHLThQLThoMkhVRENVeVNKWGZtR0E2WF9RcGpqRU4waFExOTM0LVh2aWt5VklwUzduaUFMdG15WC0zRGtwQTBFSVlLT29vZG9sODZfQk11RlgxME5NYkhSWUY5RjdMX18zZHZsLV8wTXRKaHFGWEs0X1hIamZYRHZNREZMV2dUR0tjVENrMHJZZTloZ1VHeWNIVHlVUkxjeEpLejRKT1dtWThUY1HSAcYBQVVfeXFMTl9YZHdfRnE4U2xuR1MwTE1UV0VSc2ttTUxQMkFxMkF6UXp5SzE4Z3c0MVhRSlFzUXd4V3huVjFNVHZRbVlhSHhiSzNUM1FUMVM5WWVHM21PZHdfNlpOanZUSHd1MUdsMG5JUjBpWGN5cHdYc2w1U05qejhxMndvRDRQaDdIMWE2dG5pYXVkNXRhRXJDbnpEU09CTFZGOWhCck1wQlJPUUFzS0VOR3l6cjY0VTQ5SmhJVThuajZwUE9sb3YxNS1R?oc=5",
-        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVGM2Mm45Z1ZJRndiSDZWRk9ob2VlQ19DTkpuRFg4S3YxWW9uUTZTQk1sYmFZVFhqZjJxMW44Yk5oU0RFd0YzSUxCWXlKSWJmWHRNa001R095YkhhSDlmNHkxNW1WOHMxenpmaHNRNGtPS2ZhZXNMdElsTGM5UHhMT0FGbld3UHZRS0w2Mkt2bzI0NElEX3ZzSmZIa1hGbXVFdVctSTVRWm5KZk1TOThxZWxBZEh0MWFWOHBvRVRZQUhQekI4TGc3NFRDM3Z4T0hCNXZvY2twX2rSAd4BQVVfeXFMTTVDV3hWZEU4U1JMWkkwbFFBdnRmRkNheFh6clhUeW9oUlAxZGNmTWtiRVpTSkNlRGgtd205RDlEb1ZfdWotRVdLRFlndHl0UkVYZmlqY1d6a0k0Y3p4bkVKMVhzUi1mSWdvZzAxLW80LXhPb3k1ZGpBVzJZanpfcVpjc09xU3NfaEtld2tYOGhoRV9qWEw0UjNMUV9hVHd2eGRpLUJMVGJtRXFNMmtsN042am5NWlZySWJOVW9pbVRORXhaT2pjZENXUjUycHFEdThaN0lhODA0LWV6RnF3?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 2,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "75e851e5b1c8cf8ab296e360",
-      "label_nl": "Claim: Germany Stops Waiting For A Ceasefire And Calls Saudi Arabia To Berlin - https://houseofsaud.com/",
-      "headline_claim_ids": [
-        "ab8f08179bdb2e"
-      ],
-      "headline_claims": [
-        "Germany Stops Waiting For A Ceasefire And Calls Saudi Arabia To Berlin - https://houseofsaud.com/"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iYkdtMXlNNzZKWVdJNUlxYWVWWnZSXzFBMzZ3Qk55RFJUNXpubl9qamdFQUZMM3oxVng3Y3U4TVJZbmZpUmxwcVRYeG5kaXRIRV91Yjdoc1dxZ3JmYUxXbmt3?oc=5"
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DM0tGallGeF85MVRCV3VMMV8zNTJqd2JGVnRqdHlXMkVvaURZSE9XcVoxT1R3RDhfUTc1NEhOQUxYVHpmcmE0VnNYdlFrdzdFLXFQOWVYVGY1R3ZmMU01bEowVUpoZDJfOEE?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -966,16 +734,120 @@
       "probability_estimate": null
     },
     {
-      "id": "e5c12cf8e2ea0f42084e68ec",
-      "label_nl": "Claim: Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Iran Signals Hormuz Offer, Bessent Flags Zero Iran Oil Revenue— TOL, BKV, LULU in Focus (UPDATED) - NewsBreak: Local News & Alerts",
+      "id": "18d407d731e812889d8c04bc",
+      "label_nl": "Claim: US Treasury Secy Bessent says Iran's economy in \"acceleration phase\" of collapse amid fresh sanctions pressure - Big News Network.com",
       "headline_claim_ids": [
-        "b582d9601bd68e"
+        "ed3679b36a12be"
       ],
       "headline_claims": [
-        "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Iran Signals Hormuz Offer, Bessent Flags Zero Iran Oil Revenue— TOL, BKV, LULU in Focus (UPDATED) - NewsBreak: Local News & Alerts"
+        "US Treasury Secy Bessent says Iran's economy in \"acceleration phase\" of collapse amid fresh sanctions pressure - Big News Network.com"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMirgJBVV95cUxNdDlYT0dYWDdnUWV2ZjBvb0VaVXJCUU50bHpLVmVNWDVJUnB4T0pWN2NZWlRHWW0wTFpBUG5QQXJpeE12OGhsRHNZcjY3dGhfc1d1Mi1HVVZBbXRNSnh0aEY1eWZMTXVrbEYxOVhFZFQ5SjVUZzRaSlJjNy12SDZzdTdFVjJXNWxHUHFPM1d0Z1k1akk4OVFuWk42QmpOWExWVkpQUTBNUTVUektTd25jZnItTUtORzlGVXNheERBZjlZVFRSbW03TEExMG10STJhLXBFaDM0d2RNdWJTVWNQQ2xDVjBqRUhiSEFZbHlTN1AtbVJXR2tQajlxNlRIQXozcmhTU0hYVW16MWc5OFV2YUtPUUZJNF9oRWsydUNVa2VoSllHUV9HZ1pVZkdCdw?oc=5"
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOHZ2VW9iakplc2gxNXJXcWRNbGc0aV9BSGx1WU5mRlBzeHFTX1VDUmRIMUt1NnpWdGNDOThOU2RfV09OS0hZLTIzMjVsa1hQMURqcWQ5Zm1xMDlXUXNvMEp2bFctNnRoUko0VWlUcmFYLXJYV1VyWVQ3bWxmTDc0MlRpa0JMQWFDazJLSFVpYW5CcVJGZjJicTJ0eUVWcFd4ZTdoNHA5RXVjOWplNXdHUHZuSFV4YTg3X1psRUQ5SHhNSFB5UlJHc1FZdzFfUjZsRVZOZGJDa2tOYWZMM29NSWtYcTFTdTA?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "93b760b0707f5f21c2c49261",
+      "label_nl": "Claim: Iran negotiator says he ordered US warship strike amid Vance talks: 'Target immediately' - Fox News",
+      "headline_claim_ids": [
+        "197234e506ee4f"
+      ],
+      "headline_claims": [
+        "Iran negotiator says he ordered US warship strike amid Vance talks: 'Target immediately' - Fox News"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0xybXN5d1RxSGwzYjNfSG9hUmRhdTkwUWdKVHlyOFJubnlwT29sTldkbEZHVkNKQjFDSWpfdDZUd01EdGd6S2ttY2hCU2c3YXpjbFJfd0owVlpLakwzVlNyOVRHeGlOdlZWNzgteWhqdUdxZEtOd053c2lZX0lwbFhoV1ZvSjI3WC14WGx6cFNnLTRRUkMxSG8teWtHdVA0VllnM2xHelp5eWvSAbABQVVfeXFMTU1iUVMtMzc3WkpGWDdUcU81QXRYenRiV3dVWHV1d0RWSVZjaXl3YUg0QkVwd29qRHlKS1FsWEVRZEtQS3FsUlkzWjg5MUFBLVRrUDM2UDh0cDc4SnlpYzBpM1M0dUdCdkVKY3o4T2xhaC1ZU1ZNSTBTQWFRZ19uaXJGNlBmM0xDZnBZcjBGNlRHNWp4N3B0akp4dzRocnJMZFNWVnh1enlLZGhuMWNPeHY?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "6b5478b020f9038c159d871d",
+      "label_nl": "Claim: Iran admits the U.S. blockade is 'more hostile, more vicious and more ugly' than war - Fortune",
+      "headline_claim_ids": [
+        "eaf04236930532"
+      ],
+      "headline_claims": [
+        "Iran admits the U.S. blockade is 'more hostile, more vicious and more ugly' than war - Fortune"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeEY2Ym5XR2V3UTBNWHJpMm1YU01kcmZfd0g1T2ZZV0xYaVJ5NTFBWkxCNVhLaEJ4amFfX2ZrRmNhUEhiOC1OTF9YWFEzNTFhNHZaX0dNd2lsQ3V2TGpYZjdCU2F1UUNaNFJlb3hPYi1ESU9oRGxlbWhiNVNLSkpKRHRKeEM0UmhMblBZSDJER0ZMQ19QU0M3UndmVjduOHlLeHZBU2tn?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "b83c2823b8ed669aa0b0e8cb",
+      "label_nl": "Claim: Khalid bin Salman Visited Tehran, Then Pledged No Attacks On Iran, Report Says - https://houseofsaud.com/",
+      "headline_claim_ids": [
+        "562a05900f1814"
+      ],
+      "headline_claims": [
+        "Khalid bin Salman Visited Tehran, Then Pledged No Attacks On Iran, Report Says - https://houseofsaud.com/"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wWDE5dmxjWVFpMFZEa2Z3WmpFRWRNZXFmZEZDd25vQWdrRnVMS1Rza0RFRGU4UFktWWRDcE9Pc3JPQjltUnNTMkMwYWlGMWpIc2F5NUFxaERCcEFhbTE1ZnZRdw?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "519ac36568992827f26ae270",
+      "label_nl": "Claim: Iran says it halted direct contacts with US but remains open to talks with Vance - Muslim Network TV",
+      "headline_claim_ids": [
+        "be741374e91270"
+      ],
+      "headline_claims": [
+        "Iran says it halted direct contacts with US but remains open to talks with Vance - Muslim Network TV"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGZ3ZWwwUjgxbTMyTUVnSzVUM0doT2FKWjBzM3hxaWVQaGlhSzZxV1BpN2haQUs5SF9xXzRHY1hxMDhoQ3h2ejQxSVRVMDFSd2xsZnR6Y2RYVkFRaEE4ZzFIaWxybk9fYURvampLcHJlLUROZXRoYWs2Vkh0SFdzMTRHTzZPdDJBbWN6RW1GaV9PS2RWSWdGd2x3c2JGN3VVWnkyUHp1T3paY2lXSlJF?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -1016,13 +888,36 @@
       "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
+    },
+    {
+      "id": "2d22094176d9ec30d865b12c",
+      "label_nl": "Claim: Hurt by Iran war, Bangladesh's colossal clothing industry pushes for solar energy - The Korea Times",
+      "headline_claim_ids": [
+        "dfc052399a084e"
+      ],
+      "headline_claims": [
+        "Hurt by Iran war, Bangladesh's colossal clothing industry pushes for solar energy - The Korea Times"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWWI0SlpvbnY2ZG5DMmlzamtFeHlHLThQLThoMkhVRENVeVNKWGZtR0E2WF9RcGpqRU4waFExOTM0LVh2aWt5VklwUzduaUFMdG15WC0zRGtwQTBFSVlLT29vZG9sODZfQk11RlgxME5NYkhSWUY5RjdMX18zZHZsLV8wTXRKaHFGWEs0X1hIamZYRHZNREZMV2dUR0tjVENrMHJZZTloZ1VHeWNIVHlVUkxjeEpLejRKT1dtWThUY1HSAcYBQVVfeXFMTl9YZHdfRnE4U2xuR1MwTE1UV0VSc2ttTUxQMkFxMkF6UXp5SzE4Z3c0MVhRSlFzUXd4V3huVjFNVHZRbVlhSHhiSzNUM1FUMVM5WWVHM21PZHdfNlpOanZUSHd1MUdsMG5JUjBpWGN5cHdYc2w1U05qejhxMndvRDRQaDdIMWE2dG5pYXVkNXRhRXJDbnpEU09CTFZGOWhCck1wQlJPUUFzS0VOR3l6cjY0VTQ5SmhJVThuajZwUE9sb3YxNS1R?oc=5",
+        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVGM2Mm45Z1ZJRndiSDZWRk9ob2VlQ19DTkpuRFg4S3YxWW9uUTZTQk1sYmFZVFhqZjJxMW44Yk5oU0RFd0YzSUxCWXlKSWJmWHRNa001R095YkhhSDlmNHkxNW1WOHMxenpmaHNRNGtPS2ZhZXNMdElsTGM5UHhMT0FGbld3UHZRS0w2Mkt2bzI0NElEX3ZzSmZIa1hGbXVFdVctSTVRWm5KZk1TOThxZWxBZEh0MWFWOHBvRVRZQUhQekI4TGc3NFRDM3Z4T0hCNXZvY2twX2rSAd4BQVVfeXFMTTVDV3hWZEU4U1JMWkkwbFFBdnRmRkNheFh6clhUeW9oUlAxZGNmTWtiRVpTSkNlRGgtd205RDlEb1ZfdWotRVdLRFlndHl0UkVYZmlqY1d6a0k0Y3p4bkVKMVhzUi1mSWdvZzAxLW80LXhPb3k1ZGpBVzJZanpfcVpjc09xU3NfaEtld2tYOGhoRV9qWEw0UjNMUV9hVHd2eGRpLUJMVGJtRXFNMmtsN042am5NWlZySWJOVW9pbVRORXhaT2pjZENXUjUycHFEdThaN0lhODA0LWV6RnF3?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 2,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
     }
   ],
   "usage_by_day": {
-    "2026-12-06": {
-      "requests": 6,
-      "total_tokens": 19427
-    },
     "2026-12-07": {
       "requests": 3,
       "total_tokens": 10248
@@ -1030,6 +925,10 @@
     "2026-12-08": {
       "requests": 6,
       "total_tokens": 17904
+    },
+    "2026-12-09": {
+      "requests": 3,
+      "total_tokens": 8800
     }
   }
 }
