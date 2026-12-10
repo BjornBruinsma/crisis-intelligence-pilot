@@ -1,102 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-10T03:03:56.916940Z",
+  "last_attempt_utc": "2026-12-10T22:46:54.218847Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "active_total": 23,
   "active_checked": 6,
-  "direct_matches": 1,
+  "direct_matches": 0,
   "contradictions": 0,
-  "requests_today": 3,
-  "model_requests_today": 1,
+  "requests_today": 6,
+  "model_requests_today": 2,
   "records": {
-    "60c5dee2ede2328bc6271a4b": {
-      "event_id": "60c5dee2ede2328bc6271a4b",
-      "checked_at": "2026-11-21T13:11:56.420427Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim over de Amerikaanse luchtaanval op een Iraanse raketsite ondersteunen of tegenspreken.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/self-assessment-tax-returns",
-          "title": "Self Assessment tax returns: Overview - GOV.UK\nGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Registering for Self Assessment"
-        },
-        {
-          "url": "https://www.gov.uk/log-in-file-self-assessment-tax-return",
-          "title": "File your Self Assessment tax return online - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "File your Self Assessment tax return online"
-        }
-      ]
-    },
-    "b14ca61f521f040e05ae6345": {
-      "event_id": "b14ca61f521f040e05ae6345",
-      "checked_at": "2026-11-20T07:32:07.147635Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/kuwait",
-          "original_document_title": "Kuwait travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-20T07:32:00.746945Z",
-          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt de intentie van Iran om locaties te targeten die geassocieerd zijn met de VS, maar bevestigt niet specifiek de aanval op de Amerikaanse basis in Koeweit.",
-          "claim_validated_as_fact": false
-        },
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-          "original_document_title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-20T07:32:01.339481Z",
-          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "Deze passage herhaalt de intentie van Iran om doelwitten te kiezen die verband houden met de VS, maar biedt geen bewijs voor de specifieke aanval.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De officiële teksten bevestigen de intentie van Iran om Amerikaanse locaties te targeten, maar bieden geen bewijs voor de specifieke aanval op de Amerikaanse basis in Koeweit.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
-          "title": "Kuwait travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        },
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-          "title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        }
-      ]
-    },
     "379fde8be38e359c47adbf77": {
       "event_id": "379fde8be38e359c47adbf77",
       "checked_at": "2026-11-19T01:28:03.492218Z",
@@ -3637,24 +3550,12 @@
     },
     "66a4ba9f1950980dff95b59b": {
       "event_id": "66a4ba9f1950980dff95b59b",
-      "checked_at": "2026-12-08T18:29:59.133364Z",
+      "checked_at": "2026-12-10T22:46:54.218804Z",
       "version": "official-original-document-v1",
-      "research_status": "related_official_material",
+      "research_status": "documents_found_unassessed",
       "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/qatar",
-          "original_document_title": "Qatar travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-12-08T18:29:52.247678Z",
-          "exact_quote": "monitor local and international media for the latest information, including updates relating to airports and airspace which could close at short notice",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "Deze passage verwijst naar het monitoren van media voor informatie over luchthavens en luchtruim, maar biedt geen specifieke ondersteuning voor de claim over sancties of aanvallen.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "Er is één relevante passage gevonden die het belang van het volgen van lokale en internationale media benadrukt, maar deze ondersteunt de specifieke claim niet.",
+      "official_matches": [],
+      "summary_nl": "Er zijn geen relevante passages gevonden die de claim over de updates voor de inwoners van de VAE ondersteunen of weerleggen.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3943,6 +3844,86 @@
           "text_excerpt": "you live outside of the UK (England, Scotland, Wales and Northern Ireland)"
         }
       ]
+    },
+    "285f98c0d265aaa72e515056": {
+      "event_id": "285f98c0d265aaa72e515056",
+      "checked_at": "2026-12-10T22:46:54.218784Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/government/speeches/the-united-kingdom-strongly-condemns-the-houthis-decision-to-resume-conflict-in-yemen-and-their-continued-strikes-on-saudi-arabia-uk-statement-at-the-",
+          "original_document_title": "The United Kingdom strongly condemns the Houthis’ decision to resume conflict in Yemen and their continued strikes on Saudi Arabia: UK statement at the UN Security Counci",
+          "source_date": "2026-09-10T15:00:00+01:00",
+          "retrieved_at": "2026-12-10T22:46:44.676115Z",
+          "exact_quote": "the Houthis’ decision to resume conflict in Yemen and their continued strikes on Saudi Arabia",
+          "relation": "related_only",
+          "older_document_than_claim": true,
+          "reason_nl": "Ouder document: toont geen bewijs van nieuwe gebeurtenis. De passage verwijst naar de voortdurende aanvallen van de Houthis op Saoedi-Arabië, maar specificeert geen specifieke aanval op een wolkenkrabber of verwondingen.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De officiële verklaring van het VK verwijst naar de voortdurende aanvallen van de Houthis op Saoedi-Arabië, maar biedt geen specifieke details over de aanval op de wolkenkrabber of de verwondingen.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/government/speeches/the-united-kingdom-strongly-condemns-the-houthis-decision-to-resume-conflict-in-yemen-and-their-continued-strikes-on-saudi-arabia-uk-statement-at-the-",
+          "title": "The United Kingdom strongly condemns the Houthis’ decision to resume conflict in Yemen and their continued strikes on Saudi Arabia: UK statement at the UN Security Counci",
+          "source_publication_date": "2026-09-10T15:00:00+01:00",
+          "text_excerpt": "The Houthis’ continued detention of UN and NGO personnel is contributing to this suffering, and obstructs the very people trying to help vulnerable Yemenis at a time of acute humanitarian need."
+        },
+        {
+          "url": "https://www.gov.uk/world/organisations/british-embassy-riyadh",
+          "title": "British Embassy Riyadh - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "You have accepted additional cookies. You can change your cookie settings at any time."
+        }
+      ]
+    },
+    "754222245d323ea8664fc4cf": {
+      "event_id": "754222245d323ea8664fc4cf",
+      "checked_at": "2026-12-10T22:46:54.218799Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "Er zijn geen relevante passages gevonden die de claim over de stijgende olieprijzen in verband met de risico's van de Hormuz-straat ondersteunen of weerleggen.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 6,
+      "search_errors": [
+        "document: ValueError",
+        "document: ValueError",
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/guidance/managing-future-flood-risk-and-thames-barrier-thames-estuary-2100",
+          "title": "Managing future flood risk and Thames Barrier: Thames Estuary 2100 - GOV.UKGOV.UK",
+          "source_publication_date": "2025-12-05T12:36:23Z",
+          "text_excerpt": "Over the coming decades, climate change will make average sea levels rise. High tides will be higher and storm tides bigger and more frequent. This will increase the risk of water going over the estuary’s tidal flood defences (overtopping)."
+        },
+        {
+          "url": "https://www.gov.uk/search-property-information-land-registry",
+          "title": "Search for land and property information - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "You can get a flood risk report for properties in England from the Environment Agency."
+        }
+      ]
     }
   },
   "usage_by_day": {
@@ -3957,9 +3938,9 @@
       "model_tokens": 1982
     },
     "2026-12-10": {
-      "claims_checked": 3,
-      "model_requests": 1,
-      "model_tokens": 2037
+      "claims_checked": 6,
+      "model_requests": 2,
+      "model_tokens": 3525
     }
   },
   "last_error": null
