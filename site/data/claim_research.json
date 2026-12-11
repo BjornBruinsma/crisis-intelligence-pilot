@@ -1,82 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-10T22:46:54.218847Z",
+  "last_attempt_utc": "2026-12-11T15:09:09.579661Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 23,
-  "active_checked": 6,
+  "active_total": 22,
+  "active_checked": 8,
   "direct_matches": 0,
   "contradictions": 0,
-  "requests_today": 6,
-  "model_requests_today": 2,
+  "requests_today": 3,
+  "model_requests_today": 1,
   "records": {
-    "379fde8be38e359c47adbf77": {
-      "event_id": "379fde8be38e359c47adbf77",
-      "checked_at": "2026-11-19T01:28:03.492218Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim over de aanval op een schip van ADNOC L&S ondersteunen of tegenspreken.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 1,
-      "official_link_candidates": 6,
-      "search_errors": [
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "In light of the regional tensions, British nationals in Saudi Arabia should:"
-        }
-      ]
-    },
-    "271e52f86db18af1fc462993": {
-      "event_id": "271e52f86db18af1fc462993",
-      "checked_at": "2026-11-19T07:32:27.882581Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim ondersteunen of tegenspreken.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 6,
-      "search_errors": [
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/universal-credit",
-          "title": "Universal Credit: What Universal Credit is - GOV.UK\nGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Universal Credit is a payment to help with your living costs. It’s paid monthly - or twice a month for some people in Scotland."
-        },
-        {
-          "url": "https://www.gov.uk/standard-visitor",
-          "title": "Visit the UK as a Standard Visitor: Overview - GOV.UK\nGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "to pass through the UK to another country (‘in transit’)"
-        }
-      ]
-    },
     "1a9f48dca198837d801e6a1c": {
       "event_id": "1a9f48dca198837d801e6a1c",
       "checked_at": "2026-11-22T13:09:41.120847Z",
@@ -3812,12 +3745,12 @@
     },
     "cfb857f66be84438911f1d23": {
       "event_id": "cfb857f66be84438911f1d23",
-      "checked_at": "2026-12-10T03:03:56.916906Z",
+      "checked_at": "2026-12-11T15:09:09.579636Z",
       "version": "official-original-document-v1",
       "research_status": "documents_found_unassessed",
       "verified_event": false,
       "official_matches": [],
-      "summary_nl": "De documenten bieden geen relevante informatie die de claim over de stijgende aanvallen buiten Hormuz ondersteunt.",
+      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim ondersteunen of tegenspreken.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3924,14 +3857,86 @@
           "text_excerpt": "You can get a flood risk report for properties in England from the Environment Agency."
         }
       ]
+    },
+    "35e5f30b740d1d03ec9c3748": {
+      "event_id": "35e5f30b740d1d03ec9c3748",
+      "checked_at": "2026-12-11T15:09:09.579609Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim ondersteunen of tegenspreken.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 1,
+      "official_link_candidates": 6,
+      "search_errors": [
+        "document: ValueError",
+        "document: ValueError",
+        "document: ValueError",
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/make-court-claim-for-money",
+          "title": "Make a court claim for money: What a court claim is - GOV.UK\nGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "This is known as making a court claim. It often used to be known as taking someone to a ‘small claims court’. You can apply online or by post."
+        }
+      ]
+    },
+    "2bbdf82f5b91d316871de268": {
+      "event_id": "2bbdf82f5b91d316871de268",
+      "checked_at": "2026-12-11T15:09:09.579630Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/government/speeches/pm-speech-at-the-lord-mayors-banquet-16-november-2026",
+          "original_document_title": "PM speech at the Lord Mayor's Banquet: 16 November 2026 - GOV.UKGOV.UK",
+          "source_date": "2026-11-16T00:00:00+00:00",
+          "retrieved_at": "2026-12-11T15:09:04.098963Z",
+          "exact_quote": "the situation in the Middle East, hurts those on lower incomes the most.",
+          "relation": "related_only",
+          "older_document_than_claim": true,
+          "reason_nl": "Ouder document: toont geen bewijs van nieuwe gebeurtenis. De passage verwijst naar de situatie in het Midden-Oosten en de impact op voedsel- en brandstofprijzen, maar ondersteunt de specifieke claim over olieprijzen niet.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De gevonden tekst verwijst naar de impact van de situatie in het Midden-Oosten op voedsel- en brandstofprijzen, maar biedt geen directe ondersteuning voor de claim over olieprijzen.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 4,
+      "search_errors": [
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/government/speeches/pm-speech-at-the-lord-mayors-banquet-16-november-2026",
+          "title": "PM speech at the Lord Mayor's Banquet: 16 November 2026 - GOV.UKGOV.UK",
+          "source_publication_date": "2026-11-16T00:00:00+00:00",
+          "text_excerpt": "The devastating effect on food and fuel prices caused by Russia’s illegal invasion, since compounded by the situation in the Middle East, hurts those on lower incomes the most."
+        },
+        {
+          "url": "https://www.gov.uk/pip",
+          "title": "Personal Independence Payment (PIP): What PIP is for - GOV.UK\nGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Whether you get one or both parts and how much you get depends on how difficult you find everyday tasks and getting around."
+        }
+      ]
     }
   },
   "usage_by_day": {
-    "2026-12-08": {
-      "claims_checked": 6,
-      "model_requests": 2,
-      "model_tokens": 3329
-    },
     "2026-12-09": {
       "claims_checked": 3,
       "model_requests": 1,
@@ -3941,6 +3946,11 @@
       "claims_checked": 6,
       "model_requests": 2,
       "model_tokens": 3525
+    },
+    "2026-12-11": {
+      "claims_checked": 3,
+      "model_requests": 1,
+      "model_tokens": 1447
     }
   },
   "last_error": null
