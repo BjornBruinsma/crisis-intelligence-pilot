@@ -1,123 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-11T15:09:09.579661Z",
+  "last_attempt_utc": "2026-12-12T09:37:13.433647Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 22,
-  "active_checked": 8,
+  "active_total": 23,
+  "active_checked": 7,
   "direct_matches": 0,
-  "contradictions": 0,
+  "contradictions": 1,
   "requests_today": 3,
   "model_requests_today": 1,
   "records": {
-    "1a9f48dca198837d801e6a1c": {
-      "event_id": "1a9f48dca198837d801e6a1c",
-      "checked_at": "2026-11-22T13:09:41.120847Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-          "original_document_title": "Bahrain travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-22T13:09:34.558315Z",
-          "exact_quote": "There have been strikes and retaliatory attacks by Iran and others across the region",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt aanvallen door Iran, maar specificeert niet dat deze gericht zijn op Bahrein.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "Er zijn aanvallen en vergeldingsacties door Iran in de regio, maar er is geen specifieke bevestiging van aanvallen op Bahrein.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-          "title": "Bahrain travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        },
-        {
-          "url": "https://www.gov.uk/check-mot-status",
-          "title": "Check the MOT status of a vehicle - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "If your vehicle is new, you must get an MOT test by the third anniversary of its registration."
-        }
-      ]
-    },
-    "50726f4342db702299df37ed": {
-      "event_id": "50726f4342db702299df37ed",
-      "checked_at": "2026-11-22T13:09:41.120854Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "De situatie in het Midden-Oosten is onvoorspelbaar, maar er is geen directe link naar de stijgende olieprijzen of specifieke aanvallen.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/government/publications/global-supply-chains-a-foresight-report-on-risk-and-resilience",
-          "title": "Global supply chains: a foresight report on risk and resilience - GOV.UKGOV.UK",
-          "source_publication_date": "2026-09-24T09:30:06Z",
-          "text_excerpt": "Global supply chains: a foresight report on risk and resilience"
-        },
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/yemen",
-          "title": "Yemen travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        }
-      ]
-    },
-    "c55315301af87256a2599c5a": {
-      "event_id": "c55315301af87256a2599c5a",
-      "checked_at": "2026-11-19T13:32:46.732181Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "De tekst bevestigt dat Iran van plan is doelwitten te raken die verband houden met de VS, wat de claim over de aanvallen ondersteunt.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-          "title": "Bahrain travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "We also use cookies set by other sites to help us deliver content from their services."
-        },
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
-          "title": "Kuwait travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "We also use cookies set by other sites to help us deliver content from their services."
-        }
-      ]
-    },
     "5ee1485b189fff49f2b42b18": {
       "event_id": "5ee1485b189fff49f2b42b18",
       "checked_at": "2026-11-21T01:26:43.767372Z",
@@ -3934,14 +3826,140 @@
           "text_excerpt": "Whether you get one or both parts and how much you get depends on how difficult you find everyday tasks and getting around."
         }
       ]
+    },
+    "12b72c3d6bc5b705374f8e7d": {
+      "event_id": "12b72c3d6bc5b705374f8e7d",
+      "checked_at": "2026-12-12T09:37:13.433573Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "Er zijn geen officiële verklaringen die de interceptie van Houthi-raketten of drones bij Riyadh bevestigen.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/guidance/air-strikes-against-houthi-military-targets-in-yemen",
+          "title": "Air strikes against Houthi military targets in Yemen - GOV.UKGOV.UK",
+          "source_publication_date": "2024-06-05T10:05:18Z",
+          "text_excerpt": "Air strikes against Houthi military targets in Yemen"
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/yemen",
+          "title": "Yemen travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "if advised to take shelter, stay indoors or find the nearest safe building or designated shelter. An interior stairwell or a room with as few external walls or windows as possible may provide additional protection. The greatest risk is from falling d"
+        }
+      ]
+    },
+    "8dbca22620afcbc7e178abe5": {
+      "event_id": "8dbca22620afcbc7e178abe5",
+      "checked_at": "2026-12-12T09:37:13.433595Z",
+      "version": "official-original-document-v1",
+      "research_status": "conflicting_official_statement",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+          "original_document_title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlo",
+          "source_date": "Nov. 29, 2026",
+          "retrieved_at": "2026-12-12T09:37:07.894207Z",
+          "exact_quote": "Primary transit routes through the Strait of Hormuz remain clear of sea mines.",
+          "relation": "conflicting_statement",
+          "older_document_than_claim": false,
+          "reason_nl": "Deze passage stelt dat de transitroutes vrij zijn van mijnen, wat tegen de claim ingaat dat Iran controle heeft.",
+          "claim_validated_as_fact": false
+        },
+        {
+          "source_url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
+          "original_document_title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
+          "source_date": "Oct. 25, 2026",
+          "retrieved_at": "2026-12-12T09:37:07.952329Z",
+          "exact_quote": "the United States and regional partners control the international waterway",
+          "relation": "conflicting_statement",
+          "older_document_than_claim": false,
+          "reason_nl": "Deze passage bevestigt dat de VS en regionale partners de controle hebben over de waterweg, wat de claim van Iran tegenspreekt.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "Officiële verklaringen bevestigen dat de VS en regionale partners de controle over de Straat van Hormuz hebben, wat de claim van Iran tegenspreekt.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+          "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlo",
+          "source_publication_date": "Nov. 29, 2026",
+          "text_excerpt": "CENTCOM forces continue to closely monitor regional waters and remain prepared to protect the freedom of navigation. Primary transit routes through the Strait of Hormuz remain clear of sea mines."
+        },
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
+          "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
+          "source_publication_date": "Oct. 25, 2026",
+          "text_excerpt": "\"Today, primary transit routes in the Strait of Hormuz remain free and clear of Iranian sea mines thanks to incredible efforts by our people,\" said Cooper. \"We remain intensely focused on keeping commercial traffic flowing as we work with our teammat"
+        }
+      ]
+    },
+    "d24636bfc753333c41da5392": {
+      "event_id": "d24636bfc753333c41da5392",
+      "checked_at": "2026-12-12T09:37:13.433613Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+          "original_document_title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlo",
+          "source_date": "Nov. 29, 2026",
+          "retrieved_at": "2026-12-12T09:37:08.827259Z",
+          "exact_quote": "enabling the free flow of commerce",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "De passage verwijst naar het vrijlaten van scheepvaart, maar biedt geen bewijs voor een blokkade of het omleiden van 170 schepen.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De teksten verwijzen naar succesvolle transits door de Straat van Hormuz, maar bieden geen bewijs voor een blokkade of omleiding van schepen.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+          "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlo",
+          "source_publication_date": "Nov. 29, 2026",
+          "text_excerpt": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz"
+        },
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
+          "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
+          "source_publication_date": "Oct. 25, 2026",
+          "text_excerpt": "In recent months, over 95% of ships navigating the Strait of Hormuz have sailed through safely despite the IRGC's unwarranted aggression, clearly demonstrating that the United States and regional partners control the international waterway."
+        }
+      ]
     }
   },
   "usage_by_day": {
-    "2026-12-09": {
-      "claims_checked": 3,
-      "model_requests": 1,
-      "model_tokens": 1982
-    },
     "2026-12-10": {
       "claims_checked": 6,
       "model_requests": 2,
@@ -3951,6 +3969,11 @@
       "claims_checked": 3,
       "model_requests": 1,
       "model_tokens": 1447
+    },
+    "2026-12-12": {
+      "claims_checked": 3,
+      "model_requests": 1,
+      "model_tokens": 2353
     }
   },
   "last_error": null
