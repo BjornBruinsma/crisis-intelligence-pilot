@@ -1,114 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-12T09:37:13.433647Z",
+  "last_attempt_utc": "2026-12-13T04:28:47.364393Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 23,
-  "active_checked": 7,
-  "direct_matches": 0,
+  "active_total": 21,
+  "active_checked": 5,
+  "direct_matches": 1,
   "contradictions": 1,
   "requests_today": 3,
   "model_requests_today": 1,
   "records": {
-    "5ee1485b189fff49f2b42b18": {
-      "event_id": "5ee1485b189fff49f2b42b18",
-      "checked_at": "2026-11-21T01:26:43.767372Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-          "original_document_title": "Bahrain travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-21T01:26:33.847799Z",
-          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt de intentie van Iran om locaties te targeten die geassocieerd zijn met de VS, maar bevestigt geen specifieke aanvallen op Bahrain.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De officiële tekst vermeldt de intentie van Iran om locaties te targeten die verband houden met de VS, maar er is geen directe bevestiging van aanvallen op Bahrain.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-          "title": "Bahrain travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        },
-        {
-          "url": "https://www.gov.uk/check-mot-status",
-          "title": "Check the MOT status of a vehicle - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "If your vehicle is new, you must get an MOT test by the third anniversary of its registration."
-        }
-      ]
-    },
-    "7913aaff5e81bd9954dbfde0": {
-      "event_id": "7913aaff5e81bd9954dbfde0",
-      "checked_at": "2026-11-23T01:29:15.037748Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
-          "original_document_title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
-          "source_date": null,
-          "retrieved_at": "2026-11-23T01:29:10.121811Z",
-          "exact_quote": "more than 130 attacks on internationally-trading commercial vessels in the Strait of Hormuz",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt het aantal aanvallen op commerciële schepen, maar ondersteunt de claim over een intensivering van aanvallen door Iran niet specifiek.",
-          "claim_validated_as_fact": false
-        },
-        {
-          "source_url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
-          "original_document_title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
-          "source_date": "Oct. 25, 2026",
-          "retrieved_at": "2026-11-23T01:29:09.271643Z",
-          "exact_quote": "U.S. forces reach the milestone of assisting Gulf partners in exporting more than 1.5 billion barrels of crude oil",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "Deze passage verwijst naar de rol van de VS in de regio, maar biedt geen bewijs voor de claim over de intensivering van aanvallen door Iran.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De documenten vermelden aanvallen op commerciële schepen en de betrokkenheid van de VS, maar bieden geen directe bevestiging van een intensivering van aanvallen door Iran.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
-          "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
-          "source_publication_date": "Oct. 25, 2026",
-          "text_excerpt": "STRAIT OF HORMUZ — The commander of U.S. Central Command (CENTCOM) visited the Strait of Hormuz, Oct. 25, as U.S. forces reach the milestone of assisting Gulf partners in exporting more than 1.5 billion barrels of crude oil since summer."
-        },
-        {
-          "url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
-          "title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
-          "source_publication_date": null,
-          "text_excerpt": "​IMO has verified more than 130 attacks on internationally-trading commercial vessels in the Strait of Hormuz since 28 February 2026. At least 25 seafarers have lost their lives, with others missing or injured."
-        }
-      ]
-    },
     "a9a712da2eff8fdf81ca8c2c": {
       "event_id": "a9a712da2eff8fdf81ca8c2c",
       "checked_at": "2026-11-20T07:32:07.147641Z",
@@ -3783,7 +3684,7 @@
     },
     "2bbdf82f5b91d316871de268": {
       "event_id": "2bbdf82f5b91d316871de268",
-      "checked_at": "2026-12-11T15:09:09.579630Z",
+      "checked_at": "2026-12-13T04:28:47.364370Z",
       "version": "official-original-document-v1",
       "research_status": "related_official_material",
       "verified_event": false,
@@ -3792,7 +3693,7 @@
           "source_url": "https://www.gov.uk/government/speeches/pm-speech-at-the-lord-mayors-banquet-16-november-2026",
           "original_document_title": "PM speech at the Lord Mayor's Banquet: 16 November 2026 - GOV.UKGOV.UK",
           "source_date": "2026-11-16T00:00:00+00:00",
-          "retrieved_at": "2026-12-11T15:09:04.098963Z",
+          "retrieved_at": "2026-12-13T04:28:42.520349Z",
           "exact_quote": "the situation in the Middle East, hurts those on lower incomes the most.",
           "relation": "related_only",
           "older_document_than_claim": true,
@@ -3800,7 +3701,7 @@
           "claim_validated_as_fact": false
         }
       ],
-      "summary_nl": "De gevonden tekst verwijst naar de impact van de situatie in het Midden-Oosten op voedsel- en brandstofprijzen, maar biedt geen directe ondersteuning voor de claim over olieprijzen.",
+      "summary_nl": "De officiële tekst verwijst naar de situatie in het Midden-Oosten en de impact op prijzen, maar biedt geen specifieke ondersteuning voor de claim over olieprijzen.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3814,16 +3715,16 @@
       "ai_error": null,
       "original_documents_retrieved": [
         {
-          "url": "https://www.gov.uk/government/speeches/pm-speech-at-the-lord-mayors-banquet-16-november-2026",
-          "title": "PM speech at the Lord Mayor's Banquet: 16 November 2026 - GOV.UKGOV.UK",
-          "source_publication_date": "2026-11-16T00:00:00+00:00",
-          "text_excerpt": "The devastating effect on food and fuel prices caused by Russia’s illegal invasion, since compounded by the situation in the Middle East, hurts those on lower incomes the most."
-        },
-        {
           "url": "https://www.gov.uk/pip",
           "title": "Personal Independence Payment (PIP): What PIP is for - GOV.UK\nGOV.UK",
           "source_publication_date": null,
           "text_excerpt": "Whether you get one or both parts and how much you get depends on how difficult you find everyday tasks and getting around."
+        },
+        {
+          "url": "https://www.gov.uk/government/speeches/pm-speech-at-the-lord-mayors-banquet-16-november-2026",
+          "title": "PM speech at the Lord Mayor's Banquet: 16 November 2026 - GOV.UKGOV.UK",
+          "source_publication_date": "2026-11-16T00:00:00+00:00",
+          "text_excerpt": "The devastating effect on food and fuel prices caused by Russia’s illegal invasion, since compounded by the situation in the Middle East, hurts those on lower incomes the most."
         }
       ]
     },
@@ -3957,14 +3858,98 @@
           "text_excerpt": "In recent months, over 95% of ships navigating the Strait of Hormuz have sailed through safely despite the IRGC's unwarranted aggression, clearly demonstrating that the United States and regional partners control the international waterway."
         }
       ]
+    },
+    "a9b0e997112a7a18a893b211": {
+      "event_id": "a9b0e997112a7a18a893b211",
+      "checked_at": "2026-12-13T04:28:47.364343Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "original_document_title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-13T04:28:40.230781Z",
+          "exact_quote": "the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "Niet voldoende specifiek: Algemeen reisadvies is geen directe bevestiging van een afzonderlijke gebeurtenis.",
+          "claim_validated_as_fact": false,
+          "specificity_check": "downgraded"
+        }
+      ],
+      "summary_nl": "Gerelateerd officieel materiaal gevonden, maar geen specifieke bevestiging van deze nieuwsclaim.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Since 13 July, the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia. There is a heightened threat against airports, Saudi military and defence buildings, military bases, ports and energ"
+        },
+        {
+          "url": "https://www.gov.uk/guidance/employment-disputes-in-saudi-arabia",
+          "title": "Employment disputes in Saudi Arabia - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Employment disputes in Saudi Arabia"
+        }
+      ]
+    },
+    "99d2fcd204a4c6f7a0284097": {
+      "event_id": "99d2fcd204a4c6f7a0284097",
+      "checked_at": "2026-12-13T04:28:47.364366Z",
+      "version": "official-original-document-v1",
+      "research_status": "official_statement_located",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+          "original_document_title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlo",
+          "source_date": "Nov. 29, 2026",
+          "retrieved_at": "2026-12-13T04:28:41.607608Z",
+          "exact_quote": "U.S. Central Command (CENTCOM) forces struck an Iranian unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, Nov. 29.",
+          "relation": "direct_statement",
+          "older_document_than_claim": false,
+          "reason_nl": "De passage bevestigt dat de Amerikaanse strijdkrachten een Iraanse drone hebben aangevallen in de Straat van Hormuz, wat relevant is voor de claim over aanvallen in dat gebied.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De officiële tekst bevestigt dat Amerikaanse strijdkrachten een Iraanse drone hebben aangevallen in de Straat van Hormuz, wat de claim over aanvallen in dat gebied ondersteunt.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+          "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlo",
+          "source_publication_date": "Nov. 29, 2026",
+          "text_excerpt": "TAMPA, Fla. — U.S. Central Command (CENTCOM) forces struck an Iranian unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, Nov. 29."
+        },
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
+          "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
+          "source_publication_date": "Oct. 25, 2026",
+          "text_excerpt": "\"Today, primary transit routes in the Strait of Hormuz remain free and clear of Iranian sea mines thanks to incredible efforts by our people,\" said Cooper. \"We remain intensely focused on keeping commercial traffic flowing as we work with our teammat"
+        }
+      ]
     }
   },
   "usage_by_day": {
-    "2026-12-10": {
-      "claims_checked": 6,
-      "model_requests": 2,
-      "model_tokens": 3525
-    },
     "2026-12-11": {
       "claims_checked": 3,
       "model_requests": 1,
@@ -3974,6 +3959,11 @@
       "claims_checked": 3,
       "model_requests": 1,
       "model_tokens": 2353
+    },
+    "2026-12-13": {
+      "claims_checked": 3,
+      "model_requests": 1,
+      "model_tokens": 2222
     }
   },
   "last_error": null

@@ -1,6 +1,6 @@
 {
   "description": "AI classification based on unverified headlines only; NOT event verification or risk scoring",
-  "last_attempt_utc": "2026-12-12T09:36:34.642787Z",
+  "last_attempt_utc": "2026-12-13T04:28:23.627971Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "prompt_version": "headline-evaluation-v1",
@@ -12103,13 +12103,153 @@
       "model": "gpt-4o-mini",
       "prompt_version": "headline-evaluation-v1",
       "assessed_at": "2026-12-12T09:36:33.642480Z"
+    },
+    "d5a3ec90f4fe9b": {
+      "id": "d5a3ec90f4fe9b",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Houthi-drones zouden zijn afgevuurd op Saoedi-Arabië en zijn onderschept.",
+      "claimed_event_nl": "Houthi-drones zijn afgevuurd op Saoedi-Arabië.",
+      "reason_nl": "De claim betreft een militaire actie die kan bijdragen aan de spanningen in de regio.",
+      "limitations_nl": "De informatie is afkomstig van een niet-geverifieerde bron.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-13T04:28:17.073242Z"
+    },
+    "7d691eec9bc579": {
+      "id": "7d691eec9bc579",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "De Saoedi-Arabische coalitie zou Houthi-raketten en drones hebben onderschept.",
+      "claimed_event_nl": "Houthi-raketten en drones zijn onderschept door de Saoedi-Arabische coalitie.",
+      "reason_nl": "Dit kan de militaire spanningen in de regio verhogen.",
+      "limitations_nl": "De claim is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-13T04:28:17.073268Z"
+    },
+    "1e1644529134b4": {
+      "id": "1e1644529134b4",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "mixed",
+      "kind": "market_move",
+      "summary_nl": "De olieprijzen zouden zijn gedaald door de afzetting van Netanyahu en een resolutie om de oorlog tegen Iran te stoppen.",
+      "claimed_event_nl": "Olieprijzen zijn gedaald door politieke ontwikkelingen.",
+      "reason_nl": "De economische gevolgen van politieke veranderingen in de regio zijn relevant voor de markten.",
+      "limitations_nl": "De informatie is gebaseerd op speculatie en niet op feitelijke gegevens.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-13T04:28:17.073273Z"
+    },
+    "12875cf832734a": {
+      "id": "12875cf832734a",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Trump overweegt nieuwe aanvallen op Iran na een aanval op een olietanker in de Straat van Hormuz.",
+      "claimed_event_nl": "Trump overweegt nieuwe aanvallen op Iran.",
+      "reason_nl": "Dit kan leiden tot een escalatie van het conflict in de regio.",
+      "limitations_nl": "De claim is afkomstig van een niet-geverifieerde bron.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-13T04:28:17.073276Z"
+    },
+    "981c5240ce3bf7": {
+      "id": "981c5240ce3bf7",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "neutral",
+      "kind": "market_move",
+      "summary_nl": "De premies voor ruwe olie zouden zijn gedaald ondanks de sluiting van de Straat van Hormuz.",
+      "claimed_event_nl": "Premies voor ruwe olie zijn gedaald ondanks de sluiting van de Straat van Hormuz.",
+      "reason_nl": "Dit heeft implicaties voor de oliehandel en de marktreacties.",
+      "limitations_nl": "De informatie is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-13T04:28:17.073279Z"
+    },
+    "0f52942642cfac": {
+      "id": "0f52942642cfac",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "mixed",
+      "kind": "event_claim",
+      "summary_nl": "Iran zou een landelijke shutdown hebben bevolen om met stroomtekorten om te gaan.",
+      "claimed_event_nl": "Iran heeft een landelijke shutdown bevolen.",
+      "reason_nl": "Dit is relevant omdat het kan wijzen op interne problemen in Iran die invloed kunnen hebben op de regio.",
+      "limitations_nl": "De bron is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-13T04:28:22.627716Z"
+    },
+    "f9593ae21290e6": {
+      "id": "f9593ae21290e6",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Houthis claimen aanvallen op de haven van Jeddah en een Saoedische olie-pijpleiding.",
+      "claimed_event_nl": "Houthis hebben aanvallen uitgevoerd op Jeddah en een olie-pijpleiding.",
+      "reason_nl": "Dit is relevant vanwege de mogelijke escalatie van geweld in de regio en de impact op de olievoorziening.",
+      "limitations_nl": "De bron is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-13T04:28:22.627741Z"
+    },
+    "cffdcb321a4100": {
+      "id": "cffdcb321a4100",
+      "relevance": "unclear",
+      "importance": "medium",
+      "direction": "neutral",
+      "kind": "opinion",
+      "summary_nl": "De Iraakse premier pleit voor ontwapening van milities en federale controle na de terugtrekking van de VS.",
+      "claimed_event_nl": "De Iraakse premier heeft een pleidooi gedaan voor ontwapening van milities.",
+      "reason_nl": "Dit is onduidelijk omdat het een mening betreft en niet een directe gebeurtenis.",
+      "limitations_nl": "De bron is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-13T04:28:22.627745Z"
+    },
+    "d553a73ff7ec5e": {
+      "id": "d553a73ff7ec5e",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Trump zou Iran een ultimatum hebben gegeven om voor het nieuwe jaar een overeenkomst te bereiken, terwijl Iran zijn campagne tegen olie-uitvoer uitbreidt.",
+      "claimed_event_nl": "Trump heeft Iran een ultimatum gegeven.",
+      "reason_nl": "Dit is relevant omdat het kan leiden tot verhoogde spanningen tussen Iran en de VS, met gevolgen voor de regio.",
+      "limitations_nl": "De bron is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-13T04:28:22.627762Z"
     }
   },
   "usage_by_day": {
-    "2026-12-10": {
-      "requests": 3,
-      "total_tokens": 3905
-    },
     "2026-12-11": {
       "requests": 3,
       "total_tokens": 3961
@@ -12117,6 +12257,10 @@
     "2026-12-12": {
       "requests": 2,
       "total_tokens": 3040
+    },
+    "2026-12-13": {
+      "requests": 2,
+      "total_tokens": 2941
     }
   }
 }
