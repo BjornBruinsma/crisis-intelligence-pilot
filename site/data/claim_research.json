@@ -1,94 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-13T04:28:47.364393Z",
+  "last_attempt_utc": "2026-12-13T21:39:10.142744Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 21,
-  "active_checked": 5,
-  "direct_matches": 1,
+  "active_total": 24,
+  "active_checked": 6,
+  "direct_matches": 0,
   "contradictions": 1,
-  "requests_today": 3,
-  "model_requests_today": 1,
+  "requests_today": 6,
+  "model_requests_today": 2,
   "records": {
-    "a9a712da2eff8fdf81ca8c2c": {
-      "event_id": "a9a712da2eff8fdf81ca8c2c",
-      "checked_at": "2026-11-20T07:32:07.147641Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-          "original_document_title": "Bahrain travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-20T07:32:02.573634Z",
-          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage geeft aan dat Iran locaties die verband houden met de VS wil aanvallen, maar bevestigt niet specifiek de aanvallen op Bahrein.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De officiële teksten vermelden de intentie van Iran om Amerikaanse locaties te targeten, maar bieden geen bewijs voor de specifieke aanvallen op Bahrein.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-          "title": "Bahrain travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        },
-        {
-          "url": "https://www.gov.uk/check-mot-status",
-          "title": "Check the MOT status of a vehicle - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "If your vehicle is new, you must get an MOT test by the third anniversary of its registration."
-        }
-      ]
-    },
-    "8bb1a6dbf2198ad5acfb5ffc": {
-      "event_id": "8bb1a6dbf2198ad5acfb5ffc",
-      "checked_at": "2026-11-20T13:28:07.980587Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "De tekst beschrijft een eerdere inbeslagname van een tanker door Iran, maar biedt geen informatie over een recente aanval op een tanker nabij Oman.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 5,
-      "search_errors": [
-        "document: ValueError",
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/government/news/iran-tanker-seizure-uk-government-response",
-          "title": "Iran tanker seizure: UK government response - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "This page sets out our response to the situation in the Gulf after Iranian forces seized a British-flagged tanker, Stena Impero, in the Strait of Hormuz."
-        },
-        {
-          "url": "https://www.gov.uk/guidance/maritime-security",
-          "title": "Ship security - GOV.UKGOV.UK",
-          "source_publication_date": "2026-10-01T08:20:52Z",
-          "text_excerpt": "using effective communications with relevant authorities and reporting incidents before, during or after an attack"
-        }
-      ]
-    },
     "7eb004b4bf49dbcebcbdc8c4": {
       "event_id": "7eb004b4bf49dbcebcbdc8c4",
       "checked_at": "2026-11-23T13:34:22.642130Z",
@@ -3730,12 +3651,12 @@
     },
     "12b72c3d6bc5b705374f8e7d": {
       "event_id": "12b72c3d6bc5b705374f8e7d",
-      "checked_at": "2026-12-12T09:37:13.433573Z",
+      "checked_at": "2026-12-13T21:39:10.142716Z",
       "version": "official-original-document-v1",
       "research_status": "documents_found_unassessed",
       "verified_event": false,
       "official_matches": [],
-      "summary_nl": "Er zijn geen officiële verklaringen die de interceptie van Houthi-raketten of drones bij Riyadh bevestigen.",
+      "summary_nl": "De officiële teksten vermelden luchtaanvallen op Houthi-doelen en veiligheidsadviezen, maar bieden geen bevestiging van de interceptie van Houthi-raketten of drones gericht op Riyadh.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3947,6 +3868,94 @@
           "text_excerpt": "\"Today, primary transit routes in the Strait of Hormuz remain free and clear of Iranian sea mines thanks to incredible efforts by our people,\" said Cooper. \"We remain intensely focused on keeping commercial traffic flowing as we work with our teammat"
         }
       ]
+    },
+    "539f9625ae365296250fee83": {
+      "event_id": "539f9625ae365296250fee83",
+      "checked_at": "2026-12-13T21:39:10.142692Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
+          "original_document_title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
+          "source_date": "Oct. 25, 2026",
+          "retrieved_at": "2026-12-13T21:39:00.540041Z",
+          "exact_quote": "primary transit routes in the Strait of Hormuz remain free and clear of Iranian sea mines thanks to incredible efforts by our people",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "Deze passage bevestigt dat de belangrijkste transportroutes vrij zijn van mijnen, maar biedt geen bewijs voor de claim dat tankers mijnen hebben geraakt.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De officiële teksten bevestigen dat de Amerikaanse strijdkrachten actief betrokken zijn bij het voorkomen van mijnen in de Straat van Hormuz, maar er is geen bewijs dat vijf tankers mijnen hebben geraakt.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+          "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlo",
+          "source_publication_date": "Nov. 29, 2026",
+          "text_excerpt": "In August, U.S. forces struck two Iranian launchers on Larak Island that were loaded with rockets carrying sea mines. The strike occurred a week after CENTCOM completed clearing all international shipping routes in the Strait of Hormuz of IRGC mines,"
+        },
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
+          "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
+          "source_publication_date": "Oct. 25, 2026",
+          "text_excerpt": "\"Today, primary transit routes in the Strait of Hormuz remain free and clear of Iranian sea mines thanks to incredible efforts by our people,\" said Cooper. \"We remain intensely focused on keeping commercial traffic flowing as we work with our teammat"
+        }
+      ]
+    },
+    "7072c7177ed5faad262b6172": {
+      "event_id": "7072c7177ed5faad262b6172",
+      "checked_at": "2026-12-13T21:39:10.142710Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/government/news/uk-steps-up-response-to-renewed-houthi-aggression",
+          "original_document_title": "UK steps up response to renewed Houthi aggression - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-13T21:39:01.632680Z",
+          "exact_quote": "Action follows renewed Houthi aggression inside Yemen and strikes targeting Saudi Arabia civilian infrastructure.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "Deze passage verwijst naar Houthi-agressie en aanvallen op Saoedische infrastructuur, maar ondersteunt niet specifiek de claim over de interceptie van een drone.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De officiële teksten wijzen op Houthi-agressie en reisadviezen voor Yemen, maar bieden geen directe bevestiging van de interceptie van een drone boven Riyadh.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/yemen",
+          "title": "Yemen travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "FCDO advises against all travel to Yemen, including Socotra Island"
+        },
+        {
+          "url": "https://www.gov.uk/government/news/uk-steps-up-response-to-renewed-houthi-aggression",
+          "title": "UK steps up response to renewed Houthi aggression - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Action follows renewed Houthi aggression inside Yemen and strikes targeting Saudi Arabia civilian infrastructure."
+        }
+      ]
     }
   },
   "usage_by_day": {
@@ -3961,9 +3970,9 @@
       "model_tokens": 2353
     },
     "2026-12-13": {
-      "claims_checked": 3,
-      "model_requests": 1,
-      "model_tokens": 2222
+      "claims_checked": 6,
+      "model_requests": 2,
+      "model_tokens": 4523
     }
   },
   "last_error": null

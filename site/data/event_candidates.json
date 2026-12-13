@@ -1,47 +1,56 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-13T04:28:27.974003Z",
-  "fingerprint": "f7ad0578d5b9559913ddb131",
+  "last_attempt_utc": "2026-12-13T21:38:48.494500Z",
+  "fingerprint": "6a292f244da49da098191635",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
-  "input_candidate_count": 23,
-  "event_candidate_count": 21,
+  "input_candidate_count": 25,
+  "event_candidate_count": 24,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
-    "model_pair_proposals": 6,
-    "accepted_pair_connections": 2,
-    "rejected_pair_proposals": 4,
+    "model_pair_proposals": 2,
+    "accepted_pair_connections": 1,
+    "rejected_pair_proposals": 1,
     "multi_claim_groups": 1,
-    "claims_in_multi_groups": 3,
+    "claims_in_multi_groups": 2,
     "all_input_ids_retained": true,
-    "auditor_approved_pairs": 2,
+    "auditor_approved_pairs": 1,
     "rule_rejected_pairs": 0,
     "unreviewed_pair_proposals": 0,
     "veto_examples": [],
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-13T04:28:27.974003Z",
+    "recorded_at": "2026-12-13T21:38:48.494500Z",
     "groups": [
       {
         "ids": [
-          "d5a3ec90f4fe9b",
-          "7d691eec9bc579",
-          "db0eb3cd557d92"
+          "413733d081875b"
         ],
-        "label_nl": "Claim: Middle East latest: Houthi drones fired towards Saudi Arabia intercepted - The National",
+        "label_nl": "Claim: Live: Houthi drone intercepted over Riyadh as Yemen fighting kills dozens - Middle East Eye",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
       },
       {
         "ids": [
           "6747444f623b82"
         ],
         "label_nl": "Claim: Hopes for Middle East peace grow with Israel and Lebanon eyeing ceasefire - DD News",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "db0eb3cd557d92"
+        ],
+        "label_nl": "Claim: Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh - Yahoo News Singapore",
         "actor": "",
         "action": "",
         "place": "",
@@ -94,9 +103,9 @@
       },
       {
         "ids": [
-          "c2cb51805ad9c1"
+          "c0eeae0081e246"
         ],
-        "label_nl": "Claim: Explainer : What behind frequent tanker attacks in Strait of Hormuz",
+        "label_nl": "Claim: Houthis blame Saudi forces for deadly prison strike",
         "actor": "",
         "action": "",
         "place": "",
@@ -105,9 +114,9 @@
       },
       {
         "ids": [
-          "12875cf832734a"
+          "f052c384af1f92"
         ],
-        "label_nl": "Claim: Trump Weighs New Iran Strikes As Another Oil Tanker Is Hit In Strait Of Hormuz - Tampa Free Press",
+        "label_nl": "Claim: Yemen blames Houthis for Aden attack after suspected Iranian arms seizure - Bol News",
         "actor": "",
         "action": "",
         "place": "",
@@ -119,6 +128,17 @@
           "c29571a50ef8a5"
         ],
         "label_nl": "Claim: Iraq Proposes Regional Diplomatic Initiative to Facilitate Iran-US Negotiations - The Diplomatic Insight",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "7d691eec9bc579"
+        ],
+        "label_nl": "Claim: Saudi-led coalition intercepts Houthi missiles, drones - Inquirer.net",
         "actor": "",
         "action": "",
         "place": "",
@@ -171,9 +191,21 @@
       },
       {
         "ids": [
-          "0f52942642cfac"
+          "06df3f467e6c4b",
+          "9c64c55714a435"
         ],
-        "label_nl": "Claim: Iran Orders Another Nationwide Shutdown to Deal with Power Shortages",
+        "label_nl": "Claim: Five tankers strike mines in Strait of Hormuz",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
+      },
+      {
+        "ids": [
+          "97597e768dd199"
+        ],
+        "label_nl": "Claim: Eisenkot may offer Trump new path to Gaza and Iran diplomacy - Howl.Link",
         "actor": "",
         "action": "",
         "place": "",
@@ -182,9 +214,9 @@
       },
       {
         "ids": [
-          "f9593ae21290e6"
+          "8bea31881d2c23"
         ],
-        "label_nl": "Claim: Houthis claim strikes on Jeddah port, Saudi oil pipeline as Yemen violence flares - The News Pakistan",
+        "label_nl": "Claim: Houthi missiles target Riyadh after evacuation warnings for Saudi capital - Türkiye Today",
         "actor": "",
         "action": "",
         "place": "",
@@ -193,9 +225,9 @@
       },
       {
         "ids": [
-          "2919886d4fa79e"
+          "67074a26700de8"
         ],
-        "label_nl": "Claim: Iran negotiator says he ordered US warship strike amid high-stakes peace negotiations with JD Vance - New York Post",
+        "label_nl": "Claim: Oil prices plunge to four-month lows as investors bet on Iran war deescalation - Yahoo Finance",
         "actor": "",
         "action": "",
         "place": "",
@@ -237,9 +269,9 @@
       },
       {
         "ids": [
-          "cffdcb321a4100"
+          "6fa32e2399d19a"
         ],
-        "label_nl": "Claim: Iraq Prime Minister Pushes Militia Disarmament And Federal Control After US Counter - ISIS Withdrawal - OpEd",
+        "label_nl": "Claim: تراجع تدفقات مضيق هرمز 37% وتهديدات إيرانية للفجيرة · دايلي بيروت - Daily Beirut",
         "actor": "",
         "action": "",
         "place": "",
@@ -248,9 +280,9 @@
       },
       {
         "ids": [
-          "d553a73ff7ec5e"
+          "9be74410098db9"
         ],
-        "label_nl": "Claim: Trump Gave Iran Until the New Year to Reach an Agreement. Tehran Is Expanding Its Campaign Against Oil Leaving the Persian Gulf - National Security Journal",
+        "label_nl": "Claim: Houthis Say Saudi Strike Killed 6 Children - ETV Bharat",
         "actor": "",
         "action": "",
         "place": "",
@@ -259,54 +291,53 @@
       }
     ],
     "input_claim_ids": [
-      "d5a3ec90f4fe9b",
+      "413733d081875b",
       "6747444f623b82",
-      "7d691eec9bc579",
+      "db0eb3cd557d92",
       "1e1644529134b4",
       "c5873c11de6a7e",
       "e38cca77810bce",
       "5c8bd7d4275e50",
-      "c2cb51805ad9c1",
-      "12875cf832734a",
+      "c0eeae0081e246",
+      "f052c384af1f92",
       "c29571a50ef8a5",
-      "db0eb3cd557d92",
+      "7d691eec9bc579",
       "4fced75c231338",
       "981c5240ce3bf7",
       "3ae6da5d473969",
       "6804b1dd38f599",
-      "0f52942642cfac",
-      "f9593ae21290e6",
-      "2919886d4fa79e",
+      "06df3f467e6c4b",
+      "9c64c55714a435",
+      "97597e768dd199",
+      "8bea31881d2c23",
+      "67074a26700de8",
       "383f4547f0e939",
       "a85366bf86f2f0",
       "a07cfc1bcd2e50",
-      "cffdcb321a4100",
-      "d553a73ff7ec5e"
+      "6fa32e2399d19a",
+      "9be74410098db9"
     ]
   },
   "official_sources_available": 15,
-  "direct_official_match_count": 1,
+  "direct_official_match_count": 0,
   "events": [
     {
-      "id": "a9b0e997112a7a18a893b211",
-      "label_nl": "Claim: Middle East latest: Houthi drones fired towards Saudi Arabia intercepted - The National",
+      "id": "539f9625ae365296250fee83",
+      "label_nl": "Claim: Five tankers strike mines in Strait of Hormuz",
       "headline_claim_ids": [
-        "d5a3ec90f4fe9b",
-        "7d691eec9bc579",
-        "db0eb3cd557d92"
+        "06df3f467e6c4b",
+        "9c64c55714a435"
       ],
       "headline_claims": [
-        "Middle East latest: Houthi drones fired towards Saudi Arabia intercepted - The National",
-        "Saudi-led coalition intercepts Houthi missiles, drones - Inquirer.net",
-        "Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh - Yahoo News Singapore"
+        "Five tankers strike mines in Strait of Hormuz",
+        "Three oil tankers escorted by US aircraft strike sea mines in Strait of Hormuz - UkrMedia News"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbDlXaGlPdnNhamxmQmNsM0VNNV9lVjFaeG80dEN6ZzVQZ2lvYkVtTTVVSkh6TEVKQVZ3bzdJdVdNUGNFcC0xa25XVVhGVy15Tl9rS0MxanBYM0ZzQWJVUDJHcGVrVUF2NlFnSl9LWTBhTlE4UHZUQmlhX1phLVUzYkVEbkxDcHc3SktoRHlHZXNQNVNXUGpn?oc=5",
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2QtX01uYkg0X2RjMno2VmQzYU1vOG04dERDQ25oWUVDejctbDExZGtDWGtSS2FCSW5MLXRoenczMEdsOTNPbW8zWWoyX2w5VWZsX1ZjY1ozeEkxVTZSUXI1dldNWTJrZUl5NzRuRDRua2lxVmx4QWZmN1lDVDJ4LXE2ZTRTM3c3T0pzdnY5cExEaHhTMUHSAZsBQVVfeXFMT1dKZkdTUFRINm1xWWQtQ1FtelpVQ1FndFJqdnNKSHNzUlJsbU10NThKek1FTlE0al9rWlJ1TFVNb3ZuSk9kWFhqX3dVdXRVNWw4RXNEOVF0NmtnWFhBemlpSnVRaHlGTXJmT3A5NUJTY2swcWhiOEhDeEVpVC16WEIzZlZyQV9Ydzk4bVJtTDNvSlZOcC0tOHUtWW8?oc=5",
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZUpmTHVNRURZS210X0hmVE5PUjdkbGFGSEIyQUxyZXVHQkQ4Sy01TGZhazhmR2N6TVFTdVEyMi1hZ3dzeC1QdGwteTZzVjlRbE9qV1FRRFNXMFpxcWV3Y0FxWHRST3AyUHlkWXpxOXN1VF9QTUhFSWp5cy1hdm1sSQ?oc=5"
+        "https://www.straitstimes.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRUJDNTJPNUxSUnF5dmZjRDBpakJ5VkZsZEtCN014cHdLTS02UlZjVVNSbHBncUJmQzZCbFVnY1cxWDdKdldhWWFla21aMlJMQms0WUhsdlVjZHgzckh6QTlkZWVKVk1peEYtZDdqazhjOXNWWlgxVlptdk5ZOEk0dVo1NXByNXJM?oc=5"
       ],
-      "article_group_count": 3,
-      "news_url_count": 3,
+      "article_group_count": 2,
+      "news_url_count": 2,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -314,16 +345,61 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p6",
-        "exact_excerpt": "King Khalid International Airport was struck by a missile on 10 October 2026.",
-        "relation": "supports_specific_claim",
-        "reason_nl": "Deze passage bevestigt dat er een aanval heeft plaatsgevonden op King Khalid International Airport op 10 oktober 2026.",
-        "automatic_match_only": true
-      },
-      "research_status": "potential_primary_text_match_needs_review",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "7072c7177ed5faad262b6172",
+      "label_nl": "Claim: Live: Houthi drone intercepted over Riyadh as Yemen fighting kills dozens - Middle East Eye",
+      "headline_claim_ids": [
+        "413733d081875b"
+      ],
+      "headline_claims": [
+        "Live: Houthi drone intercepted over Riyadh as Yemen fighting kills dozens - Middle East Eye"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2dqR0tHT2ZrV1FKNmI1RXVhS0lqYjVZdjFxeUVrcjJVOHNPLXBTNzcyVmg3WjdDUWtQZk5pX3dESWxKRWFfMmRfNk55THhpNm52TVZ6SjVQdkx6cFhCN2swaWprVU94ZTBSWThiY0VSbXJfYTJKUFNpSzBWUUxMMXNiUS1wenJsOU80YWt4VjBTSVAtcHc?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "12b72c3d6bc5b705374f8e7d",
+      "label_nl": "Claim: Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh - Yahoo News Singapore",
+      "headline_claim_ids": [
+        "db0eb3cd557d92"
+      ],
+      "headline_claims": [
+        "Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh - Yahoo News Singapore"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZUpmTHVNRURZS210X0hmVE5PUjdkbGFGSEIyQUxyZXVHQkQ4Sy01TGZhazhmR2N6TVFTdVEyMi1hZ3dzeC1QdGwteTZzVjlRbE9qV1FRRFNXMFpxcWV3Y0FxWHRST3AyUHlkWXpxOXN1VF9QTUhFSWp5cy1hdm1sSQ?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd05aU1Q3VUhNOW04am83SUlITUJEOE05eW83UEpKdzBCakxaeXpqQkRsWDZUVDVvLTdQdEpBaEhNeDZpNUNVSkZJM0RrNFdLaHE3REdnajRWM0hRS044b3dKWFA4WDJGVlo5cURvazdCdS1hMEt0cUF5d0daSkF4Tm1WWVRQTGczdk82TTZDRGVhNDVOWGM5X2F2bmtlZEZOcVY3bVhNRF9MYkxiUWfSAcMBQVVfeXFMUGF5ckFFTjd6MXNIbVQ3cWp5TjR5bUpPVGNfVlk1Qm1aRXF3ZFVkeVZjOHR6d2ZNRHprby1JM1VGcGpsOGhqTFktbWhXQ1p3Z1VFYldQcncwc2JmMjM2T1ZfU3l1Y0xneWY5UjhYdUl3MklyTWNtZVpiQzBYbGJVel9aeFZ6d2k2OGFvSG9YZVpmbnNTSkl6aDRadmg3eEhDRzY1ZGhjSWx1dERfMGI5TFRMNS1BMXhnOXM3eUwtUnZNTXlz?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 2,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -380,16 +456,16 @@
       "probability_estimate": null
     },
     {
-      "id": "99d2fcd204a4c6f7a0284097",
-      "label_nl": "Claim: Trump Weighs New Iran Strikes As Another Oil Tanker Is Hit In Strait Of Hormuz - Tampa Free Press",
+      "id": "b9c3728f7d6fbeba7b9571a1",
+      "label_nl": "Claim: Saudi-led coalition intercepts Houthi missiles, drones - Inquirer.net",
       "headline_claim_ids": [
-        "12875cf832734a"
+        "7d691eec9bc579"
       ],
       "headline_claims": [
-        "Trump Weighs New Iran Strikes As Another Oil Tanker Is Hit In Strait Of Hormuz - Tampa Free Press"
+        "Saudi-led coalition intercepts Houthi missiles, drones - Inquirer.net"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSlAtTXZyellza29tOE9KQnNYVHJKVnZ3TlhZR3RFN2NOVm5HR0NfSUQwQVJneThJdXNKREhhS0w3QzFSYkNTMU1zbEhKUWQ2cFlZTkVIelRDZ0h1QUVKTlRIUWY3WnZJZUhsSU1SVHp6YlVZRGl2NUdXWGV3bGhzYjdSYVV2YVV0aWpsOU1LU1NCZzVsT191enF5NFRJUS1YZERvdDl3?oc=5"
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2QtX01uYkg0X2RjMno2VmQzYU1vOG04dERDQ25oWUVDejctbDExZGtDWGtSS2FCSW5MLXRoenczMEdsOTNPbW8zWWoyX2w5VWZsX1ZjY1ozeEkxVTZSUXI1dldNWTJrZUl5NzRuRDRua2lxVmx4QWZmN1lDVDJ4LXE2ZTRTM3c3T0pzdnY5cExEaHhTMUHSAZsBQVVfeXFMT1dKZkdTUFRINm1xWWQtQ1FtelpVQ1FndFJqdnNKSHNzUlJsbU10NThKek1FTlE0al9rWlJ1TFVNb3ZuSk9kWFhqX3dVdXRVNWw4RXNEOVF0NmtnWFhBemlpSnVRaHlGTXJmT3A5NUJTY2swcWhiOEhDeEVpVC16WEIzZlZyQV9Ydzk4bVJtTDNvSlZOcC0tOHUtWW8?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -432,42 +508,16 @@
       "probability_estimate": null
     },
     {
-      "id": "278b2e9633bb6b62e28f3409",
-      "label_nl": "Claim: Houthis claim strikes on Jeddah port, Saudi oil pipeline as Yemen violence flares - The News Pakistan",
+      "id": "597df2c2a436a515e969b5bc",
+      "label_nl": "Claim: Houthi missiles target Riyadh after evacuation warnings for Saudi capital - Türkiye Today",
       "headline_claim_ids": [
-        "f9593ae21290e6"
+        "8bea31881d2c23"
       ],
       "headline_claims": [
-        "Houthis claim strikes on Jeddah port, Saudi oil pipeline as Yemen violence flares - The News Pakistan"
+        "Houthi missiles target Riyadh after evacuation warnings for Saudi capital - Türkiye Today"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVZPbzVzTXozUFFib0VLbXdZSkloak5uRmVsTlloWEgyYnFsamJ1cU1Pdkl1Qlh1bGNuRXJuT2F5RkFlaU0zbHlERHZnODVGTDBFbHFpbGVyNEhJUEVYaXVYQzBVX0lubFFmaGlJcTY2QlZMeDBqay1sM3kxWDB4b3dzd0dGOThINktTMGdBUWNSazBYVmdsX2JFaHZFNGFaR0p6RDlFUWJfTC1hRUhHVmFzcWtQclVT?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "987c4aaaab619ee0600043dd",
-      "label_nl": "Claim: Iran negotiator says he ordered US warship strike amid high-stakes peace negotiations with JD Vance - New York Post",
-      "headline_claim_ids": [
-        "2919886d4fa79e"
-      ],
-      "headline_claims": [
-        "Iran negotiator says he ordered US warship strike amid high-stakes peace negotiations with JD Vance - New York Post"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM1NydEdYM21PTzRtc2NQYk5JRzVOQkNjSUs1NVF4V2V6TWp0cGx3LXphMjl1WUdrNGJwQWtSeXZIZ3paMTdBakxCdXBnR09xTUltLVJfTjFaUHRoWkxSaHpyRzQ0eTI4UU85X0ZsZVBialY0czdwdWVWS1puZTdrMHc1ekhwaTFKVTNIeTE0d0h4UHcwbG5jMWZWbmgwd3JCUXZPNGtESm14ZzBzMU1wYV8zYjlmXzZvV3RUVkhHOE5mZW95NGc?oc=5"
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd2ZOdWVjcnFHY3dwTTlPcTdTSWpYTmJ3TlVSbFY4RGI1bmJQVERPV0gyT21NZmF6X2liVG8xVV9odzhFdmV6THJPc2JSd3llWHYxYmdrWDlqVC14OE9aYVhHYXlQakVmNTk0LXdOdUhoYlpUMDBId241Y0kzSGNwb2VGQ285SkpHZkk4TnM3MFI4Y2phdVExTVZxLTc5QS1zdHY2Q3BqRFlBdWc0QlpTR2h3T1dIbTVk?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -536,16 +586,16 @@
       "probability_estimate": null
     },
     {
-      "id": "603c7b4b0f23ce5b942edd59",
-      "label_nl": "Claim: Trump Gave Iran Until the New Year to Reach an Agreement. Tehran Is Expanding Its Campaign Against Oil Leaving the Persian Gulf - National Security Journal",
+      "id": "b474b1999760f825c5da8530",
+      "label_nl": "Claim: Houthis Say Saudi Strike Killed 6 Children - ETV Bharat",
       "headline_claim_ids": [
-        "d553a73ff7ec5e"
+        "9be74410098db9"
       ],
       "headline_claims": [
-        "Trump Gave Iran Until the New Year to Reach an Agreement. Tehran Is Expanding Its Campaign Against Oil Leaving the Persian Gulf - National Security Journal"
+        "Houthis Say Saudi Strike Killed 6 Children - ETV Bharat"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYkh0QkJkMl9hc0pCT2NoU2FtUXA0dFhqcDBvWjZuQUJrM0wzYzRnbVZ0UFJINkJIYVhxcGtOSk9ZMTl0SXRfTEJ3amxqTURQdWk1c2pKZ2taNVhzX0VURnd3anlKSl9SQzZDUmoycklsWklrS1d2d0ZPZjc2bUlKa1Zaa0R1SFVJcVV1aU9HVl9EWktFSFF4S2lmbm03NzhHVTlUUFp5dkl4VWdIMjA3Zi14NlpHTEtUd05RWlFWMVZmYzJETV95MVJ6ZmhCQzNjdGZCZXB1cVp4dm96RDJwbnltSVBTeDhZaXpwSTZBc3kxbkJwTUE?oc=5"
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPemRMalJKY25KMTliaU1HUzJsZlFnM25Dc29weFZNaUxMZUFVNjhHNms4M2R6Qmh3aUpDRFJUdGlJRVp6RXhiUV9EVVlYV01rLU9fU3VqMDJfaThkOURDWUtfM2F0clFvTE1lY1IzMGF5UHRKWGVxcDN3SXdiM1B5VmpCdVdjakxBakl0LXVSeERrSFMybHM0S2ZxMWM2QmfSAaQBQVVfeXFMTV9wb21KbExnMXFpdFhuN3ZMTXY4Nm1ySkFzeVlyeGFtTjJZSHdjTDlmd25wV0pPRFpQQVFPVjMzQmdGT2lZWjRjNU9yVGtOUTNpcmFBd0VqQXk1RWFaS1ZCNFFjTVd4MFE3QWZnbTNPdFM1YzB4d3YtaTJDUkJlN0xETTVkaXdJZDJuVU9ha3RrUUJLUWhmSDlfTU9UNHNEZThlWGo?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -640,21 +690,47 @@
       "probability_estimate": null
     },
     {
-      "id": "1f0aef9894723a877aa84721",
-      "label_nl": "Claim: Explainer : What behind frequent tanker attacks in Strait of Hormuz",
+      "id": "495cb46f950c69e3a16074fe",
+      "label_nl": "Claim: Houthis blame Saudi forces for deadly prison strike",
       "headline_claim_ids": [
-        "c2cb51805ad9c1"
+        "c0eeae0081e246"
       ],
       "headline_claims": [
-        "Explainer : What behind frequent tanker attacks in Strait of Hormuz"
+        "Houthis blame Saudi forces for deadly prison strike"
       ],
       "related_news_links": [
-        "http://www.iraqsun.com/news/279492391/explainer-what-behind-frequent-tanker-attacks-in-strait-of-hormuz",
-        "http://www.laosnews.net/news/279492391/explainer-what-behind-frequent-tanker-attacks-in-strait-of-hormuz",
-        "http://www.russiaherald.com/news/279492391/explainer-what-behind-frequent-tanker-attacks-in-strait-of-hormuz"
+        "http://www.bangladeshsun.com/news/279500153/houthis-blame-saudi-forces-for-deadly-prison-strike",
+        "http://www.orlandoecho.com/news/279500153/houthis-blame-saudi-forces-for-deadly-prison-strike",
+        "http://www.saltlakecitysun.com/news/279500153/houthis-blame-saudi-forces-for-deadly-prison-strike"
       ],
       "article_group_count": 1,
       "news_url_count": 3,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "3b7a96fba934fd5248e2afb0",
+      "label_nl": "Claim: Yemen blames Houthis for Aden attack after suspected Iranian arms seizure - Bol News",
+      "headline_claim_ids": [
+        "f052c384af1f92"
+      ],
+      "headline_claims": [
+        "Yemen blames Houthis for Aden attack after suspected Iranian arms seizure - Bol News"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeFJyb3lIMWVQcWE3U0dybll3WTF2Wk1FLW5vMnlieEp4MFlyUS1uWnNTamY5em1SLWRiRjRDQmZVNUhxYkpOYUVaU01GNlBBS3k1TjBVV2VtcW05OUdMSGRNUkMtNFR3QXE2TU5sUFRQTzNMWGdseEFSUFd4M0I0a1pfLTdsS056OGtick5wd1gtX1dPUHgwNnRMYW1qbHVYQWItQWNR?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -772,16 +848,42 @@
       "probability_estimate": null
     },
     {
-      "id": "bb006458bf261904fc3f5aac",
-      "label_nl": "Claim: Iran Orders Another Nationwide Shutdown to Deal with Power Shortages",
+      "id": "280eb4f8a14f92c62aa4de93",
+      "label_nl": "Claim: Eisenkot may offer Trump new path to Gaza and Iran diplomacy - Howl.Link",
       "headline_claim_ids": [
-        "0f52942642cfac"
+        "97597e768dd199"
       ],
       "headline_claims": [
-        "Iran Orders Another Nationwide Shutdown to Deal with Power Shortages"
+        "Eisenkot may offer Trump new path to Gaza and Iran diplomacy - Howl.Link"
       ],
       "related_news_links": [
-        "https://www.breitbart.com/national-security/2026/12/11/iran-orders-another-nationwide-shutdown-to-deal-with-power-shortages/"
+        "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9jX2Q3cnh0amt3ZFR3NGVQa25kaS1YSF84SUVncm1xY19zREtNWXJmX1lHNmFaTzFWajNR?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "c6ca6bcb9310ba0d84c9ca98",
+      "label_nl": "Claim: Oil prices plunge to four-month lows as investors bet on Iran war deescalation - Yahoo Finance",
+      "headline_claim_ids": [
+        "67074a26700de8"
+      ],
+      "headline_claims": [
+        "Oil prices plunge to four-month lows as investors bet on Iran war deescalation - Yahoo Finance"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUg3anlYN0ltM0Q0SzNuWFl5RnFKLUgwMmRzT1hIcFJlVkVLTVVWRVFyU0QtYzBJbGFkMG5NQ241T2gybVVHU2ZjdkhiUE1LYXJONzJHQi1qQmJCRnU4LVNIQnhZb2dWTzN3MmU0SzVIMWd1Vm55cjV5cGZmZTlTYUU3dHdaaDhmT041ZngwS3RxdUhTVHg0OEpta2xfWlB5X2sxdEhB?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -824,16 +926,16 @@
       "probability_estimate": null
     },
     {
-      "id": "af87d0d50ba4f8162095875f",
-      "label_nl": "Claim: Iraq Prime Minister Pushes Militia Disarmament And Federal Control After US Counter - ISIS Withdrawal - OpEd",
+      "id": "4c750a026daef8a2c9c30088",
+      "label_nl": "Claim: تراجع تدفقات مضيق هرمز 37% وتهديدات إيرانية للفجيرة · دايلي بيروت - Daily Beirut",
       "headline_claim_ids": [
-        "cffdcb321a4100"
+        "6fa32e2399d19a"
       ],
       "headline_claims": [
-        "Iraq Prime Minister Pushes Militia Disarmament And Federal Control After US Counter - ISIS Withdrawal - OpEd"
+        "تراجع تدفقات مضيق هرمز 37% وتهديدات إيرانية للفجيرة · دايلي بيروت - Daily Beirut"
       ],
       "related_news_links": [
-        "https://www.eurasiareview.com/13122026-iraqs-prime-minister-pushes-militia-disarmament-and-federal-control-after-us-counter-isis-withdrawal-oped/"
+        "https://news.google.com/rss/articles/CBMipgVBVV95cUxQby02dm8wbVhFTXA5VXMwV0Y2ZVRtOENFUl92dUFGaUNQV0VvRFYwY042YjVyaHNqTURvSWhXRmh5ZkNxc1h0d1VsR2U4MXNiWHpnTEhpc2ZGUnlpYXpRbzZRV1RobUEyR3ZrSUlHY1VrdWFjWDhrUlQyd2VZVEstS2MyTnhZRW9GbEdFUkJqOTUtTWlYdmxzNnA2UGMxSEVheEtLdEwzLUdpUUNMRG1pbGI3UlZ2Q2xNYWNpNVJqY0t0dlNpMGZ3YV9xVk5pcXc2S3k1c25ibkJ3UkZreWZzUkI1czZXV3JVTDJ6TVpSSkkyT1FaN2hhZzlndFNBS04zRHBqQzA3RnFxU000eDVDekhLbDhOT051MUtRZkFCSnNucnZ4SnhPekI3eEhfbzVwNFppNFgtd2J0ekozNE5PNWdKWThKdnByTzN2MDFzUUdpMVJvNklRY28yZ1U2bFZVOVlBV2dFVW05aWhzR1Y0ZmJqZkNhQjhmcmNGTVB4dmcyTkVlQng2bFBzNG5ucXBnZnk4RkVUZUxaNHNNWnhGdE5PZW1nZ0hmeWxvQXR2Y0lsckVNWHpOOWdTeVc4MjRIZEpRaHNUWDZVVHFfN0NZVE12S1NodzlRelQ2SDIyaGRMeUZDcU1palhUc25zZ0RZblVoU0wwQWl0ZVc3djY2TGI5VExfWk9ZMHdBemdxeXRSbTJfX1N3VE9vRGR5Y0dIRzhENWRrZXZaa25XcEdfR2hvdnEzdkNncUJ4LUVndjhpMUpvTmV6OVkxQXM4M1loUWZkb1ZJVUFvQXEtZkhWTlNPcWN5OFh0XzBGMEhNRzUzbVdIUUc4TnJ1R1JiUW1RQnNYOGtjakE1Nzdza2VpVTRPbkJCczh5eE1JQ0VMYW15SVQyWkE?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -860,8 +962,8 @@
       "total_tokens": 10381
     },
     "2026-12-13": {
-      "requests": 3,
-      "total_tokens": 8606
+      "requests": 6,
+      "total_tokens": 17079
     }
   }
 }
