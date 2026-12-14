@@ -1,104 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-13T21:39:10.142744Z",
+  "last_attempt_utc": "2026-12-14T14:08:39.785720Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 24,
-  "active_checked": 6,
+  "active_total": 22,
+  "active_checked": 4,
   "direct_matches": 0,
-  "contradictions": 1,
-  "requests_today": 6,
-  "model_requests_today": 2,
+  "contradictions": 0,
+  "requests_today": 3,
+  "model_requests_today": 1,
   "records": {
-    "7eb004b4bf49dbcebcbdc8c4": {
-      "event_id": "7eb004b4bf49dbcebcbdc8c4",
-      "checked_at": "2026-11-23T13:34:22.642130Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "De documenten bevatten geen relevante informatie over de specifieke aanvallen van Saoedi-Arabië op een haven in Jemen.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/government/publications/yemen-country-policy-and-information-notes",
-          "title": "Yemen: country policy and information notes - GOV.UKGOV.UK",
-          "source_publication_date": "2025-03-31T14:11:12Z",
-          "text_excerpt": "Yemen: country policy and information notes"
-        },
-        {
-          "url": "https://www.gov.uk/government/news/yemen-joint-communique-signed-at-un-general-assembly",
-          "title": "Yemen joint communiqué, signed at UN General Assembly 2019 - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The Group emphasises the need for de-escalation and efforts by all parties to ensure that the conflict in Yemen is not further drawn into growing regional tensions. In this regard, the Group condemns in the strongest terms the increased intensity of "
-        }
-      ]
-    },
-    "97361ea04c61a12479e71e63": {
-      "event_id": "97361ea04c61a12479e71e63",
-      "checked_at": "2026-11-21T07:28:08.499953Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-          "original_document_title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-21T07:28:00.236498Z",
-          "exact_quote": "the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia.",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt dat de Houthis aanvallen hebben uitgevoerd op verschillende locaties in Saoedi-Arabië, maar het ondersteunt niet specifiek de bewering over dreigementen om havens te bombarderen.",
-          "claim_validated_as_fact": false
-        },
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/yemen",
-          "original_document_title": "Yemen travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-21T07:28:00.379410Z",
-          "exact_quote": "the Houthis have launched air strikes against Saudi territory and Saudi shipping vessels in the Red Sea.",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "Deze passage bevestigt dat de Houthis luchtaanvallen hebben uitgevoerd op Saoedi-Arabië, maar biedt geen bewijs voor de specifieke dreigementen over havens.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De officiële teksten bevestigen dat de Houthis aanvallen hebben uitgevoerd op Saoedi-Arabië, maar er is geen specifieke vermelding van dreigementen om havens te bombarderen.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 4,
-      "search_errors": [
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Since 13 July, the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia. There is a heightened threat against airports, Saudi military and defence buildings, military bases, ports and energ"
-        },
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/yemen",
-          "title": "Yemen travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Since July 2026, the Houthis have launched air strikes against Saudi territory and Saudi shipping vessels in the Red Sea. There is an ongoing risk of further military escalation, including in Yemen and the Red Sea, which could occur at short notice."
-        }
-      ]
-    },
     "b87d9c04d906f0d50efb89cb": {
       "event_id": "b87d9c04d906f0d50efb89cb",
       "checked_at": "2026-11-21T07:28:08.499984Z",
@@ -3683,35 +3594,12 @@
     },
     "8dbca22620afcbc7e178abe5": {
       "event_id": "8dbca22620afcbc7e178abe5",
-      "checked_at": "2026-12-12T09:37:13.433595Z",
+      "checked_at": "2026-12-14T14:08:39.785689Z",
       "version": "official-original-document-v1",
-      "research_status": "conflicting_official_statement",
+      "research_status": "documents_found_unassessed",
       "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
-          "original_document_title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlo",
-          "source_date": "Nov. 29, 2026",
-          "retrieved_at": "2026-12-12T09:37:07.894207Z",
-          "exact_quote": "Primary transit routes through the Strait of Hormuz remain clear of sea mines.",
-          "relation": "conflicting_statement",
-          "older_document_than_claim": false,
-          "reason_nl": "Deze passage stelt dat de transitroutes vrij zijn van mijnen, wat tegen de claim ingaat dat Iran controle heeft.",
-          "claim_validated_as_fact": false
-        },
-        {
-          "source_url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
-          "original_document_title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
-          "source_date": "Oct. 25, 2026",
-          "retrieved_at": "2026-12-12T09:37:07.952329Z",
-          "exact_quote": "the United States and regional partners control the international waterway",
-          "relation": "conflicting_statement",
-          "older_document_than_claim": false,
-          "reason_nl": "Deze passage bevestigt dat de VS en regionale partners de controle hebben over de waterweg, wat de claim van Iran tegenspreekt.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "Officiële verklaringen bevestigen dat de VS en regionale partners de controle over de Straat van Hormuz hebben, wat de claim van Iran tegenspreekt.",
+      "official_matches": [],
+      "summary_nl": "De VS hebben een Iraanse drone vernietigd die probeerde zeemijnen te leggen, wat de claim van Iran over controle over de Straat van Hormuz tegenspreekt.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3956,14 +3844,97 @@
           "text_excerpt": "Action follows renewed Houthi aggression inside Yemen and strikes targeting Saudi Arabia civilian infrastructure."
         }
       ]
+    },
+    "fe94a3cf2f56e886f38179b9": {
+      "event_id": "fe94a3cf2f56e886f38179b9",
+      "checked_at": "2026-12-14T14:08:39.785659Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+          "original_document_title": "Kuwait travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-14T14:08:28.658213Z",
+          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "De passage vermeldt de intentie van Iran om locaties te targeten, maar bevestigt niet specifiek een aanval op een Amerikaanse militaire faciliteit in Koeweit.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "Iran heeft aangegeven locaties te willen targeten die geassocieerd zijn met de VS en Israël, maar er is geen specifieke bevestiging van een aanval op een militaire faciliteit in Koeweit.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+          "title": "Kuwait travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/kuwait-country-policy-and-information-notes",
+          "title": "Kuwait: country policy and information notes - GOV.UKGOV.UK",
+          "source_publication_date": "2024-08-22T13:40:55Z",
+          "text_excerpt": "Refugee, asylum and human rights claims"
+        }
+      ]
+    },
+    "485985d2497f0b780cd8d60b": {
+      "event_id": "485985d2497f0b780cd8d60b",
+      "checked_at": "2026-12-14T14:08:39.785682Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+          "original_document_title": "Kuwait travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-14T14:08:30.906550Z",
+          "exact_quote": "There have been strikes and retaliatory attacks by Iran and others across the region",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "De passage verwijst naar aanvallen in de regio, maar biedt geen specifieke details over drones die zijn neergeschoten of een directe link naar Koeweit.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "Er zijn aanvallen en vergeldingsacties door Iran en anderen in de regio, maar er is geen specifieke informatie over neergeschoten drones in Koeweit.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+          "title": "Kuwait travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
+        },
+        {
+          "url": "https://www.gov.uk/government/news/100-new-uk-jobs-created-as-kuwait-buys-british-made-ai-enabled-air-defence-systems",
+          "title": "100 new UK jobs created as Kuwait buys British-made AI-enabled air defence systems - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "The UK has already supported Kuwait with Rapid Sentry, a ground-based air defence missile system. The RAF’s ORCUS system is also operating in the country, helping personnel detect drones early and take decisive action."
+        }
+      ]
     }
   },
   "usage_by_day": {
-    "2026-12-11": {
-      "claims_checked": 3,
-      "model_requests": 1,
-      "model_tokens": 1447
-    },
     "2026-12-12": {
       "claims_checked": 3,
       "model_requests": 1,
@@ -3973,6 +3944,11 @@
       "claims_checked": 6,
       "model_requests": 2,
       "model_tokens": 4523
+    },
+    "2026-12-14": {
+      "claims_checked": 3,
+      "model_requests": 1,
+      "model_tokens": 2139
     }
   },
   "last_error": null

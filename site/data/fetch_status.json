@@ -1,29 +1,29 @@
 {
-  "last_attempt_utc": "2026-12-13T21:37:24.190917Z",
+  "last_attempt_utc": "2026-12-14T14:06:22.238353Z",
   "sources": {
     "google_news_rss": {
       "ok": 12,
       "total": 12
     },
     "gdelt_doc2": {
-      "ok": 1,
+      "ok": 0,
       "total": 2
     }
   },
   "profiles": {
     "military": {
       "status": "ok",
-      "articles": 57,
-      "new": 38
+      "articles": 51,
+      "new": 41
     },
     "diplomacy": {
       "status": "ok",
-      "articles": 4,
+      "articles": 6,
       "new": 2
     },
     "government": {
       "status": "ok",
-      "articles": 4,
+      "articles": 5,
       "new": 2
     },
     "markets": {
@@ -33,22 +33,22 @@
     },
     "energy": {
       "status": "ok",
-      "articles": 34,
-      "new": 1
+      "articles": 13,
+      "new": 4
     },
     "trade": {
       "status": "ok",
-      "articles": 2,
-      "new": 0
+      "articles": 14,
+      "new": 10
     },
     "business": {
       "status": "ok",
-      "articles": 1,
+      "articles": 0,
       "new": 0
     },
     "economy": {
       "status": "ok",
-      "articles": 1,
+      "articles": 0,
       "new": 0
     },
     "iran-fa": {
@@ -58,23 +58,23 @@
     },
     "china-zh": {
       "status": "ok",
-      "articles": 24,
-      "new": 9
+      "articles": 28,
+      "new": 13
     },
     "pakistan-en": {
       "status": "ok",
-      "articles": 3,
-      "new": 2
+      "articles": 11,
+      "new": 7
     },
     "gulf-ar": {
       "status": "ok",
       "articles": 46,
-      "new": 25
+      "new": 33
     },
     "gdelt-iran": {
-      "status": "ok",
-      "articles": 40,
-      "new": 35
+      "status": "error",
+      "error": "HTTP 429 Too Many Requests",
+      "articles": 0
     },
     "gdelt-hormuz": {
       "status": "error",
@@ -83,11 +83,12 @@
     }
   },
   "errors": {
+    "gdelt-iran": "HTTP 429 Too Many Requests",
     "gdelt-hormuz": "HTTP 429 Too Many Requests"
   },
-  "new_urls": 114,
-  "retained_urls": 6910,
-  "queries_ok": 13,
+  "new_urls": 112,
+  "retained_urls": 6875,
+  "queries_ok": 12,
   "queries_total": 14,
   "status": "partial"
 }
