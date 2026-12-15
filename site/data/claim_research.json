@@ -1,122 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-14T14:08:39.785720Z",
+  "last_attempt_utc": "2026-12-15T13:58:33.703545Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 22,
-  "active_checked": 4,
+  "active_total": 21,
+  "active_checked": 3,
   "direct_matches": 0,
   "contradictions": 0,
   "requests_today": 3,
   "model_requests_today": 1,
   "records": {
-    "b87d9c04d906f0d50efb89cb": {
-      "event_id": "b87d9c04d906f0d50efb89cb",
-      "checked_at": "2026-11-21T07:28:08.499984Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "De teksten geven aan dat Iran doelen wil aanvallen die verband houden met de VS en Israël, maar er is geen bevestiging van specifieke aanvallen op een Amerikaanse basis in Koeweit.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
-          "title": "Kuwait travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        },
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-          "title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        }
-      ]
-    },
-    "f7fab86ffc880536de29a129": {
-      "event_id": "f7fab86ffc880536de29a129",
-      "checked_at": "2026-11-23T13:34:22.642103Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
-          "original_document_title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
-          "source_date": null,
-          "retrieved_at": "2026-11-23T13:34:09.825783Z",
-          "exact_quote": "IMO has verified more than 130 attacks on internationally-trading commercial vessels in the Strait of Hormuz since 28 February 2026.",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt een aantal aanvallen op commerciële schepen in de Straat van Hormuz, maar specificeert niet dat deze aanvallen door Iran zijn uitgevoerd.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "Er zijn meldingen van aanvallen op commerciële schepen in de Straat van Hormuz, maar geen specifieke bevestiging dat Iran deze aanvallen heeft geïntensiveerd.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
-          "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
-          "source_publication_date": "Oct. 25, 2026",
-          "text_excerpt": "STRAIT OF HORMUZ — The commander of U.S. Central Command (CENTCOM) visited the Strait of Hormuz, Oct. 25, as U.S. forces reach the milestone of assisting Gulf partners in exporting more than 1.5 billion barrels of crude oil since summer."
-        },
-        {
-          "url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
-          "title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
-          "source_publication_date": null,
-          "text_excerpt": "​IMO has verified more than 130 attacks on internationally-trading commercial vessels in the Strait of Hormuz since 28 February 2026. At least 25 seafarers have lost their lives, with others missing or injured."
-        }
-      ]
-    },
-    "fd04fc014231361a1fc4c80f": {
-      "event_id": "fd04fc014231361a1fc4c80f",
-      "checked_at": "2026-11-21T13:11:56.420456Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim over de stilgevallen US-Iran gesprekken ondersteunen of tegenspreken.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 1,
-      "official_link_candidates": 6,
-      "search_errors": [
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/eta",
-          "title": "Get an electronic travel authorisation (ETA) to visit the UK: Overview - GOV.UK\nGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "An ETA does not guarantee entry to the UK, Jersey, Guernsey or the Isle of Man."
-        }
-      ]
-    },
     "e94ccf4b30f17b7b69278e45": {
       "event_id": "e94ccf4b30f17b7b69278e45",
       "checked_at": "2026-11-22T01:23:09.912678Z",
@@ -3932,14 +3825,117 @@
           "text_excerpt": "The UK has already supported Kuwait with Rapid Sentry, a ground-based air defence missile system. The RAF’s ORCUS system is also operating in the country, helping personnel detect drones early and take decisive action."
         }
       ]
+    },
+    "4332a006cd946e6ba4698a79": {
+      "event_id": "4332a006cd946e6ba4698a79",
+      "checked_at": "2026-12-15T13:58:33.703489Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "original_document_title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-15T13:58:26.199219Z",
+          "exact_quote": "the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "De passage vermeldt dat de Houthis aanvallen uitvoeren met raketten en drones op verschillende locaties in Saoedi-Arabië, maar bevestigt niet specifiek de interceptie van een raket of drone gericht op Riyadh.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De documenten bevestigen dat de Houthis aanvallen uitvoeren op Saoedi-Arabië, maar geven geen specifieke details over de interceptie van raketten of drones gericht op Riyadh.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Since 13 July, the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia. Civilians have been killed and injured in these attacks, including by falling debris from interceptions."
+        },
+        {
+          "url": "https://www.gov.uk/government/news/operational-update-20-october-uk-military-support-to-the-kingdom-of-saudi-arabia",
+          "title": "Operational update 20 October – UK military support to the Kingdom of Saudi Arabia - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "The UK will provide additional defensive military support to the Kingdom of Saudi Arabia, given escalating Houthi attacks in the region."
+        }
+      ]
+    },
+    "713d169e1cd60c4d2fe6ceba": {
+      "event_id": "713d169e1cd60c4d2fe6ceba",
+      "checked_at": "2026-12-15T13:58:33.703514Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "Er zijn geen relevante passages gevonden die de claim over de oorlog met Iran en de impact op de wereldeconomie ondersteunen of tegenspreken.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/government/publications/uae-global-hub-ports-and-airports-if-you-build-it-they-will-come",
+          "title": "UAE global hub - ports and airports: “If you build it, they will come” - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "UAE global hub - ports and airports: “If you build it, they will come”"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/global-supply-chains-a-foresight-report-on-risk-and-resilience",
+          "title": "Global supply chains: a foresight report on risk and resilience - GOV.UKGOV.UK",
+          "source_publication_date": "2026-09-24T09:30:06Z",
+          "text_excerpt": "Global supply chains: a foresight report on risk and resilience"
+        }
+      ]
+    },
+    "944b2c49fccadacd6e007252": {
+      "event_id": "944b2c49fccadacd6e007252",
+      "checked_at": "2026-12-15T13:58:33.703519Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "Er zijn geen relevante passages gevonden die de claim over de beschadigde Qatarese LNG-tanker en de risico's in de Straat van Hormuz ondersteunen of tegenspreken.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/replace-a-driving-licence",
+          "title": "Replace a lost, stolen, damaged or destroyed driving licence: Apply online - GOV.UK\nGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Replace a lost, stolen, damaged or destroyed driving licence"
+        },
+        {
+          "url": "https://www.gov.uk/maib-reports/fire-in-machinery-space-of-chemical-tanker-multitank-ascania-in-the-pentland-firth-scotland-resulting-in-the-abandonment-and-drifting-of-the-vessel",
+          "title": "Fire in machinery space of chemical tanker Multitank Ascania resulting in abandonment and drifting of the vessel  - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "On 19 March 1999 fire breaks out in the machinery space of chemical tanker Multitank Ascania. Attempts by the crew fail to put out the fire using portable extinguishers followed by flooding spaces with a fixed system. All crew, except the master, are"
+        }
+      ]
     }
   },
   "usage_by_day": {
-    "2026-12-12": {
-      "claims_checked": 3,
-      "model_requests": 1,
-      "model_tokens": 2353
-    },
     "2026-12-13": {
       "claims_checked": 6,
       "model_requests": 2,
@@ -3949,6 +3945,11 @@
       "claims_checked": 3,
       "model_requests": 1,
       "model_tokens": 2139
+    },
+    "2026-12-15": {
+      "claims_checked": 3,
+      "model_requests": 1,
+      "model_tokens": 1857
     }
   },
   "last_error": null

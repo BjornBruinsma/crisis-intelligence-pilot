@@ -1,62 +1,40 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-14T14:08:11.873879Z",
-  "fingerprint": "99315f9055dfe2cdd5c9e949",
+  "last_attempt_utc": "2026-12-15T13:58:12.170169Z",
+  "fingerprint": "b22f279a3ea7a4721d1c8232",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
-  "input_candidate_count": 24,
-  "event_candidate_count": 22,
+  "input_candidate_count": 22,
+  "event_candidate_count": 21,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
     "model_pair_proposals": 3,
-    "accepted_pair_connections": 2,
-    "rejected_pair_proposals": 1,
-    "multi_claim_groups": 2,
-    "claims_in_multi_groups": 4,
+    "accepted_pair_connections": 1,
+    "rejected_pair_proposals": 2,
+    "multi_claim_groups": 1,
+    "claims_in_multi_groups": 2,
     "all_input_ids_retained": true,
-    "auditor_approved_pairs": 2,
+    "auditor_approved_pairs": 1,
     "rule_rejected_pairs": 0,
     "unreviewed_pair_proposals": 0,
     "veto_examples": [],
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-14T14:08:11.873879Z",
+    "recorded_at": "2026-12-15T13:58:12.170169Z",
     "groups": [
       {
         "ids": [
-          "7ad138ad8cdd7c",
-          "a69fe6e7944f00"
+          "a1c9ff4d2868b1",
+          "db0eb3cd557d92"
         ],
-        "label_nl": "Claim: Iran Claims Strike on US Military Facility in Kuwait - Times of Islamabad",
+        "label_nl": "Claim: Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news - WTOP News",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
         "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
-      },
-      {
-        "ids": [
-          "6747444f623b82"
-        ],
-        "label_nl": "Claim: Hopes for Middle East peace grow with Israel and Lebanon eyeing ceasefire - DD News",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "db0eb3cd557d92"
-        ],
-        "label_nl": "Claim: Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh - Yahoo News Singapore",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
       },
       {
         "ids": [
@@ -71,15 +49,25 @@
       },
       {
         "ids": [
-          "048ece8bc6483c",
-          "78226878ce9931"
+          "012c76620efbc1"
         ],
-        "label_nl": "Claim: Kuwait says drones downed as Iran widens Hormuz attacks - Quantum Commodity Intelligence",
+        "label_nl": "Claim: Iraq halts Kirkuk-Ceyhan crude pipeline on leak - Quantum Commodity Intelligence",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "6549a4afbe3e38"
+        ],
+        "label_nl": "Claim: War on Iran threatens global economy with heavy losses in 2026 - Middle East Online",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
       },
       {
         "ids": [
@@ -105,9 +93,9 @@
       },
       {
         "ids": [
-          "dc5ea47448584b"
+          "14953715dba8b5"
         ],
-        "label_nl": "Claim: Deeply worrisome, condemnable: India after another attack on commercial vessel in Hormuz region - www.thehawk.in",
+        "label_nl": "Claim: Kuwait slams 'dangerous escalation' after Iranian drone attack - The New Indian Express",
         "actor": "",
         "action": "",
         "place": "",
@@ -127,9 +115,9 @@
       },
       {
         "ids": [
-          "c201510376c9a2"
+          "d834ae0b0e6259"
         ],
-        "label_nl": "Claim: Dubai and Middle East flight disruption: the latest airline route suspensions as Kuwait intercepts drone attacks - Condé Nast Traveller Middle East",
+        "label_nl": "Claim: Yemen’s Houthis issue evacuation warning for Saudi Arabia’s Jeddah port - The Times of Israel",
         "actor": "",
         "action": "",
         "place": "",
@@ -138,9 +126,9 @@
       },
       {
         "ids": [
-          "67074a26700de8"
+          "207463571cdbbb"
         ],
-        "label_nl": "Claim: Oil prices plunge to four-month lows as investors bet on Iran war deescalation - Yahoo Finance",
+        "label_nl": "Claim: Iraq’s Deep Oil Discounts Create Once-in-a-Generation Trade - Bloomberg",
         "actor": "",
         "action": "",
         "place": "",
@@ -149,20 +137,9 @@
       },
       {
         "ids": [
-          "c5873c11de6a7e"
+          "252c4f175ac03c"
         ],
-        "label_nl": "Claim: IRAN IN CONTROL: Iran Says Strait of Hormuz Will Remain Closed Until Conditions Are Met - EnergyNow.com",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "e17edeb71527b6"
-        ],
-        "label_nl": "Claim: Two Indian seafarers missing after Strait of Hormuz attack; nine rescued - The New Indian Express",
+        "label_nl": "Claim: Damaged Qatari LNG Tanker Awaits Salvage After Strike as Hormuz Risks Escalate - EnergyNow.com",
         "actor": "",
         "action": "",
         "place": "",
@@ -182,9 +159,20 @@
       },
       {
         "ids": [
-          "8a7614efdca376"
+          "bf957bb7e699c5"
         ],
-        "label_nl": "Claim: Trump Signals More Strikes Could Be Launched to End Iran War - UrduPoint",
+        "label_nl": "Claim: 美伊再次开打！美以突然发动空袭，伊朗发射重型导弹打击美军基地 - 手机网易网",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "7ad138ad8cdd7c"
+        ],
+        "label_nl": "Claim: Iran Claims Strike on US Military Facility in Kuwait - Times of Islamabad",
         "actor": "",
         "action": "",
         "place": "",
@@ -204,9 +192,9 @@
       },
       {
         "ids": [
-          "7d691eec9bc579"
+          "c201510376c9a2"
         ],
-        "label_nl": "Claim: Saudi-led coalition intercepts Houthi missiles, drones - Inquirer.net",
+        "label_nl": "Claim: Dubai and Middle East flight disruption: the latest airline route suspensions as Kuwait intercepts drone attacks - Condé Nast Traveller Middle East",
         "actor": "",
         "action": "",
         "place": "",
@@ -215,9 +203,9 @@
       },
       {
         "ids": [
-          "de783fd9254c69"
+          "048ece8bc6483c"
         ],
-        "label_nl": "Claim: Oil falls after US House vote to curb Iran war, Netanyahu ouster - Yahoo Finance",
+        "label_nl": "Claim: Kuwait says drones downed as Iran widens Hormuz attacks - Quantum Commodity Intelligence",
         "actor": "",
         "action": "",
         "place": "",
@@ -226,20 +214,9 @@
       },
       {
         "ids": [
-          "981c5240ce3bf7"
+          "e17edeb71527b6"
         ],
-        "label_nl": "Claim: Spot Crude Premiums Ease From Record Highs Despite Hormuz Closure - EnergyNow",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "cfcc0807671bb2"
-        ],
-        "label_nl": "Claim: Gulf oil exports stall as Iran expands tanker strike range - The Arab Weekly",
+        "label_nl": "Claim: Two Indian seafarers missing after Strait of Hormuz attack; nine rescued - The New Indian Express",
         "actor": "",
         "action": "",
         "place": "",
@@ -259,9 +236,20 @@
       },
       {
         "ids": [
-          "b9e2033f6855e7"
+          "c375c53eac8a7d"
         ],
-        "label_nl": "Claim: Trump Voices Concern Over Houthi Attacks on Saudi Arabia During Meeting with Defense Minister - The Diplomatic Insight",
+        "label_nl": "Claim: Oil Prices Rebound From Four-Month Lows Amid Fears of Further Houthi Attacks - The Diplomatic Insight",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "b83bcb60584f34"
+        ],
+        "label_nl": "Claim: Mideast countries, regional blocs condemn Iranian attacks on Kuwait - chinadailyhk",
         "actor": "",
         "action": "",
         "place": "",
@@ -270,109 +258,78 @@
       }
     ],
     "input_claim_ids": [
-      "7ad138ad8cdd7c",
-      "6747444f623b82",
+      "a1c9ff4d2868b1",
       "db0eb3cd557d92",
       "1e1644529134b4",
-      "048ece8bc6483c",
+      "012c76620efbc1",
+      "6549a4afbe3e38",
       "5c8bd7d4275e50",
       "c0eeae0081e246",
-      "dc5ea47448584b",
+      "14953715dba8b5",
       "049bc6c81f318d",
-      "c201510376c9a2",
-      "67074a26700de8",
-      "c5873c11de6a7e",
-      "e17edeb71527b6",
+      "d834ae0b0e6259",
+      "207463571cdbbb",
+      "252c4f175ac03c",
       "6804b1dd38f599",
-      "8a7614efdca376",
-      "a69fe6e7944f00",
+      "bf957bb7e699c5",
+      "7ad138ad8cdd7c",
       "97597e768dd199",
-      "7d691eec9bc579",
-      "de783fd9254c69",
-      "981c5240ce3bf7",
-      "cfcc0807671bb2",
+      "c201510376c9a2",
+      "048ece8bc6483c",
+      "e17edeb71527b6",
       "a07cfc1bcd2e50",
-      "b9e2033f6855e7",
-      "78226878ce9931"
+      "c375c53eac8a7d",
+      "b83bcb60584f34"
     ]
   },
   "official_sources_available": 15,
   "direct_official_match_count": 0,
   "events": [
     {
-      "id": "fe94a3cf2f56e886f38179b9",
-      "label_nl": "Claim: Iran Claims Strike on US Military Facility in Kuwait - Times of Islamabad",
+      "id": "4332a006cd946e6ba4698a79",
+      "label_nl": "Claim: Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news - WTOP News",
       "headline_claim_ids": [
-        "7ad138ad8cdd7c",
-        "a69fe6e7944f00"
-      ],
-      "headline_claims": [
-        "Iran Claims Strike on US Military Facility in Kuwait - Times of Islamabad",
-        "Iran Strikes Kuwait Airbase Over US Drone Operations - Demokratis.co.id"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcXctbWNjTWRqVElTYUpwZXJWdkNmLU5uMmhCLUcyNzNDQzBlTy00TnlkY01VaERqaURNOGdIanJiSDNqZFYySXRJMlhfbk9oRTV3aklMV1J2WkpqLWcycl9ETEFQY2lPN2p2WnBoRjN0Y1BmVjZzeDl5bjB1OHoyM0wyZFEzc1Z1eFEyVjB1V3VoTXE2dGY3aw?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM2locUNiX3o4eW9yTEZ4MVhLeFNDNE9Od3pVTkdUaXZJMGlaOHBKVlVsTDVQZUtNX2EtYTllYWJ1bTktckhoS2pzUmZKR0dET0ZpTmNQWkEtR256YnRIYTBZSld3di05d2Y1THVFcE1LVk0wU2tUalNLcmhBcXkzU0dhTVJ1ODd4N0VDZkFNX0hOT0dpUEZLdmFR?oc=5",
-        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52MzNnS25CRXk5WTVLWG1Xc0tlRVM3Z1lwb2hTb05FSElLTGJMSncycXRHT0ZzazBjVWJJSm5kYV9LaGczSGtxMVhkS09BSnNiNWxoZHVheThyWURBNExYTl9nNTJ6Zw?oc=5"
-      ],
-      "article_group_count": 2,
-      "news_url_count": 3,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "485985d2497f0b780cd8d60b",
-      "label_nl": "Claim: Kuwait says drones downed as Iran widens Hormuz attacks - Quantum Commodity Intelligence",
-      "headline_claim_ids": [
-        "048ece8bc6483c",
-        "78226878ce9931"
-      ],
-      "headline_claims": [
-        "Kuwait says drones downed as Iran widens Hormuz attacks - Quantum Commodity Intelligence",
-        "Kuwait condemns Iranian drone attack on military base - Daily Times"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSDFSR1V6V2N1UEVPWDJzZmNnS1NYTk5STnJRSzlGVzhqQm5vLVlkd1o2dThGRWloWDFpT1dFSkN6blgyNndqVkpZY2JwWGYxeWJOVHo0X3QwaVcxTDl5Y3g4QWkyQTVQRjV2VE9fQkdXclFZREE5cDVrTlh4TkZEeWkxdTFXS2xzQnZHRlNROEFRWjI0LUVZVkl2a2NTR3c?oc=5",
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV0x1Uzk4T2Z3ZHAxMlMwSHpJWHlPVVM0c2xHOTg5Njh6aERIcEtHQ2F2Y3JkbHpoQ2NYVnBkX0RPYWlaRnJsd2xwRmRocVI4M1lnTG0tZ1RueXZSTUlvMTJiSUd0X2liTXJLTmZ0aVJ6WGZ0b2tXM2dzYi1tUnU1RXdfVlVWQldFQlVPNWNpRk81UQ?oc=5"
-      ],
-      "article_group_count": 2,
-      "news_url_count": 2,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "12b72c3d6bc5b705374f8e7d",
-      "label_nl": "Claim: Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh - Yahoo News Singapore",
-      "headline_claim_ids": [
+        "a1c9ff4d2868b1",
         "db0eb3cd557d92"
       ],
       "headline_claims": [
+        "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news - WTOP News",
         "Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh - Yahoo News Singapore"
       ],
       "related_news_links": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaHdqNGhPUjRsbzQydjNVNHhvbTQtLTZKN1A1Y1dNQmNJd1llTEdXWWhiWGVIVnFPcTlrVmFtTmhWQkVMSDRKbFJha255clpIeDNjY09CT093VThPNV9FbHMwT0VTcGstcXgxWF9QWmdHbGFCWnR5R2U5cU9mX19ydU91RDMxMzgyalZTZWNlbGVZZnV0V3JFMVdlQzhwQ1l2aVBfUGdlM2tjUldSWTEyeC0yV2dBWWM?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeXVFM3ptLVQtTGI2bmVQLWFwY1NXZF9xVmJPVllWVGxMQXRPYV9vY09DSmxtMnZNU282R2dOQzJxdUlaUV9Ka2dTT3VSWDBjQS1NV3lCczl4X3YtQXB6aFl2X1J0R2daUGhyRmZ6V01uRW5WRnFrMU9JWEJsWWU2elVlWHhEX3pmcnJFbHBPWkc0d3pGWDZBUFNhUlU2TF9yR0c0d2txeTZHZGljSnl2SE02cULSAboBQVVfeXFMUHJZaXZjbHZPX1FFVHE3eUkxV0hHb3FUTlRIMjJJQUFkTDdIbU1saXk4bE5LVkdfVjFxSEl6b2tpMEZRNTlYX0xqRXlHaEZRenJNYTd4SVJiWUotV2tkWV9XWnA2b1RkWV9IOU0wRHZuU2o2TTRnNHlfN3V1WS15anktTXUwZTQyM2xqdFQ1TlZXR3BVNUczbm9XTDVWMU1uLVp6bGRYN1E2VWszTWtSZjNraGlwaFZJdWZB?oc=5",
         "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZUpmTHVNRURZS210X0hmVE5PUjdkbGFGSEIyQUxyZXVHQkQ4Sy01TGZhazhmR2N6TVFTdVEyMi1hZ3dzeC1QdGwteTZzVjlRbE9qV1FRRFNXMFpxcWV3Y0FxWHRST3AyUHlkWXpxOXN1VF9QTUhFSWp5cy1hdm1sSQ?oc=5",
         "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd05aU1Q3VUhNOW04am83SUlITUJEOE05eW83UEpKdzBCakxaeXpqQkRsWDZUVDVvLTdQdEpBaEhNeDZpNUNVSkZJM0RrNFdLaHE3REdnajRWM0hRS044b3dKWFA4WDJGVlo5cURvazdCdS1hMEt0cUF5d0daSkF4Tm1WWVRQTGczdk82TTZDRGVhNDVOWGM5X2F2bmtlZEZOcVY3bVhNRF9MYkxiUWfSAcMBQVVfeXFMUGF5ckFFTjd6MXNIbVQ3cWp5TjR5bUpPVGNfVlk1Qm1aRXF3ZFVkeVZjOHR6d2ZNRHprby1JM1VGcGpsOGhqTFktbWhXQ1p3Z1VFYldQcncwc2JmMjM2T1ZfU3l1Y0xneWY5UjhYdUl3MklyTWNtZVpiQzBYbGJVel9aeFZ6d2k2OGFvSG9YZVpmbnNTSkl6aDRadmg3eEhDRzY1ZGhjSWx1dERfMGI5TFRMNS1BMXhnOXM3eUwtUnZNTXlz?oc=5"
       ],
+      "article_group_count": 2,
+      "news_url_count": 4,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "713d169e1cd60c4d2fe6ceba",
+      "label_nl": "Claim: War on Iran threatens global economy with heavy losses in 2026 - Middle East Online",
+      "headline_claim_ids": [
+        "6549a4afbe3e38"
+      ],
+      "headline_claims": [
+        "War on Iran threatens global economy with heavy losses in 2026 - Middle East Online"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVnh6bVZHd0tIQjdveEt1ckxGcFZrZHU0c2dkc01MVXI0bW1HYVlMRHRUdnd2Y241T2xvaGp0alI5S3FfOU1UZWxQbUd4MTd4dGZyc2F0dmkxZk9kLWh4Y3FUMXhRX25oUlZfdzJ6UjlqU3dUQ3NSZU1IQjB5V0dqd1F2NHNXZm84ckdYeGhn?oc=5"
+      ],
       "article_group_count": 1,
-      "news_url_count": 2,
+      "news_url_count": 1,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -386,19 +343,72 @@
       "probability_estimate": null
     },
     {
-      "id": "8dbca22620afcbc7e178abe5",
-      "label_nl": "Claim: IRAN IN CONTROL: Iran Says Strait of Hormuz Will Remain Closed Until Conditions Are Met - EnergyNow.com",
+      "id": "944b2c49fccadacd6e007252",
+      "label_nl": "Claim: Damaged Qatari LNG Tanker Awaits Salvage After Strike as Hormuz Risks Escalate - EnergyNow.com",
       "headline_claim_ids": [
-        "c5873c11de6a7e"
+        "252c4f175ac03c"
       ],
       "headline_claims": [
-        "IRAN IN CONTROL: Iran Says Strait of Hormuz Will Remain Closed Until Conditions Are Met - EnergyNow.com"
+        "Damaged Qatari LNG Tanker Awaits Salvage After Strike as Hormuz Risks Escalate - EnergyNow.com"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnh1U08wWE5DdnNueUtJX29mYzNhVUxQUlV1TUxxX3NHWEliaEVaeV9vdC1MUjNSLUVBVUdjWUkwTlI4a2ZRTl9NYjBTOFYyRG1qaVpWdV8zQ3I5a0V5Smt4ZGN6UTBrNjE0RnZwS09qRWRZTmJjLVB0Um43MmNLdjRoOXNHNjIydFRQMWNBZWpIT3hqXzhGVUdqYnQxUG1iT0pfMDZoelJUOWdmQnlwc09MQTZYYTRa?oc=5"
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ3NvSDZxd0xkb2w2ZDFUNjlLaU9lR3BtWENNeGItOXZ1dGljOU00bGtDLWt2alZDVUR6TzFtR3ZmN05udTZDMndnQ2NPaW9uM2dQYnVZc1JoRlo5ZzV5RV9kREtOaWVfakpBRExhc0hQYVJIMUc4Z0YzVXpfU1BRTS0ycnJqUDFqb3BQTGQ0UmxHdnpwYjh3TUVYVFNKbUpOcDlvM2Z4b3BoU1lzMmc?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "3994eb0baadad1204c6c5de2",
+      "label_nl": "Claim: 美伊再次开打！美以突然发动空袭，伊朗发射重型导弹打击美军基地 - 手机网易网",
+      "headline_claim_ids": [
+        "bf957bb7e699c5"
+      ],
+      "headline_claims": [
+        "美伊再次开打！美以突然发动空袭，伊朗发射重型导弹打击美军基地 - 手机网易网"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lSTg2SlF2cVhJMUxRZU12dURGaUF0SmdaQkF3QkdpQWNoa0xFUlI3SVo2VG8xeGpHZzVhQTZmU0x3NHpscTdiVXNlWVVrQmFNV1VOU2ZUZXBwQmE1S1FoMkF3?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "923616c9bb2d4f22635bce76",
+      "label_nl": "Claim: Iran Claims Strike on US Military Facility in Kuwait - Times of Islamabad",
+      "headline_claim_ids": [
+        "7ad138ad8cdd7c"
+      ],
+      "headline_claims": [
+        "Iran Claims Strike on US Military Facility in Kuwait - Times of Islamabad"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcXctbWNjTWRqVElTYUpwZXJWdkNmLU5uMmhCLUcyNzNDQzBlTy00TnlkY01VaERqaURNOGdIanJiSDNqZFYySXRJMlhfbk9oRTV3aklMV1J2WkpqLWcycl9ETEFQY2lPN2p2WnBoRjN0Y1BmVjZzeDl5bjB1OHoyM0wyZFEzc1Z1eFEyVjB1V3VoTXE2dGY3aw?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM2locUNiX3o4eW9yTEZ4MVhLeFNDNE9Od3pVTkdUaXZJMGlaOHBKVlVsTDVQZUtNX2EtYTllYWJ1bTktckhoS2pzUmZKR0dET0ZpTmNQWkEtR256YnRIYTBZSld3di05d2Y1THVFcE1LVk0wU2tUalNLcmhBcXkzU0dhTVJ1ODd4N0VDZkFNX0hOT0dpUEZLdmFR?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 2,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -422,58 +432,6 @@
       ],
       "related_news_links": [
         "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM3lLRHJUbWF3WFctZGlscXNKQzlNMmZfSjZ1N3drR0NHUEZ0Qk02bVpOWWNPZVc0d2c0MDhwU3hrU2o0dDBiaTY4dWY0dUlqZGtaOUd1czhsMGJicDh6YTBPMGgyeVRGMXhfTE11aEQ5Sk5fbm5HX3FpSm9ZdEJCNWZPMUNBRGtpeG5FYUlsRTctU1BQZE5TN0phYjk2SXhOTks0NkdPNktuNG1MR21kaGV5Wnl6TU5LZFR5YkItSk1MLUlWcGlYVWF0dlPSAcwBQVVfeXFMTzN5S0RyVG1hd1hXLWRpbHFzSkM5TTJmX0o2dTd3a0dDR1BGdEJNNm1aTlljT2VXNHdnNDA4cFN4a1NqNHQwYmk2OHVmNHVJamRrWjlHdXM4bDBiYnA4emEwTzBoMnlURjF4X0xNdWhEOUpOX25uR19xaUpvWXRCQjVmTzFDQURraXhuRWFJbEU3LVNQUGROUzdKYWI5Nkl4Tk5LNDZHTzZLbjRtTEdtZGhleVp5ek1OS2RUeWJCLUpNTC1JVnBpWFVhdHZT?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "b9c3728f7d6fbeba7b9571a1",
-      "label_nl": "Claim: Saudi-led coalition intercepts Houthi missiles, drones - Inquirer.net",
-      "headline_claim_ids": [
-        "7d691eec9bc579"
-      ],
-      "headline_claims": [
-        "Saudi-led coalition intercepts Houthi missiles, drones - Inquirer.net"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2QtX01uYkg0X2RjMno2VmQzYU1vOG04dERDQ25oWUVDejctbDExZGtDWGtSS2FCSW5MLXRoenczMEdsOTNPbW8zWWoyX2w5VWZsX1ZjY1ozeEkxVTZSUXI1dldNWTJrZUl5NzRuRDRua2lxVmx4QWZmN1lDVDJ4LXE2ZTRTM3c3T0pzdnY5cExEaHhTMUHSAZsBQVVfeXFMT1dKZkdTUFRINm1xWWQtQ1FtelpVQ1FndFJqdnNKSHNzUlJsbU10NThKek1FTlE0al9rWlJ1TFVNb3ZuSk9kWFhqX3dVdXRVNWw4RXNEOVF0NmtnWFhBemlpSnVRaHlGTXJmT3A5NUJTY2swcWhiOEhDeEVpVC16WEIzZlZyQV9Ydzk4bVJtTDNvSlZOcC0tOHUtWW8?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "790ff70c871bfd4add54b945",
-      "label_nl": "Claim: Gulf oil exports stall as Iran expands tanker strike range - The Arab Weekly",
-      "headline_claim_ids": [
-        "cfcc0807671bb2"
-      ],
-      "headline_claims": [
-        "Gulf oil exports stall as Iran expands tanker strike range - The Arab Weekly"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNckM2TW9Ca2NfNkNTM2pMSThYNS0xU0JERXd2TllockZpS1ZHLUdHVjlUcy1BeW9mNE92bUxLOTZ0Z3ZJZWZ5YTZLS19nZDJwQmFJNWg1ZFlQWjdtcGhCZjlSZXM4RWhrNVBoQThfOWVBR2JkOEtnUDRsX1VuTHJmTDlZN052Z0o4?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -516,16 +474,16 @@
       "probability_estimate": null
     },
     {
-      "id": "fb4b3516b502337804b6f223",
-      "label_nl": "Claim: Hopes for Middle East peace grow with Israel and Lebanon eyeing ceasefire - DD News",
+      "id": "0bd5a1f686541705ac491656",
+      "label_nl": "Claim: Mideast countries, regional blocs condemn Iranian attacks on Kuwait - chinadailyhk",
       "headline_claim_ids": [
-        "6747444f623b82"
+        "b83bcb60584f34"
       ],
       "headline_claims": [
-        "Hopes for Middle East peace grow with Israel and Lebanon eyeing ceasefire - DD News"
+        "Mideast countries, regional blocs condemn Iranian attacks on Kuwait - chinadailyhk"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3lvUzIwekV0LUtWZW9CR2paUU1Ya05GaUUxd0RraHpOb3FJMEp3TnFmekFiTzhOTUp0SndSSVEtd3F2VGxwUXVkbmlfMXItS2J6R3BoV2xGSmZTbVZXVW0tVmN6ckxPdFhWdTRQeDFaQlFUdEt4d0tDcmR2YnVmYmRtTHU2UTJ4Qk93U0J0RHYzb2VxOWstZzdjYVFtQ2dC?oc=5"
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84MjdaX29pZlhySFB6bllDaC1KMjdnN1pQdEFKd1p2YmUxX1RpQlB2aUF2cmF5RFRfdTB2MExEUUxkd2xKNmNQbHVHN2lHMUotUFoxc1VpRU0?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -534,7 +492,7 @@
       "action_if_stated": null,
       "place_if_stated": null,
       "event_date_if_stated": null,
-      "editorial_importance": "medium",
+      "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
       "primary_evidence": null,
       "research_status": "no_matching_primary_evidence",
@@ -552,6 +510,32 @@
       ],
       "related_news_links": [
         "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOEI2UUFFTU4xUml2UUJXM0V6eFdFY1RsT28yb1hxZ2NWTlJfV0d3TUw2bG0xb0tEa290UjNfU1NJRUVTc3JDWks1akRIZ1ViUVUtQk5ZdEM5Sk92RC1YU25JS0dmb3FhV1JaRGxFOS1yOVUwWm1XbVRyNkVDZElrT0JqZGphUXpDTG96U052SG5xZmd4WV9WNE1B?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "5fdaf29bef5aaa7ab064361b",
+      "label_nl": "Claim: Iraq halts Kirkuk-Ceyhan crude pipeline on leak - Quantum Commodity Intelligence",
+      "headline_claim_ids": [
+        "012c76620efbc1"
+      ],
+      "headline_claims": [
+        "Iraq halts Kirkuk-Ceyhan crude pipeline on leak - Quantum Commodity Intelligence"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcHdJR0pPelk0VVdFS2oza2xRWThfS2xjellkUE41aTJVQmN5R3dCc3hCdjN1eWtmcVh3Z1YzVGRWVC1ROVB1TUNnUFZUTEFMUktneExVMnI3YV83WXhDeVdRNDR5VFZxb2hKclBoVXp5WHhveTlCZzlBT1U5WkVWMFU4MGdhSGFxel9vOGhNeUdfTjRX?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -622,19 +606,20 @@
       "probability_estimate": null
     },
     {
-      "id": "c036e91b5ebd6e995c84782b",
-      "label_nl": "Claim: Deeply worrisome, condemnable: India after another attack on commercial vessel in Hormuz region - www.thehawk.in",
+      "id": "06751925296aa494852c9b59",
+      "label_nl": "Claim: Kuwait slams 'dangerous escalation' after Iranian drone attack - The New Indian Express",
       "headline_claim_ids": [
-        "dc5ea47448584b"
+        "14953715dba8b5"
       ],
       "headline_claims": [
-        "Deeply worrisome, condemnable: India after another attack on commercial vessel in Hormuz region - www.thehawk.in"
+        "Kuwait slams 'dangerous escalation' after Iranian drone attack - The New Indian Express"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY2htSC1GYnJNQ3NLUEc4WkRzZFlpQWhxSlBfeUczWUlxRnJsZ25YbEI0TVZFR3VkWEVLTUgtbVg2eHNVUkh0TzJKWll0UjVvMlc0OXFBZ2F0d2NlTUZieGY3elBqRkcxZm5QYUZ0NGMzM2hQSGx5UkI4Y1E3NDhSY082MHlGOFl3SEMxZ0ppTHJEYXFZdEozTEFNVUJZdzJsTDB0ZElEUGE0ZnFMbHdLcHlBMXNLWURQSVFiS1hZaFlPbGlLS3VIdDMyOGZ4cHJ2VzJla2V3?oc=5"
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcUpRZEhFQThDWEVXZmZGMWtPTm9hRnZ6aWtlbFVET3FFNERza015MEcyY0c4SVpwckVGZWlQWkxVM1BYaFA0VG5yTDJOQ2RMUl9XN29fLWdRUWRqZ2FrMFc0bnBPNDJJd0dnejE3R2h4WU1EOU1fZXY3Tmk2djdROU1BbGRnZ0swWVU5ekEwWksyYmFJMHJiUkZONUtxY0M5bWQ2dTFtYlVndWtTcS1VNtIBvgFBVV95cUxPdW9Ub1hqdVNHWEJZZW1tVEdyRXdUTDdKZkZfTXdHOXlraUdyaTh0blM5TWgxbU1GY3prMTBmWmRpV25ZNXl3RGwzOVpBQjY0SWhMOWpJUWNacG4zM1NWOUZzVlgwdlEtRDE5RFEwTnZvX2N1UTduS2JDRnh2ZTRmZ3hBV2VmQmY4SmpybmVGQzB1VUVTS0lFeWdYVjFMYmZtZUF5SFRyVVpWaFZ0VE9aUVA2WHdWeHZGcXhXTlJ3?oc=5",
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbFpXV041MGpkeWJHT2ZTQWR5OUtSZnNFakt4bzcwelNPdVZxWWR1eW13dzgwZ0dfcWUyWGhSOEVpeXRnTnhybU5pS1JmNGFBWXBCUndjNGxINTh2bkZGaW1fN3lyTi1WTkxPVlFLY2JfQVBOamtaLTBIdGp4VC1zV1k0RWxKQ1kzWU9MWWc1RkhLcWJTbnExTEtCX0UzemJvRmlpOHlJYWhnalQ1Ml9kMG9VNUpLYk1ueHFmZHpfdVI4N0VV?oc=5"
       ],
       "article_group_count": 1,
-      "news_url_count": 1,
+      "news_url_count": 2,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -674,42 +659,16 @@
       "probability_estimate": null
     },
     {
-      "id": "80539cce3efe6be5ade4d637",
-      "label_nl": "Claim: Dubai and Middle East flight disruption: the latest airline route suspensions as Kuwait intercepts drone attacks - Condé Nast Traveller Middle East",
+      "id": "bce16d535e3143a832b847a3",
+      "label_nl": "Claim: Yemen’s Houthis issue evacuation warning for Saudi Arabia’s Jeddah port - The Times of Israel",
       "headline_claim_ids": [
-        "c201510376c9a2"
+        "d834ae0b0e6259"
       ],
       "headline_claims": [
-        "Dubai and Middle East flight disruption: the latest airline route suspensions as Kuwait intercepts drone attacks - Condé Nast Traveller Middle East"
+        "Yemen’s Houthis issue evacuation warning for Saudi Arabia’s Jeddah port - The Times of Israel"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTElSbDZETDJuUVk4SmlPcUlWdURsdF9WenRwUlg0VTNyVFRWVkdPOGIycjJ4aHZXRnMxcUVsSnF0ZS1RTHp3QXJNclVYcWFCSXh0dTZES0hCRFFWSzA5WGpOQ1VYT2Q3RXJpdWExZUdiN0VRVTVEck8yM1A0X3RCNWNpRnN2U0tObnY4TTU2RkhDS3N0eTNDRmRWNGpVZ2JhZ3AycXdQUzZBc3dmQ3RDVTgwbzRqR2MtaDBWRjByRkhBQU1VOHFLUnBwTHFTai1xRkxPYVgzRGk5LXZPYmJHZQ?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "c6ca6bcb9310ba0d84c9ca98",
-      "label_nl": "Claim: Oil prices plunge to four-month lows as investors bet on Iran war deescalation - Yahoo Finance",
-      "headline_claim_ids": [
-        "67074a26700de8"
-      ],
-      "headline_claims": [
-        "Oil prices plunge to four-month lows as investors bet on Iran war deescalation - Yahoo Finance"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUg3anlYN0ltM0Q0SzNuWFl5RnFKLUgwMmRzT1hIcFJlVkVLTVVWRVFyU0QtYzBJbGFkMG5NQ241T2gybVVHU2ZjdkhiUE1LYXJONzJHQi1qQmJCRnU4LVNIQnhZb2dWTzN3MmU0SzVIMWd1Vm55cjV5cGZmZTlTYUU3dHdaaDhmT041ZngwS3RxdUhTVHg0OEpta2xfWlB5X2sxdEhB?oc=5"
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSmhBckQxUkxFMEVQTkNha3BoUHlWT2JkR092NXdIemxubTZ1X1FtanRSSVhGblBqR2QtUkZnZndtM3RHODB5MV9sZTRYSE1TYmJhQWRKMG5BUk1HNjZyUHh2WGE3U3BxZi1CUFlIaGktYkx0bi1HZFVoV2FXbHdpSkVZa3JHVm5CcGMwTmFKb1RabG5ST3F0WGhQQ1doejBrSnhhcTZIcGJkc05VWGNMbmdNUWlWQQ?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -752,32 +711,6 @@
       "probability_estimate": null
     },
     {
-      "id": "c9793c9925c9dc166826388c",
-      "label_nl": "Claim: Trump Signals More Strikes Could Be Launched to End Iran War - UrduPoint",
-      "headline_claim_ids": [
-        "8a7614efdca376"
-      ],
-      "headline_claims": [
-        "Trump Signals More Strikes Could Be Launched to End Iran War - UrduPoint"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGR2dnNWcno1WFB4NkZ2bVE5T29DYUhNOTFsTXJ1bkJzR0VQUFdBU1JoTjNRcnE1bUs1VVF2alAwYURvRmctTTJWQUpkeXZPb1FQSHBidFpuWVhfTEQybTFyeDljeTB1WmhIZXBfaU96RDBYUzZzdTVvZG9WaGdja2pMcU9qdi1KemhtbUxiR1RwRUU4UXBLcUVJWDJnMG9k?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
       "id": "280eb4f8a14f92c62aa4de93",
       "label_nl": "Claim: Eisenkot may offer Trump new path to Gaza and Iran diplomacy - Howl.Link",
       "headline_claim_ids": [
@@ -804,16 +737,16 @@
       "probability_estimate": null
     },
     {
-      "id": "0b0440602b74fcfb90209dc6",
-      "label_nl": "Claim: Oil falls after US House vote to curb Iran war, Netanyahu ouster - Yahoo Finance",
+      "id": "80539cce3efe6be5ade4d637",
+      "label_nl": "Claim: Dubai and Middle East flight disruption: the latest airline route suspensions as Kuwait intercepts drone attacks - Condé Nast Traveller Middle East",
       "headline_claim_ids": [
-        "de783fd9254c69"
+        "c201510376c9a2"
       ],
       "headline_claims": [
-        "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Yahoo Finance"
+        "Dubai and Middle East flight disruption: the latest airline route suspensions as Kuwait intercepts drone attacks - Condé Nast Traveller Middle East"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbVZmVkdVR0lRUEx6ckN1WThjczFIcFlwbGhhTEVqUzlIX3BFa0ZDZU9qODVoRF9fUmFueVhua19oUTR5ZUxidjhrZnBfZjRVa1ZvN3dkaEpjcDFSRTcybFRDUzNzbUlWeW5OOWxfLTJpa0FuUmc1MVFOeW93M1ZGckk2OUJwUU0?oc=5"
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTElSbDZETDJuUVk4SmlPcUlWdURsdF9WenRwUlg0VTNyVFRWVkdPOGIycjJ4aHZXRnMxcUVsSnF0ZS1RTHp3QXJNclVYcWFCSXh0dTZES0hCRFFWSzA5WGpOQ1VYT2Q3RXJpdWExZUdiN0VRVTVEck8yM1A0X3RCNWNpRnN2U0tObnY4TTU2RkhDS3N0eTNDRmRWNGpVZ2JhZ3AycXdQUzZBc3dmQ3RDVTgwbzRqR2MtaDBWRjByRkhBQU1VOHFLUnBwTHFTai1xRkxPYVgzRGk5LXZPYmJHZQ?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -830,16 +763,16 @@
       "probability_estimate": null
     },
     {
-      "id": "646c451eb02fcf5265c12038",
-      "label_nl": "Claim: Spot Crude Premiums Ease From Record Highs Despite Hormuz Closure - EnergyNow",
+      "id": "8e5190323f35ad9c094ceb24",
+      "label_nl": "Claim: Kuwait says drones downed as Iran widens Hormuz attacks - Quantum Commodity Intelligence",
       "headline_claim_ids": [
-        "981c5240ce3bf7"
+        "048ece8bc6483c"
       ],
       "headline_claims": [
-        "Spot Crude Premiums Ease From Record Highs Despite Hormuz Closure - EnergyNow"
+        "Kuwait says drones downed as Iran widens Hormuz attacks - Quantum Commodity Intelligence"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNXzdSMlprV3F6U21zaVhVZDJIeDZuN0xoU1JKUmNGZ0M3UEgwVk5FSUpLOTZRcmhQc3p1MVRaM0V1ejNwUHl1RnlKSGszRU5kQk04VV9KR3luSE50T1ZqbXVkWjNJUGJ3LWNiVTh3bTNqZm9hbGpsZHFkaDRzN1l5VldIYmVGWm5NeVZwazlPNjhkUHNiYkJRcTJkaw?oc=5"
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSDFSR1V6V2N1UEVPWDJzZmNnS1NYTk5STnJRSzlGVzhqQm5vLVlkd1o2dThGRWloWDFpT1dFSkN6blgyNndqVkpZY2JwWGYxeWJOVHo0X3QwaVcxTDl5Y3g4QWkyQTVQRjV2VE9fQkdXclFZREE5cDVrTlh4TkZEeWkxdTFXS2xzQnZHRlNROEFRWjI0LUVZVkl2a2NTR3c?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -856,16 +789,16 @@
       "probability_estimate": null
     },
     {
-      "id": "41c6c1c5dc391c386f3b4acb",
-      "label_nl": "Claim: Trump Voices Concern Over Houthi Attacks on Saudi Arabia During Meeting with Defense Minister - The Diplomatic Insight",
+      "id": "e74d2715b6916c015f721e78",
+      "label_nl": "Claim: Oil Prices Rebound From Four-Month Lows Amid Fears of Further Houthi Attacks - The Diplomatic Insight",
       "headline_claim_ids": [
-        "b9e2033f6855e7"
+        "c375c53eac8a7d"
       ],
       "headline_claims": [
-        "Trump Voices Concern Over Houthi Attacks on Saudi Arabia During Meeting with Defense Minister - The Diplomatic Insight"
+        "Oil Prices Rebound From Four-Month Lows Amid Fears of Further Houthi Attacks - The Diplomatic Insight"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWhOamFWY3ZVenlxR0poSm84eUhxeVRIZUtwMEVldUlQVDdmb1kzNXU5bFZVQ0tTR3B4Tm9UMGEzcWE4cm5Ram03b19tRUd3Q2hETjRzUTdHc3ExczUwbU5TMHRWQjNhbWZhcktMOWIwS19KbWNFek5MODV1T0FzNDVBakFXWWRhNk9WVXJLVDdFeklT?oc=5"
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpWlFwSzBLRU5JRGVicUdpQVdpb1d4SHh2anFlaVoxLUZ0QUdobkNyd2U0VDNCam1KcUlGWFNjQjRvOWxzYlhxcW94OGduOU9kYVZvMmJyTEs4MnZDd2ZpSk0zRFotYlRmMEJpdTlnLUxQRjZFSHdPVDB1blR2UQ?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -875,6 +808,32 @@
       "place_if_stated": null,
       "event_date_if_stated": null,
       "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "8d13dc9c2585051cbd0888ea",
+      "label_nl": "Claim: Iraq’s Deep Oil Discounts Create Once-in-a-Generation Trade - Bloomberg",
+      "headline_claim_ids": [
+        "207463571cdbbb"
+      ],
+      "headline_claims": [
+        "Iraq’s Deep Oil Discounts Create Once-in-a-Generation Trade - Bloomberg"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdE9nS1BNenlwWnZMQVJHRzlKbDNvVFQycXVLbDUxZVMtQ3gxTzNtbW9meGFfSERPVUZocDFPVEtpSnZLc2M1TkpFRDJGSTNyaFlRSEVIN1hmVXpzM2lyTkFUWEJFclA2U0ZYYlRvSnJicHF0WFZaeVFRMlMyc0F2YllPanVsUnpPWHdOTm5iQXNrQTR6ODFiYXNGSHV0MEgzeTI1WWUtVWFJUGJyYlUzOUh4ZVJNdw?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "low",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
       "primary_evidence": null,
       "research_status": "no_matching_primary_evidence",
@@ -883,10 +842,6 @@
     }
   ],
   "usage_by_day": {
-    "2026-12-12": {
-      "requests": 3,
-      "total_tokens": 10381
-    },
     "2026-12-13": {
       "requests": 6,
       "total_tokens": 17079
@@ -894,6 +849,10 @@
     "2026-12-14": {
       "requests": 3,
       "total_tokens": 8191
+    },
+    "2026-12-15": {
+      "requests": 3,
+      "total_tokens": 8058
     }
   }
 }
