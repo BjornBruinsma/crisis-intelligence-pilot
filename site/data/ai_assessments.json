@@ -1,6 +1,6 @@
 {
   "description": "AI classification based on unverified headlines only; NOT event verification or risk scoring",
-  "last_attempt_utc": "2026-12-15T13:58:05.818979Z",
+  "last_attempt_utc": "2026-12-16T08:35:57.981865Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "prompt_version": "headline-evaluation-v1",
@@ -12807,13 +12807,137 @@
       "model": "gpt-4o-mini",
       "prompt_version": "headline-evaluation-v1",
       "assessed_at": "2026-12-15T13:58:04.818761Z"
+    },
+    "50b99f26becdb8": {
+      "id": "50b99f26becdb8",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Qatar meldt dat een LNG-tanker is geraakt en UKMTO bevestigt meer aanvallen.",
+      "claimed_event_nl": "LNG-tanker van Qatar is geraakt.",
+      "reason_nl": "Dit kan wijzen op een escalatie van aanvallen in de regio, wat gevolgen kan hebben voor de energievoorziening.",
+      "limitations_nl": "De bron is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-16T08:35:50.695133Z"
+    },
+    "30a5f539b6027f": {
+      "id": "30a5f539b6027f",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Iran zou de energie-infrastructuur van Golfstaten aanvallen na een Israëlische aanval op een gasveld.",
+      "claimed_event_nl": "Iran richt zich op de energie-infrastructuur van Golfstaten.",
+      "reason_nl": "Dit kan leiden tot verhoogde spanningen en risico's voor de energievoorziening in de regio.",
+      "limitations_nl": "De bron is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-16T08:35:50.695159Z"
+    },
+    "273e173cbacc67": {
+      "id": "273e173cbacc67",
+      "relevance": "irrelevant",
+      "importance": "low",
+      "direction": "neutral",
+      "kind": "background",
+      "summary_nl": "De kop bespreekt de voedselcrisis in Cuba door Amerikaanse oliebeperkingen.",
+      "claimed_event_nl": "",
+      "reason_nl": "Dit heeft geen directe relevantie voor de situatie in Iran of de Golfregio.",
+      "limitations_nl": "De focus ligt niet op Iran of de Golfregio.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-16T08:35:50.695165Z"
+    },
+    "1ed1c759dd0bc6": {
+      "id": "1ed1c759dd0bc6",
+      "relevance": "unclear",
+      "importance": "medium",
+      "direction": "mixed",
+      "kind": "opinion",
+      "summary_nl": "De kop suggereert een conflict tussen de VS en Iran, maar is niet duidelijk.",
+      "claimed_event_nl": "Er is een conflict tussen de VS en Iran.",
+      "reason_nl": "De implicatie van een conflict kan relevant zijn, maar de details zijn onduidelijk.",
+      "limitations_nl": "De bron is niet onafhankelijk geverifieerd en de bewering is vaag.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-16T08:35:50.695174Z"
+    },
+    "e0c5b964701a86": {
+      "id": "e0c5b964701a86",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "neutral",
+      "kind": "market_move",
+      "summary_nl": "De olieprijzen blijven stabiel door tegenstrijdige verwachtingen van aanbod en spanningen in het Midden-Oosten.",
+      "claimed_event_nl": "",
+      "reason_nl": "Dit kan invloed hebben op de economische situatie in de regio, afhankelijk van de stabiliteit.",
+      "limitations_nl": "De analyse is gebaseerd op verwachtingen en niet op concrete gebeurtenissen.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-16T08:35:50.695177Z"
+    },
+    "809566f550ef9b": {
+      "id": "809566f550ef9b",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "mixed",
+      "kind": "event_claim",
+      "summary_nl": "Bewoners van Teheran beschrijven dagelijkse worstelingen door een inflatie van 91%.",
+      "claimed_event_nl": "Iran kampt met 91% inflatie.",
+      "reason_nl": "De hoge inflatie heeft directe gevolgen voor de levensstandaard van de inwoners, wat relevant is voor de economische situatie in Iran.",
+      "limitations_nl": "De claim is gebaseerd op de getuigenissen van bewoners zonder onafhankelijke verificatie.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-16T08:35:56.981498Z"
+    },
+    "6887bd240a82e6": {
+      "id": "6887bd240a82e6",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Iran heeft beloofd de Amerikaanse maritieme blokkade te doorbreken na aanvallen op schepen in de Straat van Hormuz.",
+      "claimed_event_nl": "Iran belooft de Amerikaanse zeeblokkade te doorbreken.",
+      "reason_nl": "Deze belofte kan leiden tot verhoogde spanningen in de regio en heeft implicaties voor de veiligheid van scheepvaart in de Golfregio.",
+      "limitations_nl": "De claim is niet onafhankelijk geverifieerd en kan speculatief zijn.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-16T08:35:56.981522Z"
+    },
+    "202e1506c9e290": {
+      "id": "202e1506c9e290",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Iran beweert dat het aanvallen heeft uitgevoerd op Amerikaanse militaire communicatiefaciliteiten in Koeweit.",
+      "claimed_event_nl": "Iran heeft aanvallen uitgevoerd op Amerikaanse militaire doelen in Koeweit.",
+      "reason_nl": "Dit kan leiden tot een escalatie van de militaire spanningen tussen Iran en de VS.",
+      "limitations_nl": "De claim is niet onafhankelijk geverifieerd en kan onjuist zijn.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-16T08:35:56.981526Z"
     }
   },
   "usage_by_day": {
-    "2026-12-13": {
-      "requests": 4,
-      "total_tokens": 6116
-    },
     "2026-12-14": {
       "requests": 3,
       "total_tokens": 4399
@@ -12821,6 +12945,10 @@
     "2026-12-15": {
       "requests": 3,
       "total_tokens": 4139
+    },
+    "2026-12-16": {
+      "requests": 2,
+      "total_tokens": 2763
     }
   }
 }

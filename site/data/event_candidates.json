@@ -1,7 +1,7 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-15T13:58:12.170169Z",
-  "fingerprint": "b22f279a3ea7a4721d1c8232",
+  "last_attempt_utc": "2026-12-16T08:36:05.303704Z",
+  "fingerprint": "d91fc7af16c2015f64e2cc75",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
@@ -9,9 +9,9 @@
   "event_candidate_count": 21,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
-    "model_pair_proposals": 3,
+    "model_pair_proposals": 1,
     "accepted_pair_connections": 1,
-    "rejected_pair_proposals": 2,
+    "rejected_pair_proposals": 0,
     "multi_claim_groups": 1,
     "claims_in_multi_groups": 2,
     "all_input_ids_retained": true,
@@ -22,19 +22,29 @@
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-15T13:58:12.170169Z",
+    "recorded_at": "2026-12-16T08:36:05.303704Z",
     "groups": [
       {
         "ids": [
-          "a1c9ff4d2868b1",
-          "db0eb3cd557d92"
+          "a1c9ff4d2868b1"
         ],
-        "label_nl": "Claim: Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news - WTOP News",
+        "label_nl": "Claim: Saudi Arabia intercepts Houthi missile and drones headed for Riyadh , and other Mideast news",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "db0eb3cd557d92"
+        ],
+        "label_nl": "Claim: Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh - Yahoo News Singapore",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
       },
       {
         "ids": [
@@ -49,20 +59,9 @@
       },
       {
         "ids": [
-          "012c76620efbc1"
+          "50b99f26becdb8"
         ],
-        "label_nl": "Claim: Iraq halts Kirkuk-Ceyhan crude pipeline on leak - Quantum Commodity Intelligence",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "6549a4afbe3e38"
-        ],
-        "label_nl": "Claim: War on Iran threatens global economy with heavy losses in 2026 - Middle East Online",
+        "label_nl": "Claim: Qatar says LNG tanker hit as UKMTO confirms more attacks - Quantum Commodity Intelligence",
         "actor": "",
         "action": "",
         "place": "",
@@ -137,9 +136,9 @@
       },
       {
         "ids": [
-          "252c4f175ac03c"
+          "30a5f539b6027f"
         ],
-        "label_nl": "Claim: Damaged Qatari LNG Tanker Awaits Salvage After Strike as Hormuz Risks Escalate - EnergyNow.com",
+        "label_nl": "Claim: Iran targets Gulf countries' energy infrastructure after Israeli strike on gas field - ABC News - Breaking News, Latest News and Videos",
         "actor": "",
         "action": "",
         "place": "",
@@ -148,9 +147,9 @@
       },
       {
         "ids": [
-          "6804b1dd38f599"
+          "6549a4afbe3e38"
         ],
-        "label_nl": "Claim: Iran orders another nationwide shutdown, citing fuel shortages and flu outbreak - Iran International",
+        "label_nl": "Claim: War on Iran threatens global economy with heavy losses in 2026 - Middle East Online",
         "actor": "",
         "action": "",
         "place": "",
@@ -159,9 +158,9 @@
       },
       {
         "ids": [
-          "bf957bb7e699c5"
+          "1ed1c759dd0bc6"
         ],
-        "label_nl": "Claim: 美伊再次开打！美以突然发动空袭，伊朗发射重型导弹打击美军基地 - 手机网易网",
+        "label_nl": "Claim: 美国送药伊朗送导弹，海峡死结谁先扛不住？ - Sohu",
         "actor": "",
         "action": "",
         "place": "",
@@ -170,14 +169,15 @@
       },
       {
         "ids": [
-          "7ad138ad8cdd7c"
+          "7ad138ad8cdd7c",
+          "202e1506c9e290"
         ],
         "label_nl": "Claim: Iran Claims Strike on US Military Facility in Kuwait - Times of Islamabad",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
@@ -203,9 +203,20 @@
       },
       {
         "ids": [
-          "048ece8bc6483c"
+          "e0c5b964701a86"
         ],
-        "label_nl": "Claim: Kuwait says drones downed as Iran widens Hormuz attacks - Quantum Commodity Intelligence",
+        "label_nl": "Claim: [MARKET ANALYSIS] Oil prices are rangebound as expectations of a supply glut are offset by simmering Middle East tensions - Newsquawk",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "012c76620efbc1"
+        ],
+        "label_nl": "Claim: Iraq halts Kirkuk-Ceyhan crude pipeline on leak - Quantum Commodity Intelligence",
         "actor": "",
         "action": "",
         "place": "",
@@ -225,9 +236,9 @@
       },
       {
         "ids": [
-          "a07cfc1bcd2e50"
+          "809566f550ef9b"
         ],
-        "label_nl": "Claim: War and naval blockade severely damage Iran's economy, IMF says - Report.az",
+        "label_nl": "Claim: Tehran residents speak of daily struggles as Iran faces 91% inflation - Euronews.com",
         "actor": "",
         "action": "",
         "place": "",
@@ -236,20 +247,9 @@
       },
       {
         "ids": [
-          "c375c53eac8a7d"
+          "6887bd240a82e6"
         ],
-        "label_nl": "Claim: Oil Prices Rebound From Four-Month Lows Amid Fears of Further Houthi Attacks - The Diplomatic Insight",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "b83bcb60584f34"
-        ],
-        "label_nl": "Claim: Mideast countries, regional blocs condemn Iranian attacks on Kuwait - chinadailyhk",
+        "label_nl": "Claim: 伊朗誓言打破美国海上封锁，此前至少4艘船只在霍尔木兹海峡遭到袭击 - Al-Monitor",
         "actor": "",
         "action": "",
         "place": "",
@@ -261,49 +261,48 @@
       "a1c9ff4d2868b1",
       "db0eb3cd557d92",
       "1e1644529134b4",
-      "012c76620efbc1",
-      "6549a4afbe3e38",
+      "50b99f26becdb8",
       "5c8bd7d4275e50",
       "c0eeae0081e246",
       "14953715dba8b5",
       "049bc6c81f318d",
       "d834ae0b0e6259",
       "207463571cdbbb",
-      "252c4f175ac03c",
-      "6804b1dd38f599",
-      "bf957bb7e699c5",
+      "30a5f539b6027f",
+      "6549a4afbe3e38",
+      "1ed1c759dd0bc6",
       "7ad138ad8cdd7c",
       "97597e768dd199",
       "c201510376c9a2",
-      "048ece8bc6483c",
+      "e0c5b964701a86",
+      "012c76620efbc1",
       "e17edeb71527b6",
-      "a07cfc1bcd2e50",
-      "c375c53eac8a7d",
-      "b83bcb60584f34"
+      "809566f550ef9b",
+      "6887bd240a82e6",
+      "202e1506c9e290"
     ]
   },
   "official_sources_available": 15,
   "direct_official_match_count": 0,
   "events": [
     {
-      "id": "4332a006cd946e6ba4698a79",
-      "label_nl": "Claim: Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news - WTOP News",
+      "id": "3f1afb1dc597e9d47b58ac4a",
+      "label_nl": "Claim: Iran Claims Strike on US Military Facility in Kuwait - Times of Islamabad",
       "headline_claim_ids": [
-        "a1c9ff4d2868b1",
-        "db0eb3cd557d92"
+        "7ad138ad8cdd7c",
+        "202e1506c9e290"
       ],
       "headline_claims": [
-        "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news - WTOP News",
-        "Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh - Yahoo News Singapore"
+        "Iran Claims Strike on US Military Facility in Kuwait - Times of Islamabad",
+        "Iran claims strikes on US military communications facilities in Kuwait - AzerNews"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaHdqNGhPUjRsbzQydjNVNHhvbTQtLTZKN1A1Y1dNQmNJd1llTEdXWWhiWGVIVnFPcTlrVmFtTmhWQkVMSDRKbFJha255clpIeDNjY09CT093VThPNV9FbHMwT0VTcGstcXgxWF9QWmdHbGFCWnR5R2U5cU9mX19ydU91RDMxMzgyalZTZWNlbGVZZnV0V3JFMVdlQzhwQ1l2aVBfUGdlM2tjUldSWTEyeC0yV2dBWWM?oc=5",
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeXVFM3ptLVQtTGI2bmVQLWFwY1NXZF9xVmJPVllWVGxMQXRPYV9vY09DSmxtMnZNU282R2dOQzJxdUlaUV9Ka2dTT3VSWDBjQS1NV3lCczl4X3YtQXB6aFl2X1J0R2daUGhyRmZ6V01uRW5WRnFrMU9JWEJsWWU2elVlWHhEX3pmcnJFbHBPWkc0d3pGWDZBUFNhUlU2TF9yR0c0d2txeTZHZGljSnl2SE02cULSAboBQVVfeXFMUHJZaXZjbHZPX1FFVHE3eUkxV0hHb3FUTlRIMjJJQUFkTDdIbU1saXk4bE5LVkdfVjFxSEl6b2tpMEZRNTlYX0xqRXlHaEZRenJNYTd4SVJiWUotV2tkWV9XWnA2b1RkWV9IOU0wRHZuU2o2TTRnNHlfN3V1WS15anktTXUwZTQyM2xqdFQ1TlZXR3BVNUczbm9XTDVWMU1uLVp6bGRYN1E2VWszTWtSZjNraGlwaFZJdWZB?oc=5",
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZUpmTHVNRURZS210X0hmVE5PUjdkbGFGSEIyQUxyZXVHQkQ4Sy01TGZhazhmR2N6TVFTdVEyMi1hZ3dzeC1QdGwteTZzVjlRbE9qV1FRRFNXMFpxcWV3Y0FxWHRST3AyUHlkWXpxOXN1VF9QTUhFSWp5cy1hdm1sSQ?oc=5",
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd05aU1Q3VUhNOW04am83SUlITUJEOE05eW83UEpKdzBCakxaeXpqQkRsWDZUVDVvLTdQdEpBaEhNeDZpNUNVSkZJM0RrNFdLaHE3REdnajRWM0hRS044b3dKWFA4WDJGVlo5cURvazdCdS1hMEt0cUF5d0daSkF4Tm1WWVRQTGczdk82TTZDRGVhNDVOWGM5X2F2bmtlZEZOcVY3bVhNRF9MYkxiUWfSAcMBQVVfeXFMUGF5ckFFTjd6MXNIbVQ3cWp5TjR5bUpPVGNfVlk1Qm1aRXF3ZFVkeVZjOHR6d2ZNRHprby1JM1VGcGpsOGhqTFktbWhXQ1p3Z1VFYldQcncwc2JmMjM2T1ZfU3l1Y0xneWY5UjhYdUl3MklyTWNtZVpiQzBYbGJVel9aeFZ6d2k2OGFvSG9YZVpmbnNTSkl6aDRadmg3eEhDRzY1ZGhjSWx1dERfMGI5TFRMNS1BMXhnOXM3eUwtUnZNTXlz?oc=5"
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcXctbWNjTWRqVElTYUpwZXJWdkNmLU5uMmhCLUcyNzNDQzBlTy00TnlkY01VaERqaURNOGdIanJiSDNqZFYySXRJMlhfbk9oRTV3aklMV1J2WkpqLWcycl9ETEFQY2lPN2p2WnBoRjN0Y1BmVjZzeDl5bjB1OHoyM0wyZFEzc1Z1eFEyVjB1V3VoTXE2dGY3aw?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM2locUNiX3o4eW9yTEZ4MVhLeFNDNE9Od3pVTkdUaXZJMGlaOHBKVlVsTDVQZUtNX2EtYTllYWJ1bTktckhoS2pzUmZKR0dET0ZpTmNQWkEtR256YnRIYTBZSld3di05d2Y1THVFcE1LVk0wU2tUalNLcmhBcXkzU0dhTVJ1ODd4N0VDZkFNX0hOT0dpUEZLdmFR?oc=5",
+        "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03c0FBMDIwWjY5OUtvQkZYQ3N0eC1xX25hb3llUlBYUEtQLTJTdElPY09Ic1lKM1ZnLXdOVDV2RUZrdm9GS3pJRG03ck80MmkydjVxWg?oc=5"
       ],
       "article_group_count": 2,
-      "news_url_count": 4,
+      "news_url_count": 3,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -311,6 +310,85 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "12b72c3d6bc5b705374f8e7d",
+      "label_nl": "Claim: Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh - Yahoo News Singapore",
+      "headline_claim_ids": [
+        "db0eb3cd557d92"
+      ],
+      "headline_claims": [
+        "Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh - Yahoo News Singapore"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZUpmTHVNRURZS210X0hmVE5PUjdkbGFGSEIyQUxyZXVHQkQ4Sy01TGZhazhmR2N6TVFTdVEyMi1hZ3dzeC1QdGwteTZzVjlRbE9qV1FRRFNXMFpxcWV3Y0FxWHRST3AyUHlkWXpxOXN1VF9QTUhFSWp5cy1hdm1sSQ?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd05aU1Q3VUhNOW04am83SUlITUJEOE05eW83UEpKdzBCakxaeXpqQkRsWDZUVDVvLTdQdEpBaEhNeDZpNUNVSkZJM0RrNFdLaHE3REdnajRWM0hRS044b3dKWFA4WDJGVlo5cURvazdCdS1hMEt0cUF5d0daSkF4Tm1WWVRQTGczdk82TTZDRGVhNDVOWGM5X2F2bmtlZEZOcVY3bVhNRF9MYkxiUWfSAcMBQVVfeXFMUGF5ckFFTjd6MXNIbVQ3cWp5TjR5bUpPVGNfVlk1Qm1aRXF3ZFVkeVZjOHR6d2ZNRHprby1JM1VGcGpsOGhqTFktbWhXQ1p3Z1VFYldQcncwc2JmMjM2T1ZfU3l1Y0xneWY5UjhYdUl3MklyTWNtZVpiQzBYbGJVel9aeFZ6d2k2OGFvSG9YZVpmbnNTSkl6aDRadmg3eEhDRzY1ZGhjSWx1dERfMGI5TFRMNS1BMXhnOXM3eUwtUnZNTXlz?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 2,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "07012d99825c2ff87fefa812",
+      "label_nl": "Claim: Qatar says LNG tanker hit as UKMTO confirms more attacks - Quantum Commodity Intelligence",
+      "headline_claim_ids": [
+        "50b99f26becdb8"
+      ],
+      "headline_claims": [
+        "Qatar says LNG tanker hit as UKMTO confirms more attacks - Quantum Commodity Intelligence"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV1BEc05pYlhsTXJHNWE2M2FKbE9aUkhlcGU2SnVoTXFTMDhXNjVjNTczU3NZdk5Rc2tiUlQtazJ4SnlFTnhueTU4MWU5emc2SXJGVmg5UTBSS2VZczQyZXdJYkM0aEpnQ0Q1S01La3Y4eHRUWElBZFVxQTB1Mzl4a0xGc2FiaTZBdjdCa3V1QS1Sb2tkeExtOUoyQjNxS3I0?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "9055683496793bf8c31d3eb5",
+      "label_nl": "Claim: Iran targets Gulf countries' energy infrastructure after Israeli strike on gas field - ABC News - Breaking News, Latest News and Videos",
+      "headline_claim_ids": [
+        "30a5f539b6027f"
+      ],
+      "headline_claims": [
+        "Iran targets Gulf countries' energy infrastructure after Israeli strike on gas field - ABC News - Breaking News, Latest News and Videos"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMXdXYnRzQjhrelUzSGk2YV9CTFJjSm4tU1d5WVI1ZHI3ZHNIUkRVOV9DZU5PSGY0QThIanBjQWV0cDJLSGJqRGVNbmFCeW53a19OQkd5WFBCSmhiNElncFlfbk1QNTFjNUYwOEZJRHVWay1ZSmo3QmkycVZvQW5pYzN2dDZjMlV5cnhyWnhCdEQyREFEVkcyOGlpMHJBckI2ZFM4SVU2d0JaTGJNODhuaHFuSFA4cjjSAbwBQVVfeXFMUEExNGNzZERwWmJQUHFxZ204bVNPSEI2TXp4UEJhcVpkOENMdTVRejQ0SDlLYXVuWVhodnJucHlFUmtKb2liOFJ3Zll1aDlvNE5wSWVheW8zd1dKWXBLcWdtQXZ5M1NZa2lvQVVJczlSTUdZSUtSaGs2MHRJdHJGaXhNQWdMUFV2RnBSU3dFSU9iQWdtaE9MdGk1SXN0T2RkcXFyYXJKdXFmajBWX0xQRS1oZVhqMENFOW0zY00?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
       "primary_evidence": null,
       "research_status": "no_matching_primary_evidence",
       "verified_event": false,
@@ -330,85 +408,6 @@
       ],
       "article_group_count": 1,
       "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "944b2c49fccadacd6e007252",
-      "label_nl": "Claim: Damaged Qatari LNG Tanker Awaits Salvage After Strike as Hormuz Risks Escalate - EnergyNow.com",
-      "headline_claim_ids": [
-        "252c4f175ac03c"
-      ],
-      "headline_claims": [
-        "Damaged Qatari LNG Tanker Awaits Salvage After Strike as Hormuz Risks Escalate - EnergyNow.com"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ3NvSDZxd0xkb2w2ZDFUNjlLaU9lR3BtWENNeGItOXZ1dGljOU00bGtDLWt2alZDVUR6TzFtR3ZmN05udTZDMndnQ2NPaW9uM2dQYnVZc1JoRlo5ZzV5RV9kREtOaWVfakpBRExhc0hQYVJIMUc4Z0YzVXpfU1BRTS0ycnJqUDFqb3BQTGQ0UmxHdnpwYjh3TUVYVFNKbUpOcDlvM2Z4b3BoU1lzMmc?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "3994eb0baadad1204c6c5de2",
-      "label_nl": "Claim: 美伊再次开打！美以突然发动空袭，伊朗发射重型导弹打击美军基地 - 手机网易网",
-      "headline_claim_ids": [
-        "bf957bb7e699c5"
-      ],
-      "headline_claims": [
-        "美伊再次开打！美以突然发动空袭，伊朗发射重型导弹打击美军基地 - 手机网易网"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lSTg2SlF2cVhJMUxRZU12dURGaUF0SmdaQkF3QkdpQWNoa0xFUlI3SVo2VG8xeGpHZzVhQTZmU0x3NHpscTdiVXNlWVVrQmFNV1VOU2ZUZXBwQmE1S1FoMkF3?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "923616c9bb2d4f22635bce76",
-      "label_nl": "Claim: Iran Claims Strike on US Military Facility in Kuwait - Times of Islamabad",
-      "headline_claim_ids": [
-        "7ad138ad8cdd7c"
-      ],
-      "headline_claims": [
-        "Iran Claims Strike on US Military Facility in Kuwait - Times of Islamabad"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcXctbWNjTWRqVElTYUpwZXJWdkNmLU5uMmhCLUcyNzNDQzBlTy00TnlkY01VaERqaURNOGdIanJiSDNqZFYySXRJMlhfbk9oRTV3aklMV1J2WkpqLWcycl9ETEFQY2lPN2p2WnBoRjN0Y1BmVjZzeDl5bjB1OHoyM0wyZFEzc1Z1eFEyVjB1V3VoTXE2dGY3aw?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM2locUNiX3o4eW9yTEZ4MVhLeFNDNE9Od3pVTkdUaXZJMGlaOHBKVlVsTDVQZUtNX2EtYTllYWJ1bTktckhoS2pzUmZKR0dET0ZpTmNQWkEtR256YnRIYTBZSld3di05d2Y1THVFcE1LVk0wU2tUalNLcmhBcXkzU0dhTVJ1ODd4N0VDZkFNX0hOT0dpUEZLdmFR?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 2,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -448,16 +447,16 @@
       "probability_estimate": null
     },
     {
-      "id": "0e74f60e06b96d0530c95811",
-      "label_nl": "Claim: War and naval blockade severely damage Iran's economy, IMF says - Report.az",
+      "id": "90a9f87961e7d0c7c2c5c453",
+      "label_nl": "Claim: Tehran residents speak of daily struggles as Iran faces 91% inflation - Euronews.com",
       "headline_claim_ids": [
-        "a07cfc1bcd2e50"
+        "809566f550ef9b"
       ],
       "headline_claims": [
-        "War and naval blockade severely damage Iran's economy, IMF says - Report.az"
+        "Tehran residents speak of daily struggles as Iran faces 91% inflation - Euronews.com"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeVQ2TE9IeE1qMTVZODFNY0JpUlFVeFVaMG1jTkFYNXBpbC1WS2kza215Sks5MS1SNUNSbnZmX19oOFVmNGVGNTJjclRsbkxjdS1xM2ZOaHY5TXpadUM4TmZtM2JSSEp1NXdJWDlIckxwVHNnNGtpSDl4TTVnSlNNWjRPX2lVb3k1MmU5OHZCWHVtTXlM?oc=5"
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS3dfYzJpY1NNa3diXzZ6X0JPZV9tUHlBRDJZM1FjRC1uNFh3d1ZWNDVzV25QYWYwXy1YSzAtRmdFTklrLXZCMjhTcjdtejV5ZS1CdlhYVXJYWjBFUzRRUEQ3cXl6SUVwcnZBSjlNMndwSnpjcUNiU3FtTlg2ektkVF8yT1dvY2hIQ3o1NDhjTWJzVW9oeWhSa1Rsb1czb2JteUo1NlFOSkU4dnc5Mjhpb3owelpQaG0tNlBMU3hVQlFobXA5?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -474,16 +473,16 @@
       "probability_estimate": null
     },
     {
-      "id": "0bd5a1f686541705ac491656",
-      "label_nl": "Claim: Mideast countries, regional blocs condemn Iranian attacks on Kuwait - chinadailyhk",
+      "id": "fe2b7708faab0e835beaf1db",
+      "label_nl": "Claim: 伊朗誓言打破美国海上封锁，此前至少4艘船只在霍尔木兹海峡遭到袭击 - Al-Monitor",
       "headline_claim_ids": [
-        "b83bcb60584f34"
+        "6887bd240a82e6"
       ],
       "headline_claims": [
-        "Mideast countries, regional blocs condemn Iranian attacks on Kuwait - chinadailyhk"
+        "伊朗誓言打破美国海上封锁，此前至少4艘船只在霍尔木兹海峡遭到袭击 - Al-Monitor"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84MjdaX29pZlhySFB6bllDaC1KMjdnN1pQdEFKd1p2YmUxX1RpQlB2aUF2cmF5RFRfdTB2MExEUUxkd2xKNmNQbHVHN2lHMUotUFoxc1VpRU0?oc=5"
+        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rSEdGdElEZ1kxa2NCSmtibmpuby1VNHI3a0JoWHJ6YzJMUVRwdy1wNkZxNnlUUnVqeWhTbUhlOElxcFQySU1aMFZsc1N3ekM0RkxhWXV2MUs4WnQ1TTNkQnBraUpPdw?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -493,6 +492,36 @@
       "place_if_stated": null,
       "event_date_if_stated": null,
       "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "e1324f7012053ccd6737842c",
+      "label_nl": "Claim: Saudi Arabia intercepts Houthi missile and drones headed for Riyadh , and other Mideast news",
+      "headline_claim_ids": [
+        "a1c9ff4d2868b1"
+      ],
+      "headline_claims": [
+        "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh , and other Mideast news"
+      ],
+      "related_news_links": [
+        "https://www.nvdaily.com/associated_press_national/saudi-arabia-intercepts-houthi-missile-and-drones-headed-for-riyadh-and-other-mideast-news/article_aa3baff8-0608-5294-a4dc-2fcf8e3b4793.html",
+        "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMTVPb255X21wN2NtWDJCVUJlUU53Z0d0OE0xMFlidUtldzFfR09SaERvS1hTR01OV3lWWUVOQmVwZlZaZm9ITTBaZDAwTGNEbWhkRkgxRXM1QnZKU3piYzlHM2huOGRway01ZEhlaGExMDN0YUVBZnNzMWw2cFl5NGFNUTg1SzRHN3d0c3Via1BybVJzLVV4a2pjQmZUSnoySk1HVTdKeUNpOTRXWWtUdVVzLWU5THpsNW9iTVJ5NU56MUVsTkVydWNkcElSbmlvd29pZ1hFczVrcTJqaVFaLXZGY1FUblhpelEwNGtJM1E1bHhVdzVYbFNmZHE?oc=5",
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaHdqNGhPUjRsbzQydjNVNHhvbTQtLTZKN1A1Y1dNQmNJd1llTEdXWWhiWGVIVnFPcTlrVmFtTmhWQkVMSDRKbFJha255clpIeDNjY09CT093VThPNV9FbHMwT0VTcGstcXgxWF9QWmdHbGFCWnR5R2U5cU9mX19ydU91RDMxMzgyalZTZWNlbGVZZnV0V3JFMVdlQzhwQ1l2aVBfUGdlM2tjUldSWTEyeC0yV2dBWWM?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeXVFM3ptLVQtTGI2bmVQLWFwY1NXZF9xVmJPVllWVGxMQXRPYV9vY09DSmxtMnZNU282R2dOQzJxdUlaUV9Ka2dTT3VSWDBjQS1NV3lCczl4X3YtQXB6aFl2X1J0R2daUGhyRmZ6V01uRW5WRnFrMU9JWEJsWWU2elVlWHhEX3pmcnJFbHBPWkc0d3pGWDZBUFNhUlU2TF9yR0c0d2txeTZHZGljSnl2SE02cULSAboBQVVfeXFMUHJZaXZjbHZPX1FFVHE3eUkxV0hHb3FUTlRIMjJJQUFkTDdIbU1saXk4bE5LVkdfVjFxSEl6b2tpMEZRNTlYX0xqRXlHaEZRenJNYTd4SVJiWUotV2tkWV9XWnA2b1RkWV9IOU0wRHZuU2o2TTRnNHlfN3V1WS15anktTXUwZTQyM2xqdFQ1TlZXR3BVNUczbm9XTDVWMU1uLVp6bGRYN1E2VWszTWtSZjNraGlwaFZJdWZB?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSWRLNlpMd2QwVEZrVVh3V0lmOGRjR01mTXZJSTUtblBVbV9yeFpoN1dRV2kwWnkxTXkwUGZEX0xiTld6ak9xNl9mejBQRWs2clZrYmppaEduLU5OX0ZuN3hVVHRudHdiMmRaU1B5WGp5RTRMSkpPM2RPXy1NZEs2QURnNGVCU1NaaHpaTlhXVzE4NnU3bkl5amRIOFVxc0cyOW5adUhZR0Q1T0pPbWdlZ3V30gG3AUFVX3lxTE1MMXR5QVh1MWY0NFJsUFFoQnpDZS1RMjJmM3hsQXdPM3pEVTV1T3I3QVo4LWtOZmp1enFkTUtfVG9BVS05R2VqU3lCX3phdk1tRFdZbTgwd1lWcDVhUTRLck9QcllxeEMwMkhzQjZDbkh2bGR5SDdRcGdvNlktbnRQZ0YyS2VDYWhjYjJDdUxwM0tFODFGVWFjMWloZE85bEZvZHBFS3o3Y1NCSUdOa3hzdnNfLWpyUQ?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 5,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
       "primary_evidence": null,
       "research_status": "no_matching_primary_evidence",
@@ -510,32 +539,6 @@
       ],
       "related_news_links": [
         "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOEI2UUFFTU4xUml2UUJXM0V6eFdFY1RsT28yb1hxZ2NWTlJfV0d3TUw2bG0xb0tEa290UjNfU1NJRUVTc3JDWks1akRIZ1ViUVUtQk5ZdEM5Sk92RC1YU25JS0dmb3FhV1JaRGxFOS1yOVUwWm1XbVRyNkVDZElrT0JqZGphUXpDTG96U052SG5xZmd4WV9WNE1B?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "5fdaf29bef5aaa7ab064361b",
-      "label_nl": "Claim: Iraq halts Kirkuk-Ceyhan crude pipeline on leak - Quantum Commodity Intelligence",
-      "headline_claim_ids": [
-        "012c76620efbc1"
-      ],
-      "headline_claims": [
-        "Iraq halts Kirkuk-Ceyhan crude pipeline on leak - Quantum Commodity Intelligence"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcHdJR0pPelk0VVdFS2oza2xRWThfS2xjellkUE41aTJVQmN5R3dCc3hCdjN1eWtmcVh3Z1YzVGRWVC1ROVB1TUNnUFZUTEFMUktneExVMnI3YV83WXhDeVdRNDR5VFZxb2hKclBoVXp5WHhveTlCZzlBT1U5WkVWMFU4MGdhSGFxel9vOGhNeUdfTjRX?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -685,16 +688,16 @@
       "probability_estimate": null
     },
     {
-      "id": "43116b1e030398c2c64df5b9",
-      "label_nl": "Claim: Iran orders another nationwide shutdown, citing fuel shortages and flu outbreak - Iran International",
+      "id": "2abd01bcbbb6627819eea41d",
+      "label_nl": "Claim: 美国送药伊朗送导弹，海峡死结谁先扛不住？ - Sohu",
       "headline_claim_ids": [
-        "6804b1dd38f599"
+        "1ed1c759dd0bc6"
       ],
       "headline_claims": [
-        "Iran orders another nationwide shutdown, citing fuel shortages and flu outbreak - Iran International"
+        "美国送药伊朗送导弹，海峡死结谁先扛不住？ - Sohu"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TY3NvOXY1MFVNWnE1X09lc1pzcFpuZTdaVlVaZWdJTFdvUzgwalhkMFlpQUlTcmFRVFh2bmRpV3VWTHZza1VUcVhtM1M?oc=5"
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNGttVTd1ZjdKRjJrU2xvN0lSVnV6TVcybUh3Nml5UDdDaEV6aDBwbWJEUHJUX291MFl2Vzd2X3RoUkJfUkhRUThuTnI1TU5xam1iM3U2TEJrencwMy0xOFBtZVZ2RFlnMGFoNnBhTmtpTmxjSDVyclZuZWMxSGVKMlJwVzltbjFTa3NMUg?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -763,16 +766,16 @@
       "probability_estimate": null
     },
     {
-      "id": "8e5190323f35ad9c094ceb24",
-      "label_nl": "Claim: Kuwait says drones downed as Iran widens Hormuz attacks - Quantum Commodity Intelligence",
+      "id": "77e61f537496638d99540ee3",
+      "label_nl": "Claim: [MARKET ANALYSIS] Oil prices are rangebound as expectations of a supply glut are offset by simmering Middle East tensions - Newsquawk",
       "headline_claim_ids": [
-        "048ece8bc6483c"
+        "e0c5b964701a86"
       ],
       "headline_claims": [
-        "Kuwait says drones downed as Iran widens Hormuz attacks - Quantum Commodity Intelligence"
+        "[MARKET ANALYSIS] Oil prices are rangebound as expectations of a supply glut are offset by simmering Middle East tensions - Newsquawk"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSDFSR1V6V2N1UEVPWDJzZmNnS1NYTk5STnJRSzlGVzhqQm5vLVlkd1o2dThGRWloWDFpT1dFSkN6blgyNndqVkpZY2JwWGYxeWJOVHo0X3QwaVcxTDl5Y3g4QWkyQTVQRjV2VE9fQkdXclFZREE5cDVrTlh4TkZEeWkxdTFXS2xzQnZHRlNROEFRWjI0LUVZVkl2a2NTR3c?oc=5"
+        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOTFyUk4wR3N2Zmxqc1RiOXhRUktzQ3c5YnFIVHR3VzdoWXBrekI2UWo2eWlMYjhEVkItUl9GUkpPSnNPekNZZER0UmhPRHplMGNCZWZPeUZRWnYwQU5hWlo5T0F1dWw1cTFRRFg2QnNVb0xiOExLbmpjZ0JaN0FKSm9zTFIzUnprNU13Q2VCN2FRQ3FXYjFad0JNUTNZeXJXX2JZSHIxVVVIandXQ3F2WUJMMTktVXZ6SlRDRFg4YkxrTHNFQXo5ZV80R05VZThTQ25XSkJKMFA0cnZPRE9tX1JBWkR3UVN2ZW5B?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -789,16 +792,16 @@
       "probability_estimate": null
     },
     {
-      "id": "e74d2715b6916c015f721e78",
-      "label_nl": "Claim: Oil Prices Rebound From Four-Month Lows Amid Fears of Further Houthi Attacks - The Diplomatic Insight",
+      "id": "5fdaf29bef5aaa7ab064361b",
+      "label_nl": "Claim: Iraq halts Kirkuk-Ceyhan crude pipeline on leak - Quantum Commodity Intelligence",
       "headline_claim_ids": [
-        "c375c53eac8a7d"
+        "012c76620efbc1"
       ],
       "headline_claims": [
-        "Oil Prices Rebound From Four-Month Lows Amid Fears of Further Houthi Attacks - The Diplomatic Insight"
+        "Iraq halts Kirkuk-Ceyhan crude pipeline on leak - Quantum Commodity Intelligence"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpWlFwSzBLRU5JRGVicUdpQVdpb1d4SHh2anFlaVoxLUZ0QUdobkNyd2U0VDNCam1KcUlGWFNjQjRvOWxzYlhxcW94OGduOU9kYVZvMmJyTEs4MnZDd2ZpSk0zRFotYlRmMEJpdTlnLUxQRjZFSHdPVDB1blR2UQ?oc=5"
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcHdJR0pPelk0VVdFS2oza2xRWThfS2xjellkUE41aTJVQmN5R3dCc3hCdjN1eWtmcVh3Z1YzVGRWVC1ROVB1TUNnUFZUTEFMUktneExVMnI3YV83WXhDeVdRNDR5VFZxb2hKclBoVXp5WHhveTlCZzlBT1U5WkVWMFU4MGdhSGFxel9vOGhNeUdfTjRX?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -842,10 +845,6 @@
     }
   ],
   "usage_by_day": {
-    "2026-12-13": {
-      "requests": 6,
-      "total_tokens": 17079
-    },
     "2026-12-14": {
       "requests": 3,
       "total_tokens": 8191
@@ -853,6 +852,10 @@
     "2026-12-15": {
       "requests": 3,
       "total_tokens": 8058
+    },
+    "2026-12-16": {
+      "requests": 3,
+      "total_tokens": 8002
     }
   }
 }
