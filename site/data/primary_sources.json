@@ -1,5 +1,5 @@
 {
-  "last_attempt_utc": "2026-12-17T05:54:27.384577Z",
+  "last_attempt_utc": "2026-12-17T13:07:09.648772Z",
   "description": "Official-source texts and links, not automatic verification of events",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "authority": "US Central Command",
       "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/",
       "kind": "official_listing",
-      "retrieved_at": "2026-12-17T05:54:23.542413Z",
+      "retrieved_at": "2026-12-17T13:07:04.040087Z",
       "status": "ok",
       "title": "US Central Command",
       "passages": [
@@ -62,7 +62,7 @@
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/iran",
       "kind": "official_advisory",
-      "retrieved_at": "2026-12-17T05:54:23.066577Z",
+      "retrieved_at": "2026-12-17T13:07:04.025238Z",
       "status": "ok",
       "title": "UK Foreign, Commonwealth & Development Office",
       "passages": [
@@ -174,7 +174,7 @@
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
       "kind": "official_advisory",
-      "retrieved_at": "2026-12-17T05:54:22.856105Z",
+      "retrieved_at": "2026-12-17T13:07:04.410735Z",
       "status": "ok",
       "title": "UK Foreign, Commonwealth & Development Office",
       "passages": [
@@ -279,7 +279,7 @@
       "authority": "US Department of State",
       "url": "https://travel.state.gov/_res/rss/TAsTWs.xml",
       "kind": "official_rss",
-      "retrieved_at": "2026-12-17T05:54:22.765598Z",
+      "retrieved_at": "2026-12-17T13:07:03.953223Z",
       "status": "ok",
       "title": "US travel advice RSS (filtered: Middle East)",
       "passages": [],
@@ -651,7 +651,7 @@
       "authority": "International Maritime Organization",
       "url": "https://www.imo.org/en/mediacentre/pressbriefings/default.aspx",
       "kind": "official_listing",
-      "retrieved_at": "2026-12-17T05:54:23.447406Z",
+      "retrieved_at": "2026-12-17T13:07:04.470814Z",
       "status": "ok",
       "title": "International Maritime Organization",
       "passages": [
@@ -719,9 +719,9 @@
       "authority": "Pakistan Ministry of Foreign Affairs",
       "url": "https://www.mofa.gov.pk/press-releases",
       "kind": "official_listing",
-      "retrieved_at": "2026-12-17T05:54:23.960889Z",
+      "retrieved_at": "2026-12-17T13:07:05.074674Z",
       "status": "error",
-      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
       "passages": [],
       "links": []
     },
@@ -730,7 +730,7 @@
       "authority": "China Ministry of Foreign Affairs",
       "url": "https://www.fmprc.gov.cn/mfa_eng/index.html",
       "kind": "official_listing",
-      "retrieved_at": "2026-12-17T05:54:23.882013Z",
+      "retrieved_at": "2026-12-17T13:07:05.009045Z",
       "status": "ok",
       "title": "China Ministry of Foreign Affairs",
       "passages": [],
@@ -746,6 +746,10 @@
         {
           "title": "Premier Li Qiang Holds “1+10” Dialogue with Heads of Major International Economic Organizations",
           "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261202_12071982.html"
+        },
+        {
+          "title": "Wang Yi Meets with UK Prime Minister’s National Security Adviser Jonathan Powell",
+          "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261213_12078828.html"
         },
         {
           "title": "Wang Yi Meets with UK Prime Minister’s National Security Adviser Jonathan Powell December 11, 2026",
@@ -772,7 +776,11 @@
           "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/"
         },
         {
-          "title": "Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 16, 2026 December 16, 2026",
+          "title": "Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 17, 2026 December 17, 2026",
+          "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261217_12081821.html"
+        },
+        {
+          "title": "Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 16, 2026",
           "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261216_12081065.html"
         },
         {
@@ -786,10 +794,6 @@
         {
           "title": "Foreign Ministry Spokesperson Mao Ning’s Regular Press Conference on December 11, 2026",
           "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261211_12078063.html"
-        },
-        {
-          "title": "Foreign Ministry Spokesperson Mao Ning’s Regular Press Conference on December 10, 2026",
-          "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261210_12077035.html"
         },
         {
           "title": "Chinese Ambassador to The Gambia Xiao Yewen Meets Hon. Minister of Trade, Industry, Regional Integration and Employment December 17, 2026",
@@ -806,7 +810,7 @@
       "authority": "US Treasury",
       "url": "https://home.treasury.gov/news/press-releases",
       "kind": "official_listing",
-      "retrieved_at": "2026-12-17T05:54:23.224538Z",
+      "retrieved_at": "2026-12-17T13:07:04.217777Z",
       "status": "ok",
       "title": "US Treasury",
       "passages": [
@@ -861,7 +865,7 @@
       "authority": "US Energy Information Administration",
       "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
       "kind": "official_advisory",
-      "retrieved_at": "2026-12-17T05:54:23.380265Z",
+      "retrieved_at": "2026-12-17T13:07:04.356171Z",
       "status": "ok",
       "title": "US Energy Information Administration",
       "passages": [
@@ -968,7 +972,7 @@
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/bahrain",
       "kind": "official_advisory",
-      "retrieved_at": "2026-12-17T05:54:23.531158Z",
+      "retrieved_at": "2026-12-17T13:07:04.513093Z",
       "status": "ok",
       "title": "UK Foreign, Commonwealth & Development Office",
       "passages": [
@@ -1056,7 +1060,7 @@
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
       "kind": "official_advisory",
-      "retrieved_at": "2026-12-17T05:54:24.077109Z",
+      "retrieved_at": "2026-12-17T13:07:04.578756Z",
       "status": "ok",
       "title": "UK Foreign, Commonwealth & Development Office",
       "passages": [
@@ -1142,7 +1146,7 @@
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/qatar",
       "kind": "official_advisory",
-      "retrieved_at": "2026-12-17T05:54:23.700150Z",
+      "retrieved_at": "2026-12-17T13:07:04.656800Z",
       "status": "ok",
       "title": "UK Foreign, Commonwealth & Development Office",
       "passages": [
@@ -1230,7 +1234,7 @@
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
       "kind": "official_advisory",
-      "retrieved_at": "2026-12-17T05:54:23.683448Z",
+      "retrieved_at": "2026-12-17T13:07:04.668310Z",
       "status": "ok",
       "title": "UK Foreign, Commonwealth & Development Office",
       "passages": [
@@ -1324,7 +1328,7 @@
       "authority": "United Arab Emirates Ministry of Foreign Affairs",
       "url": "https://www.mofa.gov.ae/en",
       "kind": "official_listing",
-      "retrieved_at": "2026-12-17T05:54:27.354017Z",
+      "retrieved_at": "2026-12-17T13:07:09.629352Z",
       "status": "ok",
       "title": "United Arab Emirates Ministry of Foreign Affairs",
       "passages": [
@@ -1333,7 +1337,7 @@
         "Services show submenu for Services Services for Individuals Documents Attestation Return document Twajudi Emergency communications for the Emirati traveler Travel requirements by destination To Whom It May Concern Return document (Golden Visa Holders) Document Verification Services for Businesses Documents Attestation Commercial Invoices Attestation (Via eDAS 2.0) Services for Government Entities Diplomatic, Special and Mission Passport Issuance Diplomatic and Special Passport Renewal Diplomatic and Special Passport Replacement Diplomatic and Special and Mission Passport Cancellation Invitations & Communications Services Services for Foreign Missions Diplomatic Notes Gateway New Diplomatic, Consular, International Organizations, Special ID Cards Issuance Airport Entry Permits Visits & Meet",
         "Foreign Policy show submenu for Foreign Policy Agreements Critical Emerging Advanced Technology Cultural and public Diplomacy Climate Action Cop28 Development Assistance Economic Diplomacy Combatting Human Trafficking Labour Rights UAE’s Candidacy for the United Nations Human Rights Council 2022-2024 Women's rights Water Scarcity",
         "Services show submenu for Services Services for Individuals Documents Attestation Return document Twajudi Emergency communications for the Emirati traveler Travel requirements by destination To Whom It May Concern Return document (Golden Visa Holders) Document Verification Services for Businesses Documents Attestation Commercial Invoices Attestation (Via eDAS 2.0) Services for Government Entities Diplomatic, Special and Mission Passport Issuance Diplomatic and Special Passport Renewal Diplomatic and Special Passport Replacement Diplomatic and Special and Mission Passport Cancellation Invitations & Communications Services Services for Foreign Missions Diplomatic Notes Gateway New Diplomatic, Consular, International Organizations, Special ID Cards Issuance Airport Entry Permits Visits & Meet",
-        "UAE leaders congratulate King of Bahrain on National Day",
+        "UAE Condemns Israel’s Attack on UN Facility in Syria",
         "Ministry of Culture honours winners of 20th Al Burda Award celebrating family values",
         "Abdullah bin Zayed holds phone call with Kuwaiti Foreign Minister",
         "Travel requirements by destination for Emirati travelers",
@@ -1356,7 +1360,7 @@
       "authority": "Islamic Republic of Iran Ministry of Foreign Affairs",
       "url": "https://en.mfa.ir/",
       "kind": "official_listing",
-      "retrieved_at": "2026-12-17T05:54:26.740216Z",
+      "retrieved_at": "2026-12-17T13:07:06.994579Z",
       "status": "error",
       "error": "HTTPError: HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nTemporary Redirect",
       "passages": [],
@@ -1367,7 +1371,7 @@
       "authority": "Permanent Mission of Pakistan to the United Nations",
       "url": "https://pakun.org/",
       "kind": "official_listing",
-      "retrieved_at": "2026-12-17T05:54:24.652644Z",
+      "retrieved_at": "2026-12-17T13:07:05.346238Z",
       "status": "ok",
       "title": "Permanent Mission of Pakistan to the United Nations",
       "passages": [
@@ -1385,7 +1389,7 @@
       "authority": "Permanent Mission of China to the United Nations",
       "url": "https://un.china-mission.gov.cn/eng/fyrth/",
       "kind": "official_listing",
-      "retrieved_at": "2026-12-17T05:54:26.238530Z",
+      "retrieved_at": "2026-12-17T13:07:06.692789Z",
       "status": "ok",
       "title": "Permanent Mission of China to the United Nations",
       "passages": [
@@ -1397,6 +1401,10 @@
         {
           "title": "Foreign Ministry Spokesperson's Remarks",
           "url": "https://un.china-mission.gov.cn/eng/fyrth/"
+        },
+        {
+          "title": "Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 17, 2026（2026-12-17）",
+          "url": "https://un.china-mission.gov.cn/eng/fyrth/202612/t20261217_12081821.htm"
         },
         {
           "title": "Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 16, 2026（2026-12-16）",
@@ -1509,16 +1517,12 @@
         {
           "title": "Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on November 6, 2026（2026-11-06）",
           "url": "https://un.china-mission.gov.cn/eng/fyrth/202611/t20261106_12055022.htm"
-        },
-        {
-          "title": "Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on November 5, 2026（2026-11-05）",
-          "url": "https://un.china-mission.gov.cn/eng/fyrth/202611/t20261105_12053977.htm"
         }
       ]
     }
   ],
   "errors": {
-    "pakistan_mofa": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "pakistan_mofa": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
     "iran_mfa": "HTTPError: HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nTemporary Redirect"
   }
 }

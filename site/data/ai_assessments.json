@@ -1,6 +1,6 @@
 {
   "description": "AI classification based on unverified headlines only; NOT event verification or risk scoring",
-  "last_attempt_utc": "2026-12-17T05:54:22.572069Z",
+  "last_attempt_utc": "2026-12-17T13:07:03.610476Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "prompt_version": "headline-evaluation-v1",
@@ -13175,6 +13175,86 @@
       "model": "gpt-4o-mini",
       "prompt_version": "headline-evaluation-v1",
       "assessed_at": "2026-12-17T05:54:21.571878Z"
+    },
+    "202e61a52b3ce5": {
+      "id": "202e61a52b3ce5",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "neutral",
+      "kind": "event_claim",
+      "summary_nl": "Trump claim dat een Amerikaanse delegatie naar Pakistan gaat voor onderhandelingen over Iran.",
+      "claimed_event_nl": "Amerikaanse delegatie gaat naar Pakistan voor Iran-onderhandelingen.",
+      "reason_nl": "Dit is relevant omdat het de diplomatieke inspanningen rondom Iran kan beïnvloeden.",
+      "limitations_nl": "De claim is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-17T13:07:02.610242Z"
+    },
+    "72bf5720a0087d": {
+      "id": "72bf5720a0087d",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Rising Hormuz-aanvallen verhogen de kosten voor olietransport en veranderen de tankerhandel.",
+      "claimed_event_nl": "Hormuz-aanvallen verhogen olietransportkosten en veranderen tankerhandel.",
+      "reason_nl": "Dit is relevant vanwege de impact op de olieprijzen en de wereldwijde energievoorziening.",
+      "limitations_nl": "De claim is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-17T13:07:02.610265Z"
+    },
+    "4547ff4e83e041": {
+      "id": "4547ff4e83e041",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Hormuz-aanvallen verhogen olietransportkosten en veranderen de tankerhandel.",
+      "claimed_event_nl": "Hormuz-aanvallen verhogen olietransportkosten en veranderen tankerhandel.",
+      "reason_nl": "Dit is relevant vanwege de gevolgen voor de wereldhandel en olieprijzen.",
+      "limitations_nl": "De claim is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-17T13:07:02.610270Z"
+    },
+    "4a237725a08de2": {
+      "id": "4a237725a08de2",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Olieprijzen stijgen door aanvallen op tankers in het Midden-Oosten.",
+      "claimed_event_nl": "Olieprijzen stijgen door aanvallen op tankers.",
+      "reason_nl": "Dit is relevant omdat het de economische stabiliteit kan beïnvloeden.",
+      "limitations_nl": "De claim is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-17T13:07:02.610274Z"
+    },
+    "e21ad2e0be4af3": {
+      "id": "e21ad2e0be4af3",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Vertraging in de scheepvaart in de Straat van Hormuz door aanhoudende militaire dreigingen.",
+      "claimed_event_nl": "Vertraging in de scheepvaart in Hormuz door militaire dreigingen.",
+      "reason_nl": "Dit is relevant voor de veiligheid van de scheepvaart en de olievoorziening.",
+      "limitations_nl": "De claim is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-17T13:07:02.610278Z"
     }
   },
   "usage_by_day": {
@@ -13187,8 +13267,8 @@
       "total_tokens": 5353
     },
     "2026-12-17": {
-      "requests": 2,
-      "total_tokens": 2854
+      "requests": 3,
+      "total_tokens": 4389
     }
   }
 }

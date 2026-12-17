@@ -1,34 +1,45 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-17T05:54:27.485950Z",
-  "fingerprint": "8984b6fa549b8ca4d430f4bf",
+  "last_attempt_utc": "2026-12-17T13:07:09.735878Z",
+  "fingerprint": "f71945685610452c6760a29b",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
-  "input_candidate_count": 21,
-  "event_candidate_count": 19,
+  "input_candidate_count": 23,
+  "event_candidate_count": 22,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
-    "model_pair_proposals": 4,
-    "accepted_pair_connections": 2,
+    "model_pair_proposals": 3,
+    "accepted_pair_connections": 1,
     "rejected_pair_proposals": 2,
-    "multi_claim_groups": 2,
-    "claims_in_multi_groups": 4,
+    "multi_claim_groups": 1,
+    "claims_in_multi_groups": 2,
     "all_input_ids_retained": true,
-    "auditor_approved_pairs": 2,
+    "auditor_approved_pairs": 1,
     "rule_rejected_pairs": 0,
     "unreviewed_pair_proposals": 0,
     "veto_examples": [],
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-17T05:54:27.485950Z",
+    "recorded_at": "2026-12-17T13:07:09.735878Z",
     "groups": [
       {
         "ids": [
           "a1c9ff4d2868b1"
         ],
         "label_nl": "Claim: Saudi Arabia intercepts Houthi missile and drones headed for Riyadh , and other Mideast news",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "202e61a52b3ce5"
+        ],
+        "label_nl": "Claim: US delegation going to Pakistan Monday for Iran negotiations, says Trump - New Age BD",
         "actor": "",
         "action": "",
         "place": "",
@@ -59,26 +70,15 @@
       },
       {
         "ids": [
-          "40153511160087",
-          "25c6194523e4ca"
+          "72bf5720a0087d",
+          "4547ff4e83e041"
         ],
-        "label_nl": "Claim: Tanker on fire near Saudi Arabia as attacks extend across the Gulf - Quantum Commodity Intelligence",
+        "label_nl": "Claim: Rising Hormuz attacks drive up oil shipping costs, reshape tanker trade - Anadolu Ajansı",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
         "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
-      },
-      {
-        "ids": [
-          "6fc66410aa6a93"
-        ],
-        "label_nl": "Claim: Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats - WSJ",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
       },
       {
         "ids": [
@@ -126,17 +126,6 @@
       },
       {
         "ids": [
-          "af3fa4789ac0d9"
-        ],
-        "label_nl": "Claim: Khamenei Funeral Signals Iran’s Defiance and New Regional Order - EnergyNow.com",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
           "d834ae0b0e6259"
         ],
         "label_nl": "Claim: Yemen’s Houthis issue evacuation warning for Saudi Arabia’s Jeddah port - The Times of Israel",
@@ -159,21 +148,9 @@
       },
       {
         "ids": [
-          "50b99f26becdb8",
-          "0f687c66049e33"
+          "40153511160087"
         ],
-        "label_nl": "Claim: Qatar says LNG tanker hit as UKMTO confirms more attacks - Quantum Commodity Intelligence",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
-      },
-      {
-        "ids": [
-          "2c8c8f8e57af7c"
-        ],
-        "label_nl": "Claim: UPDATE 9-Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Metrobank Wealth Insights",
+        "label_nl": "Claim: Tanker on fire near Saudi Arabia as attacks extend across the Gulf - Quantum Commodity Intelligence",
         "actor": "",
         "action": "",
         "place": "",
@@ -182,9 +159,20 @@
       },
       {
         "ids": [
-          "936d416fcce78a"
+          "4a237725a08de2"
         ],
-        "label_nl": "Claim: Iran Preparing Staged Operation to Break US Naval Blockade, Rezaei Says - The Diplomatic Insight",
+        "label_nl": "Claim: Oil prices rise as Middle East tanker attacks revive supply concerns - Dunya News",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "e21ad2e0be4af3"
+        ],
+        "label_nl": "Claim: تباطؤ الملاحة في هرمز مع استمرار التهديدات بالتصعيد العسكري - الشرق الأوسط",
         "actor": "",
         "action": "",
         "place": "",
@@ -204,9 +192,53 @@
       },
       {
         "ids": [
+          "af3fa4789ac0d9"
+        ],
+        "label_nl": "Claim: Khamenei Funeral Signals Iran’s Defiance and New Regional Order - EnergyNow.com",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
           "c201510376c9a2"
         ],
         "label_nl": "Claim: Dubai and Middle East flight disruption: the latest airline route suspensions as Kuwait intercepts drone attacks - Condé Nast Traveller Middle East",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "25c6194523e4ca"
+        ],
+        "label_nl": "Claim: IRGC says a non-compliant oil tanker caught fire east of the Strait of Hormuz - Newsquawk",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "50b99f26becdb8"
+        ],
+        "label_nl": "Claim: Qatar says LNG tanker hit as UKMTO confirms more attacks - Quantum Commodity Intelligence",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "6fc66410aa6a93"
+        ],
+        "label_nl": "Claim: Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats - WSJ",
         "actor": "",
         "action": "",
         "place": "",
@@ -226,9 +258,9 @@
       },
       {
         "ids": [
-          "9eb2cc19be3b38"
+          "936d416fcce78a"
         ],
-        "label_nl": "Claim: تراجع أسواق الخليج مع استمرار قلق المستثمرين من تهديدات الشحن البحري - إرم بزنس",
+        "label_nl": "Claim: Iran Preparing Staged Operation to Break US Naval Blockade, Rezaei Says - The Diplomatic Insight",
         "actor": "",
         "action": "",
         "place": "",
@@ -238,45 +270,47 @@
     ],
     "input_claim_ids": [
       "a1c9ff4d2868b1",
+      "202e61a52b3ce5",
       "656bd1f44639bc",
       "da74b0b259da86",
-      "40153511160087",
-      "6fc66410aa6a93",
+      "72bf5720a0087d",
+      "4547ff4e83e041",
       "1d1f0ded17e435",
       "b863695ebb1f7e",
       "c0eeae0081e246",
       "14953715dba8b5",
-      "af3fa4789ac0d9",
       "d834ae0b0e6259",
       "1b3d50e7f85f86",
-      "50b99f26becdb8",
-      "2c8c8f8e57af7c",
-      "936d416fcce78a",
+      "40153511160087",
+      "4a237725a08de2",
+      "e21ad2e0be4af3",
       "7ad138ad8cdd7c",
+      "af3fa4789ac0d9",
       "c201510376c9a2",
       "25c6194523e4ca",
-      "0f687c66049e33",
+      "50b99f26becdb8",
+      "6fc66410aa6a93",
       "809566f550ef9b",
-      "9eb2cc19be3b38"
+      "936d416fcce78a"
     ]
   },
   "official_sources_available": 15,
   "direct_official_match_count": 1,
   "events": [
     {
-      "id": "b94535c7e89a0c75ca1b5792",
-      "label_nl": "Claim: Tanker on fire near Saudi Arabia as attacks extend across the Gulf - Quantum Commodity Intelligence",
+      "id": "920b2c1783ed618b17c6fb68",
+      "label_nl": "Claim: Rising Hormuz attacks drive up oil shipping costs, reshape tanker trade - Anadolu Ajansı",
       "headline_claim_ids": [
-        "40153511160087",
-        "25c6194523e4ca"
+        "72bf5720a0087d",
+        "4547ff4e83e041"
       ],
       "headline_claims": [
-        "Tanker on fire near Saudi Arabia as attacks extend across the Gulf - Quantum Commodity Intelligence",
-        "IRGC says a non-compliant oil tanker caught fire east of the Strait of Hormuz - Newsquawk"
+        "Rising Hormuz attacks drive up oil shipping costs, reshape tanker trade - Anadolu Ajansı",
+        "Hormuz attacks raise oil shipping costs and reshape tanker trade - Operativ Məlumat Mərkəzi"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWHBBaFM1TXZJYVhSMzJ2NUN6SlRjQ05HTUtOVThmUU5GcThZeEl5Y01hYzJON0t4TFF5anE0b0w4NVJsTFhTVFlqNlJIOWNXUFFtdmFPaTZ0WVlJUzVTd3RzWFl6Q1hmTXFfcFRWek9YTmN2OUdzLTBoVWNfUlM4bzhKRDhNUXhRZ2EySjRtd05YR1FsaFZ4MjhzU3BSYzRpMlFWcEpZcDZsamtzcUE?oc=5",
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSDBrWi12RFRjZEVRRE1vaDJ1eTJRZ21iU3dWQWdRdmpORGE5cmZzRU1yN0VPS0F3ODNobWxxMEFuQ1VRSWJEaW9RNDRYYkEtY2xDcW00c05OQ1JsTVl1bUhLeDJlemcwNVQ1YjI1NVJyd2VxbE9saTVrdGNwejUwZFM3cTR2T0JPMkE1em5JR2daOHppZjctUkliUWF0Szd3SFlaYngtZXFqdldPM1VNMDdHUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVk4tZ0h2b1lsVHZLdnlzQ0Fsay1iemc5X3dpRGx2THVxdW5jZFl1MDFzNHZNX1FfNzVQamIyU3BneEw4Zlh3a0syLU95Q0RNTGZ6bWNBcHMtTXN0VGJmTS1WeXF3MTdTMmxqaGhjbEpzc1N0WUR2WVNkMk1sU3BSUUwtcWUzU3NSa0h1YUNmVDdjZ3RQRjc0S1pqYjZaU1lyYTJqZ2E3Y1pPTTUzUkUzSnNB?oc=5",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM3Q3ejIwMU94V2RucjVkTzBQY3lrVmdZYlRzUnZqbVpvYjU3aFBMbmNlOEh0cmtMeGRkcEU2SWZaaktfRndtNENxdEpXaEwta3diLUtLbVdYZ1FEdFNFOEFKNTZJbm9sYmhuLTB2NXIyV0k0WjFiWEVIU1JaVzdlWFJhT1MzMjBLVnN1UVVrVmNkMnlXLW9JZDg0dXBkelpIT3c?oc=5"
       ],
       "article_group_count": 2,
       "news_url_count": 2,
@@ -287,61 +321,6 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "d7b8344672c626bc094eac8d",
-      "label_nl": "Claim: Qatar says LNG tanker hit as UKMTO confirms more attacks - Quantum Commodity Intelligence",
-      "headline_claim_ids": [
-        "50b99f26becdb8",
-        "0f687c66049e33"
-      ],
-      "headline_claims": [
-        "Qatar says LNG tanker hit as UKMTO confirms more attacks - Quantum Commodity Intelligence",
-        "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount - Crude Oil Prices Today | OilPrice.com"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV1BEc05pYlhsTXJHNWE2M2FKbE9aUkhlcGU2SnVoTXFTMDhXNjVjNTczU3NZdk5Rc2tiUlQtazJ4SnlFTnhueTU4MWU5emc2SXJGVmg5UTBSS2VZczQyZXdJYkM0aEpnQ0Q1S01La3Y4eHRUWElBZFVxQTB1Mzl4a0xGc2FiaTZBdjdCa3V1QS1Sb2tkeExtOUoyQjNxS3I0?oc=5",
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmpBQkN3bGZWYVFJbWk0ZnlQV1Q4eGlCeUc5OFotamtuSWFsVmE3b2xXSFF4YzN0TjUyMlQ5REpWR3Znd0k2OXdZOGV4dW9PdzhxUjJHdHlEZXM0Z0tGd1JwRDFHVlhKTDV1OFM3OEhZaVMwSmlmVW5XWW5ZbzdQVFlMdGxhbUVXay0zMER0cFV3SlJGbGh4NGp3U0ptY1BVTWFRX0l1MjFvNnlBYUNhcnVISG1hMTBWY2NkaWtJMkJjQjdaM2dJ0gHMAUFVX3lxTE9wLXlHNEE4dVFqN3huLVlUVGJPTUVlNU5BRERITDd6Mk5QMzZSZ0lQeG5qamxOcUxLNmhaakNJeTRtRG8yUWcxWlBNOVlLZHZRb2lHV2NvR0kxXzZIaFF4WlVocHcxR1JpNEtUUTgxLWRXcTJJT3ZyUWZfOTJjZGtweXpzZmMwVWlDZlBua1laSEFzcVNoMldKWmI2emZpNmtMM2l4V2NBN25ET05WYVRYMzRpUkNSRFg4aTg4amJiZG9veENiOGtWQmpsYQ?oc=5"
-      ],
-      "article_group_count": 2,
-      "news_url_count": 2,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "96836bb0e60fdddfab550ef0",
-      "label_nl": "Claim: Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats - WSJ",
-      "headline_claim_ids": [
-        "6fc66410aa6a93"
-      ],
-      "headline_claims": [
-        "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats - WSJ"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEs0TTNQNzhpZVlHeDA3UUptdzMyVkFUbmxJWHNPTmJwQUFreVh2VEVoV0FzaVE2ckhWUGRqcHBYd0dfcXJJMlBEb09YT2V6clpLQVlTREw5NjB6RTI2Y25HTVNvOEp4eEdLSWdBMnFjNlItLTV5dkh1UUQzaWQwZ2wweFowTWFSQ0RPbV9IN3VyRVlfMnlSQXJ5WnRadzZTUW10UC01R1JmR0ZpbVdTYVZNR21PNUtYZ1Nn?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
       "primary_evidence": null,
       "research_status": "no_matching_primary_evidence",
       "verified_event": false,
@@ -374,16 +353,42 @@
       "probability_estimate": null
     },
     {
-      "id": "c3055c7c94a28153d9c9e378",
-      "label_nl": "Claim: Iran Preparing Staged Operation to Break US Naval Blockade, Rezaei Says - The Diplomatic Insight",
+      "id": "2daa6b95ccab44dc14035657",
+      "label_nl": "Claim: Tanker on fire near Saudi Arabia as attacks extend across the Gulf - Quantum Commodity Intelligence",
       "headline_claim_ids": [
-        "936d416fcce78a"
+        "40153511160087"
       ],
       "headline_claims": [
-        "Iran Preparing Staged Operation to Break US Naval Blockade, Rezaei Says - The Diplomatic Insight"
+        "Tanker on fire near Saudi Arabia as attacks extend across the Gulf - Quantum Commodity Intelligence"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ01nQVVtc0J2bjE3Z3JxaDhDSEJJbUd5Mkc5b3JpT05kTU5ab2gwZ0tPcU9KRk0ycTZGVXlWYjBIRG5vVnhWYi1NRGt4WDBIUEVzVmsyNjVYa1R1VUdUeGVkTHFhQkc5eFc4ZXRNTHRIeDc3NTlzcDVlS2s0SkdmcjczQ2ZaTUZnS1hfaXNEa1dmeFJNbU9v?oc=5"
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWHBBaFM1TXZJYVhSMzJ2NUN6SlRjQ05HTUtOVThmUU5GcThZeEl5Y01hYzJON0t4TFF5anE0b0w4NVJsTFhTVFlqNlJIOWNXUFFtdmFPaTZ0WVlJUzVTd3RzWFl6Q1hmTXFfcFRWek9YTmN2OUdzLTBoVWNfUlM4bzhKRDhNUXhRZ2EySjRtd05YR1FsaFZ4MjhzU3BSYzRpMlFWcEpZcDZsamtzcUE?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "7c60d03b1929085283849768",
+      "label_nl": "Claim: Oil prices rise as Middle East tanker attacks revive supply concerns - Dunya News",
+      "headline_claim_ids": [
+        "4a237725a08de2"
+      ],
+      "headline_claims": [
+        "Oil prices rise as Middle East tanker attacks revive supply concerns - Dunya News"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUk9EcFlselo5cGN0SHl5SS1LZ2hKeWVlOGI5blRaUGNrUDBmaThxZm5IZTlaWXI1THUtcFZXZ3l5R2tXdm9feEZvY0t1RHhBaDZQdU5DNHpRbGlnNlZtLVpTcWZ2ajdNTHVFeFpyOEZETnRSUzhjckk1c2JFRlFiSGcxUm1TQ1QxQWRqRTlvYW92TExtNWpTWm5QSFhyazVTNndqLWRuVl9ndTMz0gFWQVVfeXFMTVpiVTdrZE5BMXdsZkpya0JHNWRDZUNVT3VlaWVZUG53dVdBY1hJRF9PYWJvT3hfMG9YbDkzdGZJMWI5WmpjVmlIaEZlVGd4RXJyZzBscFE?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -427,6 +432,84 @@
       "probability_estimate": null
     },
     {
+      "id": "52336448a6577cb6376b1fcb",
+      "label_nl": "Claim: IRGC says a non-compliant oil tanker caught fire east of the Strait of Hormuz - Newsquawk",
+      "headline_claim_ids": [
+        "25c6194523e4ca"
+      ],
+      "headline_claims": [
+        "IRGC says a non-compliant oil tanker caught fire east of the Strait of Hormuz - Newsquawk"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSDBrWi12RFRjZEVRRE1vaDJ1eTJRZ21iU3dWQWdRdmpORGE5cmZzRU1yN0VPS0F3ODNobWxxMEFuQ1VRSWJEaW9RNDRYYkEtY2xDcW00c05OQ1JsTVl1bUhLeDJlemcwNVQ1YjI1NVJyd2VxbE9saTVrdGNwejUwZFM3cTR2T0JPMkE1em5JR2daOHppZjctUkliUWF0Szd3SFlaYngtZXFqdldPM1VNMDdHUQ?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "07012d99825c2ff87fefa812",
+      "label_nl": "Claim: Qatar says LNG tanker hit as UKMTO confirms more attacks - Quantum Commodity Intelligence",
+      "headline_claim_ids": [
+        "50b99f26becdb8"
+      ],
+      "headline_claims": [
+        "Qatar says LNG tanker hit as UKMTO confirms more attacks - Quantum Commodity Intelligence"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV1BEc05pYlhsTXJHNWE2M2FKbE9aUkhlcGU2SnVoTXFTMDhXNjVjNTczU3NZdk5Rc2tiUlQtazJ4SnlFTnhueTU4MWU5emc2SXJGVmg5UTBSS2VZczQyZXdJYkM0aEpnQ0Q1S01La3Y4eHRUWElBZFVxQTB1Mzl4a0xGc2FiaTZBdjdCa3V1QS1Sb2tkeExtOUoyQjNxS3I0?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "96836bb0e60fdddfab550ef0",
+      "label_nl": "Claim: Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats - WSJ",
+      "headline_claim_ids": [
+        "6fc66410aa6a93"
+      ],
+      "headline_claims": [
+        "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats - WSJ"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEs0TTNQNzhpZVlHeDA3UUptdzMyVkFUbmxJWHNPTmJwQUFreVh2VEVoV0FzaVE2ckhWUGRqcHBYd0dfcXJJMlBEb09YT2V6clpLQVlTREw5NjB6RTI2Y25HTVNvOEp4eEdLSWdBMnFjNlItLTV5dkh1UUQzaWQwZ2wweFowTWFSQ0RPbV9IN3VyRVlfMnlSQXJ5WnRadzZTUW10UC01R1JmR0ZpbVdTYVZNR21PNUtYZ1Nn?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
       "id": "90a9f87961e7d0c7c2c5c453",
       "label_nl": "Claim: Tehran residents speak of daily struggles as Iran faces 91% inflation - Euronews.com",
       "headline_claim_ids": [
@@ -437,6 +520,32 @@
       ],
       "related_news_links": [
         "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS3dfYzJpY1NNa3diXzZ6X0JPZV9tUHlBRDJZM1FjRC1uNFh3d1ZWNDVzV25QYWYwXy1YSzAtRmdFTklrLXZCMjhTcjdtejV5ZS1CdlhYVXJYWjBFUzRRUEQ3cXl6SUVwcnZBSjlNMndwSnpjcUNiU3FtTlg2ektkVF8yT1dvY2hIQ3o1NDhjTWJzVW9oeWhSa1Rsb1czb2JteUo1NlFOSkU4dnc5Mjhpb3owelpQaG0tNlBMU3hVQlFobXA5?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "c3055c7c94a28153d9c9e378",
+      "label_nl": "Claim: Iran Preparing Staged Operation to Break US Naval Blockade, Rezaei Says - The Diplomatic Insight",
+      "headline_claim_ids": [
+        "936d416fcce78a"
+      ],
+      "headline_claims": [
+        "Iran Preparing Staged Operation to Break US Naval Blockade, Rezaei Says - The Diplomatic Insight"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ01nQVVtc0J2bjE3Z3JxaDhDSEJJbUd5Mkc5b3JpT05kTU5ab2gwZ0tPcU9KRk0ycTZGVXlWYjBIRG5vVnhWYi1NRGt4WDBIUEVzVmsyNjVYa1R1VUdUeGVkTHFhQkc5eFc4ZXRNTHRIeDc3NTlzcDVlS2s0SkdmcjczQ2ZaTUZnS1hfaXNEa1dmeFJNbU9v?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -479,7 +588,7 @@
         "evidence_id": "us_advisories:l20",
         "exact_excerpt": "Reconsider travel to Saudi Arabia due to risk of drone and missile targeting",
         "relation": "supports_specific_claim",
-        "reason_nl": "Deze passage ondersteunt de claim dat de VS de reisregels voor Saoedi-Arabië heeft aangescherpt vanwege het risico van aanvallen.",
+        "reason_nl": "Deze passage bevestigt de verhoogde reisrisico's in Saoedi-Arabië als gevolg van dreigingen van drones en raketten.",
         "automatic_match_only": true
       },
       "research_status": "potential_primary_text_match_needs_review",
@@ -505,6 +614,32 @@
       ],
       "article_group_count": 1,
       "news_url_count": 6,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "758d747c15f66e61de5a5408",
+      "label_nl": "Claim: US delegation going to Pakistan Monday for Iran negotiations, says Trump - New Age BD",
+      "headline_claim_ids": [
+        "202e61a52b3ce5"
+      ],
+      "headline_claims": [
+        "US delegation going to Pakistan Monday for Iran negotiations, says Trump - New Age BD"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE00djVsZl95SXNOM1BRUjItX1FaS19EVVo3UllYZC1rbWM0UUxCMzBIQ2RFMkpsMjlPdFItcnFFT3B2ZW9PVGZsZWxIZ2RFdWFPcEZNai1xbG9jUEFOVHNmQVI1RWdtcDNlN3pFNjcxN0xQTEhxRkNCcnVxU2M?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -625,32 +760,6 @@
       "probability_estimate": null
     },
     {
-      "id": "ee50615cfe041d183e4dde74",
-      "label_nl": "Claim: Khamenei Funeral Signals Iran’s Defiance and New Regional Order - EnergyNow.com",
-      "headline_claim_ids": [
-        "af3fa4789ac0d9"
-      ],
-      "headline_claims": [
-        "Khamenei Funeral Signals Iran’s Defiance and New Regional Order - EnergyNow.com"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxONzRvdW1uNjJrZVoxU1RDd0diOHN4b2d0bnNZOXQ1WWVGWnF3UzN0QklEanNtY1IxY1BjT0tHSVltbjhCT09GR2tiNjBwRTVZTlJMR0RMTnJocUtkenpNNjM2MHBpZFliS3c4dC1ULWFkMmtmSnZlMF96ZUs5NUxjMUhta0ZqNVg3T0JjTVBQYTl3bmhVOHBRYQ?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
       "id": "bce16d535e3143a832b847a3",
       "label_nl": "Claim: Yemen’s Houthis issue evacuation warning for Saudi Arabia’s Jeddah port - The Times of Israel",
       "headline_claim_ids": [
@@ -703,16 +812,42 @@
       "probability_estimate": null
     },
     {
-      "id": "04ce92135d6b7976145cf57b",
-      "label_nl": "Claim: UPDATE 9-Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Metrobank Wealth Insights",
+      "id": "61ecc387fd64c55755b43ddd",
+      "label_nl": "Claim: تباطؤ الملاحة في هرمز مع استمرار التهديدات بالتصعيد العسكري - الشرق الأوسط",
       "headline_claim_ids": [
-        "2c8c8f8e57af7c"
+        "e21ad2e0be4af3"
       ],
       "headline_claims": [
-        "UPDATE 9-Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Metrobank Wealth Insights"
+        "تباطؤ الملاحة في هرمز مع استمرار التهديدات بالتصعيد العسكري - الشرق الأوسط"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMizwFBVV95cUxPem91QnBLWGFDN09jU2VIME1DV0NsYzRCWDBHREJRR2VuMHJzc1pqNnpyUzdEQklydGdpN1c1Wm5YRGFTdmR4Ui1MOVNuRnBhNUZ4UUNybWo5QnQ3N0NzQzU4bFdHY1AtamxWbUtHdWlGVE4yM0Z0MnZSWG9TTi1KSW52YlZYQzBybUJpUHBQazlKdGZmSmpGMDFWaDhmYkhtV0gzX2JqZVhEMHFBbzBjdHlrQWk4cy12UF9NMWd6NlZWcmlrYURQVG96cHFfRWs?oc=5"
+        "https://news.google.com/rss/articles/CBMivgRBVV95cUxNWnR2S1RBNGpfR0gzTUNEX2czUGdBdVY5YmFkOE5ka0V1YlBZXzBxX1hPbkNPZGxQZ3EzaEp3R0piZVYyZDE5ZURVOEtQU1lQY0JwTGs2RzRNYzE2Rk1yNENHcHRUQXpreWZNME84cF9nelFtWnJjanlpV1N4QzFaZHAyN1I3b0J0T3NOdURnMkVxUTluZWFBTVNGRmRVNGJ3S1JmbVFsYTRHbnJtRkdrTFNaVkNaMHZzMWh3SzhQQ19aR3pTWkJRMk4wdFQxeGtPdEFRX2tPUUl5cVBNbk5panp5eUdZejQtMG9TZU5Bck1BVWJaU3E4TEpVQVpqRElFOW5NTWdMdmN3UF9vcENGa3p5Rkg3ZzM1Q0JveEktTTdWb3FOaTJRUXpGTDJFbWJ2VWpRWjc0cEpMdkZoOThBN3hhaVRvZWx1cEt4NzFJRTZQNWhLdVp6WW1QNjI0dzNZQ1EwTWlOX1FIZlRsd19UaDdIeW5PRGNvNEw2Mm9VRy1xNlpZV0xEZ1V5Zzdob0VoSnBDYjh6UkFVWFQxZW9mMGpxZWdYdlhCY3c0VDJaRmFndkg5a3NJYXpqX2FmaEFKZ1V3MVJhcmoxTmlsQko1aXMzWnR2cGNtZnV4WnEyZzdfU3liaXRVMmJzcXM4ZFFPQnljQmRoWEx5UHZPSXJ5Sm9yUUp5QTM1SnQzNm9YTmFLZ0RjSndUdFZ4cGNLOERkQjhmWE1VRTFOeDA5SERwc0ltbUNPeGg5b2s5dzVR?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "ee50615cfe041d183e4dde74",
+      "label_nl": "Claim: Khamenei Funeral Signals Iran’s Defiance and New Regional Order - EnergyNow.com",
+      "headline_claim_ids": [
+        "af3fa4789ac0d9"
+      ],
+      "headline_claims": [
+        "Khamenei Funeral Signals Iran’s Defiance and New Regional Order - EnergyNow.com"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxONzRvdW1uNjJrZVoxU1RDd0diOHN4b2d0bnNZOXQ1WWVGWnF3UzN0QklEanNtY1IxY1BjT0tHSVltbjhCT09GR2tiNjBwRTVZTlJMR0RMTnJocUtkenpNNjM2MHBpZFliS3c4dC1ULWFkMmtmSnZlMF96ZUs5NUxjMUhta0ZqNVg3T0JjTVBQYTl3bmhVOHBRYQ?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -753,32 +888,6 @@
       "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
-    },
-    {
-      "id": "5ba8fe8724dbccbae1576048",
-      "label_nl": "Claim: تراجع أسواق الخليج مع استمرار قلق المستثمرين من تهديدات الشحن البحري - إرم بزنس",
-      "headline_claim_ids": [
-        "9eb2cc19be3b38"
-      ],
-      "headline_claims": [
-        "تراجع أسواق الخليج مع استمرار قلق المستثمرين من تهديدات الشحن البحري - إرم بزنس"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TT2hleF9RdEphNXpxTXN6X000Y2dNY0pndjg1M2ViMjZPV2NzRkJpaTBtNEs2WEZaMmsyUmVyWGI4UXl3RDB5WUF0RFk2bVcyUXloZS02RQ?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
     }
   ],
   "usage_by_day": {
@@ -791,8 +900,8 @@
       "total_tokens": 16310
     },
     "2026-12-17": {
-      "requests": 3,
-      "total_tokens": 8283
+      "requests": 6,
+      "total_tokens": 18321
     }
   }
 }

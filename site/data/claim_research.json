@@ -1,130 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-17T05:54:51.450146Z",
+  "last_attempt_utc": "2026-12-17T13:07:56.766471Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 19,
-  "active_checked": 3,
+  "active_total": 22,
+  "active_checked": 7,
   "direct_matches": 0,
   "contradictions": 0,
-  "requests_today": 3,
-  "model_requests_today": 1,
+  "requests_today": 6,
+  "model_requests_today": 2,
   "records": {
-    "447206b71a065406afc22d23": {
-      "event_id": "447206b71a065406afc22d23",
-      "checked_at": "2026-11-23T01:29:15.037743Z",
-      "version": "official-original-document-v1",
-      "research_status": "primary_document_not_found",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 0,
-      "official_link_candidates": 6,
-      "search_errors": [
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": []
-    },
-    "33c38aa6c9a949f7d11965e6": {
-      "event_id": "33c38aa6c9a949f7d11965e6",
-      "checked_at": "2026-11-23T07:50:48.349427Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-          "original_document_title": "Bahrain travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-23T07:50:36.363346Z",
-          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt de intentie van Iran om locaties te targeten die geassocieerd zijn met de VS, maar bevestigt geen specifieke aanval op bases in Bahrein.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De officiële teksten vermelden de intenties van Iran en eerdere aanvallen in de regio, maar bevestigen niet specifiek de aanval op Amerikaanse bases in Bahrein.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-          "title": "Bahrain travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        },
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Since 13 July, the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia. There is a heightened threat against airports, Saudi military and defence buildings, military bases, ports and energ"
-        }
-      ]
-    },
-    "f945dcd7bd70d51775d7f2c9": {
-      "event_id": "f945dcd7bd70d51775d7f2c9",
-      "checked_at": "2026-11-23T07:50:48.349452Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-          "original_document_title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-23T07:50:39.816965Z",
-          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage geeft aan dat Iran locaties wil targeten die met de VS geassocieerd zijn, maar er wordt geen specifieke militaire actie of dreiging van een aanval genoemd.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De teksten vermelden de intenties van Iran, maar er is geen specifieke bevestiging van een militaire aanval of dreiging van Trump.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 4,
-      "search_errors": [
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-          "title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        },
-        {
-          "url": "https://www.gov.uk/government/publications/iran-country-policy-and-information-notes",
-          "title": "Iran: country policy and information notes - GOV.UKGOV.UK",
-          "source_publication_date": "2026-10-21T13:43:42Z",
-          "text_excerpt": "Country policy and information note: military service, Iran, August 2026 (accessible)"
-        }
-      ]
-    },
     "244e86cb7c4cc81b827bf6ac": {
       "event_id": "244e86cb7c4cc81b827bf6ac",
       "checked_at": "2026-11-23T07:50:48.349460Z",
@@ -3900,6 +3785,137 @@
           "text_excerpt": "In addition to the threat from Houthi attacks, the wider context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associat"
         }
       ]
+    },
+    "920b2c1783ed618b17c6fb68": {
+      "event_id": "920b2c1783ed618b17c6fb68",
+      "checked_at": "2026-12-17T13:07:56.766417Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "original_document_title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026 - GOV.UKGOV.UK",
+          "source_date": "2026-12-05T00:00:00+00:00",
+          "retrieved_at": "2026-12-17T13:07:44.007262Z",
+          "exact_quote": "Conflict is rising and spreading.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "De passage verwijst naar een stijging van conflicten, maar biedt geen specifieke informatie over de impact op olieprijzen of tankers.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De gevonden tekst vermeldt een stijging van conflicten, maar er is geen directe link naar olieprijzen of tankers.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026 - GOV.UKGOV.UK",
+          "source_publication_date": "2026-12-05T00:00:00+00:00",
+          "text_excerpt": "Conflict is rising and spreading. There were over 65 conflicts involving states last year. And the overlaps between them make resolution ever harder."
+        },
+        {
+          "url": "https://www.gov.uk/book-driving-test",
+          "title": "Book your driving test - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "This page is Part of Learn to drive a car: step by step"
+        }
+      ]
+    },
+    "3929ddc62d4a5102c80ff347": {
+      "event_id": "3929ddc62d4a5102c80ff347",
+      "checked_at": "2026-12-17T13:07:56.766439Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/iraq",
+          "original_document_title": "Iraq travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-17T13:07:46.160177Z",
+          "exact_quote": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "De passage benadrukt de onvoorspelbaarheid in het Midden-Oosten, maar biedt geen specifieke details over evacuaties of Amerikaanse personeel.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De tekst wijst op de onvoorspelbaarheid in het Midden-Oosten, maar ondersteunt de claim over evacuaties niet specifiek.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/government/publications/iraq-country-policy-and-information-notes",
+          "title": "Iraq: country policy and information notes - GOV.UKGOV.UK",
+          "source_publication_date": "2026-10-06T12:20:04Z",
+          "text_excerpt": "Iraq: country policy and information notes"
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/iraq",
+          "title": "Iraq travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Within 5km of Iraq’s borders with Saudi Arabia and Kuwait"
+        }
+      ]
+    },
+    "7c60d03b1929085283849768": {
+      "event_id": "7c60d03b1929085283849768",
+      "checked_at": "2026-12-17T13:07:56.766445Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/egypt",
+          "original_document_title": "Egypt travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-17T13:07:48.391111Z",
+          "exact_quote": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "De passage verwijst naar de onvoorspelbaarheid in de regio, maar biedt geen specifieke informatie over olieprijzen of tankeraanvallen.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De tekst benadrukt de onvoorspelbaarheid in het Midden-Oosten, maar ondersteunt de claim over stijgende olieprijzen niet specifiek.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 1,
+      "official_link_candidates": 6,
+      "search_errors": [
+        "document: ValueError",
+        "document: ValueError",
+        "document: ValueError",
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/egypt",
+          "title": "Egypt travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
+        }
+      ]
     }
   },
   "usage_by_day": {
@@ -3914,9 +3930,9 @@
       "model_tokens": 4004
     },
     "2026-12-17": {
-      "claims_checked": 3,
-      "model_requests": 1,
-      "model_tokens": 2140
+      "claims_checked": 6,
+      "model_requests": 2,
+      "model_tokens": 3893
     }
   },
   "last_error": null
