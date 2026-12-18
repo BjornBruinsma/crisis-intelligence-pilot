@@ -1,30 +1,30 @@
 {
-  "last_attempt_utc": "2026-12-18T05:24:17.367198Z",
+  "last_attempt_utc": "2026-12-18T12:45:57.574803Z",
   "sources": {
     "google_news_rss": {
       "ok": 12,
       "total": 12
     },
     "gdelt_doc2": {
-      "ok": 0,
+      "ok": 2,
       "total": 2
     }
   },
   "profiles": {
     "military": {
       "status": "ok",
-      "articles": 34,
-      "new": 5
+      "articles": 24,
+      "new": 3
     },
     "diplomacy": {
       "status": "ok",
-      "articles": 9,
+      "articles": 10,
       "new": 3
     },
     "government": {
       "status": "ok",
-      "articles": 6,
-      "new": 1
+      "articles": 7,
+      "new": 0
     },
     "markets": {
       "status": "ok",
@@ -33,13 +33,13 @@
     },
     "energy": {
       "status": "ok",
-      "articles": 46,
-      "new": 4
+      "articles": 44,
+      "new": 1
     },
     "trade": {
       "status": "ok",
-      "articles": 14,
-      "new": 4
+      "articles": 15,
+      "new": 2
     },
     "business": {
       "status": "ok",
@@ -48,8 +48,8 @@
     },
     "economy": {
       "status": "ok",
-      "articles": 5,
-      "new": 0
+      "articles": 9,
+      "new": 5
     },
     "iran-fa": {
       "status": "ok",
@@ -58,37 +58,34 @@
     },
     "china-zh": {
       "status": "ok",
-      "articles": 30,
-      "new": 6
+      "articles": 35,
+      "new": 13
     },
     "pakistan-en": {
       "status": "ok",
-      "articles": 11,
-      "new": 6
+      "articles": 14,
+      "new": 4
     },
     "gulf-ar": {
       "status": "ok",
       "articles": 55,
-      "new": 7
+      "new": 12
     },
     "gdelt-iran": {
-      "status": "error",
-      "error": "HTTP 429 Too Many Requests",
-      "articles": 0
+      "status": "ok",
+      "articles": 40,
+      "new": 40
     },
     "gdelt-hormuz": {
-      "status": "error",
-      "error": "HTTP 429 Too Many Requests",
-      "articles": 0
+      "status": "ok",
+      "articles": 12,
+      "new": 10
     }
   },
-  "errors": {
-    "gdelt-iran": "HTTP 429 Too Many Requests",
-    "gdelt-hormuz": "HTTP 429 Too Many Requests"
-  },
-  "new_urls": 38,
-  "retained_urls": 6555,
-  "queries_ok": 12,
+  "errors": {},
+  "new_urls": 95,
+  "retained_urls": 6522,
+  "queries_ok": 14,
   "queries_total": 14,
-  "status": "partial"
+  "status": "ok"
 }
