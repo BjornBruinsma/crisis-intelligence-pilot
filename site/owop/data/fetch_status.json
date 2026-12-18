@@ -1,78 +1,75 @@
 {
-  "last_attempt_utc": "2026-12-18T07:13:35.917149Z",
+  "last_attempt_utc": "2026-12-18T14:25:56.061944Z",
   "profiles": {
     "nature-en": {
       "status": "ok",
       "articles": 100,
-      "new": 70
+      "new": 63
     },
     "health-en": {
       "status": "ok",
-      "articles": 60,
-      "new": 14
+      "articles": 63,
+      "new": 9
     },
     "science-en": {
       "status": "ok",
-      "articles": 64,
-      "new": 11
+      "articles": 69,
+      "new": 17
     },
     "people-en": {
       "status": "ok",
       "articles": 100,
-      "new": 66
+      "new": 75
     },
     "progress-en": {
       "status": "ok",
-      "articles": 64,
-      "new": 11
+      "articles": 60,
+      "new": 16
     },
     "energy-en": {
       "status": "ok",
-      "articles": 65,
-      "new": 13
+      "articles": 80,
+      "new": 20
     },
     "spanish": {
       "status": "ok",
       "articles": 100,
-      "new": 42
+      "new": 85
     },
     "portuguese": {
       "status": "ok",
       "articles": 100,
-      "new": 21
+      "new": 83
     },
     "french": {
       "status": "ok",
       "articles": 100,
-      "new": 31
+      "new": 54
     },
     "indonesia": {
       "status": "ok",
       "articles": 100,
-      "new": 78
+      "new": 81
     },
     "russian": {
-      "status": "ok",
-      "articles": 100,
-      "new": 60
+      "status": "error",
+      "error": "HTTP 429 Too Many Requests"
     },
     "arabic": {
       "status": "ok",
       "articles": 100,
-      "new": 34
+      "new": 69
     },
     "china": {
       "status": "ok",
       "articles": 100,
-      "new": 86
-    },
-    "gdelt-positive-radar": {
-      "status": "ok",
-      "articles": 60,
-      "new": 60
+      "new": 66
     }
   },
-  "errors": {},
-  "new_urls": 597,
-  "retained_urls": 19470
+  "errors": {
+    "rss:russian": "HTTP 429 Too Many Requests",
+    "gdelt-positive-radar": "HTTP 429 Too Many Requests"
+  },
+  "new_urls": 638,
+  "retained_urls": 19575
 }
