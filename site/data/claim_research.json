@@ -1,123 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-17T22:07:51.186741Z",
+  "last_attempt_utc": "2026-12-18T05:26:12.138618Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 22,
-  "active_checked": 6,
+  "active_total": 21,
+  "active_checked": 7,
   "direct_matches": 0,
   "contradictions": 0,
-  "requests_today": 9,
-  "model_requests_today": 3,
+  "requests_today": 3,
+  "model_requests_today": 1,
   "records": {
-    "724ef67cb0d45f993994e5a9": {
-      "event_id": "724ef67cb0d45f993994e5a9",
-      "checked_at": "2026-11-24T01:27:36.222563Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "De documenten geven aan dat duizenden commerciële schepen de Straat van Hormuz zijn gepasseerd, maar bieden geen bewijs voor een toename van aanvallen sinds het begin van de oorlog.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 1,
-      "official_link_candidates": 6,
-      "search_errors": [
-        "document: HTTPError",
-        "document: HTTPError",
-        "document: HTTPError",
-        "document: HTTPError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
-          "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
-          "source_publication_date": "Oct. 25, 2026",
-          "text_excerpt": "STRAIT OF HORMUZ — The commander of U.S. Central Command (CENTCOM) visited the Strait of Hormuz, Oct. 25, as U.S. forces reach the milestone of assisting Gulf partners in exporting more than 1.5 billion barrels of crude oil since summer."
-        }
-      ]
-    },
-    "edb7498c63ac48296694c42c": {
-      "event_id": "edb7498c63ac48296694c42c",
-      "checked_at": "2026-11-24T07:34:54.661667Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "De officiële tekst vermeldt het aantal commerciële schepen dat de Straat van Hormuz heeft gepasseerd, maar biedt geen bewijs voor een toename van aanvallen.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 1,
-      "official_link_candidates": 6,
-      "search_errors": [
-        "document: HTTPError",
-        "document: HTTPError",
-        "document: HTTPError",
-        "document: HTTPError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
-          "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
-          "source_publication_date": "Oct. 25, 2026",
-          "text_excerpt": "STRAIT OF HORMUZ — The commander of U.S. Central Command (CENTCOM) visited the Strait of Hormuz, Oct. 25, as U.S. forces reach the milestone of assisting Gulf partners in exporting more than 1.5 billion barrels of crude oil since summer."
-        }
-      ]
-    },
-    "25f5e474f2d52b7f61fc405f": {
-      "event_id": "25f5e474f2d52b7f61fc405f",
-      "checked_at": "2026-11-24T07:34:54.661690Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Council-C138-urges-stronger-protection-of-seafarers-amid-threats-to-global-shipping-.aspx",
-          "original_document_title": "IMO Council urges stronger protection of seafarers amid threats to global shipping",
-          "source_date": null,
-          "retrieved_at": "2026-11-24T07:34:49.923520Z",
-          "exact_quote": "Council condemns attacks on merchant shipping in the Red Sea and Black Sea",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage spreekt over aanvallen op de scheepvaart, maar specificeert niet dat deze aanvallen de wereldwijde energie- en scheepvaartbedreigingen betreffen.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De officiële tekst spreekt over aanvallen op de scheepvaart, maar legt geen directe link naar de bedreigingen voor de wereldwijde energie en scheepvaart.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 4,
-      "search_errors": [
-        "document: InvalidURL"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Council-C138-urges-stronger-protection-of-seafarers-amid-threats-to-global-shipping-.aspx",
-          "title": "IMO Council urges stronger protection of seafarers amid threats to global shipping",
-          "source_publication_date": null,
-          "text_excerpt": "IMO Council urges stronger protection of seafarers amid threats to global shipping"
-        },
-        {
-          "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-          "title": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)U.S. Energy Information Administration - EIA - Independent Statistics and AnalysisU.S. Energy Info",
-          "source_publication_date": null,
-          "text_excerpt": "U.S. Energy Information Administration - EIA - Independent Statistics and Analysis"
-        }
-      ]
-    },
     "739018109991f2cfec91a670": {
       "event_id": "739018109991f2cfec91a670",
       "checked_at": "2026-11-24T07:34:54.661699Z",
@@ -3906,14 +3798,105 @@
           "text_excerpt": "You can also use this service to check the current tax rates for your vehicle. You’ll need the 11-digit reference number from your vehicle log book (V5C)."
         }
       ]
+    },
+    "d1d7fe76099e5b039c4626f5": {
+      "event_id": "d1d7fe76099e5b039c4626f5",
+      "checked_at": "2026-12-18T05:26:12.138555Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "Geen relevante officiële teksten gevonden die de claim over olieprijsvoorspellingen ondersteunen of weerleggen.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/check-state-pension",
+          "title": "Check your State Pension forecast - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Check your State Pension forecast"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/october-2026-economic-and-fiscal-outlook",
+          "title": "Economic and fiscal outlook - October 2026 - GOV.UKGOV.UK",
+          "source_publication_date": "2026-10-30T14:21:10Z",
+          "text_excerpt": "Correction: Chapter 3, paragraph 3.19, first bullet Text currently reads: The Government has announced the abolition of the carbon price support (CPS) from April 2027 and provided funding for the Low Carbon Contracts Company (LCCC) enabling it to red"
+        }
+      ]
+    },
+    "282192762cfeb13d26c6e8e0": {
+      "event_id": "282192762cfeb13d26c6e8e0",
+      "checked_at": "2026-12-18T05:26:12.138583Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "Geen relevante officiële teksten gevonden die de claim over Iran en aanvallen op Amerikaanse bases ondersteunen of weerleggen.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/government/news/uk-and-china-agree-2-billion-digitial-media-link-up",
+          "title": "UK and China agree £2 billion digital media link-up - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "UK and Chinese companies present at the event include Tencent, Youku, BBC Worldwide, Pinewood Studios, Xiaomi, Universal Music Group International, ITV Studios and SOHU. Michael G Wilson from EON Productions, producer of the James Bond films and Gare"
+        },
+        {
+          "url": "https://www.gov.uk/research-for-development-outputs/simultaneous-biofortification-of-rice-with-zinc-iodine-iron-and-selenium-through-foliar-treatment-of-a-micronutrient-cocktail-in-five-countries",
+          "title": "Simultaneous Biofortification of Rice With Zinc, Iodine, Iron and Selenium Through Foliar Treatment of a Micronutrient Cocktail in Five Countries - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Prom-u-thai, C; Rashid, A; Ram, H; Zou, C; Guilherme, LRG; Corguinha, APB; Guo, S; Kaur, C; Naeem, A; Yamuangmorn, S; Ashraf, MY; Sohu, VS; Zhang, Y; Martins, FAD; Jumrus, S; Tutus, Y; Yazici, MA; Cakmak, I. 2020. Simultaneous Biofortification of Ric"
+        }
+      ]
+    },
+    "6c4af0133d15009125751bde": {
+      "event_id": "6c4af0133d15009125751bde",
+      "checked_at": "2026-12-18T05:26:12.138589Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "Een officiële verklaring bevestigt de aanvallen van Iran op buren en de verstoring van de internationale handel, maar er is geen directe bevestiging van bedreigingen aan Amerikaanse schepen.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/government/news/joint-declaration-following-the-g7-foreign-ministers-meeting-in-paris",
+          "title": "Joint declaration following the G7 Foreign Ministers' Meeting in Paris - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "We strongly condemned Iran’s attacks against its neighbours and the disruption of international trade, energy security, and the global economy caused by the obstruction of transit passage through the Strait of Hormuz. We reaffirmed the importance of "
+        },
+        {
+          "url": "https://www.gov.uk/government/speeches/calling-for-full-respect-of-international-law-and-dialogue-in-the-middle-east",
+          "title": "Calling for full respect of international law and dialogue in the Middle East - GOV.UKGOV.UK",
+          "source_publication_date": "2019-08-20T00:00:00+01:00",
+          "text_excerpt": "Mr President, Secretary Pompeo, State Secretary de Michaelis mentioned the importance of regional efforts, and a number of members of this Council have in recent weeks - most recent been our Russian colleagues - mentioned also the importance of findi"
+        }
+      ]
     }
   },
   "usage_by_day": {
-    "2026-12-15": {
-      "claims_checked": 3,
-      "model_requests": 1,
-      "model_tokens": 1857
-    },
     "2026-12-16": {
       "claims_checked": 6,
       "model_requests": 2,
@@ -3923,6 +3906,11 @@
       "claims_checked": 9,
       "model_requests": 3,
       "model_tokens": 5717
+    },
+    "2026-12-18": {
+      "claims_checked": 3,
+      "model_requests": 1,
+      "model_tokens": 2760
     }
   },
   "last_error": null
