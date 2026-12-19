@@ -1,55 +1,55 @@
 {
-  "last_attempt_utc": "2026-12-19T05:13:24.062817Z",
+  "last_attempt_utc": "2026-12-19T12:08:38.348900Z",
   "sources": {
     "google_news_rss": {
       "ok": 12,
       "total": 12
     },
     "gdelt_doc2": {
-      "ok": 2,
+      "ok": 0,
       "total": 2
     }
   },
   "profiles": {
     "military": {
       "status": "ok",
-      "articles": 31,
-      "new": 5
+      "articles": 23,
+      "new": 6
     },
     "diplomacy": {
       "status": "ok",
-      "articles": 12,
+      "articles": 11,
       "new": 0
     },
     "government": {
       "status": "ok",
-      "articles": 5,
-      "new": 0
+      "articles": 4,
+      "new": 2
     },
     "markets": {
       "status": "ok",
       "articles": 6,
-      "new": 2
+      "new": 0
     },
     "energy": {
       "status": "ok",
-      "articles": 41,
-      "new": 3
+      "articles": 32,
+      "new": 6
     },
     "trade": {
       "status": "ok",
-      "articles": 14,
+      "articles": 9,
       "new": 1
     },
     "business": {
       "status": "ok",
-      "articles": 0,
+      "articles": 2,
       "new": 0
     },
     "economy": {
       "status": "ok",
-      "articles": 7,
-      "new": 2
+      "articles": 9,
+      "new": 1
     },
     "iran-fa": {
       "status": "ok",
@@ -58,34 +58,37 @@
     },
     "china-zh": {
       "status": "ok",
-      "articles": 33,
-      "new": 3
+      "articles": 30,
+      "new": 2
     },
     "pakistan-en": {
       "status": "ok",
-      "articles": 21,
-      "new": 6
+      "articles": 27,
+      "new": 9
     },
     "gulf-ar": {
       "status": "ok",
-      "articles": 55,
-      "new": 5
+      "articles": 51,
+      "new": 13
     },
     "gdelt-iran": {
-      "status": "ok",
-      "articles": 40,
-      "new": 37
+      "status": "error",
+      "error": "HTTP 429 Too Many Requests",
+      "articles": 0
     },
     "gdelt-hormuz": {
-      "status": "ok",
-      "articles": 14,
-      "new": 1
+      "status": "error",
+      "error": "HTTP 429 Too Many Requests",
+      "articles": 0
     }
   },
-  "errors": {},
-  "new_urls": 65,
-  "retained_urls": 6503,
-  "queries_ok": 14,
+  "errors": {
+    "gdelt-iran": "HTTP 429 Too Many Requests",
+    "gdelt-hormuz": "HTTP 429 Too Many Requests"
+  },
+  "new_urls": 40,
+  "retained_urls": 6504,
+  "queries_ok": 12,
   "queries_total": 14,
-  "status": "ok"
+  "status": "partial"
 }
