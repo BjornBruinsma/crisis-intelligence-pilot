@@ -1,6 +1,6 @@
 {
   "description": "AI classification based on unverified headlines only; NOT event verification or risk scoring",
-  "last_attempt_utc": "2026-12-19T17:06:54.615205Z",
+  "last_attempt_utc": "2026-12-19T21:19:54.761135Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "prompt_version": "headline-evaluation-v1",
@@ -13991,6 +13991,22 @@
       "model": "gpt-4o-mini",
       "prompt_version": "headline-evaluation-v1",
       "assessed_at": "2026-12-19T17:06:53.615013Z"
+    },
+    "5b2cc966e03c55": {
+      "id": "5b2cc966e03c55",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "escalation",
+      "kind": "market_move",
+      "summary_nl": "De kop claimt dat de olieprijzen de grootste wekelijkse stijging in twee maanden hebben doorgemaakt door aanvallen van Iran en de Houthis, terwijl de benzineprijzen in de VS blijven dalen.",
+      "claimed_event_nl": "Olieprijzen stijgen door aanvallen van Iran en Houthis.",
+      "reason_nl": "De stijging van olieprijzen in verband met regionale conflicten is relevant voor de economische gevolgen en de stabiliteit in de Golfregio.",
+      "limitations_nl": "De claim is gebaseerd op een enkele bron en er is geen onafhankelijke bevestiging van de aanvallen of de impact op de olieprijzen.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-19T21:19:53.760875Z"
     }
   },
   "usage_by_day": {
@@ -14003,8 +14019,8 @@
       "total_tokens": 7995
     },
     "2026-12-19": {
-      "requests": 3,
-      "total_tokens": 4367
+      "requests": 4,
+      "total_tokens": 5093
     }
   }
 }
