@@ -1,6 +1,6 @@
 {
   "description": "AI classification based on unverified headlines only; NOT event verification or risk scoring",
-  "last_attempt_utc": "2026-12-19T12:09:51.794718Z",
+  "last_attempt_utc": "2026-12-19T17:06:54.615205Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "prompt_version": "headline-evaluation-v1",
@@ -13943,6 +13943,54 @@
       "model": "gpt-4o-mini",
       "prompt_version": "headline-evaluation-v1",
       "assessed_at": "2026-12-19T12:09:50.794511Z"
+    },
+    "a9ce4c4a00a70d": {
+      "id": "a9ce4c4a00a70d",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Iran claimt de scheepvaart in de Straat van Hormuz te hebben stilgelegd tot zondag vanwege stormwaarschuwingen.",
+      "claimed_event_nl": "Iran heeft de scheepvaart in de Straat van Hormuz stilgelegd.",
+      "reason_nl": "Dit is relevant omdat de Straat van Hormuz een cruciale waterweg is voor de wereldhandel en een stillegging economische gevolgen kan hebben.",
+      "limitations_nl": "De claim is afkomstig van een niet-geverifieerde bron en er zijn geen onafhankelijke bevestigingen.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-19T17:06:53.614984Z"
+    },
+    "1d64a60567a2ad": {
+      "id": "1d64a60567a2ad",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "mixed",
+      "kind": "event_claim",
+      "summary_nl": "Egypte claimt te pleiten voor een blijvende deal tussen de VS en Iran tijdens gesprekken in Berlijn, die verder gaan dan een tijdelijke wapenstilstand.",
+      "claimed_event_nl": "Egypte dringt aan op een blijvende deal tussen de VS en Iran.",
+      "reason_nl": "Dit is relevant omdat diplomatieke inspanningen tussen de VS en Iran invloed kunnen hebben op de regionale stabiliteit.",
+      "limitations_nl": "De claim is afkomstig van een niet-geverifieerde bron en er zijn geen onafhankelijke bevestigingen.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-19T17:06:53.615008Z"
+    },
+    "2f501330b6cfe2": {
+      "id": "2f501330b6cfe2",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "De Houthis claimen aanvallen op drie elektriciteitsstations in de Jazan-regio van Saoedi-Arabië.",
+      "claimed_event_nl": "De Houthis hebben aanvallen uitgevoerd op elektriciteitsstations in Saoedi-Arabië.",
+      "reason_nl": "Dit is relevant omdat aanvallen op infrastructuur in Saoedi-Arabië de spanningen in de regio kunnen verhogen.",
+      "limitations_nl": "De claim is afkomstig van een niet-geverifieerde bron en er zijn geen onafhankelijke bevestigingen.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-19T17:06:53.615013Z"
     }
   },
   "usage_by_day": {
@@ -13955,8 +14003,8 @@
       "total_tokens": 7995
     },
     "2026-12-19": {
-      "requests": 2,
-      "total_tokens": 3163
+      "requests": 3,
+      "total_tokens": 4367
     }
   }
 }
