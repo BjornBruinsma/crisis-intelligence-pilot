@@ -1,134 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-18T22:01:25.919368Z",
+  "last_attempt_utc": "2026-12-19T05:15:04.744584Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 24,
-  "active_checked": 4,
+  "active_total": 23,
+  "active_checked": 6,
   "direct_matches": 0,
   "contradictions": 0,
-  "requests_today": 9,
-  "model_requests_today": 3,
+  "requests_today": 3,
+  "model_requests_today": 1,
   "records": {
-    "6e0c05fcf1d66bd39d122d9d": {
-      "event_id": "6e0c05fcf1d66bd39d122d9d",
-      "checked_at": "2026-11-25T01:31:36.420477Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "Model gaf geen bruikbare beoordeling.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/apply-blue-badge",
-          "title": "Apply for or renew a Blue Badge - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Apply for or renew a Blue Badge"
-        },
-        {
-          "url": "https://www.gov.uk/renew-driving-licence",
-          "title": "Renew your driving licence - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "You must renew a photocard licence every 10 years - you’ll receive a reminder before your current licence ends."
-        }
-      ]
-    },
-    "66c1407eae1fae93a52bb5ed": {
-      "event_id": "66c1407eae1fae93a52bb5ed",
-      "checked_at": "2026-11-25T07:38:50.940876Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim over de olieprijzen en aanvallen nabij Hormuz ondersteunen of tegenspreken.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/universal-credit",
-          "title": "Universal Credit: What Universal Credit is - GOV.UK\nGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "To help us improve GOV.UK, we’d like to know more about your visit today. Please fill in this survey (opens in a new tab)."
-        },
-        {
-          "url": "https://www.gov.uk/change-driving-test",
-          "title": "Change your driving test appointment - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "You can change more than one thing at the same time."
-        }
-      ]
-    },
-    "4649bc4e113c0ae025d25a08": {
-      "event_id": "4649bc4e113c0ae025d25a08",
-      "checked_at": "2026-11-25T07:38:50.940897Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4593050/us-destroys-5-irgc-tankers-after-iran-targets-another-american-warship/",
-          "original_document_title": "U.S. Destroys 5 IRGC Tankers After Iran Targets Another American Warship > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
-          "source_date": "Sept. 8, 2026",
-          "retrieved_at": "2026-11-25T07:38:40.414456Z",
-          "exact_quote": "U.S. Destroys 5 IRGC Tankers After Iran Targets Another American Warship",
-          "relation": "related_only",
-          "older_document_than_claim": true,
-          "reason_nl": "Ouder document: toont geen bewijs van nieuwe gebeurtenis. De passage bevestigt dat de VS IRGC-tankers hebben vernietigd na aanvallen van Iran op een Amerikaanse oorlogsschip.",
-          "claim_validated_as_fact": false
-        },
-        {
-          "source_url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4591744/centcom-destroys-3-irgc-oil-tankers-after-iran-targets-2-us-navy-warships/",
-          "original_document_title": "CENTCOM Destroys 3 IRGC Oil Tankers After Iran Targets 2 U.S. Navy Warships > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
-          "source_date": "Sept. 5, 2026",
-          "retrieved_at": "2026-11-25T07:38:40.691664Z",
-          "exact_quote": "CENTCOM Destroys 3 IRGC Oil Tankers After Iran Targets 2 U.S. Navy Warships",
-          "relation": "related_only",
-          "older_document_than_claim": true,
-          "reason_nl": "Ouder document: toont geen bewijs van nieuwe gebeurtenis. Deze passage bevestigt dat CENTCOM drie IRGC-tankers heeft vernietigd na aanvallen van Iran op Amerikaanse oorlogsschepen.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De officiële teksten bevestigen dat de VS meerdere IRGC-tankers hebben vernietigd na aanvallen van Iran op Amerikaanse oorlogsschepen.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4593050/us-destroys-5-irgc-tankers-after-iran-targets-another-american-warship/",
-          "title": "U.S. Destroys 5 IRGC Tankers After Iran Targets Another American Warship > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
-          "source_publication_date": "Sept. 8, 2026",
-          "text_excerpt": "U.S. Destroys 5 IRGC Tankers After Iran Targets Another American Warship"
-        },
-        {
-          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4591744/centcom-destroys-3-irgc-oil-tankers-after-iran-targets-2-us-navy-warships/",
-          "title": "CENTCOM Destroys 3 IRGC Oil Tankers After Iran Targets 2 U.S. Navy Warships > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
-          "source_publication_date": "Sept. 5, 2026",
-          "text_excerpt": "CENTCOM Destroys 3 IRGC Oil Tankers After Iran Targets 2 U.S. Navy Warships"
-        }
-      ]
-    },
     "63c13bc7120a9b2078c0eada": {
       "event_id": "63c13bc7120a9b2078c0eada",
       "checked_at": "2026-11-25T07:38:50.940902Z",
@@ -3880,14 +3761,130 @@
           "text_excerpt": "Country policy and information note: military service, Iran, August 2026 (accessible)"
         }
       ]
+    },
+    "34dbb4c6bbf4de3bb16c1ffd": {
+      "event_id": "34dbb4c6bbf4de3bb16c1ffd",
+      "checked_at": "2026-12-19T05:15:04.744525Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "De gevonden teksten bevestigen dat de Amerikaanse strijdkrachten actief zijn in de Straat van Hormuz en zich richten op Iraanse dreigingen, maar er is geen bewijs van aanvallen op tankers.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+          "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlo",
+          "source_publication_date": "Nov. 29, 2026",
+          "text_excerpt": "In August, U.S. forces struck two Iranian launchers on Larak Island that were loaded with rockets carrying sea mines. The strike occurred a week after CENTCOM completed clearing all international shipping routes in the Strait of Hormuz of IRGC mines,"
+        },
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
+          "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
+          "source_publication_date": "Oct. 25, 2026",
+          "text_excerpt": "Adm. Brad Cooper observed the current operational environment while flying in a U.S. Army CH-47 Chinook over the international waterway. More than 3,000 commercial vessels have successfully transited the Strait of Hormuz with support from CENTCOM for"
+        }
+      ]
+    },
+    "c39cc9cedc0f6397c21051e3": {
+      "event_id": "c39cc9cedc0f6397c21051e3",
+      "checked_at": "2026-12-19T05:15:04.744549Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "De teksten bevestigen de betrokkenheid van de Amerikaanse strijdkrachten in de Straat van Hormuz, maar er is geen bewijs dat Iran aanvallen buiten de Straat heeft uitgebreid.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+          "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlo",
+          "source_publication_date": "Nov. 29, 2026",
+          "text_excerpt": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz"
+        },
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
+          "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
+          "source_publication_date": "Oct. 25, 2026",
+          "text_excerpt": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week"
+        }
+      ]
+    },
+    "9c1d5d9aeab363ca1de7d10e": {
+      "event_id": "9c1d5d9aeab363ca1de7d10e",
+      "checked_at": "2026-12-19T05:15:04.744555Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+          "original_document_title": "Kuwait travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-19T05:14:56.956681Z",
+          "exact_quote": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "Deze passage beschrijft de onvoorspelbaarheid van de situatie in het Midden-Oosten, maar biedt geen specifiek bewijs voor de claim over Iran's escalatie.",
+          "claim_validated_as_fact": false
+        },
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/israel",
+          "original_document_title": "Israel travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-19T05:14:57.248573Z",
+          "exact_quote": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "Deze passage herhaalt de onvoorspelbaarheid van de situatie in het Midden-Oosten, maar ondersteunt de claim over Iran's dreiging niet specifiek.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De teksten wijzen op een onvoorspelbare situatie in het Midden-Oosten, maar bieden geen specifiek bewijs voor de claim dat Iran's escalatie de olieprijzen zal verhogen.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 4,
+      "search_errors": [
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+          "title": "Kuwait travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/israel",
+          "title": "Israel travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
+        }
+      ]
     }
   },
   "usage_by_day": {
-    "2026-12-16": {
-      "claims_checked": 6,
-      "model_requests": 2,
-      "model_tokens": 4004
-    },
     "2026-12-17": {
       "claims_checked": 9,
       "model_requests": 3,
@@ -3897,6 +3894,11 @@
       "claims_checked": 9,
       "model_requests": 3,
       "model_tokens": 5806
+    },
+    "2026-12-19": {
+      "claims_checked": 3,
+      "model_requests": 1,
+      "model_tokens": 2502
     }
   },
   "last_error": null

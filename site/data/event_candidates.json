@@ -1,28 +1,28 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-18T22:00:58.434993Z",
-  "fingerprint": "b446d15cd28d5b6af6885fba",
+  "last_attempt_utc": "2026-12-19T05:14:45.444901Z",
+  "fingerprint": "85bd1edd667a9c2e88ff20a3",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
   "input_candidate_count": 25,
-  "event_candidate_count": 24,
+  "event_candidate_count": 23,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
-    "model_pair_proposals": 5,
-    "accepted_pair_connections": 1,
-    "rejected_pair_proposals": 4,
-    "multi_claim_groups": 1,
-    "claims_in_multi_groups": 2,
+    "model_pair_proposals": 3,
+    "accepted_pair_connections": 2,
+    "rejected_pair_proposals": 1,
+    "multi_claim_groups": 2,
+    "claims_in_multi_groups": 4,
     "all_input_ids_retained": true,
-    "auditor_approved_pairs": 1,
+    "auditor_approved_pairs": 2,
     "rule_rejected_pairs": 0,
     "unreviewed_pair_proposals": 0,
     "veto_examples": [],
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-18T22:00:58.434993Z",
+    "recorded_at": "2026-12-19T05:14:45.444901Z",
     "groups": [
       {
         "ids": [
@@ -59,9 +59,9 @@
       },
       {
         "ids": [
-          "0f15826dc37db6"
+          "35ec57a91043c8"
         ],
-        "label_nl": "Claim: Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks - Yahoo Finance",
+        "label_nl": "Claim: Iran’s Escalation Threatens to Send Oil Prices Even Higher - Yahoo Finance",
         "actor": "",
         "action": "",
         "place": "",
@@ -81,14 +81,15 @@
       },
       {
         "ids": [
-          "68a6eecd3f9aec"
+          "68a6eecd3f9aec",
+          "8b0b2fed946888"
         ],
         "label_nl": "Claim: Strait of Hormuz Latest News Update: Iran Hits 8 Tankers in a Day as Oil Jumps 5% and Shipping Grinds to Halt - International Business Times Australia",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
@@ -158,14 +159,15 @@
       },
       {
         "ids": [
-          "fef00626191c15"
+          "bc95d5f234e965",
+          "0f15826dc37db6"
         ],
-        "label_nl": "Claim: [MARKET ANALYSIS] Oil futures take a breather after surging nearly 4% on Thursday amid risk-on trade and further attacks on tankers in the Strait of Hormuz - Newsquawk",
+        "label_nl": "Claim: Oil Prices Head For Weekly Gain as Iran Expands Attacks and Takes Them Outside the Hormuz Strait - Yahoo Finance",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
@@ -177,18 +179,6 @@
         "place": "",
         "event_date": null,
         "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "8b0b2fed946888",
-          "bf1a4dd774a008"
-        ],
-        "label_nl": "Claim: Iran Hits at Least Eight Oil Tankers in 24 Hours in Biggest Wave of Attacks Since War Began - International Business Times",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
@@ -225,9 +215,9 @@
       },
       {
         "ids": [
-          "bf63d2f92e2cc0"
+          "b539ccb8fc01a5"
         ],
-        "label_nl": "Claim: Saudi Arabia Offers $1 billion to Houthis in Iran-Mediated Ceasefire Proposal to Halt Infrastructure Attacks: Report - Pragativadi",
+        "label_nl": "Claim: Hope for Progress After US, Iran Hold First Shuttle Talks in Months - EnergyNow",
         "actor": "",
         "action": "",
         "place": "",
@@ -236,20 +226,9 @@
       },
       {
         "ids": [
-          "d834ae0b0e6259"
+          "523c2ea6e16e40"
         ],
-        "label_nl": "Claim: Yemen’s Houthis issue evacuation warning for Saudi Arabia’s Jeddah port - The Times of Israel",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "ce8f477b80d020"
-        ],
-        "label_nl": "Claim: Oil settles circa 3% higher as tanker attacks and a US stock draw trump surplus fears - TradingView",
+        "label_nl": "Claim: Gulf Security Alerts Warn US Travelers of Disruptions - STL.News",
         "actor": "",
         "action": "",
         "place": "",
@@ -288,13 +267,24 @@
         "place": "",
         "event_date": null,
         "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "2a862e9620a4a7"
+        ],
+        "label_nl": "Claim: 2 Killed, 10 Injured in Attack Near Mosque in Iran - Sada Elbalad English",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
       }
     ],
     "input_claim_ids": [
       "a1c9ff4d2868b1",
       "8ac4384d1eff70",
       "2f787ac6ed2569",
-      "0f15826dc37db6",
+      "35ec57a91043c8",
       "c2886123b880d7",
       "68a6eecd3f9aec",
       "1d1f0ded17e435",
@@ -303,23 +293,23 @@
       "3ea00d10b1893b",
       "78be9e310de84f",
       "656bd1f44639bc",
-      "fef00626191c15",
+      "bc95d5f234e965",
       "91c66554ad8fd1",
       "8b0b2fed946888",
       "6efc5c1d1207cf",
       "7fb6e884fa091e",
       "783a54233b8aa3",
-      "bf63d2f92e2cc0",
-      "d834ae0b0e6259",
-      "ce8f477b80d020",
+      "b539ccb8fc01a5",
+      "523c2ea6e16e40",
+      "0f15826dc37db6",
       "08dcf5fbe024fc",
       "4547ff4e83e041",
       "7da39501f3b777",
-      "bf1a4dd774a008"
+      "2a862e9620a4a7"
     ]
   },
   "official_sources_available": 15,
-  "direct_official_match_count": 3,
+  "direct_official_match_count": 2,
   "events": [
     {
       "id": "3929ddc62d4a5102c80ff347",
@@ -346,9 +336,9 @@
         "official_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html",
         "authority": "US Department of State",
         "evidence_id": "us_advisories:l21",
-        "exact_excerpt": "Reconsider travel to Saudi Arabia due to risk of drone and missile targeting of American interests",
+        "exact_excerpt": "Reconsider travel to Saudi Arabia due to risk of drone and missile targeting",
         "relation": "supports_specific_claim",
-        "reason_nl": "Deze passage ondersteunt de claim over de risico's van drone- en raketaanvallen op Amerikaanse belangen in Saudi-Arabië.",
+        "reason_nl": "Deze passage bevestigt het risico van aanvallen met drones en raketten op Amerikaanse belangen in Saoedi-Arabië.",
         "automatic_match_only": true
       },
       "research_status": "potential_primary_text_match_needs_review",
@@ -356,19 +346,48 @@
       "probability_estimate": null
     },
     {
-      "id": "915228592fd477007e762f52",
-      "label_nl": "Claim: Iran Hits at Least Eight Oil Tankers in 24 Hours in Biggest Wave of Attacks Since War Began - International Business Times",
+      "id": "34dbb4c6bbf4de3bb16c1ffd",
+      "label_nl": "Claim: Strait of Hormuz Latest News Update: Iran Hits 8 Tankers in a Day as Oil Jumps 5% and Shipping Grinds to Halt - International Business Times Australia",
       "headline_claim_ids": [
-        "8b0b2fed946888",
-        "bf1a4dd774a008"
+        "68a6eecd3f9aec",
+        "8b0b2fed946888"
       ],
       "headline_claims": [
-        "Iran Hits at Least Eight Oil Tankers in 24 Hours in Biggest Wave of Attacks Since War Began - International Business Times",
-        "过去24小时至少8艘油轮遭伊朗袭击 美媒：这是开战以来霍尔木兹海峡最暴力的一天！ - 东方财富"
+        "Strait of Hormuz Latest News Update: Iran Hits 8 Tankers in a Day as Oil Jumps 5% and Shipping Grinds to Halt - International Business Times Australia",
+        "Iran Hits at Least Eight Oil Tankers in 24 Hours in Biggest Wave of Attacks Since War Began - International Business Times"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sR3FrMGtZWGV5NlNUTFQ1b0w4OUtZZFV0Q0VtTFRvUWZRN3VTME1yVHd2R0QxVGZsNmxKZWU3NTdGa201RDZOSnZOSlg0VGExX25ORjg2bG1KLTE0NzMyTldfR1NvaVRWOVVoS25sUW1oTU5NTEhmdEs3cFEzZ2s?oc=5",
-        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZbXV0RkJLVmJSbG9WUnFaamVZSjFST2laNmxkZ09zUjE2c0pPZlgwbUdhRVRjdHdlMjc4QUVsMXQ1eWpDLW5IQTFlSE9fNERCdFg4R0E2MUV0cC0zb1hHN05vcw?oc=5"
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeWMtdTZHbDdvaUdOdkNRQ0dDbkRvWmVCMFpVQVhPbUF5NW1pQWlaQ3paaGkydnNjVEhSRUQtdWQ2T2FuUWJyQVN4TE9VUURvY25xYlRyYXlQUS1CM2hyeXdEV2MzZXF6Q2s2US1ZRkY2LUdoNl9uTHlYeU0tcDRWaS01OGdZdWtMc1RkZjFLcFdPdw?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sR3FrMGtZWGV5NlNUTFQ1b0w4OUtZZFV0Q0VtTFRvUWZRN3VTME1yVHd2R0QxVGZsNmxKZWU3NTdGa201RDZOSnZOSlg0VGExX25ORjg2bG1KLTE0NzMyTldfR1NvaVRWOVVoS25sUW1oTU5NTEhmdEs3cFEzZ2s?oc=5"
+      ],
+      "article_group_count": 2,
+      "news_url_count": 2,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "c39cc9cedc0f6397c21051e3",
+      "label_nl": "Claim: Oil Prices Head For Weekly Gain as Iran Expands Attacks and Takes Them Outside the Hormuz Strait - Yahoo Finance",
+      "headline_claim_ids": [
+        "bc95d5f234e965",
+        "0f15826dc37db6"
+      ],
+      "headline_claims": [
+        "Oil Prices Head For Weekly Gain as Iran Expands Attacks and Takes Them Outside the Hormuz Strait - Yahoo Finance",
+        "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks - Yahoo Finance"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMjM4NUZLUVdOLXF0N0pYX1BQNjAxcWhYYkdzRWZOeUpHN0d0djZSOFhIRkI4Wk14SGg0OE1SbWl4c09uRkFReTJVbDAyNnUzazhnZGljSmswNG5TZWdaSkNYZkpsS2QwWV9qazQ3NGhvaVRpTGxZQlJ4OWhEMXVXc1BBbGNRTl9LbnRhLQ?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV2IyMHpCalJMYzA4dGQwQkFLUlFVcXBXWTlDeUlOVWVhN3lLeTRPS0N4WDFwV1pTT01BbXVBelBlMExfUllWUWJTcjltdnplOUk4ZWtHTmk0V3k1NnZrdVo5ZkhIdHVQQ3B1aGpvUEh3WHNaUm5PZ2pnNENlQ091eHcwRlpJXzQ?oc=5"
       ],
       "article_group_count": 2,
       "news_url_count": 2,
@@ -411,42 +430,16 @@
       "probability_estimate": null
     },
     {
-      "id": "9297edc857e7e903ee90436f",
-      "label_nl": "Claim: Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks - Yahoo Finance",
+      "id": "9c1d5d9aeab363ca1de7d10e",
+      "label_nl": "Claim: Iran’s Escalation Threatens to Send Oil Prices Even Higher - Yahoo Finance",
       "headline_claim_ids": [
-        "0f15826dc37db6"
+        "35ec57a91043c8"
       ],
       "headline_claims": [
-        "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks - Yahoo Finance"
+        "Iran’s Escalation Threatens to Send Oil Prices Even Higher - Yahoo Finance"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV2IyMHpCalJMYzA4dGQwQkFLUlFVcXBXWTlDeUlOVWVhN3lLeTRPS0N4WDFwV1pTT01BbXVBelBlMExfUllWUWJTcjltdnplOUk4ZWtHTmk0V3k1NnZrdVo5ZkhIdHVQQ3B1aGpvUEh3WHNaUm5PZ2pnNENlQ091eHcwRlpJXzQ?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "e44bdc0fd44eb6428ca13ae9",
-      "label_nl": "Claim: Strait of Hormuz Latest News Update: Iran Hits 8 Tankers in a Day as Oil Jumps 5% and Shipping Grinds to Halt - International Business Times Australia",
-      "headline_claim_ids": [
-        "68a6eecd3f9aec"
-      ],
-      "headline_claims": [
-        "Strait of Hormuz Latest News Update: Iran Hits 8 Tankers in a Day as Oil Jumps 5% and Shipping Grinds to Halt - International Business Times Australia"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeWMtdTZHbDdvaUdOdkNRQ0dDbkRvWmVCMFpVQVhPbUF5NW1pQWlaQ3paaGkydnNjVEhSRUQtdWQ2T2FuUWJyQVN4TE9VUURvY25xYlRyYXlQUS1CM2hyeXdEV2MzZXF6Q2s2US1ZRkY2LUdoNl9uTHlYeU0tcDRWaS01OGdZdWtMc1RkZjFLcFdPdw?oc=5"
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaUd0enpTdU04SEsxMTEyTFhQd3FPa3c4SFE4cjJ2V0VvdHdqV0JqalhxNUlFVzhqbE5MNm1Hcm02ZWtKQm9UWkNSUnRmMkFIb2FUZUNxbl9VZVh2OERFRU5HVmRzS3BEQ21kcFJXa0J2emtNWWw4TUtWTHQ3NUVOVEczcnU4ckdwdC1LQTVNUXMyeEhidlE?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -568,6 +561,66 @@
       "probability_estimate": null
     },
     {
+      "id": "98820d0dd352e6ccb1af13a3",
+      "label_nl": "Claim: 2 Killed, 10 Injured in Attack Near Mosque in Iran - Sada Elbalad English",
+      "headline_claim_ids": [
+        "2a862e9620a4a7"
+      ],
+      "headline_claims": [
+        "2 Killed, 10 Injured in Attack Near Mosque in Iran - Sada Elbalad English"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VMjdQT1h2bVl2aUZpTkw3Q1RuUVAzU1FjOGVKcUZnemk3b0t2aWZidUMzZU0zTS1KQkxRaml0RHUyS19pd2JBSThueUhEWkFkV0U5X092OVBrY0JJLXFkVmk1SkR0bF9CNzAtVEprNWVrcFph?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "254f8798a5a3de596a8e7a73",
+      "label_nl": "Claim: Saudi Arabia and regional partners back mediation after Berlin talks - houseofsaud.com",
+      "headline_claim_ids": [
+        "8ac4384d1eff70"
+      ],
+      "headline_claims": [
+        "Saudi Arabia and regional partners back mediation after Berlin talks - houseofsaud.com"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxOOW1FaEtaSUJkRGtsbUFvWDZyR0VFYUN2MTJ1SlFhbFJRTEdpLVZpZi0za2t0WFJhc3lVZlRhSGl3ODlrbkU0UHlLVDVRTTEwcHlKZkdaTzN5ZkhidDBwX0RlRWN2MElteUp2aFRQLVJhVU9CWnctLVIxRi14NTk2VUJaY3VTN3FhOFIxbTByNll3bWxSR0d2dGs3dndzQQ?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_saudi:p14",
+        "exact_excerpt": "In light of the regional tensions, British nationals in Saudi Arabia should:",
+        "relation": "related_only",
+        "reason_nl": "Deze passage verwijst naar de regionale spanningen, maar biedt geen specifieke details over de mediatie na de gesprekken in Berlijn.",
+        "automatic_match_only": true
+      },
+      "research_status": "related_official_material_only",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
       "id": "9b24ed19fc09717dfe799dfc",
       "label_nl": "Claim: US Tightens Saudi Travel Rules After Houthi Airport Attacks - https://www.thetraveler.org/",
       "headline_claim_ids": [
@@ -594,41 +647,7 @@
         "evidence_id": "uk_saudi:p11",
         "exact_excerpt": "King Khalid International Airport was struck by a missile on 10 October 2026",
         "relation": "supports_specific_claim",
-        "reason_nl": "Deze passage bevestigt de claim dat het King Khalid International Airport is getroffen door een raket.",
-        "automatic_match_only": true
-      },
-      "research_status": "potential_primary_text_match_needs_review",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "bce16d535e3143a832b847a3",
-      "label_nl": "Claim: Yemen’s Houthis issue evacuation warning for Saudi Arabia’s Jeddah port - The Times of Israel",
-      "headline_claim_ids": [
-        "d834ae0b0e6259"
-      ],
-      "headline_claims": [
-        "Yemen’s Houthis issue evacuation warning for Saudi Arabia’s Jeddah port - The Times of Israel"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSmhBckQxUkxFMEVQTkNha3BoUHlWT2JkR092NXdIemxubTZ1X1FtanRSSVhGblBqR2QtUkZnZndtM3RHODB5MV9sZTRYSE1TYmJhQWRKMG5BUk1HNjZyUHh2WGE3U3BxZi1CUFlIaGktYkx0bi1HZFVoV2FXbHdpSkVZa3JHVm5CcGMwTmFKb1RabG5ST3F0WGhQQ1doejBrSnhhcTZIcGJkc05VWGNMbmdNUWlWQQ?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p7",
-        "exact_excerpt": "There is a heightened threat across Saudi Arabia, including Riyadh, Jeddah and Damman against:",
-        "relation": "supports_specific_claim",
-        "reason_nl": "Deze passage bevestigt de verhoogde dreiging in Saudi-Arabië, inclusief Jeddah.",
+        "reason_nl": "Deze passage bevestigt een specifieke aanval op de luchthaven van Saoedi-Arabië.",
         "automatic_match_only": true
       },
       "research_status": "potential_primary_text_match_needs_review",
@@ -654,32 +673,6 @@
       ],
       "article_group_count": 1,
       "news_url_count": 6,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "254f8798a5a3de596a8e7a73",
-      "label_nl": "Claim: Saudi Arabia and regional partners back mediation after Berlin talks - houseofsaud.com",
-      "headline_claim_ids": [
-        "8ac4384d1eff70"
-      ],
-      "headline_claims": [
-        "Saudi Arabia and regional partners back mediation after Berlin talks - houseofsaud.com"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxOOW1FaEtaSUJkRGtsbUFvWDZyR0VFYUN2MTJ1SlFhbFJRTEdpLVZpZi0za2t0WFJhc3lVZlRhSGl3ODlrbkU0UHlLVDVRTTEwcHlKZkdaTzN5ZkhidDBwX0RlRWN2MElteUp2aFRQLVJhVU9CWnctLVIxRi14NTk2VUJaY3VTN3FhOFIxbTByNll3bWxSR0d2dGs3dndzQQ?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -772,32 +765,6 @@
       "probability_estimate": null
     },
     {
-      "id": "08c1b6f765ec4b37447edb03",
-      "label_nl": "Claim: [MARKET ANALYSIS] Oil futures take a breather after surging nearly 4% on Thursday amid risk-on trade and further attacks on tankers in the Strait of Hormuz - Newsquawk",
-      "headline_claim_ids": [
-        "fef00626191c15"
-      ],
-      "headline_claims": [
-        "[MARKET ANALYSIS] Oil futures take a breather after surging nearly 4% on Thursday amid risk-on trade and further attacks on tankers in the Strait of Hormuz - Newsquawk"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMilwJBVV95cUxQaHp6MHlIekxoWU9CcHg5UkUtX19LRTNjQ3lCclVHMnNvdnYyMkdreExsbVRrYnlmWWtIVExRUy1OSjU0OTdoWXJWS0lvMjBTZXhVWU5PdFd0LUFSMTd6NF92MHlEakVGb19MWDB4TnpOZXZFZnN1eHQzQ1BlQ0xRWTdjZDdSRWJRd3hmN1Ixemk2OHVlQmlEV2RZZ1RvcE5uY04xRGZWeWVYWWpNQ0ZsU1RlX0NKdUpvZGcwcXM2Y3dDMElxMlNOYTY2SWZQamkxZllaNFdlUEhRZFNZNGQ0SUlnMUt0RVlHS1RUYWxPSkNjTmJTUEs0ZlUtUG1jbGpweUpCam9sMWhES19aUlZqakgwYmRYVjA?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
       "id": "bef39c0919cc0dfc7b622f8f",
       "label_nl": "Claim: Iran's economy is under siege, but resisting collapse | Daily Sabah - Daily Sabah",
       "headline_claim_ids": [
@@ -851,16 +818,16 @@
       "probability_estimate": null
     },
     {
-      "id": "409adcf48d71ffc969e9f2d8",
-      "label_nl": "Claim: Saudi Arabia Offers $1 billion to Houthis in Iran-Mediated Ceasefire Proposal to Halt Infrastructure Attacks: Report - Pragativadi",
+      "id": "eeb1167507a3297a296ec4e2",
+      "label_nl": "Claim: Hope for Progress After US, Iran Hold First Shuttle Talks in Months - EnergyNow",
       "headline_claim_ids": [
-        "bf63d2f92e2cc0"
+        "b539ccb8fc01a5"
       ],
       "headline_claims": [
-        "Saudi Arabia Offers $1 billion to Houthis in Iran-Mediated Ceasefire Proposal to Halt Infrastructure Attacks: Report - Pragativadi"
+        "Hope for Progress After US, Iran Hold First Shuttle Talks in Months - EnergyNow"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYWNwZ1hnWnlLbld6TFdheU1YSzhVUlVIcTNqT2ZYMDRvQ0dMc1Uxak9HQi05cm4yZ2NybE1TSDdnTS1xOUlLVlFfNlVSODdBMUpISFUtUDZ6MXRBWjI3VW1hVEZvUW4tVlprVGdyaG1RNmJFTEhkYnByblF4UzNTamdEWDhUNTVzeGNibC1STHFZVk8xT0JmSTMzd25KVUc4S1JMeUs0NHhxUFNBeExfTF9pSkZnTGt4eFVxV3BSc0tlTGZHbGwxU1JNeUxjeWNsYjZTUWhR?oc=5"
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWp0cm0yZlRhV2xjWXFCc2R1S0ZOVGVkUjNVdUozd01pclNoRV9sbEw3SE5yZEVNcG13eXk5N1UzMEkzc3YtQWNEZmZrS18xdjVjU3ZFZGRWWURRQ0ZxZUQ0NlZMOVFncW56anEweDNxbmNNZzM5ZS1CT0xKVVhGdEtSb1h0NGVOTmdNMHVqTDVES2FvdV9rYmVsTFk?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -877,16 +844,16 @@
       "probability_estimate": null
     },
     {
-      "id": "c9ccb4d8a1396e31110a1c34",
-      "label_nl": "Claim: Oil settles circa 3% higher as tanker attacks and a US stock draw trump surplus fears - TradingView",
+      "id": "01671d2cd45a55074ed1d6d5",
+      "label_nl": "Claim: Gulf Security Alerts Warn US Travelers of Disruptions - STL.News",
       "headline_claim_ids": [
-        "ce8f477b80d020"
+        "523c2ea6e16e40"
       ],
       "headline_claims": [
-        "Oil settles circa 3% higher as tanker attacks and a US stock draw trump surplus fears - TradingView"
+        "Gulf Security Alerts Warn US Travelers of Disruptions - STL.News"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSmpWMGRIVWZ2V3c3Q0Z1Q0FCWHJRdGNNUmZpRFhSU2VaTk5oS09ib29zczEybkktdzV3ZWRJVjdYZE9wZHFDYnhqZ2ttb3J5VE1oS0ctekw1cmZ6aW5Tbno5cTFSNzFpZEJPV1hnaG1qMzFXWVhVN0t4a0xKS2ZOU3dwSjVfQTh0NWMtZTFlaDVjdHZONHFTUVFLcVktNXdKYk1xdjZlbWdaVVh1QzlycDg1dWdFbGRmV0NuaUQzc0o1YjUwcWtlMGx2N2paYUtFdVBfdjFJd2dZNWsy?oc=5"
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOWnhZaTR1U0VpV2hWaE1JZXZRS1k4VGMwUGdCRHFiOUJQa3lHS0ZxTm12d1JLU21SU3B0cEtVTjVFSjhPRTd5cHMxSjN2TkM3X0hrVkVTcm5ucE83QlVXTVVhMERIUHc?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -982,10 +949,6 @@
     }
   ],
   "usage_by_day": {
-    "2026-12-16": {
-      "requests": 6,
-      "total_tokens": 16310
-    },
     "2026-12-17": {
       "requests": 9,
       "total_tokens": 29130
@@ -993,6 +956,10 @@
     "2026-12-18": {
       "requests": 9,
       "total_tokens": 27843
+    },
+    "2026-12-19": {
+      "requests": 3,
+      "total_tokens": 8161
     }
   }
 }
