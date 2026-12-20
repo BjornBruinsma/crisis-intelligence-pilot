@@ -1,8 +1,8 @@
 {
-  "last_attempt_utc": "2026-12-20T05:01:10.604049Z",
+  "last_attempt_utc": "2026-12-20T12:17:37.295187Z",
   "sources": {
     "google_news_rss": {
-      "ok": 11,
+      "ok": 12,
       "total": 12
     },
     "gdelt_doc2": {
@@ -13,43 +13,43 @@
   "profiles": {
     "military": {
       "status": "ok",
-      "articles": 38,
-      "new": 10
+      "articles": 37,
+      "new": 5
     },
     "diplomacy": {
       "status": "ok",
       "articles": 13,
-      "new": 1
+      "new": 3
     },
     "government": {
       "status": "ok",
-      "articles": 2,
+      "articles": 1,
       "new": 1
     },
     "markets": {
       "status": "ok",
-      "articles": 2,
+      "articles": 1,
       "new": 0
     },
     "energy": {
-      "status": "error",
-      "error": "HTTP 429 Too Many Requests",
-      "articles": 0
+      "status": "ok",
+      "articles": 30,
+      "new": 1
     },
     "trade": {
       "status": "ok",
       "articles": 4,
-      "new": 0
+      "new": 1
     },
     "business": {
       "status": "ok",
       "articles": 2,
-      "new": 0
+      "new": 1
     },
     "economy": {
       "status": "ok",
-      "articles": 7,
-      "new": 1
+      "articles": 6,
+      "new": 0
     },
     "iran-fa": {
       "status": "ok",
@@ -58,18 +58,18 @@
     },
     "china-zh": {
       "status": "ok",
-      "articles": 43,
-      "new": 24
+      "articles": 25,
+      "new": 7
     },
     "pakistan-en": {
       "status": "ok",
-      "articles": 28,
-      "new": 4
+      "articles": 26,
+      "new": 1
     },
     "gulf-ar": {
       "status": "ok",
-      "articles": 45,
-      "new": 13
+      "articles": 46,
+      "new": 9
     },
     "gdelt-iran": {
       "status": "ok",
@@ -83,12 +83,11 @@
     }
   },
   "errors": {
-    "rss:energy": "HTTP 429 Too Many Requests",
     "gdelt-hormuz": "HTTP 429 Too Many Requests"
   },
-  "new_urls": 54,
-  "retained_urls": 6566,
-  "queries_ok": 12,
+  "new_urls": 29,
+  "retained_urls": 6569,
+  "queries_ok": 13,
   "queries_total": 14,
   "status": "partial"
 }

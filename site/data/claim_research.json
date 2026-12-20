@@ -1,14 +1,14 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-20T05:03:55.861504Z",
+  "last_attempt_utc": "2026-12-20T12:19:36.284997Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 24,
-  "active_checked": 9,
+  "active_total": 23,
+  "active_checked": 8,
   "direct_matches": 0,
   "contradictions": 0,
-  "requests_today": 3,
-  "model_requests_today": 1,
+  "requests_today": 6,
+  "model_requests_today": 2,
   "records": {
     "59fb463a16b61f54964686f7": {
       "event_id": "59fb463a16b61f54964686f7",
@@ -3320,7 +3320,7 @@
     },
     "6c4af0133d15009125751bde": {
       "event_id": "6c4af0133d15009125751bde",
-      "checked_at": "2026-12-19T12:10:13.908761Z",
+      "checked_at": "2026-12-20T12:19:36.284962Z",
       "version": "official-original-document-v1",
       "research_status": "related_official_material",
       "verified_event": false,
@@ -3329,15 +3329,27 @@
           "source_url": "https://www.gov.uk/government/news/joint-declaration-following-the-g7-foreign-ministers-meeting-in-paris",
           "original_document_title": "Joint declaration following the G7 Foreign Ministers' Meeting in Paris - GOV.UKGOV.UK",
           "source_date": null,
-          "retrieved_at": "2026-12-19T12:10:06.663159Z",
+          "retrieved_at": "2026-12-20T12:19:26.955848Z",
           "exact_quote": "We strongly condemned Iran’s attacks against its neighbours and the disruption of international trade",
           "relation": "related_only",
           "older_document_than_claim": false,
-          "reason_nl": "De passage spreekt over de veroordeling van Iran's aanvallen en de verstoring van de internationale handel, maar noemt geen specifieke bedreigingen aan Amerikaanse schepen.",
+          "reason_nl": "Niet voldoende specifiek: De bronquote beschrijft een andere handeling dan de nieuwskop.",
+          "claim_validated_as_fact": false,
+          "specificity_check": "downgraded"
+        },
+        {
+          "source_url": "https://www.gov.uk/government/speeches/calling-for-full-respect-of-international-law-and-dialogue-in-the-middle-east",
+          "original_document_title": "Calling for full respect of international law and dialogue in the Middle East - GOV.UKGOV.UK",
+          "source_date": "2019-08-20T00:00:00+01:00",
+          "retrieved_at": "2026-12-20T12:19:27.551095Z",
+          "exact_quote": "it is imperative that we defend freedom of navigation in the Strait of Hormuz",
+          "relation": "related_only",
+          "older_document_than_claim": true,
+          "reason_nl": "Ouder document: toont geen bewijs van nieuwe gebeurtenis. Deze passage benadrukt het belang van het verdedigen van de vrijheid van navigatie, maar bevestigt niet specifiek de dreigingen van Iran tegen Amerikaanse schepen.",
           "claim_validated_as_fact": false
         }
       ],
-      "summary_nl": "De tekst verwoordt een veroordeling van Iran's acties die de internationale handel verstoren, maar bevat geen directe verwijzing naar bedreigingen aan Amerikaanse schepen.",
+      "summary_nl": "Gerelateerd officieel materiaal gevonden, maar geen specifieke bevestiging van deze nieuwsclaim.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3521,12 +3533,12 @@
     },
     "34dbb4c6bbf4de3bb16c1ffd": {
       "event_id": "34dbb4c6bbf4de3bb16c1ffd",
-      "checked_at": "2026-12-19T05:15:04.744525Z",
+      "checked_at": "2026-12-20T12:19:36.284940Z",
       "version": "official-original-document-v1",
       "research_status": "documents_found_unassessed",
       "verified_event": false,
       "official_matches": [],
-      "summary_nl": "De gevonden teksten bevestigen dat de Amerikaanse strijdkrachten actief zijn in de Straat van Hormuz en zich richten op Iraanse dreigingen, maar er is geen bewijs van aanvallen op tankers.",
+      "summary_nl": "De officiële documenten bevestigen dat de Amerikaanse strijdkrachten actief zijn in de Straat van Hormuz en zich richten op het verstoren van Iraanse activiteiten, maar er is geen bewijs van aanvallen op tankers.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3674,12 +3686,25 @@
     },
     "9e58cb52da5721bc2e96f0b0": {
       "event_id": "9e58cb52da5721bc2e96f0b0",
-      "checked_at": "2026-12-19T12:10:13.908768Z",
+      "checked_at": "2026-12-20T12:19:36.284969Z",
       "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
+      "research_status": "related_official_material",
       "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "De officiële tekst bevestigt dat Iran van plan is om locaties te targeten die verbonden zijn met de VS en Israël, wat de bewering over de escalatie van het conflict ondersteunt.",
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/israel",
+          "original_document_title": "Israel travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-20T12:19:28.982009Z",
+          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "Niet voldoende specifiek: Algemeen reisadvies is geen directe bevestiging van een afzonderlijke gebeurtenis.",
+          "claim_validated_as_fact": false,
+          "specificity_check": "downgraded"
+        }
+      ],
+      "summary_nl": "Gerelateerd officieel materiaal gevonden, maar geen specifieke bevestiging van deze nieuwsclaim.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3847,9 +3872,9 @@
       "model_tokens": 6662
     },
     "2026-12-20": {
-      "claims_checked": 3,
-      "model_requests": 1,
-      "model_tokens": 1669
+      "claims_checked": 6,
+      "model_requests": 2,
+      "model_tokens": 4403
     }
   },
   "last_error": null
