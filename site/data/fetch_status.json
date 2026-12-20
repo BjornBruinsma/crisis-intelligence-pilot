@@ -1,8 +1,8 @@
 {
-  "last_attempt_utc": "2026-12-19T21:18:45.804257Z",
+  "last_attempt_utc": "2026-12-20T05:01:10.604049Z",
   "sources": {
     "google_news_rss": {
-      "ok": 12,
+      "ok": 11,
       "total": 12
     },
     "gdelt_doc2": {
@@ -13,32 +13,32 @@
   "profiles": {
     "military": {
       "status": "ok",
-      "articles": 25,
-      "new": 4
+      "articles": 38,
+      "new": 10
     },
     "diplomacy": {
       "status": "ok",
-      "articles": 15,
-      "new": 2
+      "articles": 13,
+      "new": 1
     },
     "government": {
       "status": "ok",
-      "articles": 1,
-      "new": 0
+      "articles": 2,
+      "new": 1
     },
     "markets": {
       "status": "ok",
-      "articles": 4,
+      "articles": 2,
       "new": 0
     },
     "energy": {
-      "status": "ok",
-      "articles": 32,
-      "new": 2
+      "status": "error",
+      "error": "HTTP 429 Too Many Requests",
+      "articles": 0
     },
     "trade": {
       "status": "ok",
-      "articles": 7,
+      "articles": 4,
       "new": 0
     },
     "business": {
@@ -49,7 +49,7 @@
     "economy": {
       "status": "ok",
       "articles": 7,
-      "new": 0
+      "new": 1
     },
     "iran-fa": {
       "status": "ok",
@@ -58,18 +58,18 @@
     },
     "china-zh": {
       "status": "ok",
-      "articles": 30,
-      "new": 2
+      "articles": 43,
+      "new": 24
     },
     "pakistan-en": {
       "status": "ok",
-      "articles": 27,
-      "new": 2
+      "articles": 28,
+      "new": 4
     },
     "gulf-ar": {
       "status": "ok",
-      "articles": 46,
-      "new": 8
+      "articles": 45,
+      "new": 13
     },
     "gdelt-iran": {
       "status": "ok",
@@ -83,11 +83,12 @@
     }
   },
   "errors": {
+    "rss:energy": "HTTP 429 Too Many Requests",
     "gdelt-hormuz": "HTTP 429 Too Many Requests"
   },
-  "new_urls": 20,
-  "retained_urls": 6528,
-  "queries_ok": 13,
+  "new_urls": 54,
+  "retained_urls": 6566,
+  "queries_ok": 12,
   "queries_total": 14,
   "status": "partial"
 }
