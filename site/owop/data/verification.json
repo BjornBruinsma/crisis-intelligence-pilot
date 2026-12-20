@@ -1,42 +1,150 @@
 {
-  "generated_at": "2026-12-19T22:41:30.782234Z",
+  "generated_at": "2026-12-20T07:11:03.916458Z",
   "search_model": "gpt-5-search-api",
   "responses_search_model": "gpt-6-luna",
   "verify_model": "gpt-4o-mini",
   "ai_configured": true,
-  "candidate_count": 3,
+  "candidate_count": 4,
   "recommendation_counts": {
-    "publish": 1,
-    "reserve": 2
+    "reserve": 2,
+    "reject": 1,
+    "publish": 1
   },
   "stories": [
     {
-      "id": "0c9f1c3b485e3b",
+      "id": "79105831fedcce",
+      "editorial_score": 80,
+      "editorial_decision": "publish",
+      "search_backend": "chat_completions_search",
+      "search_model": "gpt-5-search-api",
+      "research_notes": "Here’s what the sources reveal about the claim: “Cancer Treatment Services to Begin at Pokhara Health Sciences Academy.”\n\n---\n\n## What the sources say\n\n1. **Existing MoU—BP Koirala Memorial Cancer Hospital & PoAHS**  \n   - On **December 19, 2026**, PoAHS (Pokhara Academy of Health Sciences) and B.P. Koirala Memorial Cancer Hospital (BPKMCH, Bharatpur) signed a **three-year Memorandum of Understanding (MoU)**. Its purpose: to “expand cancer treatment services, develop specialist healthcare personnel, and promote academic and research collaboration.” ([collegenp.com](https://www.collegenp.com/news/bpkmch-poahs-mou-cancer-treatment-training-research?utm_source=openai))  \n   - As part of this understanding, BPKMCH will provide training and technical support to Pokhara’s staff to operate cancer treatment services. Both institutions will also **“collaborate to establish and operate a cancer treatment unit”** at PoAHS. ([collegenp.com](https://www.collegenp.com/news/bpkmch-poahs-mou-cancer-treatment-training-research?utm_source=openai))  \n\n2. **Previous agreement & policy context**  \n   - Similar or related agreements have existed previously. For instance, back in **September 2024**, there was an agreement to expand cancer-treatment services between BPKMCH and PoAHS, with at least outpatient and inpatient services expected to be operated “at least once in every month.” ([radionepalonline.com](https://radionepalonline.com/en/2024/09/17/389328.html?utm_source=openai))  \n   - Also, in a government health‐sector progress report (FY 2023/24), PoAHS is listed among institutions that “have already established a partnership to provide extended cancer treatment services” in Gandaki Province, as part of a nationwide policy to make cancer treatment available in all seven provinces. ([phcnepal.com](https://www.phcnepal.com/wp-content/uploads/2024/12/Progress-of-Health-and-Population-Sector-final-1.pdf?utm_source=openai#page=75))  \n\n3. **What is *not* confirmed / actionable status**  \n   - None of the sources indicate that fully functional cancer treatment services are *already operational* at PoAHS as of December 20, 2026. The MoU establishes intent, planning, and capacity building, but does **not** confirm that cancer treatment (such as surgery, chemotherapy, radiotherapy) is actively being delivered by PoAHS yet. ([collegenp.com](https://www.collegenp.com/news/bpkmch-poahs-mou-cancer-treatment-training-research?utm_source=openai))  \n   - There’s mention of monthly outpatient/inpatient service visits under an older agreement, but not a permanent facility or full suite of services based in PoAHS. ([radionepalonline.com](https://radionepalonline.com/en/2024/09/17/389328.html?utm_source=openai))  \n\n---\n\n## Completed/Measured vs. Planned Outcomes\n\n| Aspect | Status |\n|---|---|\n| **MoU signed for cooperation** | **Completed** — MoU signed on Dec 19, 2026. ([collegenp.com](https://www.collegenp.com/news/bpkmch-poahs-mou-cancer-treatment-training-research?utm_source=openai)) |\n| **Commitment to establish & operate cancer treatment unit** | **Planned**, not yet shown to be in operation. ([collegenp.com](https://www.collegenp.com/news/bpkmch-poahs-mou-cancer-treatment-training-research?utm_source=openai)) |\n| **Training & technical support provided by BPKMCH** | **Planned**, associated with the MoU. No evidence yet that full training/technical support has been delivered. ([collegenp.com](https://www.collegenp.com/news/bpkmch-poahs-mou-cancer-treatment-training-research?utm_source=openai)) |\n| **Out-patient/in-patient services operating monthly** | **Partially in past agreement (2024)** for monthly services. It is unclear if this has evolved into ongoing operational services. ([radionepalonline.com](https://radionepalonline.com/en/2024/09/17/389328.html?utm_source=openai)) |\n\n---\n\n## Independent confirmation & observations\n\n- Multiple independent news outlets (CollegeNP, Lagani News) report the MoU in detail. ([collegenp.com](https://www.collegenp.com/news/bpkmch-poahs-mou-cancer-treatment-training-research?utm_source=openai))  \n- Government documents (Progress report for Health & Population Sector) list PoAHS among institutions with extended cancer treatment partnership agreements. ([phcnepal.com](https://www.phcnepal.com/wp-content/uploads/2024/12/Progress-of-Health-and-Population-Sector-final-1.pdf?utm_source=openai#page=75))  \n\n---\n\n## Bottom line\n\n- An MoU has been signed (Dec 19, 2026) between PoAHS and B.P. Koirala Memorial Cancer Hospital to **set up a cancer treatment unit**, train staff, and coordinate services. This agreement is formal and has measurable terms.  \n- However, PoAHS **does not yet have** an actively functioning cancer treatment service unit—that is, one where patients can routinely receive inpatient or outpatient cancer care such as chemotherapy or radiotherapy locally without referral. The sources do not show evidence that the unit is operational yet.  \n\n---\n\nIf you like, I can try to track down when exactly the treatment service is expected to start, or whether there's a projected timeline in these documents.",
+      "citations": [
+        {
+          "title": "BPKMCH and PoAHS Sign MoU on Cancer Care and Training",
+          "url": "https://www.collegenp.com/news/bpkmch-poahs-mou-cancer-treatment-training-research?utm_source=openai"
+        },
+        {
+          "title": "Agreement to expand cancer treatment services at BP Memorial Cancer Hospital – Public Service Broadcasting, Radio Nepal",
+          "url": "https://radionepalonline.com/en/2024/09/17/389328.html?utm_source=openai"
+        },
+        {
+          "title": "Progress of Health and",
+          "url": "https://www.phcnepal.com/wp-content/uploads/2024/12/Progress-of-Health-and-Population-Sector-final-1.pdf?utm_source=openai#page=75"
+        }
+      ],
+      "fallback_error": "",
+      "search_error": "",
+      "support": "unsupported",
+      "outcome_status": "announcement",
+      "evidence_quality": "medium",
+      "independence": "multiple_independent",
+      "significance": "medium",
+      "verified_headline": "Cancer Treatment Services Planned at Pokhara Health Sciences Academy",
+      "verified_summary": "An MoU has been signed to establish cancer treatment services at Pokhara Health Sciences Academy, but no operational services are currently available. Training and technical support are planned but not yet implemented.",
+      "verification_note": "The MoU indicates intent to improve cancer care, but no evidence shows that services are currently operational.",
+      "publish_recommendation": "reserve"
+    },
+    {
+      "id": "371368fb73ddb4",
+      "editorial_score": 85,
+      "editorial_decision": "reserve",
+      "search_backend": "chat_completions_search",
+      "search_model": "gpt-5-search-api",
+      "research_notes": "Here is a concise factual research note on the event:\n\n---\n\n### Event\n\n- On **17 December 2026**, *Science* magazine named “the transformative impact of artificial intelligence on mathematics” as its *Breakthrough of the Year* for 2026. ([brightsurf.com](https://www.brightsurf.com/news/LDE2ZQ08/breakthrough-of-the-year-ais-transformation-of-mathematics.html?utm_source=openai))  \n\n---\n\n### What *Science* Reports Happened\n\nAccording to the editorial and related reporting, several major claims and developments were cited:\n\n1. **Claimed Proofs of Longstanding Problems**\n   - **Navier–Stokes existence and smoothness** problem (one of the Millennium Prize Problems) was claimed solved by OpenAI, involving tens of thousands of AI agents working for 88 hours. ([english.elpais.com](https://english.elpais.com/science-tech/2026-12-17/ai-that-turned-mathematics-upside-down-named-scientific-milestone-of-the-year.html?outputType=amp&utm_source=openai))\n   - **Riemann Hypothesis**, unsolved for 167 years, was claimed proved by Levent Alpöge using Anthropic’s model Claude, encoded in roughly 17 million lines of Lean code. ([m.dongascience.com](https://m.dongascience.com/en/news/81478?utm_source=openai))\n\n2. **Mass Output of AI-Generated Manuscripts**\n   - In October, OpenAI released a batch of **722 AI-generated mathematical manuscripts**, addressing over 370 open or unsolved mathematical problems. ([m.dongascience.com](https://m.dongascience.com/en/news/81478?utm_source=openai))\n\n3. **Additional Claims**\n   - Refutations or progress on the **Exponential Time Hypothesis** (ETH), a 27-year-old conjecture in theoretical computer science, were also reported from both OpenAI and Anthropic. ([scoop.it](https://www.scoop.it/topic/educacao-3-0-uma-jornada/p/4173512188/2026/12/18/science-s-2026-breakthrough-of-the-year-ai-transforms-math-science-aaas?utm_source=openai))\n\n4. **Concern & Verification**\n   - *Science* and related sources emphasize that many of these proofs or claims have **not yet undergone verified peer review** and are deeply complex, difficult to interpret, and many are still being checked. ([sciencemediacentre.es](https://www.sciencemediacentre.es/en/science-has-chosen-impact-artificial-intelligence-mathematics-scientific-breakthrough-year?utm_source=openai))  \n   - Some manuscripts were withdrawn shortly after publication. ([m.dongascience.com](https://m.dongascience.com/en/news/81478?utm_source=openai))  \n\n---\n\n### What Is Measured vs. What Is Planned or Claimed\n\n- **Measured / Completed Outcomes**  \n  There are **claims** of breakthroughs—such as proofs of Navier–Stokes and the Riemann Hypothesis—but none have yet been **fully validated or accepted** by the mathematical community or by Clay Mathematics Institute, which still lists these problems as unsolved. ([apnews.com](https://apnews.com/article/4fe8b69a891f160f9e7f0c85af8c55c8?utm_source=openai))  \n  The bulk of AI-generated papers and conjectures have been released, representing a measurable output. ([m.dongascience.com](https://m.dongascience.com/en/news/81478?utm_source=openai))\n\n- **Launch / Plan / Claim Status**\n  Many of the results are **claims** or announcements, rather than confirmed, fully peer-reviewed or accepted mathematical proofs. Especially for Riemann and Navier–Stokes, these are still in the process of scrutiny, and community verification is pending. ([sciencemediacentre.es](https://www.sciencemediacentre.es/en/science-has-chosen-impact-artificial-intelligence-mathematics-scientific-breakthrough-year?utm_source=openai))  \n\n---\n\n### Primary and Independent Sources\n\n- **Primary Source:**  \n  *Science* magazine’s *Breakthrough of the Year* editorial and accompanying news reports serve as the primary announcement. ([m.dongascience.com](https://m.dongascience.com/en/news/81478?utm_source=openai))\n\n- **Independent/Corroborating Sources:**  \n  - *Associated Press* reported on Levent Alpöge’s claim to have proved the Riemann Hypothesis. ([apnews.com](https://apnews.com/article/4fe8b69a891f160f9e7f0c85af8c55c8?utm_source=openai))  \n  - El País and other outlets covered many of the same claims, including Navier–Stokes and the mass release of manuscripts. ([elpais.com](https://elpais.com/ciencia/2026-12-17/la-ia-que-ha-puesto-patas-arriba-las-matematicas-elegido-hito-cientifico-del-ano.html?utm_source=openai))  \n\n---\n\n### Uncertain or Disputed Elements\n\n- Some **proof claims** (e.g. Navier–Stokes, Riemann) are highly contested. Their **correctness** has **not yet been established** to the standard mathematical rigour of peer-reviewed publication. ([sciencemediacentre.es](https://www.sciencemediacentre.es/en/science-has-chosen-impact-artificial-intelligence-mathematics-scientific-breakthrough-year?utm_source=openai))  \n- The **proofs’ interpretability** is a challenge: e.g. Alpöge’s Riemann proof in 17 million lines of Lean where only parts have been reduced or translated for human verification. ([m.dongascience.com](https://m.dongascience.com/en/news/81478?utm_source=openai))  \n\n---\n\n### Summary\n\nScience's *Breakthrough of the Year* for 2026 is the identified and claimed transformation that AI is bringing to the field of mathematics, marked by ambitious proof claims of major unresolved problems, a flood of AI-generated manuscripts addressing open problems, and urgent discussion about how verification, interpretation, and the role of mathematicians will evolve. While much has been announced, the factual status of the biggest alleged claims remains **unsettled**.\n\n---",
+      "citations": [
+        {
+          "title": "Breakthrough of the Year: AI’s transformation of mathematics",
+          "url": "https://www.brightsurf.com/news/LDE2ZQ08/breakthrough-of-the-year-ais-transformation-of-mathematics.html?utm_source=openai"
+        },
+        {
+          "title": "AI that turned mathematics upside down, named scientific milestone of the year | Science | EL PAÍS English",
+          "url": "https://english.elpais.com/science-tech/2026-12-17/ai-that-turned-mathematics-upside-down-named-scientific-milestone-of-the-year.html?outputType=amp&utm_source=openai"
+        },
+        {
+          "title": "Science names AI-led mathematics revolution 2026 Breakthrough of the Year - DongA Science",
+          "url": "https://m.dongascience.com/en/news/81478?utm_source=openai"
+        },
+        {
+          "title": "Science’s 2026 Breakthrough of the Year: ...",
+          "url": "https://www.scoop.it/topic/educacao-3-0-uma-jornada/p/4173512188/2026/12/18/science-s-2026-breakthrough-of-the-year-ai-transforms-math-science-aaas?utm_source=openai"
+        },
+        {
+          "title": "'Science' has chosen the impact of artificial intelligence on mathematics as the scientific breakthrough of the year",
+          "url": "https://www.sciencemediacentre.es/en/science-has-chosen-impact-artificial-intelligence-mathematics-scientific-breakthrough-year?utm_source=openai"
+        },
+        {
+          "title": "Anthropic worker claims to have solved a Holy Grail of math problems with the help of AI",
+          "url": "https://apnews.com/article/4fe8b69a891f160f9e7f0c85af8c55c8?utm_source=openai"
+        },
+        {
+          "title": "La IA que ha puesto patas arriba las matemáticas, elegido hito científico del año",
+          "url": "https://elpais.com/ciencia/2026-12-17/la-ia-que-ha-puesto-patas-arriba-las-matematicas-elegido-hito-cientifico-del-ano.html?utm_source=openai"
+        }
+      ],
+      "fallback_error": "",
+      "search_error": "",
+      "support": "partially_supported",
+      "outcome_status": "announcement",
+      "evidence_quality": "medium",
+      "independence": "multiple_independent",
+      "significance": "high",
+      "verified_headline": "AI Named Breakthrough of the Year for Transforming Mathematics",
+      "verified_summary": "AI's impact on mathematics was recognized as the Breakthrough of the Year by *Science* magazine in 2026, citing claims of solving major problems like the Riemann Hypothesis. However, these claims have not yet been peer-reviewed or validated.",
+      "verification_note": "While AI's transformative potential in mathematics is acknowledged, the claims of breakthroughs remain unverified and contested, limiting the support for the positive impact.",
+      "publish_recommendation": "reserve"
+    },
+    {
+      "id": "377dde5df56002",
+      "editorial_score": 80,
+      "editorial_decision": "reserve",
+      "search_backend": "responses_web_search",
+      "search_model": "gpt-6-luna",
+      "research_notes": "### Research note — Nigeria / PRODA\n\n- **The cited candidate article could not be located** on The Guardian Nigeria’s site or in web search under the supplied title. I can’t verify its stated date, December 20, 2026, or its specific claims.\n- **What is documented:** In a Guardian report dated May 23, 2026, PRODA Director-General Peter Ogbobe said the institute had developed and commercialised agro-processing machines and certain renewable-energy technologies. The same report quoted the minister saying PRODA was “not yet” a hub for market-ready products and that commercialising research outputs remained a priority. These are attributed statements, not independently measured impact figures. ([guardian.ng](https://guardian.ng/news/minister-hails-proda-for-restoring-research-creative-ingenuity/))\n- **Earlier example shows a project still in research:** A Guardian report dated May 19, 2023 said PRODA had begun research toward Nigerian-made lithium-ion batteries; the director-general described production and commercialisation as future steps, contingent on success. ([guardian.ng](https://guardian.ng/news/proda-begins-research-on-lithium-ion-for-production-of-made-in-nigeria-batteries/))\n- **Primary-source check:** PRODA’s official “About” page describes its research mandate and lists claimed outputs, but those are institutional self-reports; I found no independent source in this search validating specific output, adoption, jobs, or economic-impact totals. ([proda.gov.ng](https://proda.gov.ng/about/?utm_source=openai))\n- **Assessment:** Available evidence supports ongoing research and institutional claims of some commercialised technologies—not a documented, quantified national industrial impact. The Guardian articles above are separate reports, not obvious duplicates of one press release; neither verifies the unlocated candidate story.",
+      "citations": [
+        {
+          "title": "Minister hails PRODA for restoring research, creative ingenuity",
+          "url": "https://guardian.ng/news/minister-hails-proda-for-restoring-research-creative-ingenuity/"
+        },
+        {
+          "title": "PRODA begins research on Lithium Ion for production of made- in-Nigeria batteries | The Guardian Nigeria News - Nigeria and World News",
+          "url": "https://guardian.ng/news/proda-begins-research-on-lithium-ion-for-production-of-made-in-nigeria-batteries/"
+        },
+        {
+          "title": "About – Projects Development Institute",
+          "url": "https://proda.gov.ng/about/?utm_source=openai"
+        }
+      ],
+      "fallback_error": "RateLimitError: Error code: 429 - Rate limit reached for gpt-5-search-api in organization org-Q4QB9C28DqFQzywlTlW07Bb4 on tokens per min (TPM): Limit 45000, Used 45000, Requested 268. Please try again in 358ms. Visit https://platform.op",
+      "search_error": "",
+      "support": "unsupported",
+      "outcome_status": "unclear",
+      "evidence_quality": "medium",
+      "independence": "multiple_independent",
+      "significance": "medium",
+      "verified_headline": "Nigeria's PRODA Develops Agro-Processing Machines and Renewable Technologies",
+      "verified_summary": "PRODA has developed and commercialized agro-processing machines and renewable energy technologies, but it is not yet a hub for market-ready products. Independent verification of significant industrial impact is lacking.",
+      "verification_note": "The candidate article could not be found, and available evidence does not support claims of measurable industrial impact from indigenous research.",
+      "publish_recommendation": "reject"
+    },
+    {
+      "id": "8ed779e75d7fda",
       "editorial_score": 80,
       "editorial_decision": "reserve",
       "search_backend": "chat_completions_search",
       "search_model": "gpt-5-search-api",
-      "research_notes": "Here’s a factual research note on “Advancements in education planning in Brazil (Rio Grande do Norte) and what was *measured* — not only pledged or planned” based on the most current data (2025), with primary and independent sources.\n\n---\n\n## What actually happened\n\n### Measured outcomes: Ideb improvements in Rio Grande do Norte (RN)\n\n- According to data from Inep (Brazil’s national education evaluation agency), from 2023 to 2025 the *Índice de Desenvolvimento da Educação Básica* (Ideb) for the state of Rio Grande do Norte increased in **all stages** of basic education. ([gov.br](https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/ideb/ideb-avanca-em-todas-as-etapas-da-educacao-basica-no-rio-grande-do-norte?utm_source=openai))  \n  - Fundamental, initial years (1º–5º): from 5.3 → 5.7 ([gov.br](https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/ideb/ideb-avanca-em-todas-as-etapas-da-educacao-basica-no-rio-grande-do-norte?utm_source=openai))  \n  - Fundamental, final years (6º–9º): from 4.1 → 4.6 ([gov.br](https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/ideb/ideb-avanca-em-todas-as-etapas-da-educacao-basica-no-rio-grande-do-norte?utm_source=openai))  \n  - Ensino Médio (High School): from 3.7 → 4.2 ([gov.br](https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/ideb/ideb-avanca-em-todas-as-etapas-da-educacao-basica-no-rio-grande-do-norte?utm_source=openai))  \n\n- In the state’s public (estadual) high school (all modalities including regular and integrated professional education), the Ideb rose from **3.2 in 2023** to **4.0 in 2025**, the highest value ever for RN’s state network. ([tribunadonorte.com.br](https://tribunadonorte.com.br/rio-grande-do-norte/rn-sai-da-lanterna-e-sobe-seis-posicoes-no-ideb/?utm_source=openai))\n\n---\n\n## What planning, investments or policies accompanied these gains\n\nSeveral policies and investments are cited as contributing to, but not guaranteeing, the outcomes. These are *inputs or drivers*, not yet fully correlated to outcomes in all cases.\n\n- The RN state government attributes the Ideb improvement to:\n  - **Recomposição da aprendizagem** (catch-up learning) efforts. ([tribunadonorte.com.br](https://tribunadonorte.com.br/natal/ideb-rn-sai-da-lanterna-e-melhora-indices-na-rede-estudual-de-educacao/?utm_source=openai))  \n  - Infrastructure modernization, including universal high-speed Internet, Wi-Fi, chromebooks/notebooks, labs ([tribunadonorte.com.br](https://tribunadonorte.com.br/rio-grande-do-norte/rn-sai-da-lanterna-e-sobe-seis-posicoes-no-ideb/?utm_source=openai))  \n  - Expansion of **ensino médio integral** (full-time high school) and professional education integrated with high school. ([tribunadonorte.com.br](https://tribunadonorte.com.br/rio-grande-do-norte/rn-sai-da-lanterna-e-sobe-seis-posicoes-no-ideb/?utm_source=openai))  \n  - Increase in school approval/advancement rates (fluxo escolar, taxas de aprovação). In the state high school, approval rate rose from ~77% to ~93% between 2023 and 2025. ([agorarn.com.br](https://agorarn.com.br/ultimas/ideb-do-rn-registra-maior-alta-do-pais/?utm_source=openai))  \n\n---\n\n## Why outcomes are considered positive but also limited\n\n- The outcomes are **measurable**: Ideb scores, approval rates, proficiency scores in Saeb (standardized national tests in Portuguese and maths) have been published. ([gov.br](https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/ideb/ideb-avanca-em-todas-as-etapas-da-educacao-basica-no-rio-grande-do-norte?utm_source=openai))  \n- However, some limitations remain:\n  - Despite Ideb records, RN remains *below the national average* in all stages. ([agorarn.com.br](https://agorarn.com.br/ultimas/ideb-do-rn-registra-maior-alta-do-pais/?utm_source=openai))  \n  - Proficiency gains (as measured by Saeb) are *modest*, especially in mathematics. ([tribunadonorte.com.br](https://tribunadonorte.com.br/rio-grande-do-norte/apesar-da-alta-no-ideb-aprendizagem-no-estado-esta-entre-as-piores-do-brasil/?utm_source=openai))  \n  - In comparative rankings among all states, RN is still in *lower tiers*, particularly in learning outcomes. ([tribunadonorte.com.br](https://tribunadonorte.com.br/rio-grande-do-norte/apesar-da-alta-no-ideb-aprendizagem-no-estado-esta-entre-as-piores-do-brasil/?utm_source=openai))  \n\n---\n\n## Completed / Measured vs. Announced / Plan\n\n| Type | What’s completed / measured | What is announced, pledged or suggested |\n|---|-------------------------------|-------------------------------------------|\n| **Completed / Measured** | - Ideb up across all levels in RN from 2023 → 2025 (quantitatively demonstrated) ([gov.br](https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/ideb/ideb-avanca-em-todas-as-etapas-da-educacao-basica-no-rio-grande-do-norte?utm_source=openai)) <br> - High school state network raised from 3.2 → 4.0 Ideb (all modalities) ([tribunadonorte.com.br](https://tribunadonorte.com.br/rio-grande-do-norte/rn-sai-da-lanterna-e-sobe-seis-posicoes-no-ideb/?utm_source=openai)) <br> - Approval rates from ~77% → 93% high school statewide ([agorarn.com.br](https://agorarn.com.br/ultimas/ideb-do-rn-registra-maior-alta-do-pais/?utm_source=openai)) | - Plans to sustain or further expand full-time high school and professional paths. “Expanding” these modalities is ongoing; specifics (which schools, number of new places) are still in implementation. ([tribunadonorte.com.br](https://tribunadonorte.com.br/rio-grande-do-norte/rn-sai-da-lanterna-e-sobe-seis-posicoes-no-ideb/?utm_source=openai)) <br> - Continued investments: technology, modern infrastructure, teacher training — partly completed, partly ongoing. <br> - Progressão parcial policy (allowing advancement with pending subjects) was expanded; its impact estimated but considered minimal (0.35% of graduated students). ([agorarn.com.br](https://agorarn.com.br/ultimas/ideb-do-rn-registra-maior-alta-do-pais/?utm_source=openai)) |\n\n---\n\n## Original / primary source vs. independent reporting\n\n- **Primary data**: Inep (Ministry of Education) official report on Ideb and Saeb for 2025. ([gov.br](https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/ideb/ideb-avanca-em-todas-as-etapas-da-educacao-basica-no-rio-grande-do-norte?utm_source=openai))  \n- **Independent sources**: “Tribuna do Norte”, “Agora RN”, and other local media reporting on these outcomes and analyses. ([tribunadonorte.com.br](https://tribunadonorte.com.br/natal/ideb-rn-sai-da-lanterna-e-melhora-indices-na-rede-estudual-de-educacao/?utm_source=openai))  \n\n---\n\nIf you like, I can also pull up data for municipal-level Ideb trends in RN, or compare specific schools’ trajectories.",
+      "research_notes": "Here is a factual research note based on verified sources about the event titled “20 Years of Free Heritage Recovery in Cuenca”:\n\n---\n\n### Summary of the Initiative\n\n- Since 2006, the **Taller de Conservación y Restauración** (Conservation & Restoration Workshop) run by the Diputación Provincial de Cuenca has provided free heritage-restoration services to local communities in the province, particularly in rural and depopulated areas (Españ­a vaciada). ([fluxia.news](https://fluxia.news/es/news/20-anos-recuperando-gratuitamente-el-patrimon-40c57a20?utm_source=openai))\n\n- Over the past 20 years, the workshop has **visited around 100 municipalities**, **evaluated approximately 240 restoration proposals**, and **intervened in about 70 works** of historical or artistic interest. ([fluxia.news](https://fluxia.news/es/news/20-anos-recuperando-gratuitamente-el-patrimon-40c57a20?utm_source=openai))\n\n- The restoration team consists of six specialized professionals. Their expertise covers paintings on canvas, wooden and sculptural religious art, retablos (altarpieces), and mural paintings. ([fluxia.news](https://fluxia.news/es/news/20-anos-recuperando-gratuitamente-el-patrimon-40c57a20?utm_source=openai))\n\n---\n\n### Specific Recent Example\n\n- In Cuevas de Velasco (province of Cuenca), the workshop is currently working on the **restoration of two seventeenth-century mural paintings** in the local church. These murals were found under a blue layer on the church's tympanums. The restoration began in **May 2026** and is expected to take about **two years** to complete. ([fluxia.news](https://fluxia.news/es/news/20-anos-recuperando-gratuitamente-el-patrimon-40c57a20?utm_source=openai))\n\n---\n\n### Nature of the Outcome\n\n- The project has **concrete and measurable outcomes**:  \n  • The number of municipalities reached (~100)  \n  • The count of proposals assessed (~240)  \n  • Number of interventions executed (~70)  \n  • The discovery of hidden artworks (e.g., seventeenth-century murals in Cuevas de Velasco) with specific dates (1692 inscription) ([fluxia.news](https://fluxia.news/es/news/20-anos-recuperando-gratuitamente-el-patrimon-40c57a20?utm_source=openai))\n\n- This is not just a pledge or grant announcement; it is the result of sustained work over two decades with real completed interventions. ([fluxia.news](https://fluxia.news/es/news/20-anos-recuperando-gratuitamente-el-patrimon-40c57a20?utm_source=openai))\n\n---\n\n### Verification / Sources\n\n- **Primary Source**: The original EFE news dispatch “20 años recuperando gratuitamente el patrimonio de pueblos de Cuenca, en la España vaciada” published on December 19, 2026, which provides the numbers and examples cited above. ([fluxia.news](https://fluxia.news/es/news/20-anos-recuperando-gratuitamente-el-patrimon-40c57a20?utm_source=openai))\n\n- **Independent Confirmation**:  \n  • CMM (Castilla-La Mancha Media) reported similar figures regarding Cuevas de Velasco and the number of interventions. ([cmmedia.es](https://www.cmmedia.es/noticias/castilla-la-mancha/cuenca/sacan-luz-dos-pinturas-siglo-xvii-iglesia-cuevas-velasco-cuenca.html?utm_source=openai))  \n  • Local outlet “Las Noticias de Cuenca” describes the structure and ongoing work of the workshop, confirming the number of staff, types of works, and sustained activity. ([lasnoticiasdecuenca.es](https://www.lasnoticiasdecuenca.es/cultura/donde-heridas-del-arte-curan-81259?utm_source=openai))\n\n---\n\nIf you like, I can also pull together information on how the community has perceived and benefited from this work, or comparisons with similar initiatives elsewhere.",
       "citations": [
         {
-          "title": "Ideb avança em todas as etapas da educação básica no Rio Grande do Norte — Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira | Inep",
-          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/ideb/ideb-avanca-em-todas-as-etapas-da-educacao-basica-no-rio-grande-do-norte?utm_source=openai"
+          "title": "20 años recuperando gratuitamente el patrimonio de pueblos de Cuenca, | Fluxia.news",
+          "url": "https://fluxia.news/es/news/20-anos-recuperando-gratuitamente-el-patrimon-40c57a20?utm_source=openai"
         },
         {
-          "title": "RN sai da lanterna e sobe seis posições no Ideb - Tribuna do Norte",
-          "url": "https://tribunadonorte.com.br/rio-grande-do-norte/rn-sai-da-lanterna-e-sobe-seis-posicoes-no-ideb/?utm_source=openai"
+          "title": "Sacan a la luz dos pinturas del siglo XVII en la iglesia de Cuevas de Velasco (Cuenca)",
+          "url": "https://www.cmmedia.es/noticias/castilla-la-mancha/cuenca/sacan-luz-dos-pinturas-siglo-xvii-iglesia-cuevas-velasco-cuenca.html?utm_source=openai"
         },
         {
-          "title": "Ideb: RN sai da lanterna e melhora índices na rede estudual de educação - Tribuna do Norte",
-          "url": "https://tribunadonorte.com.br/natal/ideb-rn-sai-da-lanterna-e-melhora-indices-na-rede-estudual-de-educacao/?utm_source=openai"
-        },
-        {
-          "title": "Ideb do RN registra maior alta do País, e Estado sai da lanterna",
-          "url": "https://agorarn.com.br/ultimas/ideb-do-rn-registra-maior-alta-do-pais/?utm_source=openai"
-        },
-        {
-          "title": "Apesar da alta no Ideb, aprendizagem no Estado está entre as piores do Brasil - Tribuna do Norte",
-          "url": "https://tribunadonorte.com.br/rio-grande-do-norte/apesar-da-alta-no-ideb-aprendizagem-no-estado-esta-entre-as-piores-do-brasil/?utm_source=openai"
+          "title": "Donde las heridas del arte curan | Las Noticias de Cuenca",
+          "url": "https://www.lasnoticiasdecuenca.es/cultura/donde-heridas-del-arte-curan-81259?utm_source=openai"
         }
       ],
       "fallback_error": "",
@@ -46,76 +154,10 @@
       "evidence_quality": "high",
       "independence": "multiple_independent",
       "significance": "high",
-      "verified_headline": "Education outcomes improve in Rio Grande do Norte, Brazil",
-      "verified_summary": "From 2023 to 2025, the Ideb scores in Rio Grande do Norte increased across all stages of basic education, with high school scores rising from 3.2 to 4.0. Approval rates in high school also improved significantly from approximately 77% to 93%.",
-      "verification_note": "The Ideb improvements are measurable and supported by multiple independent sources, indicating significant educational advancements in the region.",
+      "verified_headline": "Heritage Recovery Initiative in Cuenca Marks 20 Years of Success",
+      "verified_summary": "The Taller de Conservación y Restauración has restored heritage in Cuenca for 20 years, impacting around 100 municipalities and completing approximately 70 restoration projects. Recent work includes uncovering seventeenth-century murals in Cuevas de Velasco.",
+      "verification_note": "The initiative has measurable outcomes and independent confirmations from multiple sources, demonstrating significant community impact over two decades.",
       "publish_recommendation": "publish"
-    },
-    {
-      "id": "b2390e79861e3f",
-      "editorial_score": 80,
-      "editorial_decision": "reserve",
-      "search_backend": "chat_completions_search",
-      "search_model": "gpt-5-search-api",
-      "research_notes": "Here is a factual research note on the event you asked about, based on primary and independent sources.\n\n---\n\n## Event  \nOn December 15, 2026, MacKenzie Scott made a donation of **$1 billion in unrestricted funds** to Feeding America, plus an additional **$75 million** to its national organization. ([feedingamerica.org](https://www.feedingamerica.org/about-us/press-room/a-historic-investment-in-feeding-americas-work-to-end-hunger?utm_source=openai))\n\n---\n\n## Local Donation to the Community Food Bank of Central Alabama\n\n- The Community Food Bank of Central Alabama (serving 12 counties: Blount, Calhoun, Cherokee, Clay, Cleburne, Etowah, Jefferson, Shelby, St. Clair, Talladega, Walker, and Winston) received **$5.25 million** as part of Scott’s unrestricted gift via Feeding America. ([wbrc.com](https://www.wbrc.com/2026/12/18/community-food-bank-central-alabama-receives-largest-donation-its-history/?utm_source=openai))  \n- This is the **largest donation in its history** for the Central Alabama food bank. ([wbrc.com](https://www.wbrc.com/2026/12/18/community-food-bank-central-alabama-receives-largest-donation-its-history/?utm_source=openai))  \n\n---\n\n## Measurable Context / Outcome\n\n- In **2025**, the Community Food Bank of Central Alabama distributed approximately **19.7 million meals**. ([wvtm13.com](https://www.wvtm13.com/article/community-food-bank-central-alabama-donation/74745631?utm_source=openai))  \n- However, the leadership estimates the **need** for food at around **48 million meals** in its service area. That creates a **meal gap** of about **28 million meals**. ([wbrc.com](https://www.wbrc.com/2026/12/18/community-food-bank-central-alabama-receives-largest-donation-its-history/?utm_source=openai))  \n- The food bank said the donation will help **meet immediate needs** and support **long-term expansion** of food access. ([wvtm13.com](https://www.wvtm13.com/article/community-food-bank-central-alabama-donation/74745631?utm_source=openai))  \n\n---\n\n## Assessment: Completed Outcome vs. Pledge/Grant\n\n- The donation has been **received** and deposited (\"staff woke up this week to the extra money in their bank account\") by the Community Food Bank of Central Alabama, so this is not merely an announcement—it is a **completed financial gift**. ([wbrc.com](https://www.wbrc.com/2026/12/18/community-food-bank-central-alabama-receives-largest-donation-its-history/?utm_source=openai))  \n- There is currently **no data** (from the reports reviewed) on how many meals the $5.25 million has already enabled beyond what the food bank does normally. So while the outcome includes closing some of the meal gap in future operations, the figures are **projected** rather than achieved in full by this gift.  \n\n---\n\n## Independent / Primary Sources\n\n- *Primary source*: The **Feeding America press release**, titled *\"A historic investment in Feeding America’s work to end hunger\"* (Dec 15, 2026), confirms the overall $1 billion gift in unrestricted funds plus $75 million to the national organization. ([feedingamerica.org](https://www.feedingamerica.org/about-us/press-room/a-historic-investment-in-feeding-americas-work-to-end-hunger?utm_source=openai))  \n- *Local coverage*: WBRC (Alabama broadcaster) and WVTM reported on the specific $5.25 million donation, its receipt, and the measurable data about meals served versus meals needed. ([wbrc.com](https://www.wbrc.com/2026/12/18/community-food-bank-central-alabama-receives-largest-donation-its-history/?utm_source=openai))  \n\n---\n\n## Summary\n\n- Yes: Ms. Scott made a **completed donation** of $5.25 million to the Community Food Bank of Central Alabama.\n- It is part of a larger **storied gift** of $1 billion + $75 million via Feeding America.\n- There are measurable data points:\n  - ~19.7 million meals distributed in 2025.\n  - Estimated need of ~48 million meals, indicating a **meal gap** of ~28 million.\n\n---\n\nIf you want, I can try to find later reporting that shows exactly how many additional meals or how much further toward closing the gap this gift has allowed.",
-      "citations": [
-        {
-          "title": "A Historic Gift | Feeding America",
-          "url": "https://www.feedingamerica.org/about-us/press-room/a-historic-investment-in-feeding-americas-work-to-end-hunger?utm_source=openai"
-        },
-        {
-          "title": "Community Food Bank of Central Alabama receives largest donation in its history",
-          "url": "https://www.wbrc.com/2026/12/18/community-food-bank-central-alabama-receives-largest-donation-its-history/?utm_source=openai"
-        },
-        {
-          "title": "Community Food Bank of Central Alabama celebrates largest-ever gift",
-          "url": "https://www.wvtm13.com/article/community-food-bank-central-alabama-donation/74745631?utm_source=openai"
-        }
-      ],
-      "fallback_error": "",
-      "search_error": "",
-      "support": "partially_supported",
-      "outcome_status": "measured_progress",
-      "evidence_quality": "medium",
-      "independence": "multiple_independent",
-      "significance": "medium",
-      "verified_headline": "Donation to food bank aims to improve community welfare",
-      "verified_summary": "MacKenzie Scott donated $5.25 million to the Community Food Bank of Central Alabama, the largest donation in its history. While the donation is completed, measurable outcomes regarding its impact on food distribution are still projected.",
-      "verification_note": "The donation is confirmed and received, but specific measurable outcomes from the donation are not yet available.",
-      "publish_recommendation": "reserve"
-    },
-    {
-      "id": "4cac5d12398f3b",
-      "editorial_score": 80,
-      "editorial_decision": "reserve",
-      "search_backend": "chat_completions_search",
-      "search_model": "gpt-5-search-api",
-      "research_notes": "Here’s a concise, source‐verified summary of what has **actually happened** in the matter of Pinellas County’s $1.2 million coastal conservation deal:\n\n---\n\n## What Happened\n\n- On **December 19, 2026**, Pinellas County Commissioners unanimously approved a deal to purchase two parcels of environmentally sensitive land for **$1.2 million**.([stpetecatalyst.com](https://stpetecatalyst.com/pinellas-approves-1-2-million-coastal-conservation-deal/?utm_source=openai))  \n- The purchase covers **38.45 acres** of uplands, tidal swamp (tide­swamp), submerged lands, mangrove habitat, an island (“Roasted Turkey Island”), and surrounding waters in Boca Ciega Bay near Duhme Road and 48th Avenue North, east of Madeira Beach.([stpetecatalyst.com](https://stpetecatalyst.com/pinellas-approves-1-2-million-coastal-conservation-deal/?utm_source=openai))  \n- The appraised value of this land was about **$2.97 million**; the deal was negotiated significantly below that valuation.([stpetecatalyst.com](https://stpetecatalyst.com/pinellas-approves-1-2-million-coastal-conservation-deal/?utm_source=openai))  \n- The acquisition will be funded through **Penny for Pinellas**, the voter‐approved local sales tax for infrastructure and environmental land acquisition. Closing costs and title insurance bring the total expected cost to about **$1.206 million**.([stpetecatalyst.com](https://stpetecatalyst.com/pinellas-approves-1-2-million-coastal-conservation-deal/?utm_source=openai))  \n\n---\n\n## Who Was Involved\n\n- **WK Preservation Group**, a local nonprofit, led negotiations with landowners and partnered with the county’s Parks & Conservation Resources Department.([stpetecatalyst.com](https://stpetecatalyst.com/pinellas-approves-1-2-million-coastal-conservation-deal/?utm_source=openai))  \n- Skycrest Properties LLC owns the primary parcel(s) being purchased.([civiciq.com](https://civiciq.com/public-contract/pinellas-county-purchasing-skycrest-properties-llc-other-2026-12-06-25aa67?utm_source=openai))  \n\n---\n\n## Status & Outcomes\n\n- This is a **completed deal**—the county has approved the purchase commitments and is moving forward.([stpetecatalyst.com](https://stpetecatalyst.com/pinellas-approves-1-2-million-coastal-conservation-deal/?utm_source=openai))  \n- Use of the land is primarily for **conservation**. While public recreation is identified as a *possible use*, there are **no finalized plans** yet, especially given budget constraints under Amendment 3.([stpetecatalyst.com](https://stpetecatalyst.com/pinellas-approves-1-2-million-coastal-conservation-deal/?utm_source=openai))  \n- One additional small parcel owned by CKC Properties II LLC is also being considered; that purchase is **contingent** on completing the main Skycrest parcels.([stpetecatalyst.com](https://stpetecatalyst.com/pinellas-approves-1-2-million-coastal-conservation-deal/?utm_source=openai))  \n\n---\n\n## Original / Primary Sources & Independent Confirmation\n\n### Primary source\n\n- The **Pinellas County Purchasing** records show the recommended contract with *Skycrest Properties LLC* for **$1.2 million** dated **December 6, 2026**, covering approximately **38.45 acres** for conservation purposes under the Penny for Pinellas program.([civiciq.com](https://civiciq.com/public-contract/pinellas-county-purchasing-skycrest-properties-llc-other-2026-12-06-25aa67?utm_source=openai))  \n- The **Civic IQ** project listing details the purchase of two parcels (uplands, tide­swamp, and submerged lands) at the appraised value of **$2.97 million** but actual purchase cost of **$1.2 million**.([civiciq.com](https://civiciq.com/public-project/purchase-of-two-parcels-of-land-comprising-uplands-tidewamp-871e1cfc2c6dbd8037729d11505bd560?utm_source=openai))  \n\n### Independent coverage\n\n- St. Pete Catalyst published a detailed article confirming the deal, location, acreage, price, funding source, and the involvement of the nonprofit.([stpetecatalyst.com](https://stpetecatalyst.com/pinellas-approves-1-2-million-coastal-conservation-deal/?utm_source=openai))  \n- Civic IQ and other contract/agenda sites (Civic IQ entry for the contract, and project listings) corroborate the acreage, property description, and pricing.([civiciq.com](https://civiciq.com/public-contract/pinellas-county-purchasing-skycrest-properties-llc-other-2026-12-06-25aa67?utm_source=openai))  \n\n---\n\n## Key Caveats / Unresolved Items\n\n- The timeline for habitat restoration work, public access, trails or boardwalks—aspects typically part of \"preserve\" development—**have not yet been decided nor scheduled**.([stpetecatalyst.com](https://stpetecatalyst.com/pinellas-approves-1-2-million-coastal-conservation-deal/?utm_source=openai))  \n- A third parcel’s acquisition is conditional—it depends on the main purchase’s completion before moving forward.([stpetecatalyst.com](https://stpetecatalyst.com/pinellas-approves-1-2-million-coastal-conservation-deal/?utm_source=openai))  \n\n---\n\nIf you want, I can also dig up maps, environmental impact statements, or resident reaction to this acquisition.",
-      "citations": [
-        {
-          "title": "Pinellas approves $1.2 million coastal conservation deal - St Pete Catalyst",
-          "url": "https://stpetecatalyst.com/pinellas-approves-1-2-million-coastal-conservation-deal/?utm_source=openai"
-        },
-        {
-          "title": "County Recommends $1.2M Conservation… · Pinellas County Purchasing | Civic IQ",
-          "url": "https://civiciq.com/public-contract/pinellas-county-purchasing-skycrest-properties-llc-other-2026-12-06-25aa67?utm_source=openai"
-        },
-        {
-          "title": "Purchase of two parcels of land comprising uplands, tidewamp… | Pinellas County | Civic IQ",
-          "url": "https://civiciq.com/public-project/purchase-of-two-parcels-of-land-comprising-uplands-tidewamp-871e1cfc2c6dbd8037729d11505bd560?utm_source=openai"
-        }
-      ],
-      "fallback_error": "",
-      "search_error": "",
-      "support": "partially_supported",
-      "outcome_status": "completed",
-      "evidence_quality": "high",
-      "independence": "multiple_independent",
-      "significance": "medium",
-      "verified_headline": "Pinellas County Completes $1.2 Million Coastal Conservation Deal",
-      "verified_summary": "Pinellas County has finalized a $1.2 million deal to purchase 38.45 acres of environmentally sensitive land for conservation. The deal was negotiated below the appraised value of $2.97 million.",
-      "verification_note": "The deal is completed, but specific plans for habitat restoration and public access are not yet determined.",
-      "publish_recommendation": "reserve"
     }
   ],
   "pilot_note": "Live-web verification pilot; cited search evidence is re-evaluated by a separate verifier model."
