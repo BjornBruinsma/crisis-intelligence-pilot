@@ -1,103 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-20T21:39:05.903571Z",
+  "last_attempt_utc": "2026-12-21T05:43:24.403121Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 22,
-  "active_checked": 9,
+  "active_total": 23,
+  "active_checked": 8,
   "direct_matches": 0,
   "contradictions": 0,
-  "requests_today": 9,
-  "model_requests_today": 3,
+  "requests_today": 3,
+  "model_requests_today": 1,
   "records": {
-    "aae0c9f8bd2b6ba01e7686d7": {
-      "event_id": "aae0c9f8bd2b6ba01e7686d7",
-      "checked_at": "2026-12-01T02:07:08.206054Z",
-      "version": "official-original-document-v1",
-      "research_status": "primary_document_not_found",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 0,
-      "official_link_candidates": 6,
-      "search_errors": [
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": []
-    },
-    "eb9fad8ae6fb7d95d4196668": {
-      "event_id": "eb9fad8ae6fb7d95d4196668",
-      "checked_at": "2026-11-26T16:56:51.091370Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/kuwait",
-          "original_document_title": "Kuwait travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-26T16:56:48.364515Z",
-          "exact_quote": "the greatest risk is from falling debris caused by intercepts, and you are safest inside a secure structure.",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "Deze passage verwijst naar de risico's van aanvallen, maar bevestigt niet specifiek de claim over de doden door een drone-aanval.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "Er is een relevante tekst gevonden die de risico's van aanvallen in het algemeen beschrijft, maar deze ondersteunt niet specifiek de claim over de doden van twee Italianen.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
-          "title": "Kuwait travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "if advised to take shelter, stay indoors or find the nearest safe building or designated shelter. An interior stairwell or a room with as few external walls or windows as possible may provide additional protection. The greatest risk is from falling d"
-        },
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/turkey",
-          "title": "Turkey travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "if advised to take shelter, stay indoors or find the nearest safe building or designated shelter. An interior stairwell or a room with as few external walls or windows as possible may provide additional protection. The greatest risk is from falling d"
-        }
-      ]
-    },
-    "c2df83c4e995809d73d40ed3": {
-      "event_id": "c2df83c4e995809d73d40ed3",
-      "checked_at": "2026-11-27T01:46:14.684128Z",
-      "version": "official-original-document-v1",
-      "research_status": "primary_document_not_found",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "error"
-      },
-      "documents_fetched": 0,
-      "official_link_candidates": 0,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": []
-    },
     "9a4d1f11d8a0b95c07736057": {
       "event_id": "9a4d1f11d8a0b95c07736057",
       "checked_at": "2026-11-27T01:46:14.684132Z",
@@ -3847,14 +3759,117 @@
           "text_excerpt": "approved driving instructor (ADI) part 2 and 3 tests"
         }
       ]
+    },
+    "ab0c1bee9c806930b0fa2b7d": {
+      "event_id": "ab0c1bee9c806930b0fa2b7d",
+      "checked_at": "2026-12-21T05:43:24.403060Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
+          "original_document_title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
+          "source_date": null,
+          "retrieved_at": "2026-12-21T05:43:17.072952Z",
+          "exact_quote": "IMO has verified more than 130 attacks on internationally-trading commercial vessels in the Strait of Hormuz since 28 February 2026.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "De passage vermeldt een aantal aanvallen op commerciële schepen in de Straat van Hormuz, maar ondersteunt niet specifiek de claim dat Iran aanvallen uitbreidt buiten deze regio.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De officiële tekst bevestigt dat er aanvallen op commerciële schepen in de Straat van Hormuz zijn, maar zegt niets over uitbreiding buiten deze regio.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
+          "title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
+          "source_publication_date": null,
+          "text_excerpt": "The Secretary-General of the International Maritime Organization (IMO) Mr. Arsenio Dominguez has called for stronger action from IMO Member States to enforce maritime safety and security regulations in and around the Strait of Hormuz. Amid continued "
+        },
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+          "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlo",
+          "source_publication_date": "Nov. 29, 2026",
+          "text_excerpt": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz"
+        }
+      ]
+    },
+    "86c8805a9d703d4a14ff8579": {
+      "event_id": "86c8805a9d703d4a14ff8579",
+      "checked_at": "2026-12-21T05:43:24.403083Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "De tekst verwijst naar een aanval op Iraanse installaties, maar ondersteunt niet de claim dat Iran aanvallen buiten de Straat van Hormuz uitbreidt.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+          "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlo",
+          "source_publication_date": "Nov. 29, 2026",
+          "text_excerpt": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz"
+        },
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
+          "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
+          "source_publication_date": "Oct. 25, 2026",
+          "text_excerpt": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week"
+        }
+      ]
+    },
+    "05ad5eb247559ee4edb030ba": {
+      "event_id": "05ad5eb247559ee4edb030ba",
+      "checked_at": "2026-12-21T05:43:24.403090Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim over de inspanningen van het State Department ondersteunen of ontkennen.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/universal-credit",
+          "title": "Universal Credit: What Universal Credit is - GOV.UK\nGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "We also use cookies set by other sites to help us deliver content from their services."
+        },
+        {
+          "url": "https://www.gov.uk/check-uk-visa",
+          "title": "Check if you need a UK visa - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "We also use cookies set by other sites to help us deliver content from their services."
+        }
+      ]
     }
   },
   "usage_by_day": {
-    "2026-12-18": {
-      "claims_checked": 9,
-      "model_requests": 3,
-      "model_tokens": 5806
-    },
     "2026-12-19": {
       "claims_checked": 9,
       "model_requests": 3,
@@ -3864,6 +3879,11 @@
       "claims_checked": 9,
       "model_requests": 3,
       "model_tokens": 6355
+    },
+    "2026-12-21": {
+      "claims_checked": 3,
+      "model_requests": 1,
+      "model_tokens": 2105
     }
   },
   "last_error": null

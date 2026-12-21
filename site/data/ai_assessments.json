@@ -1,6 +1,6 @@
 {
   "description": "AI classification based on unverified headlines only; NOT event verification or risk scoring",
-  "last_attempt_utc": "2026-12-20T21:38:19.292720Z",
+  "last_attempt_utc": "2026-12-21T05:42:42.060082Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "prompt_version": "headline-evaluation-v1",
@@ -14167,13 +14167,121 @@
       "model": "gpt-4o-mini",
       "prompt_version": "headline-evaluation-v1",
       "assessed_at": "2026-12-20T21:38:18.292480Z"
+    },
+    "1c2368a4d258e2": {
+      "id": "1c2368a4d258e2",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Iran zou maritieme aanvallen hebben uitgebreid buiten de Straat van Hormuz.",
+      "claimed_event_nl": "Iran heeft maritieme aanvallen uitgebreid buiten de Straat van Hormuz.",
+      "reason_nl": "Dit is relevant vanwege de mogelijke impact op de regionale veiligheid en olievoorzieningen.",
+      "limitations_nl": "De claim is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-21T05:42:35.939630Z"
+    },
+    "d77283cef80c19": {
+      "id": "d77283cef80c19",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "escalation",
+      "kind": "market_move",
+      "summary_nl": "De prijs van ruwe olie blijft stijgen door zorgen over verstoringen in de aanvoer door aanvallen op tankers.",
+      "claimed_event_nl": "De prijs van ruwe olie stijgt door zorgen over verstoringen in de aanvoer.",
+      "reason_nl": "Dit is relevant voor de wereldwijde economie en olieprijzen.",
+      "limitations_nl": "De claim is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-21T05:42:35.939653Z"
+    },
+    "b95739f64ed3c8": {
+      "id": "b95739f64ed3c8",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "escalation",
+      "kind": "market_move",
+      "summary_nl": "De olieprijzen stijgen door zorgen over de aanvoer die zijn aangewakkerd door aanvallen in het Midden-Oosten.",
+      "claimed_event_nl": "Olieprijzen stijgen door zorgen over de aanvoer door aanvallen in het Midden-Oosten.",
+      "reason_nl": "Dit is relevant voor de economische gevolgen van de situatie in de regio.",
+      "limitations_nl": "De claim is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-21T05:42:35.939661Z"
+    },
+    "92f7d7f13bc82b": {
+      "id": "92f7d7f13bc82b",
+      "relevance": "unclear",
+      "importance": "low",
+      "direction": "unclear",
+      "kind": "event_claim",
+      "summary_nl": "Er wordt beweerd dat Iran 130 anti-scheepsraketten heeft afgevuurd in een periode van 21 uur.",
+      "claimed_event_nl": "Iran heeft 130 anti-scheepsraketten afgevuurd in 21 uur.",
+      "reason_nl": "De relevantie is onduidelijk zonder context over de gevolgen van deze actie.",
+      "limitations_nl": "De claim is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-21T05:42:35.939667Z"
+    },
+    "8c92507e42bbb3": {
+      "id": "8c92507e42bbb3",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Iran zou aanvallen hebben uitgebreid buiten de Straat van Hormuz, wat een bedreiging vormt voor de olievoorzieningen.",
+      "claimed_event_nl": "Iran heeft aanvallen uitgebreid buiten de Straat van Hormuz en bedreigt de olievoorzieningen.",
+      "reason_nl": "Dit is relevant vanwege de mogelijke impact op de olievoorziening en regionale stabiliteit.",
+      "limitations_nl": "De claim is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-21T05:42:35.939672Z"
+    },
+    "d9e75ab9e61098": {
+      "id": "d9e75ab9e61098",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "unclear",
+      "kind": "opinion",
+      "summary_nl": "De kop suggereert dat de energiecrisis Iran mogelijk in een nieuwe crisis kan storten.",
+      "claimed_event_nl": "Iran zou in een nieuwe crisis kunnen belanden door de energiecrisis.",
+      "reason_nl": "Dit is relevant omdat het de economische stabiliteit van Iran en de gevolgen voor de regio kan beïnvloeden.",
+      "limitations_nl": "De bewering is speculatief en er zijn geen concrete feiten of data ter ondersteuning.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-21T05:42:41.059854Z"
+    },
+    "798ebeb582e998": {
+      "id": "798ebeb582e998",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "De kop meldt dat Saoedi-Arabië dreigt met een stevige reactie op de Houthi's na aanvallen op vitale infrastructuur en een olietanker.",
+      "claimed_event_nl": "Saoedi-Arabië zou de Houthi's dreigen met een harde reactie na aanvallen.",
+      "reason_nl": "Dit is relevant vanwege het risico op escalatie van conflicten in de regio en de impact op de olievoorziening.",
+      "limitations_nl": "De bewering is gebaseerd op een dreiging en niet op een feitelijke gebeurtenis.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-21T05:42:41.059876Z"
     }
   },
   "usage_by_day": {
-    "2026-12-18": {
-      "requests": 5,
-      "total_tokens": 7995
-    },
     "2026-12-19": {
       "requests": 4,
       "total_tokens": 5093
@@ -14181,6 +14289,10 @@
     "2026-12-20": {
       "requests": 3,
       "total_tokens": 3760
+    },
+    "2026-12-21": {
+      "requests": 2,
+      "total_tokens": 2626
     }
   }
 }
