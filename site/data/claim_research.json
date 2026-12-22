@@ -1,129 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-21T15:24:38.699812Z",
+  "last_attempt_utc": "2026-12-22T00:38:16.827357Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "active_total": 22,
   "active_checked": 9,
   "direct_matches": 0,
   "contradictions": 0,
-  "requests_today": 6,
-  "model_requests_today": 2,
+  "requests_today": 3,
+  "model_requests_today": 1,
   "records": {
-    "5462ff40c7b39d5d2b892264": {
-      "event_id": "5462ff40c7b39d5d2b892264",
-      "checked_at": "2026-11-27T16:42:08.519081Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-          "original_document_title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-27T16:42:02.872798Z",
-          "exact_quote": "the risk of sudden escalation is high.",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage verwijst naar de onvoorspelbaarheid in de regio, maar ondersteunt niet specifiek de claim over de Amerikaanse aanvallen.",
-          "claim_validated_as_fact": false
-        },
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/qatar",
-          "original_document_title": "Qatar travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-27T16:42:03.386019Z",
-          "exact_quote": "the risk of sudden escalation is high.",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage benadrukt de onvoorspelbaarheid van de situatie, maar biedt geen bewijs voor de specifieke claim over de Amerikaanse aanvallen.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De documenten benadrukken de onvoorspelbaarheid en risico's in de regio, maar bieden geen bewijs voor de Amerikaanse aanvallen op Qeshm Island.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 4,
-      "search_errors": [
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-          "title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        },
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/qatar",
-          "title": "Qatar travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        }
-      ]
-    },
-    "8afd4395eeedc55a37f5d98a": {
-      "event_id": "8afd4395eeedc55a37f5d98a",
-      "checked_at": "2026-11-28T01:29:37.008485Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-          "original_document_title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-28T01:29:24.255565Z",
-          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt de intentie van Iran om locaties te targeten die geassocieerd zijn met de VS en Israël, maar bevestigt niet specifiek de aanval op Qeshm Island.",
-          "claim_validated_as_fact": false
-        },
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/qatar",
-          "original_document_title": "Qatar travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-11-28T01:29:26.017625Z",
-          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt de intentie van Iran om locaties te targeten die geassocieerd zijn met de VS en Israël, maar bevestigt niet specifiek de aanval op Qeshm Island.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De officiële teksten bevestigen dat Iran de intentie heeft om locaties te targeten die geassocieerd zijn met de VS en Israël, maar er is geen specifieke bevestiging van een aanval op Qeshm Island.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 4,
-      "search_errors": [
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-          "title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        },
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/qatar",
-          "title": "Qatar travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        }
-      ]
-    },
     "07e6130ade5a921a94c2d1f5": {
       "event_id": "07e6130ade5a921a94c2d1f5",
       "checked_at": "2026-11-28T01:29:37.008514Z",
@@ -3309,7 +3195,7 @@
     },
     "9c1d5d9aeab363ca1de7d10e": {
       "event_id": "9c1d5d9aeab363ca1de7d10e",
-      "checked_at": "2026-12-19T05:15:04.744555Z",
+      "checked_at": "2026-12-22T00:38:16.827311Z",
       "version": "official-original-document-v1",
       "research_status": "related_official_material",
       "verified_event": false,
@@ -3318,26 +3204,26 @@
           "source_url": "https://www.gov.uk/foreign-travel-advice/kuwait",
           "original_document_title": "Kuwait travel advice - GOV.UKGOV.UK",
           "source_date": null,
-          "retrieved_at": "2026-12-19T05:14:56.956681Z",
+          "retrieved_at": "2026-12-22T00:38:07.393420Z",
           "exact_quote": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high.",
           "relation": "related_only",
           "older_document_than_claim": false,
-          "reason_nl": "Deze passage beschrijft de onvoorspelbaarheid van de situatie in het Midden-Oosten, maar biedt geen specifiek bewijs voor de claim over Iran's escalatie.",
+          "reason_nl": "De passage beschrijft de onvoorspelbaarheid in de regio, maar ondersteunt de claim over olieprijzen niet specifiek.",
           "claim_validated_as_fact": false
         },
         {
           "source_url": "https://www.gov.uk/foreign-travel-advice/israel",
           "original_document_title": "Israel travel advice - GOV.UKGOV.UK",
           "source_date": null,
-          "retrieved_at": "2026-12-19T05:14:57.248573Z",
+          "retrieved_at": "2026-12-22T00:38:07.561324Z",
           "exact_quote": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high.",
           "relation": "related_only",
           "older_document_than_claim": false,
-          "reason_nl": "Deze passage herhaalt de onvoorspelbaarheid van de situatie in het Midden-Oosten, maar ondersteunt de claim over Iran's dreiging niet specifiek.",
+          "reason_nl": "De passage is identiek aan die in doc1 en biedt geen specifieke ondersteuning voor de claim over olieprijzen.",
           "claim_validated_as_fact": false
         }
       ],
-      "summary_nl": "De teksten wijzen op een onvoorspelbare situatie in het Midden-Oosten, maar bieden geen specifiek bewijs voor de claim dat Iran's escalatie de olieprijzen zal verhogen.",
+      "summary_nl": "De documenten wijzen op een onvoorspelbare situatie in het Midden-Oosten, maar bieden geen specifieke details over de impact op olieprijzen.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3875,14 +3761,97 @@
           "text_excerpt": "Since 13 July, the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia. Civilians have been killed and injured in these attacks, including by falling debris from interceptions."
         }
       ]
+    },
+    "da3e269cda3a13177d3c6489": {
+      "event_id": "da3e269cda3a13177d3c6489",
+      "checked_at": "2026-12-22T00:38:16.827283Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "Er zijn geen officiële verklaringen die het aantal aanvallen op schepen in de Straat van Hormuz bevestigen of ontkennen.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
+          "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
+          "source_publication_date": "Oct. 25, 2026",
+          "text_excerpt": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week"
+        },
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+          "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlo",
+          "source_publication_date": "Nov. 29, 2026",
+          "text_excerpt": "In August, U.S. forces struck two Iranian launchers on Larak Island that were loaded with rockets carrying sea mines. The strike occurred a week after CENTCOM completed clearing all international shipping routes in the Strait of Hormuz of IRGC mines,"
+        }
+      ]
+    },
+    "2b61e7dd460a64e9cfbd254e": {
+      "event_id": "2b61e7dd460a64e9cfbd254e",
+      "checked_at": "2026-12-22T00:38:16.827321Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "original_document_title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-22T00:38:08.384435Z",
+          "exact_quote": "Since 13 July, the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "Niet voldoende specifiek: Algemeen reisadvies is geen directe bevestiging van een afzonderlijke gebeurtenis.",
+          "claim_validated_as_fact": false,
+          "specificity_check": "downgraded"
+        },
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/yemen",
+          "original_document_title": "Yemen travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-22T00:38:08.545736Z",
+          "exact_quote": "Since July 2026, the Houthis have launched air strikes against Saudi territory and Saudi shipping vessels in the Red Sea.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "De passage bevestigt aanvallen door de Houthis, maar specificeert niet de aanval op de haven van Jazan.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "Gerelateerd officieel materiaal gevonden, maar geen specifieke bevestiging van deze nieuwsclaim.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Since 13 July, the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia. Civilians have been killed and injured in these attacks, including by falling debris from interceptions."
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/yemen",
+          "title": "Yemen travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
+        }
+      ]
     }
   },
   "usage_by_day": {
-    "2026-12-19": {
-      "claims_checked": 9,
-      "model_requests": 3,
-      "model_tokens": 6662
-    },
     "2026-12-20": {
       "claims_checked": 9,
       "model_requests": 3,
@@ -3892,6 +3861,11 @@
       "claims_checked": 6,
       "model_requests": 2,
       "model_tokens": 4353
+    },
+    "2026-12-22": {
+      "claims_checked": 3,
+      "model_requests": 1,
+      "model_tokens": 2319
     }
   },
   "last_error": null
