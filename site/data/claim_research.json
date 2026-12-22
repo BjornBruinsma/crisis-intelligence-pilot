@@ -1,72 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-22T00:38:16.827357Z",
+  "last_attempt_utc": "2026-12-22T14:04:14.749885Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "active_total": 22,
-  "active_checked": 9,
+  "active_checked": 8,
   "direct_matches": 0,
   "contradictions": 0,
-  "requests_today": 3,
-  "model_requests_today": 1,
+  "requests_today": 6,
+  "model_requests_today": 2,
   "records": {
-    "07e6130ade5a921a94c2d1f5": {
-      "event_id": "07e6130ade5a921a94c2d1f5",
-      "checked_at": "2026-11-28T01:29:37.008514Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim over de aanvallen in de Straat Hormuz ondersteunen of tegenspreken.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/government/news/uk-and-china-agree-2-billion-digitial-media-link-up",
-          "title": "UK and China agree £2 billion digital media link-up - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "UK and Chinese companies present at the event include Tencent, Youku, BBC Worldwide, Pinewood Studios, Xiaomi, Universal Music Group International, ITV Studios and SOHU. Michael G Wilson from EON Productions, producer of the James Bond films and Gare"
-        },
-        {
-          "url": "https://www.gov.uk/research-for-development-outputs/simultaneous-biofortification-of-rice-with-zinc-iodine-iron-and-selenium-through-foliar-treatment-of-a-micronutrient-cocktail-in-five-countries",
-          "title": "Simultaneous Biofortification of Rice With Zinc, Iodine, Iron and Selenium Through Foliar Treatment of a Micronutrient Cocktail in Five Countries - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Prom-u-thai, C; Rashid, A; Ram, H; Zou, C; Guilherme, LRG; Corguinha, APB; Guo, S; Kaur, C; Naeem, A; Yamuangmorn, S; Ashraf, MY; Sohu, VS; Zhang, Y; Martins, FAD; Jumrus, S; Tutus, Y; Yazici, MA; Cakmak, I. 2020. Simultaneous Biofortification of Ric"
-        }
-      ]
-    },
-    "224dde939e7034b26554a961": {
-      "event_id": "224dde939e7034b26554a961",
-      "checked_at": "2026-11-28T15:34:32.159275Z",
-      "version": "official-original-document-v1",
-      "research_status": "primary_document_not_found",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 0,
-      "official_link_candidates": 6,
-      "search_errors": [
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": []
-    },
     "ccdbd4d6be88bf02cb24352a": {
       "event_id": "ccdbd4d6be88bf02cb24352a",
       "checked_at": "2026-11-28T15:34:32.159282Z",
@@ -3600,12 +3543,12 @@
     },
     "05ad5eb247559ee4edb030ba": {
       "event_id": "05ad5eb247559ee4edb030ba",
-      "checked_at": "2026-12-21T05:43:24.403090Z",
+      "checked_at": "2026-12-22T14:04:14.749829Z",
       "version": "official-original-document-v1",
       "research_status": "documents_found_unassessed",
       "verified_event": false,
       "official_matches": [],
-      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim over de inspanningen van het State Department ondersteunen of ontkennen.",
+      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim ondersteunen of tegenspreken.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3849,6 +3792,96 @@
           "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
         }
       ]
+    },
+    "b87b847b1f784e24db3dc1c0": {
+      "event_id": "b87b847b1f784e24db3dc1c0",
+      "checked_at": "2026-12-22T14:04:14.749851Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+          "original_document_title": "Kuwait travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-22T14:04:06.678192Z",
+          "exact_quote": "the greatest risk is from falling debris caused by intercepts",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "Deze passage verwijst naar de risico's van aanvallen, maar bevestigt niet specifiek de claim over een raketaanval op een Patriot-systeem.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De gevonden tekst verwijst naar de risico's van aanvallen in de regio, maar biedt geen directe bevestiging of ontkenning van de claim.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+          "title": "Kuwait travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "if advised to take shelter, stay indoors or find the nearest safe building or designated shelter. An interior stairwell or a room with as few external walls or windows as possible may provide additional protection. The greatest risk is from falling d"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/iran-country-policy-and-information-notes",
+          "title": "Iran: country policy and information notes - GOV.UKGOV.UK",
+          "source_publication_date": "2026-10-21T13:43:42Z",
+          "text_excerpt": "Refugee, asylum and human rights claims"
+        }
+      ]
+    },
+    "b7c27290c8b42ad5f98b83f5": {
+      "event_id": "b7c27290c8b42ad5f98b83f5",
+      "checked_at": "2026-12-22T14:04:14.749858Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+          "original_document_title": "Kuwait travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-22T14:04:08.418223Z",
+          "exact_quote": "the risk of sudden escalation is high",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "Deze passage beschrijft de onvoorspelbaarheid van de situatie in het Midden-Oosten, maar ondersteunt de specifieke claim over een LNG-tanker niet.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De tekst benadrukt de onvoorspelbaarheid en risico's in de regio, maar biedt geen bewijs voor de specifieke aanval op de LNG-tanker.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 4,
+      "search_errors": [
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+          "title": "Kuwait travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "In addition to the threat from Houthi attacks, the wider context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associat"
+        }
+      ]
     }
   },
   "usage_by_day": {
@@ -3863,9 +3896,9 @@
       "model_tokens": 4353
     },
     "2026-12-22": {
-      "claims_checked": 3,
-      "model_requests": 1,
-      "model_tokens": 2319
+      "claims_checked": 6,
+      "model_requests": 2,
+      "model_tokens": 4109
     }
   },
   "last_error": null
