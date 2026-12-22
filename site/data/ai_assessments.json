@@ -1,6 +1,6 @@
 {
   "description": "AI classification based on unverified headlines only; NOT event verification or risk scoring",
-  "last_attempt_utc": "2026-12-22T14:03:30.757274Z",
+  "last_attempt_utc": "2026-12-22T23:08:50.995140Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "prompt_version": "headline-evaluation-v1",
@@ -14567,6 +14567,118 @@
       "model": "gpt-4o-mini",
       "prompt_version": "headline-evaluation-v1",
       "assessed_at": "2026-12-22T14:03:29.757083Z"
+    },
+    "c1c1a49f96c409": {
+      "id": "c1c1a49f96c409",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "neutral",
+      "kind": "event_claim",
+      "summary_nl": "Macron claimt dat Frankrijk samenwerkt met Eisenkot van Israël om een terugtrekking uit Zuid-Libanon te waarborgen.",
+      "claimed_event_nl": "Frankrijk werkt samen met Israël om terugtrekking uit Zuid-Libanon te waarborgen.",
+      "reason_nl": "Dit is relevant omdat het de diplomatieke inspanningen in de regio weerspiegelt.",
+      "limitations_nl": "De bron is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-22T23:08:41.728953Z"
+    },
+    "3af1de2f14f56c": {
+      "id": "3af1de2f14f56c",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "mixed",
+      "kind": "market_move",
+      "summary_nl": "De olieprijzen stabiliseren terwijl aanvallen op schepen en een ontmoeting tussen Trump en Eisenkot in de belangstelling staan.",
+      "claimed_event_nl": "Olieprijzen stabiliseren door scheepsaanvallen en politieke ontmoetingen.",
+      "reason_nl": "Dit is relevant voor de financiële markten en kan invloed hebben op olieprijzen.",
+      "limitations_nl": "De bron is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-22T23:08:41.728979Z"
+    },
+    "e9c2e6fdfad670": {
+      "id": "e9c2e6fdfad670",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "escalation",
+      "kind": "market_move",
+      "summary_nl": "Brent-olieprijzen stijgen verder door aanhoudende aanvallen op schepen.",
+      "claimed_event_nl": "Brent-olieprijzen stijgen door scheepsaanvallen.",
+      "reason_nl": "Dit is relevant omdat het de olieprijzen beïnvloedt en kan wijzen op een escalerende situatie.",
+      "limitations_nl": "De bron is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-22T23:08:41.728985Z"
+    },
+    "43646762d48385": {
+      "id": "43646762d48385",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Iran heeft een landelijke sluiting van overheidskantoren bevolen vanwege verslechterende tekorten aan aardgas.",
+      "claimed_event_nl": "Iran sluit overheidskantoren door aardgastekorten.",
+      "reason_nl": "Dit is relevant vanwege de economische gevolgen en de impact op de samenleving in Iran.",
+      "limitations_nl": "De bron is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-22T23:08:41.728989Z"
+    },
+    "ebb5ed1578ab63": {
+      "id": "ebb5ed1578ab63",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "neutral",
+      "kind": "event_claim",
+      "summary_nl": "Er wordt geclaimd dat de VS en Iran deze week mogelijk opnieuw gesprekken zullen voeren ondanks een havenblokkade.",
+      "claimed_event_nl": "VS en Iran kunnen deze week opnieuw gesprekken voeren.",
+      "reason_nl": "Dit is relevant voor de diplomatieke situatie tussen de VS en Iran.",
+      "limitations_nl": "De bron is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-22T23:08:41.728996Z"
+    },
+    "82268697a87337": {
+      "id": "82268697a87337",
+      "relevance": "unclear",
+      "importance": "medium",
+      "direction": "neutral",
+      "kind": "market_move",
+      "summary_nl": "De kop claimt dat de TTF-prijzen voor aardgas zijn gestegen na een recente aanval op een LNG-schip.",
+      "claimed_event_nl": "TTF-prijzen stijgen na aanval op LNG-schip.",
+      "reason_nl": "Dit kan relevant zijn voor de energiemarkt, maar de oorzaak van de prijsstijging is niet duidelijk.",
+      "limitations_nl": "De bron is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-22T23:08:49.994911Z"
+    },
+    "ed9add355b46ad": {
+      "id": "ed9add355b46ad",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "De kop claimt dat Iran zijn aanvallen heeft uitgebreid, met een recordaantal van 13 aangevallen schepen, terwijl de olieprijzen zijn gedaald.",
+      "claimed_event_nl": "Iran breidt aanvallen uit naar 13 schepen.",
+      "reason_nl": "Dit is relevant vanwege de mogelijke escalatie van conflicten in de regio en de impact op olieprijzen.",
+      "limitations_nl": "De bron is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-22T23:08:49.994932Z"
     }
   },
   "usage_by_day": {
@@ -14579,8 +14691,8 @@
       "total_tokens": 5373
     },
     "2026-12-22": {
-      "requests": 3,
-      "total_tokens": 3747
+      "requests": 5,
+      "total_tokens": 6228
     }
   }
 }
