@@ -1,28 +1,28 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-22T23:08:56.554094Z",
-  "fingerprint": "c0760bf0f16cc220c1d54dbb",
+  "last_attempt_utc": "2026-12-23T06:02:06.534155Z",
+  "fingerprint": "e9b8d9bbd242900faaf44ec1",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
   "input_candidate_count": 24,
-  "event_candidate_count": 22,
+  "event_candidate_count": 23,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
-    "model_pair_proposals": 6,
-    "accepted_pair_connections": 2,
-    "rejected_pair_proposals": 4,
-    "multi_claim_groups": 2,
-    "claims_in_multi_groups": 4,
+    "model_pair_proposals": 2,
+    "accepted_pair_connections": 1,
+    "rejected_pair_proposals": 1,
+    "multi_claim_groups": 1,
+    "claims_in_multi_groups": 2,
     "all_input_ids_retained": true,
-    "auditor_approved_pairs": 3,
+    "auditor_approved_pairs": 1,
     "rule_rejected_pairs": 0,
     "unreviewed_pair_proposals": 0,
     "veto_examples": [],
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-22T23:08:56.554094Z",
+    "recorded_at": "2026-12-23T06:02:06.534155Z",
     "groups": [
       {
         "ids": [
@@ -49,9 +49,9 @@
       },
       {
         "ids": [
-          "59c822083f1971"
+          "7d3477db9e7cee"
         ],
-        "label_nl": "Claim: Houthis Attack Saudi Arabia's Oil Pipeline, Warn Red Sea Ports - Tempo.co English",
+        "label_nl": "Claim: US warns Americans of Iran, Houthi attack threats, cautions of flight disruptions - The News Pakistan",
         "actor": "",
         "action": "",
         "place": "",
@@ -60,9 +60,9 @@
       },
       {
         "ids": [
-          "3af1de2f14f56c"
+          "d79cedcd499c97"
         ],
-        "label_nl": "Claim: Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus - Bloomberg.com",
+        "label_nl": "Claim: Oil prices fall slightly after Trump says no Iran attack plan - Aaj English TV",
         "actor": "",
         "action": "",
         "place": "",
@@ -71,9 +71,9 @@
       },
       {
         "ids": [
-          "e9c2e6fdfad670"
+          "2d25f6c73be447"
         ],
-        "label_nl": "Claim: Oil futures: Brent extends rally as shipping attacks continue - Quantum Commodity Intelligence",
+        "label_nl": "Claim: Oil futures: Brent holds above $93/b, Mideast tensions threaten supply - Quantum Commodity Intelligence",
         "actor": "",
         "action": "",
         "place": "",
@@ -82,9 +82,9 @@
       },
       {
         "ids": [
-          "0e22aba179a701"
+          "73f39c77616159"
         ],
-        "label_nl": "Claim: Iran says it shot down second US drone near Strait of Hormuz - The Express Tribune",
+        "label_nl": "Claim: 2026 Year in Review: How closure of the Strait of Hormuz disrupted the global economy - Arab News",
         "actor": "",
         "action": "",
         "place": "",
@@ -126,9 +126,9 @@
       },
       {
         "ids": [
-          "24c5dde4a247e2"
+          "59c822083f1971"
         ],
-        "label_nl": "Claim: State Department scrambles to help Americans stranded in Middle East war zone - ABC News - Breaking News, Latest News and Videos",
+        "label_nl": "Claim: Houthis Attack Saudi Arabia's Oil Pipeline, Warn Red Sea Ports - Tempo.co English",
         "actor": "",
         "action": "",
         "place": "",
@@ -137,9 +137,9 @@
       },
       {
         "ids": [
-          "35ec57a91043c8"
+          "3af1de2f14f56c"
         ],
-        "label_nl": "Claim: Iran’s Escalation Threatens to Send Oil Prices Even Higher - Yahoo Finance",
+        "label_nl": "Claim: Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus - Bloomberg.com",
         "actor": "",
         "action": "",
         "place": "",
@@ -148,9 +148,9 @@
       },
       {
         "ids": [
-          "82268697a87337"
+          "d4af170b62b11d"
         ],
-        "label_nl": "Claim: Natgas: TTF climbs off 4-mth lows after latest LNG carrier strike - Quantum Commodity Intelligence",
+        "label_nl": "Claim: Brent Crude Price: $93.90 Close as Tanker Attacks Spread - globaloilshock.com",
         "actor": "",
         "action": "",
         "place": "",
@@ -159,15 +159,14 @@
       },
       {
         "ids": [
-          "e852bde8fcfbe8",
-          "0e5b636c8d1bbe"
+          "0e22aba179a701"
         ],
-        "label_nl": "Claim: Ship attacks in Strait of Hormuz hit record high of 13 in a week - Newswire",
+        "label_nl": "Claim: Iran says it shot down second US drone near Strait of Hormuz - The Express Tribune",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
       },
       {
         "ids": [
@@ -193,9 +192,9 @@
       },
       {
         "ids": [
-          "ed9add355b46ad"
+          "22765656d9a511"
         ],
-        "label_nl": "Claim: 一周13艘船遇袭创新高！伊朗扩大袭击，油价却跌到8月来最低 - https://haiwaiwai.com/",
+        "label_nl": "Claim: عاجل| تراجع أسعار النفط بعد تصريحات ترامب بشأن عدم شن هجوم جديد على إيران - مستقبل وطن نيوز",
         "actor": "",
         "action": "",
         "place": "",
@@ -226,9 +225,9 @@
       },
       {
         "ids": [
-          "42263b51485e9a"
+          "24c5dde4a247e2"
         ],
-        "label_nl": "Claim: ISRAEL-IRAN WAR: Uganda Begins Evacuation Of Nationals - UG Diplomat",
+        "label_nl": "Claim: State Department scrambles to help Americans stranded in Middle East war zone - ABC News - Breaking News, Latest News and Videos",
         "actor": "",
         "action": "",
         "place": "",
@@ -237,9 +236,9 @@
       },
       {
         "ids": [
-          "eefb257cdb460f"
+          "de6f567710dc7d"
         ],
-        "label_nl": "Claim: Oil prices rise as Middle East shipping risks dent supply optimism - Yahoo Finance",
+        "label_nl": "Claim: Qatar's oil transport company announced that the LNG tanker \"Al Shaheen\" was targeted by an unidentified projectile while passing through the Persian Gulf and was damaged in the incident, reports ISNA - Ne",
         "actor": "",
         "action": "",
         "place": "",
@@ -248,9 +247,20 @@
       },
       {
         "ids": [
-          "81f78b2247e6b0"
+          "e9c2e6fdfad670"
         ],
-        "label_nl": "Claim: LNG tanker hit near UAE as Iran attacks Kuwait with tensions high - Quantum Commodity Intelligence",
+        "label_nl": "Claim: Oil futures: Brent extends rally as shipping attacks continue - Quantum Commodity Intelligence",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "e852bde8fcfbe8"
+        ],
+        "label_nl": "Claim: Ship attacks in Strait of Hormuz hit record high of 13 in a week - Newswire",
         "actor": "",
         "action": "",
         "place": "",
@@ -272,27 +282,27 @@
     "input_claim_ids": [
       "a40411a23e7244",
       "c1c1a49f96c409",
-      "59c822083f1971",
-      "3af1de2f14f56c",
-      "e9c2e6fdfad670",
-      "0e22aba179a701",
+      "7d3477db9e7cee",
+      "d79cedcd499c97",
+      "2d25f6c73be447",
+      "73f39c77616159",
       "43646762d48385",
       "e63fda60338cad",
       "ef68fad177cd22",
       "ebb5ed1578ab63",
-      "24c5dde4a247e2",
-      "35ec57a91043c8",
-      "82268697a87337",
-      "e852bde8fcfbe8",
+      "59c822083f1971",
+      "3af1de2f14f56c",
+      "d4af170b62b11d",
+      "0e22aba179a701",
       "98003d3f79884f",
       "5ebb884950d92d",
-      "ed9add355b46ad",
+      "22765656d9a511",
       "4c90a0539ed5c4",
       "f4b42c3236c442",
-      "42263b51485e9a",
-      "eefb257cdb460f",
-      "81f78b2247e6b0",
-      "0e5b636c8d1bbe",
+      "24c5dde4a247e2",
+      "de6f567710dc7d",
+      "e9c2e6fdfad670",
+      "e852bde8fcfbe8",
       "521fe6ae6175be"
     ]
   },
@@ -331,29 +341,52 @@
       "probability_estimate": null
     },
     {
-      "id": "da3e269cda3a13177d3c6489",
-      "label_nl": "Claim: Ship attacks in Strait of Hormuz hit record high of 13 in a week - Newswire",
+      "id": "80bf7bb00215daa761da7c73",
+      "label_nl": "Claim: US warns Americans of Iran, Houthi attack threats, cautions of flight disruptions - The News Pakistan",
       "headline_claim_ids": [
-        "e852bde8fcfbe8",
-        "0e5b636c8d1bbe"
+        "7d3477db9e7cee"
       ],
       "headline_claims": [
-        "Ship attacks in Strait of Hormuz hit record high of 13 in a week - Newswire",
-        "One tanker and one carrier struck in Hormuz as negotiations hit a wall, vessels catch fire | Hindustan Times - Hindustan Times"
+        "US warns Americans of Iran, Houthi attack threats, cautions of flight disruptions - The News Pakistan"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxON1lTdVRrMjluazJMMXd1ZWhWY0xtLURXM1V0Z1BUbGlWUDZyYUtvNlZSblRVWkEybVVqbmtCcHMwb3NLNHdBLWxXbUs4aG8wX2JheFVVNXYtX3pkaDg1czk3TXFWb1FpaGdnWTdLVlFjOTBxUDhxSFQ2V3dMQUlscDhqVnFsWEh2NlY0a0I0eFRIbllaRTFpaUxwUHdldDNfakE?oc=5",
-        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVGZEcTB4cmFkX1ZSX1BmMVRoaTFSZmlaY0x6ak1LU0puaVFxTVd6TFJ5REdTQUcxVkhOam03WFBpOGhHdzRCUHRmbHdDLXZwZE41Wno1eDBSbTBtLXNOSl9LXzV1S05WQ0hkb0FIV3BBOWN2bm5DMlBVX0xhcnVVZ3RhX05vT0NfemdyLWdyUG1kVTRmOU04U1VPVFcyZ3kwdWNsc0xyVGh5cVNFWEtyX3JydDR3bmdHNHZXdTJWYVp6RGoyY0F2VnVzZGhzQTZIOVlNSW1NMkg2RnZnQS1rYWVjOWxQUERfUmVXajFVbEXSAfYBQVVfeXFMT21uZUJEUXRoeVhCRmpORlV4VG9MMnAxOGY0TVM5N1B2aEZQUlp2QzJNcEU2MmxvMy1oT1h5SV82ZkJ1VnQ5eTdqTTNkZGJjdzlrWE5rMThDTzhFbDJicEtBYk5qMkhiVEFQVm1aOUlJdmRQbWNIX3l2YkFWZmFTVGw5WDBEdmhHS0dubXBDanpXSkhYakpzQ0RBLWxpalV3MmwxS09hYnlHTEx4RFpOc2lhdzF1eXFTMWd4OFFIWndiZGFkc1NJOHBRTUFYSnNXSHhuWG9fN1lQTEtGcl9QeXo0NkFDNTk4Rm1iZUVNNGxQTlFBYV9n?oc=5"
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPenhlS3VfOGNiWXJqWm11LTdZa2swQUhlcE8zUk9aeG9KcENrbHg1dzBPRTN1R0drTEJVS2ZKV0F5S1I0QVhVOE1OUUdHWkprMXN4QUUwZlhUbUxmTDk5Znc2a1JLR3FMYWFYNDJGYjlTai05b3Z3eGo3NmpEQXZqZ3hEV2toM0dqNVBkZnJNVmJKZUl1VExpaEI1REFmRy1mS3B1aUtYeTQyMDRhV0RfTmVwb043UU0?oc=5"
       ],
-      "article_group_count": 2,
-      "news_url_count": 2,
+      "article_group_count": 1,
+      "news_url_count": 1,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
       "place_if_stated": null,
       "event_date_if_stated": null,
       "editorial_importance": "high",
-      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "d1fc1f1f3232e18aad2f1c03",
+      "label_nl": "Claim: Iran orders nationwide closure of government offices amid worsening natural gas shortages - First Despatch",
+      "headline_claim_ids": [
+        "43646762d48385"
+      ],
+      "headline_claims": [
+        "Iran orders nationwide closure of government offices amid worsening natural gas shortages - First Despatch"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdEMzUG9vRWN4UHBJdXpfYndjRWhLMG9KT1NvWUpTRFc5OWVfQ28ySjZuZFdOLXEyQlh1YV9nMzNXb2ZjX3UzbFI5MlYyY2pvRk91SXZVMlI5Y3Zsc25MbFE4Zk1kSEdvbU5hN0h6TmJLLWVWb0lnX0pVc3VKMzQweU9JYzZRRy1XVGl6M3ZYMUp2MmgyQUZvcVpQSE9HOG5ZRmNGUVZOWDZ2V1JqaXdhbnZfSnZ6b0xhWDVqR3g2enpXV0NwZHdwbFZn?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
       "primary_evidence": null,
       "research_status": "no_matching_primary_evidence",
       "verified_event": false,
@@ -412,19 +445,20 @@
       "probability_estimate": null
     },
     {
-      "id": "d1fc1f1f3232e18aad2f1c03",
-      "label_nl": "Claim: Iran orders nationwide closure of government offices amid worsening natural gas shortages - First Despatch",
+      "id": "93757c84d6506f0a0b393b47",
+      "label_nl": "Claim: Iran Claims Kuwait Strike as Drone Attack Kills Four in Iraq - Demokratis.co.id",
       "headline_claim_ids": [
-        "43646762d48385"
+        "4c90a0539ed5c4"
       ],
       "headline_claims": [
-        "Iran orders nationwide closure of government offices amid worsening natural gas shortages - First Despatch"
+        "Iran Claims Kuwait Strike as Drone Attack Kills Four in Iraq - Demokratis.co.id"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdEMzUG9vRWN4UHBJdXpfYndjRWhLMG9KT1NvWUpTRFc5OWVfQ28ySjZuZFdOLXEyQlh1YV9nMzNXb2ZjX3UzbFI5MlYyY2pvRk91SXZVMlI5Y3Zsc25MbFE4Zk1kSEdvbU5hN0h6TmJLLWVWb0lnX0pVc3VKMzQweU9JYzZRRy1XVGl6M3ZYMUp2MmgyQUZvcVpQSE9HOG5ZRmNGUVZOWDZ2V1JqaXdhbnZfSnZ6b0xhWDVqR3g2enpXV0NwZHdwbFZn?oc=5"
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxVzFJQ3F0QmZMT2JpOTJrMGowOWZ5SC15NDNmSng5NEk1THozZFMybXNTbTl2ek9uUHcwUWFldkN6ektPVFlValVyTWZ2dU9aeERhSFQ5akFzaTlYVDVFd3NkdzdmRFF3VWc?oc=5",
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EcHBJeG1YTTNzSzdRR2lPeXFudk5PTFNIVDJVemVDX05JQlBFUy1PUmNmN0JrY1dBM2k5eEt6c0JiaGZpeURfRGppVzB5ZzRPcmZmVlNta3hiMElZdkdscVV3QlU5RWVw?oc=5"
       ],
       "article_group_count": 1,
-      "news_url_count": 1,
+      "news_url_count": 2,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -464,16 +498,16 @@
       "probability_estimate": null
     },
     {
-      "id": "9c1d5d9aeab363ca1de7d10e",
-      "label_nl": "Claim: Iran’s Escalation Threatens to Send Oil Prices Even Higher - Yahoo Finance",
+      "id": "d2badd7ea8f8d340f2afa724",
+      "label_nl": "Claim: Qatar's oil transport company announced that the LNG tanker \"Al Shaheen\" was targeted by an unidentified projectile while passing through the Persian Gulf and was damaged in the incident, reports ISNA - Ne",
       "headline_claim_ids": [
-        "35ec57a91043c8"
+        "de6f567710dc7d"
       ],
       "headline_claims": [
-        "Iran’s Escalation Threatens to Send Oil Prices Even Higher - Yahoo Finance"
+        "Qatar's oil transport company announced that the LNG tanker \"Al Shaheen\" was targeted by an unidentified projectile while passing through the Persian Gulf and was damaged in the incident, reports ISNA - Newsquawk"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaUd0enpTdU04SEsxMTEyTFhQd3FPa3c4SFE4cjJ2V0VvdHdqV0JqalhxNUlFVzhqbE5MNm1Hcm02ZWtKQm9UWkNSUnRmMkFIb2FUZUNxbl9VZVh2OERFRU5HVmRzS3BEQ21kcFJXa0J2emtNWWw4TUtWTHQ3NUVOVEczcnU4ckdwdC1LQTVNUXMyeEhidlE?oc=5"
+        "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQVjM0YmlRUDAzd1NyM19yY3ctdF9PZ1R5amxSN2ZDN3o0ZDVzSGh1eko5MUdSNFdheHh6eG13OV9UT2J6dmxtOGRXU2xhQkM0Z1hTNGM3aHF6N3YtLWVUR0hfMF9ieXdacjdRdmtWd0NBMmlWdXBfZWd5Y2NPRUhhRktqcXZsSlRpOG4xSEozVldSQ092VTlMaTdyYmhFc3dsUjJ6YVBjemZ6b3FBbGR1eDE1SEtvN3lUSDVETWtUX1hKMjViM2MxZWlmYlVKTGdrVmtTREppdGc1VERWcmFTVkZiLWplUUwtU1h0dWdfZWxYN3NWZWJmZTZMVDNhOWpyU0JlQmh6MnlUQ1BJaXdEN0ttaWFDRkpfQ1VtTWdVQnljS0kxLW93NVFqMWpGa0JsemZSWXpTLWphMW93X1FvUWdna1IyLVlfS01nNmdGU3pRZw?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -490,95 +524,16 @@
       "probability_estimate": null
     },
     {
-      "id": "3aaae0d278453d8eead28804",
-      "label_nl": "Claim: 一周13艘船遇袭创新高！伊朗扩大袭击，油价却跌到8月来最低 - https://haiwaiwai.com/",
+      "id": "a27ddbb445bb4ec41dc5e6a5",
+      "label_nl": "Claim: Ship attacks in Strait of Hormuz hit record high of 13 in a week - Newswire",
       "headline_claim_ids": [
-        "ed9add355b46ad"
+        "e852bde8fcfbe8"
       ],
       "headline_claims": [
-        "一周13艘船遇袭创新高！伊朗扩大袭击，油价却跌到8月来最低 - https://haiwaiwai.com/"
+        "Ship attacks in Strait of Hormuz hit record high of 13 in a week - Newswire"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9aQ1ZwMHNhaUduaHFvWkhQYzVYNTNTTnVHeUtCMzh1QkhjRkRzaExlbVJVMFgxc2hDdTNOTFVPSE5WR2VjYXdxMg?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "93757c84d6506f0a0b393b47",
-      "label_nl": "Claim: Iran Claims Kuwait Strike as Drone Attack Kills Four in Iraq - Demokratis.co.id",
-      "headline_claim_ids": [
-        "4c90a0539ed5c4"
-      ],
-      "headline_claims": [
-        "Iran Claims Kuwait Strike as Drone Attack Kills Four in Iraq - Demokratis.co.id"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxVzFJQ3F0QmZMT2JpOTJrMGowOWZ5SC15NDNmSng5NEk1THozZFMybXNTbTl2ek9uUHcwUWFldkN6ektPVFlValVyTWZ2dU9aeERhSFQ5akFzaTlYVDVFd3NkdzdmRFF3VWc?oc=5",
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EcHBJeG1YTTNzSzdRR2lPeXFudk5PTFNIVDJVemVDX05JQlBFUy1PUmNmN0JrY1dBM2k5eEt6c0JiaGZpeURfRGppVzB5ZzRPcmZmVlNta3hiMElZdkdscVV3QlU5RWVw?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 2,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "6a0bcf44a89a54be28fc6a9d",
-      "label_nl": "Claim: ISRAEL-IRAN WAR: Uganda Begins Evacuation Of Nationals - UG Diplomat",
-      "headline_claim_ids": [
-        "42263b51485e9a"
-      ],
-      "headline_claims": [
-        "ISRAEL-IRAN WAR: Uganda Begins Evacuation Of Nationals - UG Diplomat"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcE51d3ZXd050T3g5aHJpemVrR3oxVkJpOHhiQzRsclJPSVpobVMyYmdaTEdyMU91eWFMYWNPeGZ4bzJCbFBfQmxwLTB5UzF3ZU9tU1k1bG9nOHhfTU1XU2JaMUZHUXF1aXQ4UHhpSWthbVROUUNpLWdPenV0SS1JRUFTOEFHMlZwemh0UmZn?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "b7c27290c8b42ad5f98b83f5",
-      "label_nl": "Claim: LNG tanker hit near UAE as Iran attacks Kuwait with tensions high - Quantum Commodity Intelligence",
-      "headline_claim_ids": [
-        "81f78b2247e6b0"
-      ],
-      "headline_claims": [
-        "LNG tanker hit near UAE as Iran attacks Kuwait with tensions high - Quantum Commodity Intelligence"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLWltRW0wNTdHNWRQeUZpb0Vubk1Ob3UyUVNRSUNOYzJMMW1GRHVlZ1gwZi1uNUFVVTJJUC1hZlRYQW9rYjhQU1Q4NlpUb1BrRzFOUWV1N1NxVDhSUkRWd3kwSVRJeHcwZWFtTHV0NzFQTzBYSVJVZjVDQklwcmFNRndsUnhwV1RzMVNWY0NFR2dzenVOalVXQjlSSW5GcENGLVdlY01hZWhPV0lF?oc=5"
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxON1lTdVRrMjluazJMMXd1ZWhWY0xtLURXM1V0Z1BUbGlWUDZyYUtvNlZSblRVWkEybVVqbmtCcHMwb3NLNHdBLWxXbUs4aG8wX2JheFVVNXYtX3pkaDg1czk3TXFWb1FpaGdnWTdLVlFjOTBxUDhxSFQ2V3dMQUlscDhqVnFsWEh2NlY0a0I0eFRIbllaRTFpaUxwUHdldDNfakE?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -621,16 +576,43 @@
       "probability_estimate": null
     },
     {
-      "id": "fe6cd9dcd3e5877a4f4ddf1b",
-      "label_nl": "Claim: Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus - Bloomberg.com",
+      "id": "1a53dd49fd5ab6d889fea2c5",
+      "label_nl": "Claim: Oil prices fall slightly after Trump says no Iran attack plan - Aaj English TV",
       "headline_claim_ids": [
-        "3af1de2f14f56c"
+        "d79cedcd499c97"
       ],
       "headline_claims": [
-        "Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus - Bloomberg.com"
+        "Oil prices fall slightly after Trump says no Iran attack plan - Aaj English TV"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1EtZ1dmRjRzeWZ0aFdPSk1JT1Q2REY1c3FjdWlWYWVHbXozck5iMENtb1ItdHlCZHBTeTA4ZnpISjFwdWZyZWh3OTVjajFFWF9EdEswZll3bDJtMGhnY2JFQkFzOWV6clpZSXpNQnlvclR6MmNsYXVQNTdHbU9pM2pucVh3NE13MkZENUQtaG9Mam41Q0VhNm0zQV9hQQ?oc=5"
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRExRUVh3Ny1VVnNpc3paam13QlNoeEVFejVCcFI3VTRkNHhvcnozOURLLUxOb2phLXBmLVp4Qnd3MlRGdGJRMnlzVUlwMjZxemJIM1pKNVlpb0ktUnBZRG1yVnFfdDZ2MHNCcG5aUVdxYWRqbWRtbjExNGpVZFRhSEt2WGhUeE51b2s1RFJGaFd1YVdzM3l6NVZuZTFxc2Fm0gFTQVVfeXFMUHhWT3VYbXJiRkNmeFFhdFV5anhldEE0UFdlN0UwNlZmV3l0NmJPQXFkV2ctYkkwdzdDWUQ4U1gzdFVTX0hmOGNPeGJaRlV3LWJTVmc?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNE9RQmYyTWwtdFJxVGhjRnpySkhvZlFQOUc4SkFXNU9YMnNPbzhoMDBXZ21xanpkOXEyb1d0eW15WnU3QkppUGgzNGJrMEloN0JiMFR4NmV4VUdFbEpseHlmMGVSaWs0R1RxSmozc1V2LXYyTmFJRldfWmJjTVd0WVZEazBZU3E5N2kzRkt6Rnk?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 2,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "d240b319b29d4db1ca4e4b8d",
+      "label_nl": "Claim: Oil futures: Brent holds above $93/b, Mideast tensions threaten supply - Quantum Commodity Intelligence",
+      "headline_claim_ids": [
+        "2d25f6c73be447"
+      ],
+      "headline_claims": [
+        "Oil futures: Brent holds above $93/b, Mideast tensions threaten supply - Quantum Commodity Intelligence"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGRJOUl3ak1DNUpabGpjeWRhUGhtbjdITlZ2S3JGQXd0a05RWmV3RmU2YU5ETktxSTV6czQ1aXB1dWFiWHhIcTRwNGFkUElTU05TWTdoT2lyMnRsczhhbENGSEpERGVpVXRKaEhpa3E0WUNpRnJYZ3B3ei0zSWZSYjh5UFJ0dHl1aXN4MHR3aEQ0T252Ty10dGc4S2pnS09lUmNIVENsTTRJZU04dTNJ?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -647,16 +629,16 @@
       "probability_estimate": null
     },
     {
-      "id": "f2ff45881728e498d74a711d",
-      "label_nl": "Claim: Oil futures: Brent extends rally as shipping attacks continue - Quantum Commodity Intelligence",
+      "id": "c6defdd3cf50c44d30deb205",
+      "label_nl": "Claim: 2026 Year in Review: How closure of the Strait of Hormuz disrupted the global economy - Arab News",
       "headline_claim_ids": [
-        "e9c2e6fdfad670"
+        "73f39c77616159"
       ],
       "headline_claims": [
-        "Oil futures: Brent extends rally as shipping attacks continue - Quantum Commodity Intelligence"
+        "2026 Year in Review: How closure of the Strait of Hormuz disrupted the global economy - Arab News"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbVpRVEVvdmlpemtmUjBSOXYzS3oybkljc2I4eXhTaHRzbXJXbG9aN25SV3l0VGw5V1N2d1o5WUhqZzRLdlM4SjRrZFlwdTNacXZRcDFfOUNWd0tTWE5FeXE3bGdqaUFhLTVoQ0loRHR5Vmd4eTJDeWVfYi1QWTlYSmNOc1MtLVJSLUdIdkwxUUxnRW1EYTA2MnhlTFFzeTVjdEpISXNB?oc=5"
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVkVtckpndHo0S2VpVmV1eFlmNGUwZXRRVmFXNTM0LVdYa1hBMVg5Y0ZLM1BvbnVpTG14SGpsNl81b3Rvek1mX2VJWjZVd1FXdXhEaWwwanlHcmdMVkFwNzhpc1ZkZ0x5aktPdEJUTmhjdHoyYTVLRFlTbjNpd0FpUlFyNXJUZmNVLXFhWXkxNlFBUF81aE5fUXlqMFlxSkhKVEdrSWV0RGw4SU9wMHM4ZDlIN2otY3NoVGVFVkExbkc1RXE2SEJ2Tw?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -726,16 +708,42 @@
       "probability_estimate": null
     },
     {
-      "id": "5fce37a715c1833158076ed3",
-      "label_nl": "Claim: Natgas: TTF climbs off 4-mth lows after latest LNG carrier strike - Quantum Commodity Intelligence",
+      "id": "fe6cd9dcd3e5877a4f4ddf1b",
+      "label_nl": "Claim: Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus - Bloomberg.com",
       "headline_claim_ids": [
-        "82268697a87337"
+        "3af1de2f14f56c"
       ],
       "headline_claims": [
-        "Natgas: TTF climbs off 4-mth lows after latest LNG carrier strike - Quantum Commodity Intelligence"
+        "Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus - Bloomberg.com"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaVNVUlNueDdjQ25odFVnanQ2SGlwUHJlaGdoY014RjRNamJLVnRMVkc0bjRpSnkxQ1NKbFYzblB3b2trM3dUdVctMTdiUk1pVG5IMlRGZW41LTBnLTEwN0JRc0E5RW1Pak5ybVlJNDFqZ2FWMWhoZXN1dzZhOVBYakl4N2tYNmJXM0ROQmFNN1dIa0pMNnpWZzV4T3Voa0hEQV80VkZIMGlzWlU?oc=5"
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1EtZ1dmRjRzeWZ0aFdPSk1JT1Q2REY1c3FjdWlWYWVHbXozck5iMENtb1ItdHlCZHBTeTA4ZnpISjFwdWZyZWh3OTVjajFFWF9EdEswZll3bDJtMGhnY2JFQkFzOWV6clpZSXpNQnlvclR6MmNsYXVQNTdHbU9pM2pucVh3NE13MkZENUQtaG9Mam41Q0VhNm0zQV9hQQ?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "1e68591db08992b3a0f9ddfd",
+      "label_nl": "Claim: Brent Crude Price: $93.90 Close as Tanker Attacks Spread - globaloilshock.com",
+      "headline_claim_ids": [
+        "d4af170b62b11d"
+      ],
+      "headline_claims": [
+        "Brent Crude Price: $93.90 Close as Tanker Attacks Spread - globaloilshock.com"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ0t5TDV5V2lucDVhV2J6ckdQRV9vVFFzYWk1SVBqQldUWmVtUzJCMHZZMUJ3OXlVZWFJeTc1R25DMk1uZnJoZWRMVlVSNXRRdlM3Ty1CZm5XQWZnYm9CR3dLMzFLcE5CbjNIdFROeWtWM0ZLZFVNNEpOWF9uNDJrckpPZE5xNzVkOGEwbm1wZTh5ZFMtcUE?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -804,6 +812,32 @@
       "probability_estimate": null
     },
     {
+      "id": "f202e2c1da467e7b97c087f0",
+      "label_nl": "Claim: عاجل| تراجع أسعار النفط بعد تصريحات ترامب بشأن عدم شن هجوم جديد على إيران - مستقبل وطن نيوز",
+      "headline_claim_ids": [
+        "22765656d9a511"
+      ],
+      "headline_claims": [
+        "عاجل| تراجع أسعار النفط بعد تصريحات ترامب بشأن عدم شن هجوم جديد على إيران - مستقبل وطن نيوز"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiRkFVX3lxTE52WmNoZUdQNlVicWw5Y0puYUcyeC03ckRXdGozSHJEMXFhTXNENEZDaHVpekw2a1JfeGlaelZTMjdpTE84enc?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
       "id": "6518de57a90cde1aa5b3aba5",
       "label_nl": "Claim: The Latest: Ceasefire at risk over Israel's attacks in Lebanon, possible mines in Strait of Hormuz - myfoxzone.com",
       "headline_claim_ids": [
@@ -830,16 +864,16 @@
       "probability_estimate": null
     },
     {
-      "id": "8574529819bdb575fb21750f",
-      "label_nl": "Claim: Oil prices rise as Middle East shipping risks dent supply optimism - Yahoo Finance",
+      "id": "f2ff45881728e498d74a711d",
+      "label_nl": "Claim: Oil futures: Brent extends rally as shipping attacks continue - Quantum Commodity Intelligence",
       "headline_claim_ids": [
-        "eefb257cdb460f"
+        "e9c2e6fdfad670"
       ],
       "headline_claims": [
-        "Oil prices rise as Middle East shipping risks dent supply optimism - Yahoo Finance"
+        "Oil futures: Brent extends rally as shipping attacks continue - Quantum Commodity Intelligence"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JMnR5NUJEWVU0Z2pBWlpkY3F6dUhySTNSVW9aV0pGY1A1LVZvWnJBZ1NLd2JkZFB0cEZQb2l5LWNiMFpEZ2IxS19kQW41cEc0d0dQUzdvUkplN0JlWGk5dUdaT3NWaG1SWXZoYXVvc0VWVzA2NHE2ZjZBOTBUSlE?oc=5"
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbVpRVEVvdmlpemtmUjBSOXYzS3oybkljc2I4eXhTaHRzbXJXbG9aN25SV3l0VGw5V1N2d1o5WUhqZzRLdlM4SjRrZFlwdTNacXZRcDFfOUNWd0tTWE5FeXE3bGdqaUFhLTVoQ0loRHR5Vmd4eTJDeWVfYi1QWTlYSmNOc1MtLVJSLUdIdkwxUUxnRW1EYTA2MnhlTFFzeTVjdEpISXNB?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -883,10 +917,6 @@
     }
   ],
   "usage_by_day": {
-    "2026-12-20": {
-      "requests": 9,
-      "total_tokens": 29902
-    },
     "2026-12-21": {
       "requests": 6,
       "total_tokens": 18515
@@ -894,6 +924,10 @@
     "2026-12-22": {
       "requests": 9,
       "total_tokens": 28177
+    },
+    "2026-12-23": {
+      "requests": 3,
+      "total_tokens": 8067
     }
   }
 }
