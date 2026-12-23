@@ -1,75 +1,78 @@
 {
-  "last_attempt_utc": "2026-12-22T20:01:39.276887Z",
+  "last_attempt_utc": "2026-12-23T07:51:34.450568Z",
   "profiles": {
     "nature-en": {
       "status": "ok",
       "articles": 100,
-      "new": 94
+      "new": 86
     },
     "health-en": {
       "status": "ok",
-      "articles": 50,
-      "new": 20
+      "articles": 60,
+      "new": 19
     },
     "science-en": {
       "status": "ok",
-      "articles": 58,
-      "new": 28
+      "articles": 60,
+      "new": 18
     },
     "people-en": {
       "status": "ok",
       "articles": 100,
-      "new": 90
+      "new": 89
     },
     "progress-en": {
-      "status": "error",
-      "error": "HTTP 429 Too Many Requests"
+      "status": "ok",
+      "articles": 52,
+      "new": 25
     },
     "energy-en": {
       "status": "ok",
-      "articles": 58,
-      "new": 21
+      "articles": 66,
+      "new": 25
     },
     "spanish": {
       "status": "ok",
       "articles": 100,
-      "new": 97
+      "new": 50
     },
     "portuguese": {
       "status": "ok",
       "articles": 100,
-      "new": 99
+      "new": 45
     },
     "french": {
       "status": "ok",
       "articles": 100,
-      "new": 79
+      "new": 43
     },
     "indonesia": {
       "status": "ok",
       "articles": 100,
-      "new": 88
+      "new": 87
     },
     "russian": {
       "status": "ok",
       "articles": 100,
-      "new": 90
+      "new": 66
     },
     "arabic": {
       "status": "ok",
       "articles": 100,
-      "new": 82
+      "new": 58
     },
     "china": {
       "status": "ok",
       "articles": 100,
-      "new": 81
+      "new": 85
+    },
+    "gdelt-positive-radar": {
+      "status": "ok",
+      "articles": 60,
+      "new": 60
     }
   },
-  "errors": {
-    "rss:progress-en": "HTTP 429 Too Many Requests",
-    "gdelt-positive-radar": "HTTP 429 Too Many Requests"
-  },
-  "new_urls": 869,
-  "retained_urls": 20442
+  "errors": {},
+  "new_urls": 756,
+  "retained_urls": 20812
 }
