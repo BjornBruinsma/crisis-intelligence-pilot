@@ -1,122 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-24T06:07:12.110077Z",
+  "last_attempt_utc": "2026-12-24T13:55:35.439519Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 21,
-  "active_checked": 9,
+  "active_total": 22,
+  "active_checked": 11,
   "direct_matches": 0,
   "contradictions": 0,
-  "requests_today": 3,
-  "model_requests_today": 1,
+  "requests_today": 6,
+  "model_requests_today": 2,
   "records": {
-    "377bc56ab6d7e9a4a20f8013": {
-      "event_id": "377bc56ab6d7e9a4a20f8013",
-      "checked_at": "2026-12-04T07:58:13.736648Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
-          "original_document_title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
-          "source_date": null,
-          "retrieved_at": "2026-12-04T07:58:02.663306Z",
-          "exact_quote": "IMO has verified more than 130 attacks on internationally-trading commercial vessels in the Strait of Hormuz since 28 February 2026.",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt aanvallen op commerciële schepen in de Straat van Hormuz, maar ondersteunt niet specifiek de claim over een Iraanse drone.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De officiële tekst bevestigt dat er meer dan 130 aanvallen op commerciële schepen zijn geweest in de Straat van Hormuz, maar biedt geen bewijs voor de vernietiging van een Iraanse drone.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
-          "title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
-          "source_publication_date": null,
-          "text_excerpt": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz"
-        },
-        {
-          "url": "https://www.gov.uk/guidance/uk-forces-operations-in-afghanistan",
-          "title": "UK forces: operations in Afghanistan - GOV.UKGOV.UK",
-          "source_publication_date": "2015-01-19T12:34:54Z",
-          "text_excerpt": "UK forces: operations in Afghanistan"
-        }
-      ]
-    },
-    "49ec715326ec735197162a83": {
-      "event_id": "49ec715326ec735197162a83",
-      "checked_at": "2026-12-02T02:33:25.294294Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "De tekst bevat geen relevante informatie die de claim over Iran's dreiging van een economische crisis ondersteunt of weerlegt.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/government/speeches/speech-by-sir-richard-moore-chief-of-sis-19-september-2025",
-          "title": "Speech by Sir Richard Moore, Chief of SIS, 19 September 2025 - GOV.UKGOV.UK",
-          "source_publication_date": "2025-09-19T00:00:00+01:00",
-          "text_excerpt": "History warns us never to underestimate a country fighting for its independence, and for its very survival. Greater powers than Russia have failed to subjugate weaker powers than Ukraine. In the end, if we hold our nerve, Putin will need to come to t"
-        },
-        {
-          "url": "https://www.gov.uk/government/speeches/pm-speech-at-unga-22-september-2026",
-          "title": "PM speech at UNGA: 22 September 2026 - GOV.UKGOV.UK",
-          "source_publication_date": "2026-09-22T19:30:00+01:00",
-          "text_excerpt": "The climate crisis is now a national security threat for countries around the world – as this summer of extreme heat, wildfires and floods has proved beyond doubt."
-        }
-      ]
-    },
-    "a9c5a3d6613dac73d06ab26d": {
-      "event_id": "a9c5a3d6613dac73d06ab26d",
-      "checked_at": "2026-12-02T02:33:25.294303Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "De officiële tekst bevestigt dat Iran aanvallen heeft aangekondigd op locaties gerelateerd aan de VS en Israël, wat de claim over de stijgende olieprijzen in verband met Iraanse aanvallen ondersteunt.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 1,
-      "official_link_candidates": 6,
-      "search_errors": [
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-          "title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        }
-      ]
-    },
     "303c09d2714ac653200ce507": {
       "event_id": "303c09d2714ac653200ce507",
       "checked_at": "2026-12-05T20:32:10.853154Z",
@@ -3893,6 +3786,117 @@
           "text_excerpt": "Joint Statement by President Macron and Prime Minister Starmer, Co-chairs of the International Summit on the Strait of Hormuz: 17 April 2026"
         }
       ]
+    },
+    "d7b3ce0350349d8bc2504efa": {
+      "event_id": "d7b3ce0350349d8bc2504efa",
+      "checked_at": "2026-12-24T13:55:35.439461Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "Geen relevante officiële teksten gevonden die de claim ondersteunen of tegenspreken.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+          "title": "Kuwait travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Travelling to or transiting through Kuwait"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/iran-country-policy-and-information-notes",
+          "title": "Iran: country policy and information notes - GOV.UKGOV.UK",
+          "source_publication_date": "2026-10-21T13:43:42Z",
+          "text_excerpt": "Refugee, asylum and human rights claims"
+        }
+      ]
+    },
+    "3e8c4e0a48115ea9d4b353b8": {
+      "event_id": "3e8c4e0a48115ea9d4b353b8",
+      "checked_at": "2026-12-24T13:55:35.439485Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "Geen relevante officiële teksten gevonden die de claim ondersteunen of tegenspreken.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/oman",
+          "title": "Oman travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Reports, analysis and official statistics"
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/iran",
+          "title": "Iran travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Reports, analysis and official statistics"
+        }
+      ]
+    },
+    "771fc5997f49d833e993197b": {
+      "event_id": "771fc5997f49d833e993197b",
+      "checked_at": "2026-12-24T13:55:35.439490Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "original_document_title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-24T13:55:27.889877Z",
+          "exact_quote": "King Khalid International Airport was struck by a missile on 10 October 2026",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "De passage vermeldt een aanval, maar betreft een andere locatie en ondersteunt de specifieke claim niet.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "Geen relevante officiële teksten gevonden die de claim ondersteunen, slechts een gerelateerde aanval op een andere locatie.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 5,
+      "search_errors": [
+        "document: ValueError",
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+          "title": "HM Revenue & Customs - GOV.UKGOV.UK",
+          "source_publication_date": "2026-11-24",
+          "text_excerpt": "HMRC is the UK’s tax, payments and customs authority, and we have a vital purpose: we collect the money that pays for the UK’s public services, help families and individuals with targeted financial support and provide the property valuations that sup"
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "King Khalid International Airport was struck by a missile on 10 October 2026, killing 14 people and injuring over 300. The airport continues to be targeted and remains at risk of further attacks. Disruption and cancellations to flights are very likel"
+        }
+      ]
     }
   },
   "usage_by_day": {
@@ -3907,9 +3911,9 @@
       "model_tokens": 4888
     },
     "2026-12-24": {
-      "claims_checked": 3,
-      "model_requests": 1,
-      "model_tokens": 1923
+      "claims_checked": 6,
+      "model_requests": 2,
+      "model_tokens": 3497
     }
   },
   "last_error": null

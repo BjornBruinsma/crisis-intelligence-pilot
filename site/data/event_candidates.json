@@ -1,34 +1,33 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-24T06:06:38.795212Z",
-  "fingerprint": "2576bf8aff585bdce1f9ffb2",
+  "last_attempt_utc": "2026-12-24T13:55:18.445457Z",
+  "fingerprint": "2455962942b1091f8dc9a339",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
   "input_candidate_count": 23,
-  "event_candidate_count": 21,
+  "event_candidate_count": 22,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
-    "model_pair_proposals": 9,
-    "accepted_pair_connections": 2,
-    "rejected_pair_proposals": 7,
+    "model_pair_proposals": 1,
+    "accepted_pair_connections": 1,
+    "rejected_pair_proposals": 0,
     "multi_claim_groups": 1,
-    "claims_in_multi_groups": 3,
+    "claims_in_multi_groups": 2,
     "all_input_ids_retained": true,
-    "auditor_approved_pairs": 3,
+    "auditor_approved_pairs": 1,
     "rule_rejected_pairs": 0,
     "unreviewed_pair_proposals": 0,
     "veto_examples": [],
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-24T06:06:38.795212Z",
+    "recorded_at": "2026-12-24T13:55:18.445457Z",
     "groups": [
       {
         "ids": [
           "8c5caad831e46b",
-          "0e6fa9e2218a0a",
-          "ef68fad177cd22"
+          "0e6fa9e2218a0a"
         ],
         "label_nl": "Claim: Iran Claims Strike on US Patriot System in Kuwait - Sada Elbalad English",
         "actor": "",
@@ -72,6 +71,17 @@
       },
       {
         "ids": [
+          "00b22288439214"
+        ],
+        "label_nl": "Claim: UKMTO reports more attacks as Iran targets STS near Oman - Quantum Commodity Intelligence",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
           "a221d8d6cc6bb7"
         ],
         "label_nl": "Claim: Strait of Hormuz Latest News Update: Mine Blasts Set Tankers Ablaze as Iraq Sends Team to Tehran Over Attacks - International Business Times Australia",
@@ -94,9 +104,20 @@
       },
       {
         "ids": [
-          "a02970e6565de7"
+          "038b425b267b01"
         ],
-        "label_nl": "Claim: 鲁比奥要求伊朗代表团离境，美伊谈判陷入僵局-市场参考 - 金十数据",
+        "label_nl": "Claim: تهديدات اضطراب مضيق هرمز لإمدادات النفط والغاز الطبيعي المسال العالمية - IDNFinancials",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "8e311957a6a0e3"
+        ],
+        "label_nl": "Claim: Iran says it targeted Patriot missile defense system at Kuwaiti air base - Bol News",
         "actor": "",
         "action": "",
         "place": "",
@@ -127,20 +148,9 @@
       },
       {
         "ids": [
-          "a467e69da673a9"
+          "b10b1d66baee89"
         ],
-        "label_nl": "Claim: A third oil tanker was attacked off Iraq's Basra port - Newsquawk",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "2d25f6c73be447"
-        ],
-        "label_nl": "Claim: Oil futures: Brent holds above $93/b, Mideast tensions threaten supply - Quantum Commodity Intelligence",
+        "label_nl": "Claim: Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
         "actor": "",
         "action": "",
         "place": "",
@@ -182,9 +192,9 @@
       },
       {
         "ids": [
-          "7905b2a557643a"
+          "cb21ef2f42dd4e"
         ],
-        "label_nl": "Claim: Trump threatens to annihilate Iran as diplomats push for deal at UN - DD News",
+        "label_nl": "Claim: Pakistan, Saudi Arabia discuss convening Makkah pact meeting amid Houthi attacks - Geo News",
         "actor": "",
         "action": "",
         "place": "",
@@ -215,9 +225,9 @@
       },
       {
         "ids": [
-          "3af1de2f14f56c"
+          "a467e69da673a9"
         ],
-        "label_nl": "Claim: Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus - Bloomberg.com",
+        "label_nl": "Claim: A third oil tanker was attacked off Iraq's Basra port - Newsquawk",
         "actor": "",
         "action": "",
         "place": "",
@@ -226,9 +236,9 @@
       },
       {
         "ids": [
-          "d4af170b62b11d"
+          "2d25f6c73be447"
         ],
-        "label_nl": "Claim: Brent Crude Price: $93.90 Close as Tanker Attacks Spread - globaloilshock.com",
+        "label_nl": "Claim: Oil futures: Brent holds above $93/b, Mideast tensions threaten supply - Quantum Commodity Intelligence",
         "actor": "",
         "action": "",
         "place": "",
@@ -248,9 +258,9 @@
       },
       {
         "ids": [
-          "521fe6ae6175be"
+          "7fa24a07e89817"
         ],
-        "label_nl": "Claim: Houthis Usurp Yemen Airports at Expense of Humanitarian Needs - The Media Line",
+        "label_nl": "Claim: Iran’s answer to its energy crisis is more sacrifice from citizens - Iran International",
         "actor": "",
         "action": "",
         "place": "",
@@ -263,42 +273,40 @@
       "fefa0f6c7b69cf",
       "7d3477db9e7cee",
       "d79cedcd499c97",
+      "00b22288439214",
       "a221d8d6cc6bb7",
       "43646762d48385",
-      "a02970e6565de7",
-      "0e6fa9e2218a0a",
+      "038b425b267b01",
+      "8e311957a6a0e3",
       "a92789e2310d5f",
       "f546e64fa35736",
-      "a467e69da673a9",
-      "2d25f6c73be447",
+      "b10b1d66baee89",
       "c23c3a9afdb8fe",
       "98003d3f79884f",
       "5ebb884950d92d",
-      "7905b2a557643a",
-      "ef68fad177cd22",
+      "cb21ef2f42dd4e",
+      "0e6fa9e2218a0a",
       "031aa7bd85c33a",
       "59c822083f1971",
-      "3af1de2f14f56c",
-      "d4af170b62b11d",
+      "a467e69da673a9",
+      "2d25f6c73be447",
       "6d88b2e35f0600",
-      "521fe6ae6175be"
+      "7fa24a07e89817"
     ]
   },
   "official_sources_available": 15,
   "direct_official_match_count": 0,
   "events": [
     {
-      "id": "6c76eb291cd99e4eb3cc5a13",
+      "id": "d7b3ce0350349d8bc2504efa",
       "label_nl": "Claim: Iran Claims Strike on US Patriot System in Kuwait - Sada Elbalad English",
       "headline_claim_ids": [
         "8c5caad831e46b",
-        "0e6fa9e2218a0a",
-        "ef68fad177cd22"
+        "0e6fa9e2218a0a"
       ],
       "headline_claims": [
         "Iran Claims Strike on US Patriot System in Kuwait - Sada Elbalad English",
-        "Iran IRGC says it struck US Patriot system at Kuwait airbase",
-        "Iran Claims Strike on US Patriot System at Kuwait Air Base - TechnoSports Media Group"
+        "Iran IRGC says it struck US Patriot system at Kuwait airbase"
       ],
       "related_news_links": [
         "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2SnhCUTRBNHhBMzFJVjBJZzVkMXZfcXh6eHV6X3NKVHg1RXpTOTZ2eFQwRmdlNklPTFhIQjZBZHFCU1h1MGxJd3lsR25wcFFZcVk3djQzLS1GaUZqV1ZlaTVQT25UWFZPZHd3WWZzdWZKaTl4?oc=5",
@@ -306,12 +314,10 @@
         "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NYUZZMXhfeDVMNWtYdjlpbkFUZ3Y1dEJ6Q1A3dTFKWEVScHUzWE9XUmxQMENWR09ncnhkMDQtbHhNakJXLTd0eW9JTzJnVGI2ajZwLVNnMDlJUUp1OUdWMjY3b2NDU0NpeUxfVHlHMA?oc=5",
         "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSTZpd2NWdDVNR1ZMTm1sVy1qVTVSQzZtOUJNVG5KaW9OaFh5TlE2aGhwcC1LVVNIcG9sMHpVdXZIeGYxNFBJNWVsbjdpOURkeXdpanRoRm05NzdGbWprVS0tRElwV1NkaUtYcHBrYmRMUDVGelZhLXhMV0RPN0Z6cGtuZEhlTklGVEx5cXlydExLaldwLVZF?oc=5",
         "http://www.iranherald.com/news/279517818/iran-irgc-says-it-struck-us-patriot-system-at-kuwait-airbase",
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdHhNbGxJTHk1N0VyWUo4WDMtRUZQa1pUcjI5X3VxSG5ZTG42LTFZR0ZlUFl4WGdHeWhmV2UxN2E2b2Ridy1YS2VYUGExMGlxQldZbGwtREM2b1FZWEJkeWQ5UzZfUk5Od2N4M1lMZWkxS0puVllnTTZQMUczOU9NSlE1OHI5czdsT1FSZlJJUFZtN0J5RHdCX1g0Mlh3VnoxaExJN2ZiVkpWYU1H0gGyAUFVX3lxTE1ublFKVUxnblpVVGxnXzVkTDJQUVhwQXdFR2hjRXJVV2xfQnVKUHZaSGZyT0l4UHZVcHFybHE3ZkpiYndya1d1ZjVDSk9SdjIzX1oybmtRVWJ4TTBuMmZkR1NSV2UtOTJRY3dmNnFyRkVUdEk4NjNMc1ZCNXA1ZnBfY0M4MDlwMGlCbWRwdlQxTFpaNG1RSl9ya2Ria0JHZjdYb281Wk9YUEhQRXJqM3VtR0E?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUHM5WG9Zc1hreGNlQW5qYnlQR0FTdnMxc2JqRHZDbFJ3UlRRSW9MbmNtSjNaZG5pT2xSYUZ1OEJNWkFoS25iV0dta3dhTVdJRHFhVFFuYTJ2RlpMSWRueXRLY2Y3OENUeHZ5cEJURDM3ejJLTGVHZ1QydlB4R282aXctWXl6dlFhSGF0SUpHU2ZsdzJlNXViN3RR?oc=5",
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNHJBYXpSblMyRU1zSzJ6RlZXbWx1VmJ2NDRUWFdqZXJnaXNqdmtxMWhNeXl3TUxzbmV6cl9DUXhUUjZCandpdU81dkFQM3EyUF9BZ1dWYjU4WjhxbFVMaTU2TXFfQmVLOUtERnlrVHZUSURFQUItUXVkRjRvUjZJNlVxZjVad0twNXJJZGRzRVkzV2RVSGpCazlwNmxNYlRvLU5OWVVYUUNjYnduN2gxRV84bXowbXFkVUFEanY1SlNjd1NYTFMxNXM0QkxhTU5WOUHSAdcBQVVfeXFMT00ybEpSWmRnUE5XVEZoSHpoUFJhZkd4OUJfMVotUDBtOFlZZk1POXpWdm1nQVpOS1JXcm1vQ1VBdDl4R3Y0aGdQeTJrMXhFVGlqNzJUS096clJ3V3dYVnN4elZQZTduUC1UVHdPblRqRHRZcWRveklPemYxdFZFV0h2dlhkb0ZoMnc2dllmY2NJNlYyeVRhaDVxX3RjUldYVWQ4VnRyZUxFUElWMzFVTHUyT1A1eDdyeDVBclZDZ3k0T0oyY2lmU2NJU2V0dVd0QWpaVkhKN2M?oc=5"
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdHhNbGxJTHk1N0VyWUo4WDMtRUZQa1pUcjI5X3VxSG5ZTG42LTFZR0ZlUFl4WGdHeWhmV2UxN2E2b2Ridy1YS2VYUGExMGlxQldZbGwtREM2b1FZWEJkeWQ5UzZfUk5Od2N4M1lMZWkxS0puVllnTTZQMUczOU9NSlE1OHI5czdsT1FSZlJJUFZtN0J5RHdCX1g0Mlh3VnoxaExJN2ZiVkpWYU1H0gGyAUFVX3lxTE1ublFKVUxnblpVVGxnXzVkTDJQUVhwQXdFR2hjRXJVV2xfQnVKUHZaSGZyT0l4UHZVcHFybHE3ZkpiYndya1d1ZjVDSk9SdjIzX1oybmtRVWJ4TTBuMmZkR1NSV2UtOTJRY3dmNnFyRkVUdEk4NjNMc1ZCNXA1ZnBfY0M4MDlwMGlCbWRwdlQxTFpaNG1RSl9ya2Ria0JHZjdYb281Wk9YUEhQRXJqM3VtR0E?oc=5"
       ],
-      "article_group_count": 3,
-      "news_url_count": 8,
+      "article_group_count": 2,
+      "news_url_count": 6,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -335,6 +341,32 @@
       ],
       "related_news_links": [
         "https://news.google.com/rss/articles/CBMitwFBVV95cUxPenhlS3VfOGNiWXJqWm11LTdZa2swQUhlcE8zUk9aeG9KcENrbHg1dzBPRTN1R0drTEJVS2ZKV0F5S1I0QVhVOE1OUUdHWkprMXN4QUUwZlhUbUxmTDk5Znc2a1JLR3FMYWFYNDJGYjlTai05b3Z3eGo3NmpEQXZqZ3hEV2toM0dqNVBkZnJNVmJKZUl1VExpaEI1REFmRy1mS3B1aUtYeTQyMDRhV0RfTmVwb043UU0?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "3e8c4e0a48115ea9d4b353b8",
+      "label_nl": "Claim: UKMTO reports more attacks as Iran targets STS near Oman - Quantum Commodity Intelligence",
+      "headline_claim_ids": [
+        "00b22288439214"
+      ],
+      "headline_claims": [
+        "UKMTO reports more attacks as Iran targets STS near Oman - Quantum Commodity Intelligence"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRXpwNU5SNlQwNUMwOXlfVk5vYkFZLU5LYWZ4M0FBenQxSW5lTmc1TGNrSGZFMi1DT3BiQ0tWd2dqRjZYZVpCdGtCOEU4VUxjcUlCcTVHaHRVUUtwS2FzemF5MmdvV0t4Zmlmb1BLWlRhMEg4ampIVDBXWEROYmhfSnFUM2RlT0tHajVTZUFqcjRrMHhDN1BRaUtDa0ZUVkNt?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -403,6 +435,33 @@
       "probability_estimate": null
     },
     {
+      "id": "771fc5997f49d833e993197b",
+      "label_nl": "Claim: Iran says it targeted Patriot missile defense system at Kuwaiti air base - Bol News",
+      "headline_claim_ids": [
+        "8e311957a6a0e3"
+      ],
+      "headline_claims": [
+        "Iran says it targeted Patriot missile defense system at Kuwaiti air base - Bol News"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3NnUmlkQUNIM2hkMk4wSjFrOXpLSnhIcHNKd1pPQ2FhZ1NQRVg3ZlpfSF80U3ZJeHN0cjBEZkh6RDJjYTBYaTdKWk43VUM2dEdLUGxQX1JYbVlPQkFIWUhRZFE5MmQzMzJQcGt1ckQ5c0JoZGtoMW1WU2VHaUxuYjRVMHR5V1dySHZvYXFEWlBWb1pFekVtZmtPNFdOM1E?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQME5Hc2twRi0wd25YUVJkMXJTM2g0Yk9fanhwa0h1eFdsdUhXcXRENU1Oa0pJZDFNemRqcTJsVzFPTDlJOHdpTWFNMXRiaE9GemhUY0VFUmotVDd2NVlUZlBHRWFFVE96NUJ2Mno3SUxXcldBRGV6T2lUSEZNWUNvWFlvMExMZjBDOWw5dHhEbU9tUkFZclNFUFlPLVRWSDdhdnpkNExvZkdLbFcyVnc?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 2,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
       "id": "bd9d5382c433cfe2fa8716f0",
       "label_nl": "Claim: US and Iran agree to two-week ceasefire brokered by Pakistan - DD News",
       "headline_claim_ids": [
@@ -455,58 +514,6 @@
       "probability_estimate": null
     },
     {
-      "id": "08e26d60b00516cd9fbb91e5",
-      "label_nl": "Claim: A third oil tanker was attacked off Iraq's Basra port - Newsquawk",
-      "headline_claim_ids": [
-        "a467e69da673a9"
-      ],
-      "headline_claims": [
-        "A third oil tanker was attacked off Iraq's Basra port - Newsquawk"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdXV2dDhIMTJ3Ymo0Z3FrQVhwSHFrRUN0cGpEQmpZVnJYUkJOZFpHZmdoRl95anRCMEJncWVTMEliQk9yME1rT3N5LV9hUlZOb3lvVkc3RDZKNzJhTEJpb21XeEhTVEdCRFpGMEkxa1U4ZU5EZG41RzFyVmNxLThERkYyc0xRZ3pwcTNCM3lnTUpZQQ?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "3aa6003add65dc51452af175",
-      "label_nl": "Claim: Trump threatens to annihilate Iran as diplomats push for deal at UN - DD News",
-      "headline_claim_ids": [
-        "7905b2a557643a"
-      ],
-      "headline_claims": [
-        "Trump threatens to annihilate Iran as diplomats push for deal at UN - DD News"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRjg4ZWFBQnA2QktkaWZqNTc0QmtIQWNXRHhIUmExZEREZzVQc1NhTzlCbW5wM3J2NXJiN2U5M1BlMHRZWG0zUThITHZ1Z1FuRzdEOGoxa0dRMmtNSHRQVHI0aDJzOGZBaDVDMnpVai1oR1FpdFB0YXNIOEp1cWNJLURQTU1QTHppbnN2RnRyUUhrSHhoQnJCMg?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
       "id": "109eabb9230e07be6836ed52",
       "label_nl": "Claim: Houthis Attack Saudi Arabia's Oil Pipeline, Warn Red Sea Ports - Tempo.co English",
       "headline_claim_ids": [
@@ -517,6 +524,32 @@
       ],
       "related_news_links": [
         "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeDlidVBSTUVtQ3FqTjQyQzFnRDhyYW5JaWlsR1YxeHN5QXduaFVEaFZXZHZvdXNsaTZDekNLUDRCREVFUk5RWjlsR0NMQmowX0Z3VGJGTWR6MS1rc3JfTkRSNjZtNm00cFYyVVA3X2NCMHdnMXdnQ2d6WDFSWTF4b0pVMXAwaUdkdldldzFKRUYtb1lZcWRWaA?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "08e26d60b00516cd9fbb91e5",
+      "label_nl": "Claim: A third oil tanker was attacked off Iraq's Basra port - Newsquawk",
+      "headline_claim_ids": [
+        "a467e69da673a9"
+      ],
+      "headline_claims": [
+        "A third oil tanker was attacked off Iraq's Basra port - Newsquawk"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdXV2dDhIMTJ3Ymo0Z3FrQVhwSHFrRUN0cGpEQmpZVnJYUkJOZFpHZmdoRl95anRCMEJncWVTMEliQk9yME1rT3N5LV9hUlZOb3lvVkc3RDZKNzJhTEJpb21XeEhTVEdCRFpGMEkxa1U4ZU5EZG41RzFyVmNxLThERkYyc0xRZ3pwcTNCM3lnTUpZQQ?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -612,16 +645,16 @@
       "probability_estimate": null
     },
     {
-      "id": "ce1fa8a6f8af5c54934c5ec4",
-      "label_nl": "Claim: 鲁比奥要求伊朗代表团离境，美伊谈判陷入僵局-市场参考 - 金十数据",
+      "id": "85a3e75c5187bcc77b94d80c",
+      "label_nl": "Claim: تهديدات اضطراب مضيق هرمز لإمدادات النفط والغاز الطبيعي المسال العالمية - IDNFinancials",
       "headline_claim_ids": [
-        "a02970e6565de7"
+        "038b425b267b01"
       ],
       "headline_claims": [
-        "鲁比奥要求伊朗代表团离境，美伊谈判陷入僵局-市场参考 - 金十数据"
+        "تهديدات اضطراب مضيق هرمز لإمدادات النفط والغاز الطبيعي المسال العالمية - IDNFinancials"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vOWpWTXBLaHpBa1c5eFFHRmVUZmt3dVRmOGFNNWd6WDhRYkQyM0dDS1FSZXVPR05nMjdZdE9MZHpqVmdjc0hTdG1aV1hGSjA?oc=5"
+        "https://news.google.com/rss/articles/CBMiywRBVV95cUxObF9JV0s0ZGxZWUZ5V1dSc1FkazZKcnlRTVVfQVVlTXlRWmV2Tm12QW4zTEllT3h3NUFUbnY4bHFnWEx5cUVaMXprdEJxcHgwa3pNMG55MTZvMUdBOHdFQ09paWpELXd3S1o4aGVaQmFoNlBEWXNxNmE3SV9uVTFGcEVQOHREMDQyc05BRjVobjRMWGg5ZmZvelNLYVYyeFdrNE9NbE9ESDdEM05zdFVyXzJoVV9TdUNpT212Q0dxV0MzWXBIeV9iSEFwWkpBYXpVR1BvMmNkcl9HejZYaFVQNW1WUFF3WnlWck9razZ2VHpTcEkxZGRhZmYwdldKOElicjJ4TGpoTzlnS2UtVk1rWmM0Y2V4bnI2eGoxNTBTQU9SVXJYUVlBc1lRQlZHd01xQjZiOFEyeUlrQ28tV3BNdmtvd1FRSWRrOE9HMkdPaW9KaXBaVEtKeWFqRVdJMVdIMXgzTlN0V2R5UjhyUVVtQWxFQVlhMzZUUy1qZDdXRUxveXlfQjdxSXFTaUhrMjdkbV9OblRDQm93OEQ4amRRU0lNQXpyUjE1UE1QY2pwd3NqMTlyczFCNG4zT0tkZ3ppeU5QR202RDc0WG8zbDlvUGRrQXVGSHY5cHlmODUxcjZKMFg0ZHRiZEJMdTY5cS1rYjNoOFVMWTdzMEFibGY1VDRYWnBMZERPaURreHpaZm5kYmVFM0FzcWZJQXhBMEVxMW9QSzhnMDFtSFEzazQzSktQdWNNT0lUUkc5SlB5TXVUcTdFRmJTUjVLMA?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -638,16 +671,16 @@
       "probability_estimate": null
     },
     {
-      "id": "d240b319b29d4db1ca4e4b8d",
-      "label_nl": "Claim: Oil futures: Brent holds above $93/b, Mideast tensions threaten supply - Quantum Commodity Intelligence",
+      "id": "f5fa7a6698a25777036f7604",
+      "label_nl": "Claim: Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
       "headline_claim_ids": [
-        "2d25f6c73be447"
+        "b10b1d66baee89"
       ],
       "headline_claims": [
-        "Oil futures: Brent holds above $93/b, Mideast tensions threaten supply - Quantum Commodity Intelligence"
+        "Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGRJOUl3ak1DNUpabGpjeWRhUGhtbjdITlZ2S3JGQXd0a05RWmV3RmU2YU5ETktxSTV6czQ1aXB1dWFiWHhIcTRwNGFkUElTU05TWTdoT2lyMnRsczhhbENGSEpERGVpVXRKaEhpa3E0WUNpRnJYZ3B3ei0zSWZSYjh5UFJ0dHl1aXN4MHR3aEQ0T252Ty10dGc4S2pnS09lUmNIVENsTTRJZU04dTNJ?oc=5"
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUHVJWk1SZEFCMjhteE1CaWtxUXlxT2tPNFZDTWF6QWpHd2FVTzJ0QS1RUmo3eGFMU1p1VnRqVkZ3T3ZldGQ0QjlWdTJqMHJpVmI5b1ppSnBQLXh3QlpLaDQxWjVWRVhyY0wyQlQtZW9VdUw2dlVrTDI0UHd1OHFuNUxZSktmU2NadGgyaU9Dcw?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -742,6 +775,32 @@
       "probability_estimate": null
     },
     {
+      "id": "df9624a0f26ccc55683fe08c",
+      "label_nl": "Claim: Pakistan, Saudi Arabia discuss convening Makkah pact meeting amid Houthi attacks - Geo News",
+      "headline_claim_ids": [
+        "cb21ef2f42dd4e"
+      ],
+      "headline_claims": [
+        "Pakistan, Saudi Arabia discuss convening Makkah pact meeting amid Houthi attacks - Geo News"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLS1CQ0V4TmJyTTNqMy1nS2tsdVNGSHVvLVg3LWkxaVpYZDhDdkJTOWxfaE9mcHVxaXlLaVJ3aXVsRWl4WGRoNGVWWXcxNmh1XzdyLThvM2tkdG5TUE1iOEpKS2l3ZnNIa3ZNcFdhU3lieUhtSC0wOHdsUy1fUnNtZzFhMXZtSU1NRnhPZmJ5ZXhYNXRYSXlZMFZVNHZ2aUtGeDdiRU4xd2lONjRhaF92Ykd3?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
       "id": "95d1503c346e94ae75028a30",
       "label_nl": "Claim: India welcomes US-Iran ceasefire, hopes for lasting peace in West Asia - DD News",
       "headline_claim_ids": [
@@ -768,16 +827,16 @@
       "probability_estimate": null
     },
     {
-      "id": "fe6cd9dcd3e5877a4f4ddf1b",
-      "label_nl": "Claim: Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus - Bloomberg.com",
+      "id": "d240b319b29d4db1ca4e4b8d",
+      "label_nl": "Claim: Oil futures: Brent holds above $93/b, Mideast tensions threaten supply - Quantum Commodity Intelligence",
       "headline_claim_ids": [
-        "3af1de2f14f56c"
+        "2d25f6c73be447"
       ],
       "headline_claims": [
-        "Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus - Bloomberg.com"
+        "Oil futures: Brent holds above $93/b, Mideast tensions threaten supply - Quantum Commodity Intelligence"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1EtZ1dmRjRzeWZ0aFdPSk1JT1Q2REY1c3FjdWlWYWVHbXozck5iMENtb1ItdHlCZHBTeTA4ZnpISjFwdWZyZWh3OTVjajFFWF9EdEswZll3bDJtMGhnY2JFQkFzOWV6clpZSXpNQnlvclR6MmNsYXVQNTdHbU9pM2pucVh3NE13MkZENUQtaG9Mam41Q0VhNm0zQV9hQQ?oc=5"
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGRJOUl3ak1DNUpabGpjeWRhUGhtbjdITlZ2S3JGQXd0a05RWmV3RmU2YU5ETktxSTV6czQ1aXB1dWFiWHhIcTRwNGFkUElTU05TWTdoT2lyMnRsczhhbENGSEpERGVpVXRKaEhpa3E0WUNpRnJYZ3B3ei0zSWZSYjh5UFJ0dHl1aXN4MHR3aEQ0T252Ty10dGc4S2pnS09lUmNIVENsTTRJZU04dTNJ?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -794,42 +853,16 @@
       "probability_estimate": null
     },
     {
-      "id": "1e68591db08992b3a0f9ddfd",
-      "label_nl": "Claim: Brent Crude Price: $93.90 Close as Tanker Attacks Spread - globaloilshock.com",
+      "id": "f3f8e5b45ea3bcb1a79081ba",
+      "label_nl": "Claim: Iran’s answer to its energy crisis is more sacrifice from citizens - Iran International",
       "headline_claim_ids": [
-        "d4af170b62b11d"
+        "7fa24a07e89817"
       ],
       "headline_claims": [
-        "Brent Crude Price: $93.90 Close as Tanker Attacks Spread - globaloilshock.com"
+        "Iran’s answer to its energy crisis is more sacrifice from citizens - Iran International"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ0t5TDV5V2lucDVhV2J6ckdQRV9vVFFzYWk1SVBqQldUWmVtUzJCMHZZMUJ3OXlVZWFJeTc1R25DMk1uZnJoZWRMVlVSNXRRdlM3Ty1CZm5XQWZnYm9CR3dLMzFLcE5CbjNIdFROeWtWM0ZLZFVNNEpOWF9uNDJrckpPZE5xNzVkOGEwbm1wZTh5ZFMtcUE?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "c05c8a8ffef65289a0b6f5b9",
-      "label_nl": "Claim: Houthis Usurp Yemen Airports at Expense of Humanitarian Needs - The Media Line",
-      "headline_claim_ids": [
-        "521fe6ae6175be"
-      ],
-      "headline_claims": [
-        "Houthis Usurp Yemen Airports at Expense of Humanitarian Needs - The Media Line"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNldxZkVtZ1lvWWxFbEFYNVZHaUt1amNWa1o5NUJCamh1V2ViT182Y2l4N3NRZkNMNGZBV04yZHpJTldLb2VtVmNLRWdtM1pOR1dqZURyYmdiOURKWHRwaGpjWlNxSnc0cE9GVnJlekJxUU4zWXJiT0ZGT2tGSzRKWXFabXJZWnpTbU1pdDdlOXRUbnpqM0hrM2JTUGdpUFQx?oc=5"
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAteUxsTmQteHBKQnZXMW9CUV9vNW9GWmk5c2dxMWVzYzdQM3NXeThDRU1ReDR4c0lIM0NfS0g2cWszdTR1X0swR0tLNVpwUm81QkE?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -856,8 +889,8 @@
       "total_tokens": 23343
     },
     "2026-12-24": {
-      "requests": 3,
-      "total_tokens": 9354
+      "requests": 6,
+      "total_tokens": 16708
     }
   }
 }
