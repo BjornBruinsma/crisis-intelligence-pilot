@@ -1,6 +1,6 @@
 {
   "description": "AI classification based on unverified headlines only; NOT event verification or risk scoring",
-  "last_attempt_utc": "2026-12-23T22:57:58.662459Z",
+  "last_attempt_utc": "2026-12-24T06:06:33.213028Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "prompt_version": "headline-evaluation-v1",
@@ -14983,13 +14983,105 @@
       "model": "gpt-4o-mini",
       "prompt_version": "headline-evaluation-v1",
       "assessed_at": "2026-12-23T22:57:57.662248Z"
+    },
+    "fefa0f6c7b69cf": {
+      "id": "fefa0f6c7b69cf",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "deescalation",
+      "kind": "event_claim",
+      "summary_nl": "Het Witte Huis beweert dat Iran heeft 'teruggetrokken' door in te stemmen met een wapenstilstand.",
+      "claimed_event_nl": "Iran heeft ingestemd met een wapenstilstand.",
+      "reason_nl": "Dit is relevant omdat het de diplomatieke relaties tussen de VS en Iran kan beïnvloeden.",
+      "limitations_nl": "De claim is afkomstig van het Witte Huis en is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-24T06:06:27.127394Z"
+    },
+    "a221d8d6cc6bb7": {
+      "id": "a221d8d6cc6bb7",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Er zijn mijnexplosies die tankers in de Straat van Hormuz in brand steken, terwijl Irak een team naar Teheran stuurt over de aanvallen.",
+      "claimed_event_nl": "Mijnexplosies hebben tankers in de Straat van Hormuz in brand gestoken.",
+      "reason_nl": "Dit is relevant vanwege de impact op de wereldhandel en de veiligheid in de regio.",
+      "limitations_nl": "De details zijn niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-24T06:06:27.127421Z"
+    },
+    "a02970e6565de7": {
+      "id": "a02970e6565de7",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "unclear",
+      "kind": "event_claim",
+      "summary_nl": "Senator Rubio vraagt dat de Iraanse delegatie vertrekt, terwijl de onderhandelingen tussen de VS en Iran vastlopen.",
+      "claimed_event_nl": "De Iraanse delegatie moet vertrekken vanwege vastgelopen onderhandelingen.",
+      "reason_nl": "Dit is relevant omdat het de voortgang van diplomatieke gesprekken kan beïnvloeden.",
+      "limitations_nl": "De bron is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-24T06:06:27.127427Z"
+    },
+    "f546e64fa35736": {
+      "id": "f546e64fa35736",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "De VS heeft een nieuwe veiligheidswaarschuwing voor het Midden-Oosten uitgegeven, met waarschuwingen voor mogelijke aanvallen en vluchtannuleringen.",
+      "claimed_event_nl": "Er is een nieuwe veiligheidswaarschuwing voor het Midden-Oosten uitgegeven.",
+      "reason_nl": "Dit is relevant vanwege de mogelijke gevolgen voor de veiligheid en stabiliteit in de regio.",
+      "limitations_nl": "De informatie is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-24T06:06:27.127430Z"
+    },
+    "7905b2a557643a": {
+      "id": "7905b2a557643a",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Trump dreigt Iran te vernietigen terwijl diplomaten proberen een deal te sluiten bij de VN.",
+      "claimed_event_nl": "Trump heeft gedreigd Iran te annihileren.",
+      "reason_nl": "Dit is relevant omdat het de spanningen tussen de VS en Iran kan verhogen.",
+      "limitations_nl": "De claim is afkomstig van een nieuwsbron en is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-24T06:06:27.127433Z"
+    },
+    "031aa7bd85c33a": {
+      "id": "031aa7bd85c33a",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "deescalation",
+      "kind": "event_claim",
+      "summary_nl": "India verwelkomt een vermeende wapenstilstand tussen de VS en Iran en hoopt op blijvende vrede in West-Azië.",
+      "claimed_event_nl": "India claimt een wapenstilstand tussen de VS en Iran.",
+      "reason_nl": "De claim is relevant omdat het kan wijzen op een vermindering van spanningen in de regio.",
+      "limitations_nl": "De informatie is gebaseerd op een enkele bron en er is geen onafhankelijke bevestiging.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-24T06:06:32.212782Z"
     }
   },
   "usage_by_day": {
-    "2026-12-21": {
-      "requests": 4,
-      "total_tokens": 5373
-    },
     "2026-12-22": {
       "requests": 5,
       "total_tokens": 6228
@@ -14997,6 +15089,10 @@
     "2026-12-23": {
       "requests": 6,
       "total_tokens": 7203
+    },
+    "2026-12-24": {
+      "requests": 2,
+      "total_tokens": 2332
     }
   }
 }
