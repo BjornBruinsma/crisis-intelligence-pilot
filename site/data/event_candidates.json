@@ -1,7 +1,7 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-24T22:57:00.632012Z",
-  "fingerprint": "ec7a6e8d05996957a900ab61",
+  "last_attempt_utc": "2026-12-25T06:01:41.832093Z",
+  "fingerprint": "a171d2dbf87c24371ca3df94",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
@@ -22,7 +22,7 @@
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-24T22:57:00.632012Z",
+    "recorded_at": "2026-12-25T06:01:41.832093Z",
     "groups": [
       {
         "ids": [
@@ -104,9 +104,9 @@
       },
       {
         "ids": [
-          "038b425b267b01"
+          "6538d688a22539"
         ],
-        "label_nl": "Claim: تهديدات اضطراب مضيق هرمز لإمدادات النفط والغاز الطبيعي المسال العالمية - IDNFinancials",
+        "label_nl": "Claim: 原油：油价持稳 伊朗袭击对霍尔木兹海峡原油运输影响有限 - Kuai.Media",
         "actor": "",
         "action": "",
         "place": "",
@@ -148,9 +148,9 @@
       },
       {
         "ids": [
-          "b10b1d66baee89"
+          "ede32bd397cc96"
         ],
-        "label_nl": "Claim: Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
+        "label_nl": "Claim: Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
         "actor": "",
         "action": "",
         "place": "",
@@ -170,17 +170,6 @@
       },
       {
         "ids": [
-          "98003d3f79884f"
-        ],
-        "label_nl": "Claim: Houthis Usurp Yemen Airports at Expense of Humanitarian Needs - The Media Line",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
           "5ebb884950d92d"
         ],
         "label_nl": "Claim: Rubio says the U.S. is no closer to ending the Iran war as Tehran vows to break the Strait of Hormuz blockade - International Business Times",
@@ -192,9 +181,9 @@
       },
       {
         "ids": [
-          "cb21ef2f42dd4e"
+          "038b425b267b01"
         ],
-        "label_nl": "Claim: Pakistan, Saudi Arabia discuss convening Makkah pact meeting amid Houthi attacks - Geo News",
+        "label_nl": "Claim: تهديدات اضطراب مضيق هرمز لإمدادات النفط والغاز الطبيعي المسال العالمية - IDNFinancials",
         "actor": "",
         "action": "",
         "place": "",
@@ -225,9 +214,9 @@
       },
       {
         "ids": [
-          "a467e69da673a9"
+          "b10b1d66baee89"
         ],
-        "label_nl": "Claim: A third oil tanker was attacked off Iraq's Basra port - Newsquawk",
+        "label_nl": "Claim: Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
         "actor": "",
         "action": "",
         "place": "",
@@ -266,6 +255,17 @@
         "place": "",
         "event_date": null,
         "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "cb21ef2f42dd4e"
+        ],
+        "label_nl": "Claim: Pakistan, Saudi Arabia discuss convening Makkah pact meeting amid Houthi attacks - Geo News",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
       }
     ],
     "input_claim_ids": [
@@ -276,27 +276,61 @@
       "00b22288439214",
       "a221d8d6cc6bb7",
       "43646762d48385",
-      "038b425b267b01",
+      "6538d688a22539",
       "8e311957a6a0e3",
       "c14e9e5a20ecbf",
       "f546e64fa35736",
-      "b10b1d66baee89",
+      "ede32bd397cc96",
       "c23c3a9afdb8fe",
-      "98003d3f79884f",
       "5ebb884950d92d",
-      "cb21ef2f42dd4e",
+      "038b425b267b01",
       "0e6fa9e2218a0a",
       "fefa0f6c7b69cf",
       "59c822083f1971",
-      "a467e69da673a9",
+      "b10b1d66baee89",
       "2d25f6c73be447",
       "6d88b2e35f0600",
-      "5bb1a05f3086e1"
+      "5bb1a05f3086e1",
+      "cb21ef2f42dd4e"
     ]
   },
   "official_sources_available": 15,
-  "direct_official_match_count": 0,
+  "direct_official_match_count": 1,
   "events": [
+    {
+      "id": "80bf7bb00215daa761da7c73",
+      "label_nl": "Claim: US warns Americans of Iran, Houthi attack threats, cautions of flight disruptions - The News Pakistan",
+      "headline_claim_ids": [
+        "7d3477db9e7cee"
+      ],
+      "headline_claims": [
+        "US warns Americans of Iran, Houthi attack threats, cautions of flight disruptions - The News Pakistan"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPenhlS3VfOGNiWXJqWm11LTdZa2swQUhlcE8zUk9aeG9KcENrbHg1dzBPRTN1R0drTEJVS2ZKV0F5S1I0QVhVOE1OUUdHWkprMXN4QUUwZlhUbUxmTDk5Znc2a1JLR3FMYWFYNDJGYjlTai05b3Z3eGo3NmpEQXZqZ3hEV2toM0dqNVBkZnJNVmJKZUl1VExpaEI1REFmRy1mS3B1aUtYeTQyMDRhV0RfTmVwb043UU0?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": {
+        "official_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html",
+        "authority": "US Department of State",
+        "evidence_id": "us_advisories:l22",
+        "exact_excerpt": "Reconsider travel to Saudi Arabia due to risk of drone and missile targeting of American interests by Iran",
+        "relation": "supports_specific_claim",
+        "reason_nl": "Deze passage ondersteunt de claim dat de VS Amerikanen waarschuwt voor dreigingen van aanvallen door Iran.",
+        "automatic_match_only": true
+      },
+      "research_status": "potential_primary_text_match_needs_review",
+      "verified_event": false,
+      "probability_estimate": null
+    },
     {
       "id": "d7b3ce0350349d8bc2504efa",
       "label_nl": "Claim: Iran Claims Strike on US Patriot System in Kuwait - Sada Elbalad English",
@@ -325,32 +359,6 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "80bf7bb00215daa761da7c73",
-      "label_nl": "Claim: US warns Americans of Iran, Houthi attack threats, cautions of flight disruptions - The News Pakistan",
-      "headline_claim_ids": [
-        "7d3477db9e7cee"
-      ],
-      "headline_claims": [
-        "US warns Americans of Iran, Houthi attack threats, cautions of flight disruptions - The News Pakistan"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPenhlS3VfOGNiWXJqWm11LTdZa2swQUhlcE8zUk9aeG9KcENrbHg1dzBPRTN1R0drTEJVS2ZKV0F5S1I0QVhVOE1OUUdHWkprMXN4QUUwZlhUbUxmTDk5Znc2a1JLR3FMYWFYNDJGYjlTai05b3Z3eGo3NmpEQXZqZ3hEV2toM0dqNVBkZnJNVmJKZUl1VExpaEI1REFmRy1mS3B1aUtYeTQyMDRhV0RfTmVwb043UU0?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
       "primary_evidence": null,
       "research_status": "no_matching_primary_evidence",
       "verified_event": false,
@@ -540,32 +548,6 @@
       "probability_estimate": null
     },
     {
-      "id": "08e26d60b00516cd9fbb91e5",
-      "label_nl": "Claim: A third oil tanker was attacked off Iraq's Basra port - Newsquawk",
-      "headline_claim_ids": [
-        "a467e69da673a9"
-      ],
-      "headline_claims": [
-        "A third oil tanker was attacked off Iraq's Basra port - Newsquawk"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdXV2dDhIMTJ3Ymo0Z3FrQVhwSHFrRUN0cGpEQmpZVnJYUkJOZFpHZmdoRl95anRCMEJncWVTMEliQk9yME1rT3N5LV9hUlZOb3lvVkc3RDZKNzJhTEJpb21XeEhTVEdCRFpGMEkxa1U4ZU5EZG41RzFyVmNxLThERkYyc0xRZ3pwcTNCM3lnTUpZQQ?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
       "id": "6f2026e8fa28c4cb1830ba7a",
       "label_nl": "Claim: Record attacks on ships near Hormuz threaten Gulf oil trade lifeline - Big News Network.com",
       "headline_claim_ids": [
@@ -645,16 +627,16 @@
       "probability_estimate": null
     },
     {
-      "id": "85a3e75c5187bcc77b94d80c",
-      "label_nl": "Claim: تهديدات اضطراب مضيق هرمز لإمدادات النفط والغاز الطبيعي المسال العالمية - IDNFinancials",
+      "id": "809d0ea19b12fc0ca139f855",
+      "label_nl": "Claim: 原油：油价持稳 伊朗袭击对霍尔木兹海峡原油运输影响有限 - Kuai.Media",
       "headline_claim_ids": [
-        "038b425b267b01"
+        "6538d688a22539"
       ],
       "headline_claims": [
-        "تهديدات اضطراب مضيق هرمز لإمدادات النفط والغاز الطبيعي المسال العالمية - IDNFinancials"
+        "原油：油价持稳 伊朗袭击对霍尔木兹海峡原油运输影响有限 - Kuai.Media"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiywRBVV95cUxObF9JV0s0ZGxZWUZ5V1dSc1FkazZKcnlRTVVfQVVlTXlRWmV2Tm12QW4zTEllT3h3NUFUbnY4bHFnWEx5cUVaMXprdEJxcHgwa3pNMG55MTZvMUdBOHdFQ09paWpELXd3S1o4aGVaQmFoNlBEWXNxNmE3SV9uVTFGcEVQOHREMDQyc05BRjVobjRMWGg5ZmZvelNLYVYyeFdrNE9NbE9ESDdEM05zdFVyXzJoVV9TdUNpT212Q0dxV0MzWXBIeV9iSEFwWkpBYXpVR1BvMmNkcl9HejZYaFVQNW1WUFF3WnlWck9razZ2VHpTcEkxZGRhZmYwdldKOElicjJ4TGpoTzlnS2UtVk1rWmM0Y2V4bnI2eGoxNTBTQU9SVXJYUVlBc1lRQlZHd01xQjZiOFEyeUlrQ28tV3BNdmtvd1FRSWRrOE9HMkdPaW9KaXBaVEtKeWFqRVdJMVdIMXgzTlN0V2R5UjhyUVVtQWxFQVlhMzZUUy1qZDdXRUxveXlfQjdxSXFTaUhrMjdkbV9OblRDQm93OEQ4amRRU0lNQXpyUjE1UE1QY2pwd3NqMTlyczFCNG4zT0tkZ3ppeU5QR202RDc0WG8zbDlvUGRrQXVGSHY5cHlmODUxcjZKMFg0ZHRiZEJMdTY5cS1rYjNoOFVMWTdzMEFibGY1VDRYWnBMZERPaURreHpaZm5kYmVFM0FzcWZJQXhBMEVxMW9QSzhnMDFtSFEzazQzSktQdWNNT0lUUkc5SlB5TXVUcTdFRmJTUjVLMA?oc=5"
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15bHY0TFRtbXpYbGtGd2ZzN2QxTkh5U040LTA3aTBkQ29henBOTGpHNExZc0RVXzhWMEtMdkZ0MVBkUHNDVFlVSXdBeGxuRHRLODZZT0tCa3lzbXoyWWZF?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -671,16 +653,16 @@
       "probability_estimate": null
     },
     {
-      "id": "f5fa7a6698a25777036f7604",
-      "label_nl": "Claim: Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
+      "id": "ed3b224a30db1be68384b8b2",
+      "label_nl": "Claim: Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
       "headline_claim_ids": [
-        "b10b1d66baee89"
+        "ede32bd397cc96"
       ],
       "headline_claims": [
-        "Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance"
+        "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUHVJWk1SZEFCMjhteE1CaWtxUXlxT2tPNFZDTWF6QWpHd2FVTzJ0QS1RUmo3eGFMU1p1VnRqVkZ3T3ZldGQ0QjlWdTJqMHJpVmI5b1ppSnBQLXh3QlpLaDQxWjVWRVhyY0wyQlQtZW9VdUw2dlVrTDI0UHd1OHFuNUxZSktmU2NadGgyaU9Dcw?oc=5"
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -723,32 +705,6 @@
       "probability_estimate": null
     },
     {
-      "id": "0051484f25a54e4243e53a68",
-      "label_nl": "Claim: Houthis Usurp Yemen Airports at Expense of Humanitarian Needs - The Media Line",
-      "headline_claim_ids": [
-        "98003d3f79884f"
-      ],
-      "headline_claims": [
-        "Houthis Usurp Yemen Airports at Expense of Humanitarian Needs - The Media Line"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeWh1NVlnZHhoX09ISmk3VDVGT3QyNGpYZjJRZ2FQUFlsbjNWdlJyNHBUQXphbHpOdFJmMVViSWRtRVBrdkkyV2xPLXE1Rnd6WDhBYVM2UWFvbm1jTjBVczgyNlhkTVpKMks5MnhISU50MlhMSTkxc21tNkVoXzNTS094RFBya0hpTHpxdVMwaVV3QS14ZlRQS1h6LWx2X3V1Mmg4TUNR?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
       "id": "9c9ef3dff63fa59cdaf42fbc",
       "label_nl": "Claim: Rubio says the U.S. is no closer to ending the Iran war as Tehran vows to break the Strait of Hormuz blockade - International Business Times",
       "headline_claim_ids": [
@@ -775,16 +731,16 @@
       "probability_estimate": null
     },
     {
-      "id": "df9624a0f26ccc55683fe08c",
-      "label_nl": "Claim: Pakistan, Saudi Arabia discuss convening Makkah pact meeting amid Houthi attacks - Geo News",
+      "id": "85a3e75c5187bcc77b94d80c",
+      "label_nl": "Claim: تهديدات اضطراب مضيق هرمز لإمدادات النفط والغاز الطبيعي المسال العالمية - IDNFinancials",
       "headline_claim_ids": [
-        "cb21ef2f42dd4e"
+        "038b425b267b01"
       ],
       "headline_claims": [
-        "Pakistan, Saudi Arabia discuss convening Makkah pact meeting amid Houthi attacks - Geo News"
+        "تهديدات اضطراب مضيق هرمز لإمدادات النفط والغاز الطبيعي المسال العالمية - IDNFinancials"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLS1CQ0V4TmJyTTNqMy1nS2tsdVNGSHVvLVg3LWkxaVpYZDhDdkJTOWxfaE9mcHVxaXlLaVJ3aXVsRWl4WGRoNGVWWXcxNmh1XzdyLThvM2tkdG5TUE1iOEpKS2l3ZnNIa3ZNcFdhU3lieUhtSC0wOHdsUy1fUnNtZzFhMXZtSU1NRnhPZmJ5ZXhYNXRYSXlZMFZVNHZ2aUtGeDdiRU4xd2lONjRhaF92Ykd3?oc=5"
+        "https://news.google.com/rss/articles/CBMiywRBVV95cUxObF9JV0s0ZGxZWUZ5V1dSc1FkazZKcnlRTVVfQVVlTXlRWmV2Tm12QW4zTEllT3h3NUFUbnY4bHFnWEx5cUVaMXprdEJxcHgwa3pNMG55MTZvMUdBOHdFQ09paWpELXd3S1o4aGVaQmFoNlBEWXNxNmE3SV9uVTFGcEVQOHREMDQyc05BRjVobjRMWGg5ZmZvelNLYVYyeFdrNE9NbE9ESDdEM05zdFVyXzJoVV9TdUNpT212Q0dxV0MzWXBIeV9iSEFwWkpBYXpVR1BvMmNkcl9HejZYaFVQNW1WUFF3WnlWck9razZ2VHpTcEkxZGRhZmYwdldKOElicjJ4TGpoTzlnS2UtVk1rWmM0Y2V4bnI2eGoxNTBTQU9SVXJYUVlBc1lRQlZHd01xQjZiOFEyeUlrQ28tV3BNdmtvd1FRSWRrOE9HMkdPaW9KaXBaVEtKeWFqRVdJMVdIMXgzTlN0V2R5UjhyUVVtQWxFQVlhMzZUUy1qZDdXRUxveXlfQjdxSXFTaUhrMjdkbV9OblRDQm93OEQ4amRRU0lNQXpyUjE1UE1QY2pwd3NqMTlyczFCNG4zT0tkZ3ppeU5QR202RDc0WG8zbDlvUGRrQXVGSHY5cHlmODUxcjZKMFg0ZHRiZEJMdTY5cS1rYjNoOFVMWTdzMEFibGY1VDRYWnBMZERPaURreHpaZm5kYmVFM0FzcWZJQXhBMEVxMW9QSzhnMDFtSFEzazQzSktQdWNNT0lUUkc5SlB5TXVUcTdFRmJTUjVLMA?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -811,6 +767,32 @@
       ],
       "related_news_links": [
         "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWlFUWUlFZVlBbGNWQkNvWlRkMGNsRlRBQzdIbEN1cWJxSDZVWUI2cVcxdTlGUFFyUW1IeHVWN3RCZFRVdWlld3A5Mkk0bERKYjBUb0xCWGRmcUgyMUVCbFhQUEQ2SW9YNzdBc0FmUVU2eFRLWVZMWmJmSS10NnR5UEZUQnZBY3BPNFBpRldkUHJxaE8zeVFyZkNPZVjSAaIBQVVfeXFMTnVrbFFDcnEzbmxyQ280Qk9STF94YVFzdFBlWWJOWUo2UHB1SGtxZ2ZXX2JndklWZ3dMZ21fVGNUaVZXWkcxYTZMX1JaMVVFMEdXYnd2TlFRamxWQlhvS21pUUN0VF9EN0F6RjlyX0FkU1BkN1ZhQ0o5bUZBbUg5MUxhYW1xNTVhUzVYYjBPMlEtaUJ1R0JqcklRMjFXaHFac1Bn?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "f5fa7a6698a25777036f7604",
+      "label_nl": "Claim: Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
+      "headline_claim_ids": [
+        "b10b1d66baee89"
+      ],
+      "headline_claims": [
+        "Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUHVJWk1SZEFCMjhteE1CaWtxUXlxT2tPNFZDTWF6QWpHd2FVTzJ0QS1RUmo3eGFMU1p1VnRqVkZ3T3ZldGQ0QjlWdTJqMHJpVmI5b1ppSnBQLXh3QlpLaDQxWjVWRVhyY0wyQlQtZW9VdUw2dlVrTDI0UHd1OHFuNUxZSktmU2NadGgyaU9Dcw?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -878,13 +860,35 @@
       "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
+    },
+    {
+      "id": "df9624a0f26ccc55683fe08c",
+      "label_nl": "Claim: Pakistan, Saudi Arabia discuss convening Makkah pact meeting amid Houthi attacks - Geo News",
+      "headline_claim_ids": [
+        "cb21ef2f42dd4e"
+      ],
+      "headline_claims": [
+        "Pakistan, Saudi Arabia discuss convening Makkah pact meeting amid Houthi attacks - Geo News"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLS1CQ0V4TmJyTTNqMy1nS2tsdVNGSHVvLVg3LWkxaVpYZDhDdkJTOWxfaE9mcHVxaXlLaVJ3aXVsRWl4WGRoNGVWWXcxNmh1XzdyLThvM2tkdG5TUE1iOEpKS2l3ZnNIa3ZNcFdhU3lieUhtSC0wOHdsUy1fUnNtZzFhMXZtSU1NRnhPZmJ5ZXhYNXRYSXlZMFZVNHZ2aUtGeDdiRU4xd2lONjRhaF92Ykd3?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
     }
   ],
   "usage_by_day": {
-    "2026-12-22": {
-      "requests": 9,
-      "total_tokens": 28177
-    },
     "2026-12-23": {
       "requests": 9,
       "total_tokens": 23343
@@ -892,6 +896,10 @@
     "2026-12-24": {
       "requests": 9,
       "total_tokens": 24803
+    },
+    "2026-12-25": {
+      "requests": 3,
+      "total_tokens": 8019
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "description": "AI classification based on unverified headlines only; NOT event verification or risk scoring",
-  "last_attempt_utc": "2026-12-24T22:56:55.866493Z",
+  "last_attempt_utc": "2026-12-25T06:01:37.579856Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "prompt_version": "headline-evaluation-v1",
@@ -15223,13 +15223,41 @@
       "model": "gpt-4o-mini",
       "prompt_version": "headline-evaluation-v1",
       "assessed_at": "2026-12-24T22:56:54.866300Z"
+    },
+    "6538d688a22539": {
+      "id": "6538d688a22539",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "neutral",
+      "kind": "event_claim",
+      "summary_nl": "De kop claimt dat de olieprijs stabiel blijft ondanks aanvallen van Iran, met beperkte impact op de olietransporten in de Straat van Hormuz.",
+      "claimed_event_nl": "Iran heeft aanvallen uitgevoerd die de olietransporten in de Straat van Hormuz zouden beïnvloeden.",
+      "reason_nl": "Dit is relevant omdat het de economische gevolgen van regionale conflicten en de stabiliteit van de olieprijzen betreft.",
+      "limitations_nl": "De claim is gebaseerd op een enkele bron zonder onafhankelijke bevestiging.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-25T06:01:36.579598Z"
+    },
+    "ede32bd397cc96": {
+      "id": "ede32bd397cc96",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "neutral",
+      "kind": "event_claim",
+      "summary_nl": "De kop claimt dat de olieprijs stabiliseert terwijl de aanvallen op de scheepvaart in het Midden-Oosten in de aandacht staan.",
+      "claimed_event_nl": "Er zijn aanvallen op de scheepvaart in het Midden-Oosten.",
+      "reason_nl": "Dit is relevant omdat het de impact van regionale conflicten op de olieprijzen en de markten aantoont.",
+      "limitations_nl": "De claim is gebaseerd op een enkele bron zonder onafhankelijke bevestiging.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-25T06:01:36.579624Z"
     }
   },
   "usage_by_day": {
-    "2026-12-22": {
-      "requests": 5,
-      "total_tokens": 6228
-    },
     "2026-12-23": {
       "requests": 6,
       "total_tokens": 7203
@@ -15237,6 +15265,10 @@
     "2026-12-24": {
       "requests": 5,
       "total_tokens": 5753
+    },
+    "2026-12-25": {
+      "requests": 1,
+      "total_tokens": 926
     }
   }
 }
