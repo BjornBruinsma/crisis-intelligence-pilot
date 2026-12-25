@@ -1,59 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-25T13:49:10.214363Z",
+  "last_attempt_utc": "2026-12-25T22:57:26.323891Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 21,
+  "active_total": 22,
   "active_checked": 11,
   "direct_matches": 0,
   "contradictions": 0,
-  "requests_today": 6,
-  "model_requests_today": 2,
+  "requests_today": 9,
+  "model_requests_today": 3,
   "records": {
-    "a6f2779d60402dbd68c616cd": {
-      "event_id": "a6f2779d60402dbd68c616cd",
-      "checked_at": "2026-12-08T02:02:54.490033Z",
-      "version": "official-original-document-v1",
-      "research_status": "official_statement_located",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/government/speeches/attacks-on-civilian-seafarers-and-shipping-are-unacceptable-and-those-responsible-should-be-held-to-account-uk-statement-at-the-un-security-council",
-          "original_document_title": "Attacks on civilian seafarers and shipping are unacceptable, and those responsible should be held to account: UK statement at the UN Security Council - GOV.UKGOV.UK",
-          "source_date": "2026-12-03T10:00:00+00:00",
-          "retrieved_at": "2026-12-08T02:02:48.448827Z",
-          "exact_quote": "Iran has attacked against international shipping",
-          "relation": "direct_statement",
-          "older_document_than_claim": false,
-          "reason_nl": "Deze passage bevestigt dat Iran aanvallen heeft uitgevoerd op internationale scheepvaart, wat de claim over aanvallen in de Straat van Hormuz ondersteunt.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De officiële verklaring bevestigt dat Iran aanvallen heeft uitgevoerd op internationale scheepvaart in de Straat van Hormuz, wat de claim over de aanvallen ondersteunt.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
-          "title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
-          "source_publication_date": null,
-          "text_excerpt": "​IMO has verified more than 130 attacks on internationally-trading commercial vessels in the Strait of Hormuz since 28 February 2026. At least 25 seafarers have lost their lives, with others missing or injured."
-        },
-        {
-          "url": "https://www.gov.uk/government/speeches/attacks-on-civilian-seafarers-and-shipping-are-unacceptable-and-those-responsible-should-be-held-to-account-uk-statement-at-the-un-security-council",
-          "title": "Attacks on civilian seafarers and shipping are unacceptable, and those responsible should be held to account: UK statement at the UN Security Council - GOV.UKGOV.UK",
-          "source_publication_date": "2026-12-03T10:00:00+00:00",
-          "text_excerpt": "In the Strait of Hormuz, Iran has attacked against international shipping and attempted to obstruct transit passage through the Strait."
-        }
-      ]
-    },
     "21412be4bae6310ed3d13714": {
       "event_id": "21412be4bae6310ed3d13714",
       "checked_at": "2026-12-04T20:53:10.440944Z",
@@ -3233,12 +3189,12 @@
     },
     "d1fc1f1f3232e18aad2f1c03": {
       "event_id": "d1fc1f1f3232e18aad2f1c03",
-      "checked_at": "2026-12-24T06:07:12.110052Z",
+      "checked_at": "2026-12-25T22:57:26.323863Z",
       "version": "official-original-document-v1",
       "research_status": "documents_found_unassessed",
       "verified_event": false,
       "official_matches": [],
-      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim over de sluiting van overheidskantoren in Iran ondersteunen of ontkrachten.",
+      "summary_nl": "Geen relevante officiële teksten gevonden die de claim ondersteunen of tegenspreken.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3672,7 +3628,7 @@
     },
     "3e8c4e0a48115ea9d4b353b8": {
       "event_id": "3e8c4e0a48115ea9d4b353b8",
-      "checked_at": "2026-12-24T13:55:35.439485Z",
+      "checked_at": "2026-12-25T22:57:26.323833Z",
       "version": "official-original-document-v1",
       "research_status": "documents_found_unassessed",
       "verified_event": false,
@@ -3892,6 +3848,51 @@
           "text_excerpt": "Refugee, asylum and human rights claims"
         }
       ]
+    },
+    "89c73da5b549adbd701af2b2": {
+      "event_id": "89c73da5b549adbd701af2b2",
+      "checked_at": "2026-12-25T22:57:26.323857Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "original_document_title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-25T22:57:20.078960Z",
+          "exact_quote": "King Khalid International Airport was struck by a missile on 10 October 2026, killing 14 people and injuring over 300.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "Niet voldoende specifiek: Algemeen reisadvies is geen directe bevestiging van een afzonderlijke gebeurtenis.",
+          "claim_validated_as_fact": false,
+          "specificity_check": "downgraded"
+        }
+      ],
+      "summary_nl": "Gerelateerd officieel materiaal gevonden, maar geen specifieke bevestiging van deze nieuwsclaim.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+          "title": "Kuwait travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "if advised to take shelter, stay indoors or find the nearest safe building or designated shelter. An interior stairwell or a room with as few external walls or windows as possible may provide additional protection. The greatest risk is from falling d"
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "King Khalid International Airport was struck by a missile on 10 October 2026, killing 14 people and injuring over 300. The airport continues to be targeted and remains at risk of further attacks. Disruption and cancellations to flights are very likel"
+        }
+      ]
     }
   },
   "usage_by_day": {
@@ -3906,9 +3907,9 @@
       "model_tokens": 5645
     },
     "2026-12-25": {
-      "claims_checked": 6,
-      "model_requests": 2,
-      "model_tokens": 3400
+      "claims_checked": 9,
+      "model_requests": 3,
+      "model_tokens": 4821
     }
   },
   "last_error": null

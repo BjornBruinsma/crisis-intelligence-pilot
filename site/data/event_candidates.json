@@ -1,12 +1,12 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-25T13:48:48.861792Z",
-  "fingerprint": "bf40dbe286a96f4526e2810d",
+  "last_attempt_utc": "2026-12-25T22:57:05.853844Z",
+  "fingerprint": "6bbe9e4c07e406ea3e42a1c9",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
-  "input_candidate_count": 23,
-  "event_candidate_count": 21,
+  "input_candidate_count": 24,
+  "event_candidate_count": 22,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
     "model_pair_proposals": 2,
@@ -22,7 +22,7 @@
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-25T13:48:48.861792Z",
+    "recorded_at": "2026-12-25T22:57:05.853844Z",
     "groups": [
       {
         "ids": [
@@ -83,9 +83,9 @@
       },
       {
         "ids": [
-          "a221d8d6cc6bb7"
+          "3fb34e8329021e"
         ],
-        "label_nl": "Claim: Strait of Hormuz Latest News Update: Mine Blasts Set Tankers Ablaze as Iraq Sends Team to Tehran Over Attacks - International Business Times Australia",
+        "label_nl": "Claim: Iran Unleashes Missile and Drone Barrage on U.S. Ship-to-Ship Oil Transfers Off Fujairah as Explosions Rock Kuwait Coast - 247 Ureports",
         "actor": "",
         "action": "",
         "place": "",
@@ -108,6 +108,17 @@
           "6538d688a22539"
         ],
         "label_nl": "Claim: 原油：油价持稳 伊朗袭击对霍尔木兹海峡原油运输影响有限 - Kuai.Media",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "b10b1d66baee89"
+        ],
+        "label_nl": "Claim: Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
         "actor": "",
         "action": "",
         "place": "",
@@ -149,9 +160,9 @@
       },
       {
         "ids": [
-          "c23c3a9afdb8fe"
+          "a221d8d6cc6bb7"
         ],
-        "label_nl": "Claim: Gulf oil exports recover despite tanker attacks — but Hormuz shipping comes at a price - Gulf News",
+        "label_nl": "Claim: Strait of Hormuz Latest News Update: Mine Blasts Set Tankers Ablaze as Iraq Sends Team to Tehran Over Attacks - International Business Times Australia",
         "actor": "",
         "action": "",
         "place": "",
@@ -193,9 +204,9 @@
       },
       {
         "ids": [
-          "59c822083f1971"
+          "54d8582c3acaf2"
         ],
-        "label_nl": "Claim: Houthis Attack Saudi Arabia's Oil Pipeline, Warn Red Sea Ports - Tempo.co English",
+        "label_nl": "Claim: U.S. Mission UAE warns Americans of possible Middle East flight disruptions - NewsBreak: Local News & Alerts",
         "actor": "",
         "action": "",
         "place": "",
@@ -204,9 +215,9 @@
       },
       {
         "ids": [
-          "b10b1d66baee89"
+          "a467e69da673a9"
         ],
-        "label_nl": "Claim: Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
+        "label_nl": "Claim: A third oil tanker was attacked off Iraq's Basra port - Newsquawk",
         "actor": "",
         "action": "",
         "place": "",
@@ -226,9 +237,9 @@
       },
       {
         "ids": [
-          "6d88b2e35f0600"
+          "c23c3a9afdb8fe"
         ],
-        "label_nl": "Claim: Record attacks on ships near Hormuz threaten Gulf oil trade lifeline - Big News Network.com",
+        "label_nl": "Claim: Gulf oil exports recover despite tanker attacks — but Hormuz shipping comes at a price - Gulf News",
         "actor": "",
         "action": "",
         "place": "",
@@ -264,63 +275,30 @@
       "7d3477db9e7cee",
       "d79cedcd499c97",
       "00b22288439214",
-      "a221d8d6cc6bb7",
+      "3fb34e8329021e",
       "43646762d48385",
       "6538d688a22539",
-      "8e311957a6a0e3",
+      "b10b1d66baee89",
       "c14e9e5a20ecbf",
       "f546e64fa35736",
       "ede32bd397cc96",
-      "c23c3a9afdb8fe",
+      "a221d8d6cc6bb7",
       "5ebb884950d92d",
       "006d0f965cf61b",
-      "0e6fa9e2218a0a",
+      "8e311957a6a0e3",
       "286332c8d034bb",
-      "59c822083f1971",
-      "b10b1d66baee89",
+      "54d8582c3acaf2",
+      "a467e69da673a9",
       "2d25f6c73be447",
-      "6d88b2e35f0600",
+      "c23c3a9afdb8fe",
       "5bb1a05f3086e1",
-      "038b425b267b01"
+      "038b425b267b01",
+      "0e6fa9e2218a0a"
     ]
   },
-  "official_sources_available": 14,
+  "official_sources_available": 15,
   "direct_official_match_count": 3,
   "events": [
-    {
-      "id": "80bf7bb00215daa761da7c73",
-      "label_nl": "Claim: US warns Americans of Iran, Houthi attack threats, cautions of flight disruptions - The News Pakistan",
-      "headline_claim_ids": [
-        "7d3477db9e7cee"
-      ],
-      "headline_claims": [
-        "US warns Americans of Iran, Houthi attack threats, cautions of flight disruptions - The News Pakistan"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPenhlS3VfOGNiWXJqWm11LTdZa2swQUhlcE8zUk9aeG9KcENrbHg1dzBPRTN1R0drTEJVS2ZKV0F5S1I0QVhVOE1OUUdHWkprMXN4QUUwZlhUbUxmTDk5Znc2a1JLR3FMYWFYNDJGYjlTai05b3Z3eGo3NmpEQXZqZ3hEV2toM0dqNVBkZnJNVmJKZUl1VExpaEI1REFmRy1mS3B1aUtYeTQyMDRhV0RfTmVwb043UU0?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html",
-        "authority": "US Department of State",
-        "evidence_id": "us_advisories:l22",
-        "exact_excerpt": "due to risk of drone and missile targeting of American interests by Iran",
-        "relation": "supports_specific_claim",
-        "reason_nl": "Deze passage bevestigt de waarschuwing van de VS over de dreiging van aanvallen door Iran.",
-        "automatic_match_only": true
-      },
-      "research_status": "potential_primary_text_match_needs_review",
-      "verified_event": false,
-      "probability_estimate": null
-    },
     {
       "id": "3e8c4e0a48115ea9d4b353b8",
       "label_nl": "Claim: UKMTO reports more attacks as Iran targets STS near Oman - Quantum Commodity Intelligence",
@@ -343,12 +321,46 @@
       "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
       "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+        "official_url": "https://www.gov.uk/foreign-travel-advice/bahrain",
         "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p6",
-        "exact_excerpt": "the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations",
+        "evidence_id": "uk_bahrain:p1",
+        "exact_excerpt": "the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations",
         "relation": "supports_specific_claim",
-        "reason_nl": "Deze passage ondersteunt de claim over aanvallen door de Houthis op verschillende locaties.",
+        "reason_nl": "Deze passage bevestigt de risico's van escalatie en de intenties van Iran, wat de claim ondersteunt.",
+        "automatic_match_only": true
+      },
+      "research_status": "potential_primary_text_match_needs_review",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "89c73da5b549adbd701af2b2",
+      "label_nl": "Claim: Iran Unleashes Missile and Drone Barrage on U.S. Ship-to-Ship Oil Transfers Off Fujairah as Explosions Rock Kuwait Coast - 247 Ureports",
+      "headline_claim_ids": [
+        "3fb34e8329021e"
+      ],
+      "headline_claims": [
+        "Iran Unleashes Missile and Drone Barrage on U.S. Ship-to-Ship Oil Transfers Off Fujairah as Explosions Rock Kuwait Coast - 247 Ureports"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVTM0VnppY1pkdVI2TkZyVWd0ODdjRW53NnJfWUpPVTRiMDJKdUoxdE9QT1h2cTNCbXhXWHZaSEpvQ084OTlZZmZheVBreTBfMEp3WVFEbERZWUxlWGJhcjFxSTI1NW90SFBUaFFqT3lRQ1pTeGY2MWFHRmhDRU9tdGR1aGNweHZnekpMQ1ZFcUVSeXFsV1lieGZnbGdwaUZLZHlCczdvYkpnT3N5SDVkd1VZQTc1ZDlpU0c1NEJiUnE0d1pjY3ZBLU1NNktVM1hUQ3F5X0cwZEdGTkhQSWZCVllRYjNrUk0?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_kuwait:p1",
+        "exact_excerpt": "Iran has stated its intention to target locations associated with the US and Israel",
+        "relation": "supports_specific_claim",
+        "reason_nl": "Deze passage ondersteunt de claim over aanvallen door Iran op Amerikaanse belangen.",
         "automatic_match_only": true
       },
       "research_status": "potential_primary_text_match_needs_review",
@@ -380,9 +392,9 @@
         "official_url": "https://www.gov.uk/foreign-travel-advice/kuwait",
         "authority": "UK Foreign, Commonwealth & Development Office",
         "evidence_id": "uk_kuwait:p1",
-        "exact_excerpt": "the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention",
+        "exact_excerpt": "the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations",
         "relation": "supports_specific_claim",
-        "reason_nl": "Deze passage bevestigt de onvoorspelbaarheid van de situatie in het Midden-Oosten en de dreiging van escalatie.",
+        "reason_nl": "Deze passage bevestigt de risico's van escalatie en de intenties van Iran, wat de claim ondersteunt.",
         "automatic_match_only": true
       },
       "research_status": "potential_primary_text_match_needs_review",
@@ -427,16 +439,16 @@
       "probability_estimate": null
     },
     {
-      "id": "c3ec8cd167e93744c3145df0",
-      "label_nl": "Claim: Strait of Hormuz Latest News Update: Mine Blasts Set Tankers Ablaze as Iraq Sends Team to Tehran Over Attacks - International Business Times Australia",
+      "id": "80bf7bb00215daa761da7c73",
+      "label_nl": "Claim: US warns Americans of Iran, Houthi attack threats, cautions of flight disruptions - The News Pakistan",
       "headline_claim_ids": [
-        "a221d8d6cc6bb7"
+        "7d3477db9e7cee"
       ],
       "headline_claims": [
-        "Strait of Hormuz Latest News Update: Mine Blasts Set Tankers Ablaze as Iraq Sends Team to Tehran Over Attacks - International Business Times Australia"
+        "US warns Americans of Iran, Houthi attack threats, cautions of flight disruptions - The News Pakistan"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTE13N3UtVTltWG5SM09yOFk3MllxNEVocnBZeWM5UDZpRVNUMk1Cc25YdHFQcGp4STZKd1dzZjQybjAxSXRsY0hpSEJKZTJTNFVidEZHNHh0YXR0Sy04UHkwYV81bjBJekhGODBraGhfWkpFVEhIY3JfR1dvVWs?oc=5"
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPenhlS3VfOGNiWXJqWm11LTdZa2swQUhlcE8zUk9aeG9KcENrbHg1dzBPRTN1R0drTEJVS2ZKV0F5S1I0QVhVOE1OUUdHWkprMXN4QUUwZlhUbUxmTDk5Znc2a1JLR3FMYWFYNDJGYjlTai05b3Z3eGo3NmpEQXZqZ3hEV2toM0dqNVBkZnJNVmJKZUl1VExpaEI1REFmRy1mS3B1aUtYeTQyMDRhV0RfTmVwb043UU0?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -505,6 +517,32 @@
       "probability_estimate": null
     },
     {
+      "id": "c3ec8cd167e93744c3145df0",
+      "label_nl": "Claim: Strait of Hormuz Latest News Update: Mine Blasts Set Tankers Ablaze as Iraq Sends Team to Tehran Over Attacks - International Business Times Australia",
+      "headline_claim_ids": [
+        "a221d8d6cc6bb7"
+      ],
+      "headline_claims": [
+        "Strait of Hormuz Latest News Update: Mine Blasts Set Tankers Ablaze as Iraq Sends Team to Tehran Over Attacks - International Business Times Australia"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE13N3UtVTltWG5SM09yOFk3MllxNEVocnBZeWM5UDZpRVNUMk1Cc25YdHFQcGp4STZKd1dzZjQybjAxSXRsY0hpSEJKZTJTNFVidEZHNHh0YXR0Sy04UHkwYV81bjBJekhGODBraGhfWkpFVEhIY3JfR1dvVWs?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
       "id": "e2ff65f5b8d37130a16d38ee",
       "label_nl": "Claim: Fate of Iran Peace Talks Uncertain as Deadline Approaches for End of Ceasefire - EnergyNow.com",
       "headline_claim_ids": [
@@ -531,42 +569,16 @@
       "probability_estimate": null
     },
     {
-      "id": "109eabb9230e07be6836ed52",
-      "label_nl": "Claim: Houthis Attack Saudi Arabia's Oil Pipeline, Warn Red Sea Ports - Tempo.co English",
+      "id": "08e26d60b00516cd9fbb91e5",
+      "label_nl": "Claim: A third oil tanker was attacked off Iraq's Basra port - Newsquawk",
       "headline_claim_ids": [
-        "59c822083f1971"
+        "a467e69da673a9"
       ],
       "headline_claims": [
-        "Houthis Attack Saudi Arabia's Oil Pipeline, Warn Red Sea Ports - Tempo.co English"
+        "A third oil tanker was attacked off Iraq's Basra port - Newsquawk"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeDlidVBSTUVtQ3FqTjQyQzFnRDhyYW5JaWlsR1YxeHN5QXduaFVEaFZXZHZvdXNsaTZDekNLUDRCREVFUk5RWjlsR0NMQmowX0Z3VGJGTWR6MS1rc3JfTkRSNjZtNm00cFYyVVA3X2NCMHdnMXdnQ2d6WDFSWTF4b0pVMXAwaUdkdldldzFKRUYtb1lZcWRWaA?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "6f2026e8fa28c4cb1830ba7a",
-      "label_nl": "Claim: Record attacks on ships near Hormuz threaten Gulf oil trade lifeline - Big News Network.com",
-      "headline_claim_ids": [
-        "6d88b2e35f0600"
-      ],
-      "headline_claims": [
-        "Record attacks on ships near Hormuz threaten Gulf oil trade lifeline - Big News Network.com"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUN0UlBmT1Q2dFM5NkIwcm9mSmdFb2dFZEEwSkdCdHJfNGFVeTlCbjZReUpVUGI0WWk3LW1JcGlQRWVMbDJFNzFtWlJITWFTa18wV055S3ozWmhQb2xuOWEwZnlaM2lXdVMzMTloeWM0TlowejZPVGwzVkNlNzVsWUtOYXNYR01pNlFIaEJrLW5lNVF4Z0JuTjlEbnNDS1NOOEZYeGZDYjhDdFJteHlCQlpCbjE?oc=5"
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdXV2dDhIMTJ3Ymo0Z3FrQVhwSHFrRUN0cGpEQmpZVnJYUkJOZFpHZmdoRl95anRCMEJncWVTMEliQk9yME1rT3N5LV9hUlZOb3lvVkc3RDZKNzJhTEJpb21XeEhTVEdCRFpGMEkxa1U4ZU5EZG41RzFyVmNxLThERkYyc0xRZ3pwcTNCM3lnTUpZQQ?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -662,19 +674,20 @@
       "probability_estimate": null
     },
     {
-      "id": "ed3b224a30db1be68384b8b2",
-      "label_nl": "Claim: Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
+      "id": "f5fa7a6698a25777036f7604",
+      "label_nl": "Claim: Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
       "headline_claim_ids": [
-        "ede32bd397cc96"
+        "b10b1d66baee89"
       ],
       "headline_claims": [
-        "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com"
+        "Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5"
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUHVJWk1SZEFCMjhteE1CaWtxUXlxT2tPNFZDTWF6QWpHd2FVTzJ0QS1RUmo3eGFMU1p1VnRqVkZ3T3ZldGQ0QjlWdTJqMHJpVmI5b1ppSnBQLXh3QlpLaDQxWjVWRVhyY0wyQlQtZW9VdUw2dlVrTDI0UHd1OHFuNUxZSktmU2NadGgyaU9Dcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEs4MVBsQVNmNHdZN3hKd0ZSZ1pxdHF6b3pzQjQtTWdHR1g1SmlDZlgyQzY3b0ZPdmJ4Ri1BSk5SVEVCVW1FUzR6MS1QcGdiQnV5YVN6cTM2RWpaOUFKYUxoaTNFRlJrYzN1WFVpejNtRFZwa3pjRzlWdk5qcGJYN3RuamVDY0JsOXBnQ012OUlhcHVfdXZNa2hsbFhpNWlJcGx5VXhJeERWTlN1SXZWYXRhRQ?oc=5"
       ],
       "article_group_count": 1,
-      "news_url_count": 1,
+      "news_url_count": 2,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -688,16 +701,16 @@
       "probability_estimate": null
     },
     {
-      "id": "9840d84829e2496f2eefe5e9",
-      "label_nl": "Claim: Gulf oil exports recover despite tanker attacks — but Hormuz shipping comes at a price - Gulf News",
+      "id": "ed3b224a30db1be68384b8b2",
+      "label_nl": "Claim: Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
       "headline_claim_ids": [
-        "c23c3a9afdb8fe"
+        "ede32bd397cc96"
       ],
       "headline_claims": [
-        "Gulf oil exports recover despite tanker attacks — but Hormuz shipping comes at a price - Gulf News"
+        "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMDBKQUxfOGpXWXNLa0YzdEpSd2lqQWFhUnJha19EV0JMV1NjUDU5Vk9rcXc3NHd4d0stMjNZWW9YTFBSWXlvX3lVMEc1VXFmc3kxRWh5NEIwUk0xNFZ1UDF2ZUdtMXVDU3F6MzJiR2kyMjRaem1rWXdodUZ6S3UwY2FvVkZSWjFLQnZRYWZOQ2NZMnRNcFdfejljc2pJX0V6aDhmUk1oNjNMbzZTMFJlQXVJSGozZTVBMmlBVl90Z01aM3RlRzZuMm5WZFRMQdIB4AFBVV95cUxOSGhxaDdKMjJZNmFEMXJpVkhGRWRrcDJpX0JoMXR3U2g1alhCc1lSUVdLMmhKczd4SFdaRGk4TmtmaG9pYncyLWpPSDRDMHF6ODBoZk5HQjg4VFR6cUp4Q2NLblVhcV9vb2lqQm1yWjJXTzNEZ19LZjUwU1RrbTBYTVJNUzJkVF9aV2J6TFZCb3pVVDFUdHBXWGtLZkxsSzg0NjY1ZHNhTlA5bUNndWt6OFVITm13ckwtRk1wNFVvdEtEREpfS0o5TDl0WUZvRFRmdkdndm1BUlMwTkhaZUtCTA?oc=5"
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -766,16 +779,16 @@
       "probability_estimate": null
     },
     {
-      "id": "f5fa7a6698a25777036f7604",
-      "label_nl": "Claim: Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
+      "id": "2264b101971c03ca7c46c2aa",
+      "label_nl": "Claim: U.S. Mission UAE warns Americans of possible Middle East flight disruptions - NewsBreak: Local News & Alerts",
       "headline_claim_ids": [
-        "b10b1d66baee89"
+        "54d8582c3acaf2"
       ],
       "headline_claims": [
-        "Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance"
+        "U.S. Mission UAE warns Americans of possible Middle East flight disruptions - NewsBreak: Local News & Alerts"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUHVJWk1SZEFCMjhteE1CaWtxUXlxT2tPNFZDTWF6QWpHd2FVTzJ0QS1RUmo3eGFMU1p1VnRqVkZ3T3ZldGQ0QjlWdTJqMHJpVmI5b1ppSnBQLXh3QlpLaDQxWjVWRVhyY0wyQlQtZW9VdUw2dlVrTDI0UHd1OHFuNUxZSktmU2NadGgyaU9Dcw?oc=5"
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWmI1U3JmX3A2c0IxeFExSlVKSHJzNFphdDZoTi1sVjdJeVN5QWV6cVdaWkxaY0s4cUI3N29sTkFBNjJMeXJaSUFDX3c0WlZyM3FfQVNDSWRXM3BtV21kZjJ0OFlaNHJYLXNsOGdYUnZvWVI5OUo2T0UxZzFGdGE0dk9wTGJ4b0IzdDVhbkNHQ2FKQWZEN3JGblNGcE5MT2RDa2JIV1RpbEtWcnRUbHZWWHBvYm9rdFNsQUh2WEJhblVSQUh4ZXZUa2lPX2E0WllqWmJkTlBraw?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -802,6 +815,32 @@
       ],
       "related_news_links": [
         "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGRJOUl3ak1DNUpabGpjeWRhUGhtbjdITlZ2S3JGQXd0a05RWmV3RmU2YU5ETktxSTV6czQ1aXB1dWFiWHhIcTRwNGFkUElTU05TWTdoT2lyMnRsczhhbENGSEpERGVpVXRKaEhpa3E0WUNpRnJYZ3B3ei0zSWZSYjh5UFJ0dHl1aXN4MHR3aEQ0T252Ty10dGc4S2pnS09lUmNIVENsTTRJZU04dTNJ?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "9840d84829e2496f2eefe5e9",
+      "label_nl": "Claim: Gulf oil exports recover despite tanker attacks — but Hormuz shipping comes at a price - Gulf News",
+      "headline_claim_ids": [
+        "c23c3a9afdb8fe"
+      ],
+      "headline_claims": [
+        "Gulf oil exports recover despite tanker attacks — but Hormuz shipping comes at a price - Gulf News"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMDBKQUxfOGpXWXNLa0YzdEpSd2lqQWFhUnJha19EV0JMV1NjUDU5Vk9rcXc3NHd4d0stMjNZWW9YTFBSWXlvX3lVMEc1VXFmc3kxRWh5NEIwUk0xNFZ1UDF2ZUdtMXVDU3F6MzJiR2kyMjRaem1rWXdodUZ6S3UwY2FvVkZSWjFLQnZRYWZOQ2NZMnRNcFdfejljc2pJX0V6aDhmUk1oNjNMbzZTMFJlQXVJSGozZTVBMmlBVl90Z01aM3RlRzZuMm5WZFRMQdIB4AFBVV95cUxOSGhxaDdKMjJZNmFEMXJpVkhGRWRrcDJpX0JoMXR3U2g1alhCc1lSUVdLMmhKczd4SFdaRGk4TmtmaG9pYncyLWpPSDRDMHF6ODBoZk5HQjg4VFR6cUp4Q2NLblVhcV9vb2lqQm1yWjJXTzNEZ19LZjUwU1RrbTBYTVJNUzJkVF9aV2J6TFZCb3pVVDFUdHBXWGtLZkxsSzg0NjY1ZHNhTlA5bUNndWt6OFVITm13ckwtRk1wNFVvdEtEREpfS0o5TDl0WUZvRFRmdkdndm1BUlMwTkhaZUtCTA?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -881,8 +920,8 @@
       "total_tokens": 24803
     },
     "2026-12-25": {
-      "requests": 6,
-      "total_tokens": 16192
+      "requests": 9,
+      "total_tokens": 24539
     }
   }
 }
