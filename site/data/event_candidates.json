@@ -1,32 +1,33 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-25T06:01:41.832093Z",
-  "fingerprint": "a171d2dbf87c24371ca3df94",
+  "last_attempt_utc": "2026-12-25T13:48:48.861792Z",
+  "fingerprint": "bf40dbe286a96f4526e2810d",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
   "input_candidate_count": 23,
-  "event_candidate_count": 22,
+  "event_candidate_count": 21,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
-    "model_pair_proposals": 1,
-    "accepted_pair_connections": 1,
+    "model_pair_proposals": 2,
+    "accepted_pair_connections": 2,
     "rejected_pair_proposals": 0,
     "multi_claim_groups": 1,
-    "claims_in_multi_groups": 2,
+    "claims_in_multi_groups": 3,
     "all_input_ids_retained": true,
-    "auditor_approved_pairs": 1,
+    "auditor_approved_pairs": 2,
     "rule_rejected_pairs": 0,
     "unreviewed_pair_proposals": 0,
     "veto_examples": [],
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-25T06:01:41.832093Z",
+    "recorded_at": "2026-12-25T13:48:48.861792Z",
     "groups": [
       {
         "ids": [
           "8c5caad831e46b",
+          "8e311957a6a0e3",
           "0e6fa9e2218a0a"
         ],
         "label_nl": "Claim: Iran Claims Strike on US Patriot System in Kuwait - Sada Elbalad English",
@@ -115,17 +116,6 @@
       },
       {
         "ids": [
-          "8e311957a6a0e3"
-        ],
-        "label_nl": "Claim: Iran says it targeted Patriot missile defense system at Kuwaiti air base - Bol News",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
           "c14e9e5a20ecbf"
         ],
         "label_nl": "Claim: Strait of Hormuz Tensions Escalate as Iran Seizes Ships, US Maintains Pressure Amid Fragile Diplomacy - DD News",
@@ -181,9 +171,9 @@
       },
       {
         "ids": [
-          "038b425b267b01"
+          "006d0f965cf61b"
         ],
-        "label_nl": "Claim: تهديدات اضطراب مضيق هرمز لإمدادات النفط والغاز الطبيعي المسال العالمية - IDNFinancials",
+        "label_nl": "Claim: استقرار أسعار النفط بعد استبعاد ترامب ضربة وشيكة ضد إيران - مبتدا",
         "actor": "",
         "action": "",
         "place": "",
@@ -192,9 +182,9 @@
       },
       {
         "ids": [
-          "fefa0f6c7b69cf"
+          "286332c8d034bb"
         ],
-        "label_nl": "Claim: White House says Iran 'backed down' to Trump in agreeing to ceasefire - ABC News - Breaking News, Latest News and Videos",
+        "label_nl": "Claim: Fate of Iran Peace Talks Uncertain as Deadline Approaches for End of Ceasefire - EnergyNow.com",
         "actor": "",
         "action": "",
         "place": "",
@@ -258,9 +248,9 @@
       },
       {
         "ids": [
-          "cb21ef2f42dd4e"
+          "038b425b267b01"
         ],
-        "label_nl": "Claim: Pakistan, Saudi Arabia discuss convening Makkah pact meeting amid Houthi attacks - Geo News",
+        "label_nl": "Claim: تهديدات اضطراب مضيق هرمز لإمدادات النفط والغاز الطبيعي المسال العالمية - IDNFinancials",
         "actor": "",
         "action": "",
         "place": "",
@@ -283,19 +273,19 @@
       "ede32bd397cc96",
       "c23c3a9afdb8fe",
       "5ebb884950d92d",
-      "038b425b267b01",
+      "006d0f965cf61b",
       "0e6fa9e2218a0a",
-      "fefa0f6c7b69cf",
+      "286332c8d034bb",
       "59c822083f1971",
       "b10b1d66baee89",
       "2d25f6c73be447",
       "6d88b2e35f0600",
       "5bb1a05f3086e1",
-      "cb21ef2f42dd4e"
+      "038b425b267b01"
     ]
   },
-  "official_sources_available": 15,
-  "direct_official_match_count": 1,
+  "official_sources_available": 14,
+  "direct_official_match_count": 3,
   "events": [
     {
       "id": "80bf7bb00215daa761da7c73",
@@ -322,45 +312,12 @@
         "official_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html",
         "authority": "US Department of State",
         "evidence_id": "us_advisories:l22",
-        "exact_excerpt": "Reconsider travel to Saudi Arabia due to risk of drone and missile targeting of American interests by Iran",
+        "exact_excerpt": "due to risk of drone and missile targeting of American interests by Iran",
         "relation": "supports_specific_claim",
-        "reason_nl": "Deze passage ondersteunt de claim dat de VS Amerikanen waarschuwt voor dreigingen van aanvallen door Iran.",
+        "reason_nl": "Deze passage bevestigt de waarschuwing van de VS over de dreiging van aanvallen door Iran.",
         "automatic_match_only": true
       },
       "research_status": "potential_primary_text_match_needs_review",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "d7b3ce0350349d8bc2504efa",
-      "label_nl": "Claim: Iran Claims Strike on US Patriot System in Kuwait - Sada Elbalad English",
-      "headline_claim_ids": [
-        "8c5caad831e46b",
-        "0e6fa9e2218a0a"
-      ],
-      "headline_claims": [
-        "Iran Claims Strike on US Patriot System in Kuwait - Sada Elbalad English",
-        "Iran IRGC says it struck US Patriot system at Kuwait airbase"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2SnhCUTRBNHhBMzFJVjBJZzVkMXZfcXh6eHV6X3NKVHg1RXpTOTZ2eFQwRmdlNklPTFhIQjZBZHFCU1h1MGxJd3lsR25wcFFZcVk3djQzLS1GaUZqV1ZlaTVQT25UWFZPZHd3WWZzdWZKaTl4?oc=5",
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0lsckVSQUEtUU9tSjlxdHNxWkNLWTRMRkhqRk5wdEVub2dKeFFuVUNNcDF5NWNCaDJuRFlKbEhXb2M1bVVkQmQ5T0JDaEFGa2daUHdTWjlyRjIwRi1haHU5bWFiZm9jX0xDcXo3c2xjUENHa3k1UHZCamZxU3NMdVFpaFJHUlZ5M2dFWVdQWEl5Zw?oc=5",
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NYUZZMXhfeDVMNWtYdjlpbkFUZ3Y1dEJ6Q1A3dTFKWEVScHUzWE9XUmxQMENWR09ncnhkMDQtbHhNakJXLTd0eW9JTzJnVGI2ajZwLVNnMDlJUUp1OUdWMjY3b2NDU0NpeUxfVHlHMA?oc=5",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSTZpd2NWdDVNR1ZMTm1sVy1qVTVSQzZtOUJNVG5KaW9OaFh5TlE2aGhwcC1LVVNIcG9sMHpVdXZIeGYxNFBJNWVsbjdpOURkeXdpanRoRm05NzdGbWprVS0tRElwV1NkaUtYcHBrYmRMUDVGelZhLXhMV0RPN0Z6cGtuZEhlTklGVEx5cXlydExLaldwLVZF?oc=5",
-        "http://www.iranherald.com/news/279517818/iran-irgc-says-it-struck-us-patriot-system-at-kuwait-airbase",
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdHhNbGxJTHk1N0VyWUo4WDMtRUZQa1pUcjI5X3VxSG5ZTG42LTFZR0ZlUFl4WGdHeWhmV2UxN2E2b2Ridy1YS2VYUGExMGlxQldZbGwtREM2b1FZWEJkeWQ5UzZfUk5Od2N4M1lMZWkxS0puVllnTTZQMUczOU9NSlE1OHI5czdsT1FSZlJJUFZtN0J5RHdCX1g0Mlh3VnoxaExJN2ZiVkpWYU1H0gGyAUFVX3lxTE1ublFKVUxnblpVVGxnXzVkTDJQUVhwQXdFR2hjRXJVV2xfQnVKUHZaSGZyT0l4UHZVcHFybHE3ZkpiYndya1d1ZjVDSk9SdjIzX1oybmtRVWJ4TTBuMmZkR1NSV2UtOTJRY3dmNnFyRkVUdEk4NjNMc1ZCNXA1ZnBfY0M4MDlwMGlCbWRwdlQxTFpaNG1RSl9ya2Ria0JHZjdYb281Wk9YUEhQRXJqM3VtR0E?oc=5"
-      ],
-      "article_group_count": 2,
-      "news_url_count": 6,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -385,6 +342,85 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_saudi:p6",
+        "exact_excerpt": "the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations",
+        "relation": "supports_specific_claim",
+        "reason_nl": "Deze passage ondersteunt de claim over aanvallen door de Houthis op verschillende locaties.",
+        "automatic_match_only": true
+      },
+      "research_status": "potential_primary_text_match_needs_review",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "a18af755d0d52459c9a02bd4",
+      "label_nl": "Claim: US issues fresh security alert for Middle East, warns of possible attacks, flight cancellations - Geo News",
+      "headline_claim_ids": [
+        "f546e64fa35736"
+      ],
+      "headline_claims": [
+        "US issues fresh security alert for Middle East, warns of possible attacks, flight cancellations - Geo News"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLXNlM0RIbGd2dTN1SmJmWF85WmZ1bXBpSkhtX2V4aks2bTk5dXluVG0teDZmWlZvWkNQTzd6SXJiRWRyTjBybW5HSWZpZmZoWkowbFl1N01ZOVFDVEtXZW5aRlBFb3Q2Z0EzMkhmOF9sTGowaUNSNUg1UWpMVHdYTnh3ZU5lWkZOQU02LXpmYnU3YVFsSXhNLURybXIydFFsLS1oVmNyZHlLOUVoNFE5ZWFiQmllb3RvZ29wTGxyVnFxZDRs?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_kuwait:p1",
+        "exact_excerpt": "the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention",
+        "relation": "supports_specific_claim",
+        "reason_nl": "Deze passage bevestigt de onvoorspelbaarheid van de situatie in het Midden-Oosten en de dreiging van escalatie.",
+        "automatic_match_only": true
+      },
+      "research_status": "potential_primary_text_match_needs_review",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "ea2ae0a3f3181e1e20e08fa1",
+      "label_nl": "Claim: Iran Claims Strike on US Patriot System in Kuwait - Sada Elbalad English",
+      "headline_claim_ids": [
+        "8c5caad831e46b",
+        "8e311957a6a0e3",
+        "0e6fa9e2218a0a"
+      ],
+      "headline_claims": [
+        "Iran Claims Strike on US Patriot System in Kuwait - Sada Elbalad English",
+        "Iran says it targeted Patriot missile defense system at Kuwaiti air base - Bol News",
+        "Iran IRGC says it struck US Patriot system at Kuwait airbase"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2SnhCUTRBNHhBMzFJVjBJZzVkMXZfcXh6eHV6X3NKVHg1RXpTOTZ2eFQwRmdlNklPTFhIQjZBZHFCU1h1MGxJd3lsR25wcFFZcVk3djQzLS1GaUZqV1ZlaTVQT25UWFZPZHd3WWZzdWZKaTl4?oc=5",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0lsckVSQUEtUU9tSjlxdHNxWkNLWTRMRkhqRk5wdEVub2dKeFFuVUNNcDF5NWNCaDJuRFlKbEhXb2M1bVVkQmQ5T0JDaEFGa2daUHdTWjlyRjIwRi1haHU5bWFiZm9jX0xDcXo3c2xjUENHa3k1UHZCamZxU3NMdVFpaFJHUlZ5M2dFWVdQWEl5Zw?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NYUZZMXhfeDVMNWtYdjlpbkFUZ3Y1dEJ6Q1A3dTFKWEVScHUzWE9XUmxQMENWR09ncnhkMDQtbHhNakJXLTd0eW9JTzJnVGI2ajZwLVNnMDlJUUp1OUdWMjY3b2NDU0NpeUxfVHlHMA?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSTZpd2NWdDVNR1ZMTm1sVy1qVTVSQzZtOUJNVG5KaW9OaFh5TlE2aGhwcC1LVVNIcG9sMHpVdXZIeGYxNFBJNWVsbjdpOURkeXdpanRoRm05NzdGbWprVS0tRElwV1NkaUtYcHBrYmRMUDVGelZhLXhMV0RPN0Z6cGtuZEhlTklGVEx5cXlydExLaldwLVZF?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3NnUmlkQUNIM2hkMk4wSjFrOXpLSnhIcHNKd1pPQ2FhZ1NQRVg3ZlpfSF80U3ZJeHN0cjBEZkh6RDJjYTBYaTdKWk43VUM2dEdLUGxQX1JYbVlPQkFIWUhRZFE5MmQzMzJQcGt1ckQ5c0JoZGtoMW1WU2VHaUxuYjRVMHR5V1dySHZvYXFEWlBWb1pFekVtZmtPNFdOM1E?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQME5Hc2twRi0wd25YUVJkMXJTM2g0Yk9fanhwa0h1eFdsdUhXcXRENU1Oa0pJZDFNemRqcTJsVzFPTDlJOHdpTWFNMXRiaE9GemhUY0VFUmotVDd2NVlUZlBHRWFFVE96NUJ2Mno3SUxXcldBRGV6T2lUSEZNWUNvWFlvMExMZjBDOWw5dHhEbU9tUkFZclNFUFlPLVRWSDdhdnpkNExvZkdLbFcyVnc?oc=5",
+        "http://www.iranherald.com/news/279517818/iran-irgc-says-it-struck-us-patriot-system-at-kuwait-airbase",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdHhNbGxJTHk1N0VyWUo4WDMtRUZQa1pUcjI5X3VxSG5ZTG42LTFZR0ZlUFl4WGdHeWhmV2UxN2E2b2Ridy1YS2VYUGExMGlxQldZbGwtREM2b1FZWEJkeWQ5UzZfUk5Od2N4M1lMZWkxS0puVllnTTZQMUczOU9NSlE1OHI5czdsT1FSZlJJUFZtN0J5RHdCX1g0Mlh3VnoxaExJN2ZiVkpWYU1H0gGyAUFVX3lxTE1ublFKVUxnblpVVGxnXzVkTDJQUVhwQXdFR2hjRXJVV2xfQnVKUHZaSGZyT0l4UHZVcHFybHE3ZkpiYndya1d1ZjVDSk9SdjIzX1oybmtRVWJ4TTBuMmZkR1NSV2UtOTJRY3dmNnFyRkVUdEk4NjNMc1ZCNXA1ZnBfY0M4MDlwMGlCbWRwdlQxTFpaNG1RSl9ya2Ria0JHZjdYb281Wk9YUEhQRXJqM3VtR0E?oc=5"
+      ],
+      "article_group_count": 3,
+      "news_url_count": 8,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
       "primary_evidence": null,
       "research_status": "no_matching_primary_evidence",
       "verified_event": false,
@@ -443,33 +479,6 @@
       "probability_estimate": null
     },
     {
-      "id": "771fc5997f49d833e993197b",
-      "label_nl": "Claim: Iran says it targeted Patriot missile defense system at Kuwaiti air base - Bol News",
-      "headline_claim_ids": [
-        "8e311957a6a0e3"
-      ],
-      "headline_claims": [
-        "Iran says it targeted Patriot missile defense system at Kuwaiti air base - Bol News"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3NnUmlkQUNIM2hkMk4wSjFrOXpLSnhIcHNKd1pPQ2FhZ1NQRVg3ZlpfSF80U3ZJeHN0cjBEZkh6RDJjYTBYaTdKWk43VUM2dEdLUGxQX1JYbVlPQkFIWUhRZFE5MmQzMzJQcGt1ckQ5c0JoZGtoMW1WU2VHaUxuYjRVMHR5V1dySHZvYXFEWlBWb1pFekVtZmtPNFdOM1E?oc=5",
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQME5Hc2twRi0wd25YUVJkMXJTM2g0Yk9fanhwa0h1eFdsdUhXcXRENU1Oa0pJZDFNemRqcTJsVzFPTDlJOHdpTWFNMXRiaE9GemhUY0VFUmotVDd2NVlUZlBHRWFFVE96NUJ2Mno3SUxXcldBRGV6T2lUSEZNWUNvWFlvMExMZjBDOWw5dHhEbU9tUkFZclNFUFlPLVRWSDdhdnpkNExvZkdLbFcyVnc?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 2,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
       "id": "6555c2ba7aeba4adf6289659",
       "label_nl": "Claim: Strait of Hormuz Tensions Escalate as Iran Seizes Ships, US Maintains Pressure Amid Fragile Diplomacy - DD News",
       "headline_claim_ids": [
@@ -496,16 +505,16 @@
       "probability_estimate": null
     },
     {
-      "id": "a18af755d0d52459c9a02bd4",
-      "label_nl": "Claim: US issues fresh security alert for Middle East, warns of possible attacks, flight cancellations - Geo News",
+      "id": "e2ff65f5b8d37130a16d38ee",
+      "label_nl": "Claim: Fate of Iran Peace Talks Uncertain as Deadline Approaches for End of Ceasefire - EnergyNow.com",
       "headline_claim_ids": [
-        "f546e64fa35736"
+        "286332c8d034bb"
       ],
       "headline_claims": [
-        "US issues fresh security alert for Middle East, warns of possible attacks, flight cancellations - Geo News"
+        "Fate of Iran Peace Talks Uncertain as Deadline Approaches for End of Ceasefire - EnergyNow.com"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLXNlM0RIbGd2dTN1SmJmWF85WmZ1bXBpSkhtX2V4aks2bTk5dXluVG0teDZmWlZvWkNQTzd6SXJiRWRyTjBybW5HSWZpZmZoWkowbFl1N01ZOVFDVEtXZW5aRlBFb3Q2Z0EzMkhmOF9sTGowaUNSNUg1UWpMVHdYTnh3ZU5lWkZOQU02LXpmYnU3YVFsSXhNLURybXIydFFsLS1oVmNyZHlLOUVoNFE5ZWFiQmllb3RvZ29wTGxyVnFxZDRs?oc=5"
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEpINmRJNXZ2SHFfSFd6cXNSX3lZRnJQaTJnY2dHb0JYTWhzSHZKZmU3WHpEM1pXUkdQTGZucWZrVTVVY1NwWFNMblgxQmJoVzB3dWxUZEhxbms5RXNIX1FZb29MMU5vUWI5U21weFp0elJlOXBVTGJ3VzRWV1VJaVdXamhqRk5paXhEenZuem9BYkVYRXFpbUhzbFJQdHJhelZlZTd4QVdlQnRZc0E?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -731,42 +740,16 @@
       "probability_estimate": null
     },
     {
-      "id": "85a3e75c5187bcc77b94d80c",
-      "label_nl": "Claim: تهديدات اضطراب مضيق هرمز لإمدادات النفط والغاز الطبيعي المسال العالمية - IDNFinancials",
+      "id": "6fa4a7b6a437aad0f935fcea",
+      "label_nl": "Claim: استقرار أسعار النفط بعد استبعاد ترامب ضربة وشيكة ضد إيران - مبتدا",
       "headline_claim_ids": [
-        "038b425b267b01"
+        "006d0f965cf61b"
       ],
       "headline_claims": [
-        "تهديدات اضطراب مضيق هرمز لإمدادات النفط والغاز الطبيعي المسال العالمية - IDNFinancials"
+        "استقرار أسعار النفط بعد استبعاد ترامب ضربة وشيكة ضد إيران - مبتدا"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiywRBVV95cUxObF9JV0s0ZGxZWUZ5V1dSc1FkazZKcnlRTVVfQVVlTXlRWmV2Tm12QW4zTEllT3h3NUFUbnY4bHFnWEx5cUVaMXprdEJxcHgwa3pNMG55MTZvMUdBOHdFQ09paWpELXd3S1o4aGVaQmFoNlBEWXNxNmE3SV9uVTFGcEVQOHREMDQyc05BRjVobjRMWGg5ZmZvelNLYVYyeFdrNE9NbE9ESDdEM05zdFVyXzJoVV9TdUNpT212Q0dxV0MzWXBIeV9iSEFwWkpBYXpVR1BvMmNkcl9HejZYaFVQNW1WUFF3WnlWck9razZ2VHpTcEkxZGRhZmYwdldKOElicjJ4TGpoTzlnS2UtVk1rWmM0Y2V4bnI2eGoxNTBTQU9SVXJYUVlBc1lRQlZHd01xQjZiOFEyeUlrQ28tV3BNdmtvd1FRSWRrOE9HMkdPaW9KaXBaVEtKeWFqRVdJMVdIMXgzTlN0V2R5UjhyUVVtQWxFQVlhMzZUUy1qZDdXRUxveXlfQjdxSXFTaUhrMjdkbV9OblRDQm93OEQ4amRRU0lNQXpyUjE1UE1QY2pwd3NqMTlyczFCNG4zT0tkZ3ppeU5QR202RDc0WG8zbDlvUGRrQXVGSHY5cHlmODUxcjZKMFg0ZHRiZEJMdTY5cS1rYjNoOFVMWTdzMEFibGY1VDRYWnBMZERPaURreHpaZm5kYmVFM0FzcWZJQXhBMEVxMW9QSzhnMDFtSFEzazQzSktQdWNNT0lUUkc5SlB5TXVUcTdFRmJTUjVLMA?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "3c6f5637c962c69c88f35fd6",
-      "label_nl": "Claim: White House says Iran 'backed down' to Trump in agreeing to ceasefire - ABC News - Breaking News, Latest News and Videos",
-      "headline_claim_ids": [
-        "fefa0f6c7b69cf"
-      ],
-      "headline_claims": [
-        "White House says Iran 'backed down' to Trump in agreeing to ceasefire - ABC News - Breaking News, Latest News and Videos"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWlFUWUlFZVlBbGNWQkNvWlRkMGNsRlRBQzdIbEN1cWJxSDZVWUI2cVcxdTlGUFFyUW1IeHVWN3RCZFRVdWlld3A5Mkk0bERKYjBUb0xCWGRmcUgyMUVCbFhQUEQ2SW9YNzdBc0FmUVU2eFRLWVZMWmJmSS10NnR5UEZUQnZBY3BPNFBpRldkUHJxaE8zeVFyZkNPZVjSAaIBQVVfeXFMTnVrbFFDcnEzbmxyQ280Qk9STF94YVFzdFBlWWJOWUo2UHB1SGtxZ2ZXX2JndklWZ3dMZ21fVGNUaVZXWkcxYTZMX1JaMVVFMEdXYnd2TlFRamxWQlhvS21pUUN0VF9EN0F6RjlyX0FkU1BkN1ZhQ0o5bUZBbUg5MUxhYW1xNTVhUzVYYjBPMlEtaUJ1R0JqcklRMjFXaHFac1Bn?oc=5"
+        "https://news.google.com/rss/articles/CBMi3gNBVV95cUxQSVgwMkRzX3VhRG96UmhZdVVSZFNfN0RlM1lJbElRbk9KR2JDTTc4T0FLSUFYdHF3ZXRCMEFnQ3dmWFNkX1dRaUtyNUMxUU4zYW8yQVA3WkRKS0hWOGlqQ0RVcW95N3F4WHZvQ05oQ2h3ZGRGSE1icTZVZFdtR05VUy1ENzBQeWlaMkRPYjlOU0poUmgwbEFWeV9GUHBsTGNOWWlUVWt3MTdwOFlmSGpaVGVRaFZ1bkg4MEdTclFrcjBFNXVyYW1mbXBsR1dHanktSHRRRHNLUEFqeU5hQ0RiOGpMTjJodEVVeXRFQ2hPNzhWU05qa2Z5ZTFnUjVFUXM4SjB0NE84U0U2LVd1NUdvTVczWjc2UXMwZ3BGYlRBOEhfNGRFbktoV0xSRUZVTWg4bE1takN1M1U0SUZ5YzQ4QXpReEpCUkVHZEFaRXBLMmpaYlYzTWhHZjd6OV9FWFBYcXlBT2FYMUdrV0hobkcycGx0XzFlWDQwaER2WUp5eDN0MERKem80LS1Pd1VNdWk2a2g2NGF1LUpfN2lSOEN1Qjl0ZXE0TVBIQXk2SlRUSmxXLV8xODNoTTg1eTgyaEljV1JTdWRYd09pWExHSnZSclh1QVpCVHltZWtad0JR?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -862,16 +845,16 @@
       "probability_estimate": null
     },
     {
-      "id": "df9624a0f26ccc55683fe08c",
-      "label_nl": "Claim: Pakistan, Saudi Arabia discuss convening Makkah pact meeting amid Houthi attacks - Geo News",
+      "id": "85a3e75c5187bcc77b94d80c",
+      "label_nl": "Claim: تهديدات اضطراب مضيق هرمز لإمدادات النفط والغاز الطبيعي المسال العالمية - IDNFinancials",
       "headline_claim_ids": [
-        "cb21ef2f42dd4e"
+        "038b425b267b01"
       ],
       "headline_claims": [
-        "Pakistan, Saudi Arabia discuss convening Makkah pact meeting amid Houthi attacks - Geo News"
+        "تهديدات اضطراب مضيق هرمز لإمدادات النفط والغاز الطبيعي المسال العالمية - IDNFinancials"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLS1CQ0V4TmJyTTNqMy1nS2tsdVNGSHVvLVg3LWkxaVpYZDhDdkJTOWxfaE9mcHVxaXlLaVJ3aXVsRWl4WGRoNGVWWXcxNmh1XzdyLThvM2tkdG5TUE1iOEpKS2l3ZnNIa3ZNcFdhU3lieUhtSC0wOHdsUy1fUnNtZzFhMXZtSU1NRnhPZmJ5ZXhYNXRYSXlZMFZVNHZ2aUtGeDdiRU4xd2lONjRhaF92Ykd3?oc=5"
+        "https://news.google.com/rss/articles/CBMiywRBVV95cUxObF9JV0s0ZGxZWUZ5V1dSc1FkazZKcnlRTVVfQVVlTXlRWmV2Tm12QW4zTEllT3h3NUFUbnY4bHFnWEx5cUVaMXprdEJxcHgwa3pNMG55MTZvMUdBOHdFQ09paWpELXd3S1o4aGVaQmFoNlBEWXNxNmE3SV9uVTFGcEVQOHREMDQyc05BRjVobjRMWGg5ZmZvelNLYVYyeFdrNE9NbE9ESDdEM05zdFVyXzJoVV9TdUNpT212Q0dxV0MzWXBIeV9iSEFwWkpBYXpVR1BvMmNkcl9HejZYaFVQNW1WUFF3WnlWck9razZ2VHpTcEkxZGRhZmYwdldKOElicjJ4TGpoTzlnS2UtVk1rWmM0Y2V4bnI2eGoxNTBTQU9SVXJYUVlBc1lRQlZHd01xQjZiOFEyeUlrQ28tV3BNdmtvd1FRSWRrOE9HMkdPaW9KaXBaVEtKeWFqRVdJMVdIMXgzTlN0V2R5UjhyUVVtQWxFQVlhMzZUUy1qZDdXRUxveXlfQjdxSXFTaUhrMjdkbV9OblRDQm93OEQ4amRRU0lNQXpyUjE1UE1QY2pwd3NqMTlyczFCNG4zT0tkZ3ppeU5QR202RDc0WG8zbDlvUGRrQXVGSHY5cHlmODUxcjZKMFg0ZHRiZEJMdTY5cS1rYjNoOFVMWTdzMEFibGY1VDRYWnBMZERPaURreHpaZm5kYmVFM0FzcWZJQXhBMEVxMW9QSzhnMDFtSFEzazQzSktQdWNNT0lUUkc5SlB5TXVUcTdFRmJTUjVLMA?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -898,8 +881,8 @@
       "total_tokens": 24803
     },
     "2026-12-25": {
-      "requests": 3,
-      "total_tokens": 8019
+      "requests": 6,
+      "total_tokens": 16192
     }
   }
 }
