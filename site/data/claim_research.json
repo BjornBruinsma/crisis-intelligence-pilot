@@ -1,124 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-25T22:57:26.323891Z",
+  "last_attempt_utc": "2026-12-26T05:56:22.106794Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 22,
-  "active_checked": 11,
+  "active_total": 20,
+  "active_checked": 8,
   "direct_matches": 0,
   "contradictions": 0,
-  "requests_today": 9,
-  "model_requests_today": 3,
+  "requests_today": 3,
+  "model_requests_today": 1,
   "records": {
-    "21412be4bae6310ed3d13714": {
-      "event_id": "21412be4bae6310ed3d13714",
-      "checked_at": "2026-12-04T20:53:10.440944Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "Geen relevante officiële teksten gevonden die de claim over Iran's bedreigingen ondersteunen of weerleggen.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/universal-credit",
-          "title": "Universal Credit: What Universal Credit is - GOV.UK\nGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "You’ll stop getting these benefits when you or your partner claim Universal Credit. If you or your partner gets Pension Credit, this will also stop if one of you claims Universal Credit."
-        },
-        {
-          "url": "https://www.gov.uk/evisa",
-          "title": "eVisas: access and use your online immigration status: What an eVisa is - GOV.UK\nGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "You’ll usually be able to access your eVisa straight away if it has been linked to your UKVI account, but it can take up to 24 hours."
-        }
-      ]
-    },
-    "178c683f82f9d60748c4b4c5": {
-      "event_id": "178c683f82f9d60748c4b4c5",
-      "checked_at": "2026-12-05T07:48:42.005430Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
-          "original_document_title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
-          "source_date": null,
-          "retrieved_at": "2026-12-05T07:48:32.530777Z",
-          "exact_quote": "IMO has verified more than 130 attacks on internationally-trading commercial vessels in the Strait of Hormuz since 28 February 2026.",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "Niet voldoende specifiek: De officiële publicatiedatum ontbreekt voor deze specifieke gebeurtenisclaim.",
-          "claim_validated_as_fact": false,
-          "specificity_check": "downgraded"
-        }
-      ],
-      "summary_nl": "Gerelateerd officieel materiaal gevonden, maar geen specifieke bevestiging van deze nieuwsclaim.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-Secretary-General-calls-for-enforcement-of-maritime-rules.aspx",
-          "title": "IMO Secretary-General calls on States to enforce maritime rules in the Strait of Hormuz",
-          "source_publication_date": null,
-          "text_excerpt": "​IMO has verified more than 130 attacks on internationally-trading commercial vessels in the Strait of Hormuz since 28 February 2026. At least 25 seafarers have lost their lives, with others missing or injured."
-        },
-        {
-          "url": "https://www.gov.uk/government/publications/countering-drone-threats-to-shipping",
-          "title": "Countering drone threats to shipping - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Countering drone threats to shipping"
-        }
-      ]
-    },
-    "5bad0690f3963a61b6428001": {
-      "event_id": "5bad0690f3963a61b6428001",
-      "checked_at": "2026-12-05T07:48:42.005453Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim over mijnaanvallen op tankers door Iran ondersteunen.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/pakistan",
-          "title": "Pakistan travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Reports, analysis and official statistics"
-        },
-        {
-          "url": "https://www.gov.uk/sign-in-universal-credit",
-          "title": "Sign in to your Universal Credit account - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Reports, analysis and official statistics"
-        }
-      ]
-    },
     "4c6a0c7d810563d400213979": {
       "event_id": "4c6a0c7d810563d400213979",
       "checked_at": "2026-12-05T07:48:42.005459Z",
@@ -3893,14 +3784,144 @@
           "text_excerpt": "King Khalid International Airport was struck by a missile on 10 October 2026, killing 14 people and injuring over 300. The airport continues to be targeted and remains at risk of further attacks. Disruption and cancellations to flights are very likel"
         }
       ]
+    },
+    "f2d91c804873fd6ee33bd55e": {
+      "event_id": "f2d91c804873fd6ee33bd55e",
+      "checked_at": "2026-12-26T05:56:22.106691Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "original_document_title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-26T05:56:08.918601Z",
+          "exact_quote": "the risk of sudden escalation is high.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "De passage verwijst naar de onvoorspelbaarheid in de regio, maar ondersteunt niet specifiek de claim over waarschuwingen voor aanvallen op Amerikanen.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De documenten wijzen op een onvoorspelbare situatie in het Midden-Oosten en de intenties van Iran, maar bevatten geen directe waarschuwingen voor aanvallen op Amerikanen.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 4,
+      "search_errors": [
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/pakistan",
+          "title": "Pakistan travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "British nationals in, or planning to travel through, the Middle East should be prepared for possible flight cancellations, airspace closures, and travel disruptions."
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "In addition to the threat from Houthi attacks, the wider context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associat"
+        }
+      ]
+    },
+    "163a7513b05059df5eb89259": {
+      "event_id": "163a7513b05059df5eb89259",
+      "checked_at": "2026-12-26T05:56:22.106714Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "De documenten bieden geen relevante informatie over de claim van een aanval op het Amerikaanse Patriot-systeem in Koeweit.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+          "title": "Kuwait travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Travelling to or transiting through Kuwait"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/iran-country-policy-and-information-notes",
+          "title": "Iran: country policy and information notes - GOV.UKGOV.UK",
+          "source_publication_date": "2026-10-21T13:43:42Z",
+          "text_excerpt": "Refugee, asylum and human rights claims"
+        }
+      ]
+    },
+    "9b156557ee95cc1aab226a94": {
+      "event_id": "9b156557ee95cc1aab226a94",
+      "checked_at": "2026-12-26T05:56:22.106726Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+          "original_document_title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-26T05:56:13.280314Z",
+          "exact_quote": "the risk of sudden escalation is high.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "De passage verwijst naar de onvoorspelbaarheid in de regio, maar ondersteunt niet specifiek de claim over aanvallen op tankers.",
+          "claim_validated_as_fact": false
+        },
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "original_document_title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-26T05:56:13.589576Z",
+          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "De passage vermeldt de intenties van Iran, maar bevestigt niet specifiek een aanval op een tanker.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De documenten wijzen op een onvoorspelbare situatie en de intenties van Iran, maar bevatten geen directe bevestiging van een aanval op een tanker.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 4,
+      "search_errors": [
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+          "title": "United Arab Emirates travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "In addition to the threat from Houthi attacks, the wider context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associat"
+        }
+      ]
     }
   },
   "usage_by_day": {
-    "2026-12-23": {
-      "claims_checked": 9,
-      "model_requests": 3,
-      "model_tokens": 4888
-    },
     "2026-12-24": {
       "claims_checked": 9,
       "model_requests": 3,
@@ -3910,6 +3931,11 @@
       "claims_checked": 9,
       "model_requests": 3,
       "model_tokens": 4821
+    },
+    "2026-12-26": {
+      "claims_checked": 3,
+      "model_requests": 1,
+      "model_tokens": 1851
     }
   },
   "last_error": null
