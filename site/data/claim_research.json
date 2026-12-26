@@ -1,58 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-26T05:56:22.106794Z",
+  "last_attempt_utc": "2026-12-26T13:05:58.428137Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 20,
-  "active_checked": 8,
+  "active_total": 21,
+  "active_checked": 10,
   "direct_matches": 0,
   "contradictions": 0,
-  "requests_today": 3,
-  "model_requests_today": 1,
+  "requests_today": 6,
+  "model_requests_today": 2,
   "records": {
-    "4c6a0c7d810563d400213979": {
-      "event_id": "4c6a0c7d810563d400213979",
-      "checked_at": "2026-12-05T07:48:42.005459Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-          "original_document_title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-12-05T07:48:35.832101Z",
-          "exact_quote": "Since 13 July, the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia.",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt aanvallen door de Houthis in Saudi-Arabië, maar bevestigt niet specifiek de claim over de dood van een Nepalese werknemer.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De tekst vermeldt aanvallen door de Houthis in Saudi-Arabië, maar biedt geen specifieke bevestiging van de claim over de doden.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 1,
-      "official_link_candidates": 6,
-      "search_errors": [
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Since 13 July, the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia. There is a heightened threat against airports, Saudi military and defence buildings, military bases, ports and energ"
-        }
-      ]
-    },
     "12b3cd1817b82846ec859564": {
       "event_id": "12b3cd1817b82846ec859564",
       "checked_at": "2026-12-05T20:32:10.853125Z",
@@ -3364,7 +3321,7 @@
     },
     "08e26d60b00516cd9fbb91e5": {
       "event_id": "08e26d60b00516cd9fbb91e5",
-      "checked_at": "2026-12-23T22:58:20.289062Z",
+      "checked_at": "2026-12-26T13:05:58.428107Z",
       "version": "official-original-document-v1",
       "research_status": "related_official_material",
       "verified_event": false,
@@ -3373,15 +3330,15 @@
           "source_url": "https://www.gov.uk/foreign-travel-advice/iraq",
           "original_document_title": "Iraq travel advice - GOV.UKGOV.UK",
           "source_date": null,
-          "retrieved_at": "2026-12-23T22:58:12.763079Z",
+          "retrieved_at": "2026-12-26T13:05:51.625564Z",
           "exact_quote": "Within 5km of areas that border Iran in Wasit, Maysan and Basra provinces",
           "relation": "related_only",
           "older_document_than_claim": false,
-          "reason_nl": "De passage verwijst naar de nabijheid van Basra tot Iran, maar ondersteunt de claim van een aanval op een olietanker niet.",
+          "reason_nl": "Deze passage verwijst naar de nabijheid van gebieden aan de grens met Iran, maar bevestigt niet specifiek de aanval op een olietanker.",
           "claim_validated_as_fact": false
         }
       ],
-      "summary_nl": "Er zijn geen officiële teksten gevonden die de claim over een aanval op een olietanker bij Basra ondersteunen of tegenspreken.",
+      "summary_nl": "De gevonden tekst verwijst naar gebieden nabij de grens met Iran, maar biedt geen bevestiging van de aanval op een olietanker bij de haven van Basra.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3642,12 +3599,12 @@
     },
     "a18af755d0d52459c9a02bd4": {
       "event_id": "a18af755d0d52459c9a02bd4",
-      "checked_at": "2026-12-24T22:57:28.142648Z",
+      "checked_at": "2026-12-26T13:05:58.428102Z",
       "version": "official-original-document-v1",
       "research_status": "documents_found_unassessed",
       "verified_event": false,
       "official_matches": [],
-      "summary_nl": "Er zijn geen relevante passages gevonden die de claim over een nieuwe veiligheidswaarschuwing van de VS voor het Midden-Oosten ondersteunen.",
+      "summary_nl": "De gevonden tekst betreft een uitleg over de noodwaarschuwingsdienst en bevat geen relevante informatie over de veiligheidswaarschuwing voor mogelijke aanvallen.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3919,6 +3876,50 @@
           "text_excerpt": "In addition to the threat from Houthi attacks, the wider context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associat"
         }
       ]
+    },
+    "e478c59f647469fecb9fa829": {
+      "event_id": "e478c59f647469fecb9fa829",
+      "checked_at": "2026-12-26T13:05:58.428076Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey",
+          "original_document_title": "Turkey travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-26T13:05:49.068553Z",
+          "exact_quote": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "Deze passage verwijst naar de onvoorspelbaarheid in het Midden-Oosten, maar biedt geen specifieke bevestiging van de schade aan olie-tankers.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De gevonden tekst benadrukt de onvoorspelbaarheid in het Midden-Oosten, maar biedt geen specifieke details over de schade aan olie-tankers in Irak.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/government/publications/iraq-country-policy-and-information-notes",
+          "title": "Iraq: country policy and information notes - GOV.UKGOV.UK",
+          "source_publication_date": "2026-10-06T12:20:04Z",
+          "text_excerpt": "Country bulletin: internal relocation, civil documentation and returns (update following setting aside of country guidance), Iraq, July 2026 (accessible)"
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/turkey",
+          "title": "Turkey travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
+        }
+      ]
     }
   },
   "usage_by_day": {
@@ -3933,9 +3934,9 @@
       "model_tokens": 4821
     },
     "2026-12-26": {
-      "claims_checked": 3,
-      "model_requests": 1,
-      "model_tokens": 1851
+      "claims_checked": 6,
+      "model_requests": 2,
+      "model_tokens": 3721
     }
   },
   "last_error": null

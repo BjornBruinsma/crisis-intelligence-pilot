@@ -1,6 +1,6 @@
 {
   "description": "AI classification based on unverified headlines only; NOT event verification or risk scoring",
-  "last_attempt_utc": "2026-12-26T05:55:14.894884Z",
+  "last_attempt_utc": "2026-12-26T13:05:18.628242Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "prompt_version": "headline-evaluation-v1",
@@ -15399,6 +15399,86 @@
       "model": "gpt-4o-mini",
       "prompt_version": "headline-evaluation-v1",
       "assessed_at": "2026-12-26T05:55:13.894712Z"
+    },
+    "3bd031f05125f6": {
+      "id": "3bd031f05125f6",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "neutral",
+      "kind": "event_claim",
+      "summary_nl": "Er zijn momenteel geen serieuze gesprekken over een staakt-het-vuren tussen de VS en Iran, volgens een hoge diplomaat.",
+      "claimed_event_nl": "Geen serieuze VS-Iran staakt-het-vuren gesprekken aan de gang.",
+      "reason_nl": "Dit is relevant omdat het de huidige diplomatieke situatie tussen de VS en Iran weerspiegelt.",
+      "limitations_nl": "De informatie is afkomstig van niet-geverifieerde bronnen.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-26T13:05:17.627997Z"
+    },
+    "eeded536239175": {
+      "id": "eeded536239175",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Irak heeft meer dan $700 miljoen aan schade geleden door aanvallen op olietankers.",
+      "claimed_event_nl": "Irak lijdt schade van meer dan $700 miljoen door aanvallen op olietankers.",
+      "reason_nl": "Dit is relevant vanwege de impact op de oliehandel en de regionale stabiliteit.",
+      "limitations_nl": "De claim is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-26T13:05:17.628026Z"
+    },
+    "d248e906d9b953": {
+      "id": "d248e906d9b953",
+      "relevance": "unclear",
+      "importance": "medium",
+      "direction": "mixed",
+      "kind": "event_claim",
+      "summary_nl": "Er zijn aanvallen geweest in Gaza en Saoedi-Arabië, maar de context is onduidelijk.",
+      "claimed_event_nl": "Aanvallen treffen Gaza en Saoedi-Arabië.",
+      "reason_nl": "Dit kan relevant zijn voor de regionale veiligheid, maar de details zijn niet duidelijk.",
+      "limitations_nl": "De bron biedt geen specifieke informatie over de gevolgen of context.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-26T13:05:17.628031Z"
+    },
+    "d88ba483bd7ea2": {
+      "id": "d88ba483bd7ea2",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "neutral",
+      "kind": "event_claim",
+      "summary_nl": "Iran meldt dat er momenteel geen serieuze staakt-het-vuren gesprekken met de VS plaatsvinden.",
+      "claimed_event_nl": "Iran zegt dat er geen serieuze staakt-het-vuren gesprekken met de VS zijn.",
+      "reason_nl": "Dit is relevant voor de diplomatieke betrekkingen tussen Iran en de VS.",
+      "limitations_nl": "De informatie is afkomstig van niet-geverifieerde bronnen.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-26T13:05:17.628034Z"
+    },
+    "0d490dcde5ffba": {
+      "id": "0d490dcde5ffba",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "neutral",
+      "kind": "event_claim",
+      "summary_nl": "De Iraanse minister van Buitenlandse Zaken bevestigt dat er geen serieuze gesprekken over een staakt-het-vuren met de VS zijn.",
+      "claimed_event_nl": "Iran's minister van Buitenlandse Zaken zegt dat er geen serieuze VS staakt-het-vuren gesprekken zijn.",
+      "reason_nl": "Dit is relevant voor de huidige diplomatieke situatie tussen de VS en Iran.",
+      "limitations_nl": "De claim is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-26T13:05:17.628037Z"
     }
   },
   "usage_by_day": {
@@ -15411,8 +15491,8 @@
       "total_tokens": 2824
     },
     "2026-12-26": {
-      "requests": 1,
-      "total_tokens": 1535
+      "requests": 2,
+      "total_tokens": 3179
     }
   }
 }
