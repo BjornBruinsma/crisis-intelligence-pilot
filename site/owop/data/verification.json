@@ -1,33 +1,95 @@
 {
-  "generated_at": "2026-12-25T23:39:40.110798Z",
+  "generated_at": "2026-12-26T07:54:45.646748Z",
   "search_model": "gpt-5-search-api",
   "responses_search_model": "gpt-6-luna",
   "verify_model": "gpt-4o-mini",
   "ai_configured": true,
-  "candidate_count": 1,
+  "candidate_count": 5,
   "recommendation_counts": {
-    "reserve": 1
+    "publish": 3,
+    "reserve": 2
   },
   "stories": [
     {
-      "id": "c94bf2e2d58d28",
+      "id": "39d11640e6743d",
       "editorial_score": 80,
+      "editorial_decision": "publish",
+      "search_backend": "chat_completions_search",
+      "search_model": "gpt-5-search-api",
+      "research_notes": "Here is a factual note on what has been reported about renewable energy capacity growth in India, with concrete outcomes (completed/commissioned capacity), based on both official and independent sources:\n\n---\n\n## Key Findings from Official Source (Government of India)\n\nFrom the Indian Ministry of New & Renewable Energy (MNRE) year-end review published **December 25, 2026**:\n\n- As of **November 30, 2026**, India had installed **309.70 GW** of renewable energy capacity (this includes solar, wind, small hydro, large hydro, and bio power). ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353070&lang=1&reg=3&utm_source=openai))  \n- The total **non-fossil fuel-based installed capacity** (renewables + nuclear) stood at **318.48 GW**, which was about **55.9%** of India’s total electricity installed capacity of **569.35 GW**. ([ddindia.co.in](https://ddindia.co.in/2026/12/new-renewable-capacity-reaches-309-70-gw-in-2026/?utm_source=openai))  \n- For the period January–November 2026, India added **51.69 GW** of new renewable energy capacity. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165&lang=2&reg=48&utm_source=openai))  \n  - Solar energy added **44.73 GW**, bringing solar’s total installed capacity to **180.54 GW**. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165&lang=2&reg=48&utm_source=openai))  \n  - Wind energy added **5.26 GW**, bringing its capacity to **59.77 GW**. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165&lang=2&reg=48&utm_source=openai))  \n\nThese figures represent *completed and commissioned* generation capacity—capacity that is installed and contributing (or able to contribute) to India’s grid as of the reporting date.\n\n---\n\n## Independent Reporting & Corroboration\n\nMultiple independent media outlets confirm and reinforce these official figures:\n\n- *Business Standard* reported that India’s renewable capacity addition through November 2026 was **51.69 GW**, a new annual record, with solar and wind contributing **44.73 GW** and **5.26 GW**, respectively. ([business-standard.com](https://www.business-standard.com/amp/economy/news/india-s-re-capacity-addition-hits-52-gw-in-2026-solar-accounts-for-45-gw-126122500542_1.html?utm_source=openai))  \n- *DD India* and *Economic Times (Manufacturing)* both reported that the total renewable energy capacity had reached **309.70 GW**, up by about **22%** vs November 2025. ([manufacturing.economictimes.indiatimes.com](https://manufacturing.economictimes.indiatimes.com/amp/news/energy/india-records-highest-ever-renewable-energy-capacity-in-november-solar-leads-growth/137042422?utm_source=openai))  \n- *IANS* likewise reported that non-fossil capacity had crossed **300 GW** in July 2026 and reached **318.48 GW** by November. ([ianslive.in](https://ianslive.in/ians-year-ender-india-now-stands-3rd-globally-in-overall-renewable-energy-capacity--20261225114538?utm_source=openai))  \n\n---\n\n## Distinguishing Measured Outcome from Policy Plans\n\nWhat’s established vs what's planned:\n\n- **Measured/completed outcome**: The installation of 309.70 GW renewable capacity and 318.48 GW non-fossil capacity, as of 30 November 2026, with annual additions in 2026 (up to that date) of 51.69 GW renewables. These are actual, operational or commissioned figures. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353070&lang=1&reg=3&utm_source=openai))  \n- **Other figures/plans**: India’s goal of achieving **500 GW** non-fossil energy installed capacity by **2030**, and some pipeline capacity (projects under implementation or tendered). ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165&lang=2&reg=48&utm_source=openai))  \n\n---\n\n## Summary\n\n- India has seen **significant and measurable growth** in its renewable energy capacity: +51.69 GW added between January–November 2026, compared to ~44.6 GW in the same period in 2025.  \n- Solar energy led the growth, with +44.73 GW added; wind contributed +5.26 GW.  \n- By **30 November 2026**, renewable capacity was **309.70 GW**; non-fossil power (including nuclear) was **318.48 GW**, making up ~56% of total installed electricity capacity.  \n- These outcomes show real, completed progress—not just announcements or pledges.\n\n---\n\nIf you like, I can also dig up how renewable energy *generation* (not just capacity) has changed, or its impact on emissions or energy prices.",
+      "citations": [
+        {
+          "title": "Press Release Page | Press Information Bureau",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353070&lang=1&reg=3&utm_source=openai"
+        },
+        {
+          "title": "New & Renewable Energy Ministry year-end review 2026: India crosses 300 GW non-fossil energy capacity milestone; renewable capacity reaches 309.70 GW in 2026 - DD India",
+          "url": "https://ddindia.co.in/2026/12/new-renewable-capacity-reaches-309-70-gw-in-2026/?utm_source=openai"
+        },
+        {
+          "title": "Press Release Page | Press Information Bureau",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165&lang=2&reg=48&utm_source=openai"
+        },
+        {
+          "title": "India's RE capacity addition hits 52 GW in 2026, solar accounts for 45 GW | Economy & Policy News - Business Standard",
+          "url": "https://www.business-standard.com/amp/economy/news/india-s-re-capacity-addition-hits-52-gw-in-2026-solar-accounts-for-45-gw-126122500542_1.html?utm_source=openai"
+        },
+        {
+          "title": "India Renewable Energy Capacity Hits Record 309.70 GW in November 2026, Led by Solar, ETManufacturing",
+          "url": "https://manufacturing.economictimes.indiatimes.com/amp/news/energy/india-records-highest-ever-renewable-energy-capacity-in-november-solar-leads-growth/137042422?utm_source=openai"
+        },
+        {
+          "title": "IANS Year Ender: India crosses 300 GW milestone, now 3rd globally in overall RE capacity",
+          "url": "https://ianslive.in/ians-year-ender-india-now-stands-3rd-globally-in-overall-renewable-energy-capacity--20261225114538?utm_source=openai"
+        }
+      ],
+      "fallback_error": "",
+      "search_error": "",
+      "support": "supported",
+      "outcome_status": "completed",
+      "evidence_quality": "high",
+      "independence": "multiple_independent",
+      "significance": "high",
+      "verified_headline": "India Achieves 309.70 GW Renewable Energy Capacity by November 2026",
+      "verified_summary": "As of November 30, 2026, India installed 309.70 GW of renewable energy capacity, with 51.69 GW added in 2026 alone. This includes significant contributions from solar and wind energy.",
+      "verification_note": "The evidence shows completed and operational renewable energy capacity growth in India, corroborated by multiple independent sources.",
+      "publish_recommendation": "publish"
+    },
+    {
+      "id": "235b7ca7781a29",
+      "editorial_score": 85,
       "editorial_decision": "reserve",
       "search_backend": "chat_completions_search",
       "search_model": "gpt-5-search-api",
-      "research_notes": "Here is a factual research note on the claim “Liquid biopsy predicts cancer advancement months earlier,” based on primary and independent reporting:\n\n---\n\n## What the Study Actually Did\n\n- A recent study (published in *Cancer Medicine*) led by Fabiana Bettoni at Hospital Sírio-Libanês, Brazil, with collaborators including The Institute of Cancer Research (UK), followed 48 patients with **metastatic cancer** over routine hospital visits (blood samples collected between 2016–2021) to test whether liquid biopsy (specifically detection of circulating tumour DNA, ctDNA, via digital PCR and occasionally sequencing) can detect treatment resistance or disease progression *before* what’s seen on imaging. ([ecancer.org](https://ecancer.org/en/news/29414-liquid-biopsy-predicts-cancer-progression-months-before-imaging-tests?utm_source=openai))\n\n- Patients included **42 with non-small cell lung cancer (NSCLC)**, and **6 with hormone receptor-positive, HER2-negative breast cancer**. ([ecancer.org](https://ecancer.org/en/news/29414-liquid-biopsy-predicts-cancer-progression-months-before-imaging-tests?utm_source=openai))\n\n---\n\n## Key Measured Outcomes\n\n- In NSCLC patients:\n\n  • A well-known resistance mutation, **EGFR T790M**, was detected in the blood a mean of **167 days** (about 5-6 months) *before* imaging confirmed disease progression in some patients. ([ecancer.org](https://ecancer.org/en/news/29414-liquid-biopsy-predicts-cancer-progression-months-before-imaging-tests?utm_source=openai))\n\n  • For eleven patients who started **osimertinib** (a drug targeting EGFR mutations), **9 out of 11** had no detectable EGFR T790M mutation in their blood after a mean of **38 days** of treatment; this disappearance was later confirmed by imaging. ([ecancer.org](https://ecancer.org/en/news/29414-liquid-biopsy-predicts-cancer-progression-months-before-imaging-tests?utm_source=openai))\n\n- In hormone-sensitive (HR⁺ HER2⁻) breast cancer:\n\n  • In **3 of the 6 patients**, mutations in the gene **ESR1** emerged and were detectable in ctDNA. These changes provided signs of resistance up to **nine months** before imaging-based confirmation of disease progression. ([ecancer.org](https://ecancer.org/en/news/29414-liquid-biopsy-predicts-cancer-progression-months-before-imaging-tests?utm_source=openai))\n\n---\n\n## What Remains Unproven or Not Measured\n\n- The study **did not assess whether acting on early liquid biopsy signals (i.e. changing treatment earlier based on ctDNA findings) improves overall survival** or long-term outcomes. ([ecancer.org](https://ecancer.org/en/news/29414-liquid-biopsy-predicts-cancer-progression-months-before-imaging-tests?utm_source=openai))\n\n- The breast cancer subgroup was very small (only 6 patients), which limits generalizability. ([ecancer.org](https://ecancer.org/en/news/29414-liquid-biopsy-predicts-cancer-progression-months-before-imaging-tests?utm_source=openai))\n\n---\n\n## Other Independent Evidence Supporting Similar Findings\n\n- A study in metastatic esophagogastric cancer found that increases in ctDNA (“molecular progression”) preceded imaging-detected progression by a median of **65 days**. ([pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/39764133/?utm_source=openai))\n\n- In intrahepatic cholangiocarcinoma (iCCA), another study showed biomarkers (such as fragment abundance fraction and tumour fraction) increasing about **3 months** before imaging-confirmed progression; one patient showed elevated markers **8.4 months** prior. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11443220/?utm_source=openai))\n\n---\n\n## Independent and Original Source Comparison\n\n- The **primary source** for the Bettoni et al. liquid biopsy study is the peer-reviewed journal *Cancer Medicine*. ([ecancer.org](https://ecancer.org/en/news/29414-liquid-biopsy-predicts-cancer-progression-months-before-imaging-tests?utm_source=openai))\n\n- Independent media outlets (like *ecancer*) reported the findings based closely on that publication; these reports appear to largely mirror the original work rather than introducing new unverified claims. ([ecancer.org](https://ecancer.org/en/news/29414-liquid-biopsy-predicts-cancer-progression-months-before-imaging-tests?utm_source=openai))\n\n---\n\n## Summary\n\n- It is **factually accurate** that a recent study demonstrated that liquid biopsy (ctDNA detection) can identify markers of treatment resistance or disease progression in metastatic lung and hormone-sensitive breast cancer **months** earlier than imaging—approximately **5 months** earlier in lung cancer cases, and **up to 9 months** in some breast cancer cases. ([ecancer.org](https://ecancer.org/en/news/29414-liquid-biopsy-predicts-cancer-progression-months-before-imaging-tests?utm_source=openai))\n\n- These are measured outcomes—not just pledges or proposals—and come from follow-up over several months to years, with comparison against regularly scheduled imaging. ([ecancer.org](https://ecancer.org/en/news/29414-liquid-biopsy-predicts-cancer-progression-months-before-imaging-tests?utm_source=openai))\n\n- But important caveats: small sample size in breast cancer subset; no evidence yet that treatment decisions based on these early signals change survival; and generalizability remains to be confirmed.\n\n---\n\nIf you like, I can also look up critiques of the study or what clinicians say about integrating such liquid biopsy monitoring into standard care.",
+      "research_notes": "Here’s what I found in researching the claim that “renewable energy advancements impact Ca Mau’s marine economy.” The summary below is drawn from multiple Vietnamese government statements and independent news reporting. Some of what's claimed are still planned or committed projects, not yet completed outcomes. I organize by what has *occurred*, what is *in progress*, and what are *plans/ambitions*, to make clear what is measured vs projected.\n\n---\n\n## What has been **measured / completed / underway**\n\n1. **Current Seafood Output & Marine Economy Growth**\n   - Ca Mau’s *total seafood output* reached over **1.26 million tonnes** in recent years; shrimp farming has expanded to over **435,000 hectares**. ([vietnamnews.vn](https://vietnamnews.vn/economy/1782773/marine-economy-drives-growth-in-southernmost-province.html?utm_source=openai))  \n   - In 2025, *seafood exports* from Ca Mau exceeded **US$2.4 billion**. ([vietnamnews.vn](https://vietnamnews.vn/economy/1782773/marine-economy-drives-growth-in-southernmost-province.html?utm_source=openai))  \n   - Marine tourism: in 2025, the province had around **4.7 million tourists** to coastal areas; revenue from marine tourism reached about **VND 4.56 trillion** (~US$175 million) that year. ([vietnamnews.vn](https://vietnamnews.vn/economy/1782773/marine-economy-drives-growth-in-southernmost-province.html?utm_source=openai))  \n   - Living standards have improved: per capita income for Ca Mau rose from VND 34 million (~US$1,320) in 2018 to VND 65 million (~US$2,500) in 2025. ([vietnamnews.vn](https://vietnamnews.vn/economy/1782773/marine-economy-drives-growth-in-southernmost-province.html?utm_source=openai))  \n\n2. **Renewable Energy Projects Under Way / Starting Construction**\n   - A nearly **US$95 million** (VND ~2.5 trillion) wind power plant (Japan–Bac Lieu Energy JSC) is under construction in Dong Hai Commune. Capacity is 50 MW; expected completion by December 31, 2027. ([news.tuoitre.vn](https://news.tuoitre.vn/vietnams-ca-mau-begins-construction-of-nearly-95mn-wind-power-plant-103260621101022764.htm?utm_source=openai))  \n   - Another approved project: the Ngoc Hien–Tam Giang Tay wind power project (12 turbines × ~8.5 MW each) with total investment ~US$154.7 million. Scheduled to complete within **36 months** of the investment policy approval. ([vietnam.vnanet.vn](https://vietnam.vnanet.vn/english/tin-tuc/ca-mau-approves-wind-power-project-worth-nearly-1547-million-usd-474369.html?utm_source=openai))  \n\n3. **Statistical Outcomes & Resource Mobilization**\n   - As of mid-2026, Ca Mau had attracted **26 wind power projects** plus one gas power project, with a combined registered capacity ~**4,650 MW** and investment capital exceeding **VND 170 trillion** (~US$6.5 billion). ([vietnamnews.vn](https://vietnamnews.vn/economy/1782773/marine-economy-drives-growth-in-southernmost-province.html?utm_source=openai))  \n   - In 2026, construction began on **10 wind power projects** totaling **694 MW**. An additional **3 projects**, **201 MW**, have been mostly completed (pending certification and connection) and are nearing commercial operation. ([bnews.vn](https://bnews.vn/nang-luong-tai-tao-dong-luc-dua-kinh-te-bien-ca-mau-but-pha/468724.html?utm_source=openai))  \n\n---\n\n## What are **plans, targets, and ambitions**\n\n1. **Potential Capacity & Strategic Role**\n   - Technical potential estimates: over **25,000 MW** of wind power (both offshore & nearshore) in Ca Mau; and solar potential over **11,500 MW**. ([en.vietnamplus.vn](https://en.vietnamplus.vn/ca-mau-aims-to-become-regional-hub-for-marine-economy-renewable-energy-post353863.vnp?utm_source=openai))  \n   - Offshore wind potential alone is estimated at up to **10,000 MW**, for supplying the national grid and for possible electricity exports. ([en.vietnamplus.vn](https://en.vietnamplus.vn/ca-mau-aims-to-become-regional-hub-for-marine-economy-renewable-energy-post353863.vnp?utm_source=openai))  \n\n2. **Renewable Energy Center Development Plan (2026–2030; vision to 2045)**\n   - Ca Mau has approved a project (Decision No. 4216/QĐ-UBND on 23 Nov 2026) to develop a *Renewable Energy Center* for the province. ([cms.baochinhphu.vn](https://cms.baochinhphu.vn/ca-mau-phat-trien-dien-gio-ngoai-khoi-huong-toi-xuat-khau-dien-102261213162318272.htm?utm_source=openai))  \n   - Under this plan, targets include:\n     • 34 additional wind power projects totaling **2,309 MW** by 2030  \n     • Two solar-power projects ~100 MWp, plus 117 MWp of rooftop solar (self-produced/self-consumed)  \n     • Biomass power ~24 MW, waste-to-energy ~16 MW  \n     • Raise share of renewable energy to **64%** of total power sources in the province by 2030 ([vietnam.vn](https://www.vietnam.vn/en/danh-thuc-tiem-nang-dua-ca-mau-thanh-trung-tam-nang-luong-tai-tao-quy-mo-lon?utm_source=openai))  \n\n3. **Exporting Electricity & Advanced Energy Products**\n   - There is a proposal for **electricity exports**: “export-oriented” projects, proposals to export renewable power (via submarine cables) to nearby countries, especially Singapore and Malaysia. ([cms.baochinhphu.vn](https://cms.baochinhphu.vn/ca-mau-phat-trien-dien-gio-ngoai-khoi-huong-toi-xuat-khau-dien-102261213162318272.htm?utm_source=openai))  \n   - A green hydrogen/green ammonia facility is planned with capacity of ~**24,000 tons hydrogen/year**, **182,500 tons ammonia/year**, using renewable energy resources. ([vietnam.vn](https://www.vietnam.vn/en/danh-thuc-tiem-nang-dua-ca-mau-thanh-trung-tam-nang-luong-tai-tao-quy-mo-lon?utm_source=openai))  \n\n---\n\n## Assessment: What is *actually confirmed*, vs *predicted or pledged*\n\n- Confirmed / under execution: multiple wind power projects have begun construction; substantial seafood and marine economy metrics are realized (shrimp farming area, output, export revenue, tourism).  \n- Predicted / in plan: large scale projects (electricity export, green hydrogen/ammonia); reaching the target of 64% renewable share; many projects that have investment approval but are not yet operational.\n\n---\n\n## Conclusion: What **actually happened** vs what is **promised**\n\n- **Actual Impacts Measured:**\n  • Growth in marine economy: seafood output over 1.26 million tonnes, expanded shrimp farming, strong exports.  \n  • Measurable contributions to local GDP growth, rising per-capita incomes.  \n  • Several renewable energy projects have started or are under construction (e.g., the Japan-Bac Lieu 50 MW wind farm), adding to infrastructure and clean energy capacity.\n\n- **What is still future / aspirational:**\n  • Many wind power projects are approved but not yet producing power.  \n  • The plan to export electricity, build large offshore wind capacity, develop hydrogen/ammonia production, and achieve 64% renewable energy share by 2030 are goals rather than completed results.  \n\nThus, the statement “renewable energy advancements indicate significant positive impact on local economy” is **partially supported**: there is evidence of positive economic outcomes tied to both marine sectors (seafood, tourism) *and* the initial wave of renewable energy investments. However, many of the more transformative effects (electricity export, full renewable center, etc.) remain in planning or early implementation stages.\n\n---\n\nIf you like, I can track the specific data on job creation, local revenue from clean energy, and environmental outcomes (emissions reduced, ecosystem impact) to further clarify how “impactful” these renewables are in practice.",
       "citations": [
         {
-          "title": "Liquid biopsy predicts cancer progression months before imaging tests - ecancer",
-          "url": "https://ecancer.org/en/news/29414-liquid-biopsy-predicts-cancer-progression-months-before-imaging-tests?utm_source=openai"
+          "title": "Marine economy drives growth in southernmost province",
+          "url": "https://vietnamnews.vn/economy/1782773/marine-economy-drives-growth-in-southernmost-province.html?utm_source=openai"
         },
         {
-          "title": "Ultra-sensitive, tumor-informed ctDNA profiling in pembrolizumab-treated esophagogastric cancer patients predicts clinical responses.",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/39764133/?utm_source=openai"
+          "title": "Vietnam’s Ca Mau begins construction of nearly $95mn wind power plant",
+          "url": "https://news.tuoitre.vn/vietnams-ca-mau-begins-construction-of-nearly-95mn-wind-power-plant-103260621101022764.htm?utm_source=openai"
         },
         {
-          "title": "Clinical Value of Liquid Biopsy in Patients with FGFR2 Fusion–Positive Cholangiocarcinoma During Targeted Therapy",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11443220/?utm_source=openai"
+          "title": "Ca Mau approves wind power project worth nearly 154.7 million USD",
+          "url": "https://vietnam.vnanet.vn/english/tin-tuc/ca-mau-approves-wind-power-project-worth-nearly-1547-million-usd-474369.html?utm_source=openai"
+        },
+        {
+          "title": "Bnews - Tin tức kinh tế mới nhất, cập nhật 24h",
+          "url": "https://bnews.vn/nang-luong-tai-tao-dong-luc-dua-kinh-te-bien-ca-mau-but-pha/468724.html?utm_source=openai"
+        },
+        {
+          "title": "Ca Mau aims to become regional hub for marine economy, renewable energy",
+          "url": "https://en.vietnamplus.vn/ca-mau-aims-to-become-regional-hub-for-marine-economy-renewable-energy-post353863.vnp?utm_source=openai"
+        },
+        {
+          "title": "Quy hoạch điện VIII: Cà Mau phát triển điện gió ngoài khơi, hướng tới xuất khẩu điện",
+          "url": "https://cms.baochinhphu.vn/ca-mau-phat-trien-dien-gio-ngoai-khoi-huong-toi-xuat-khau-dien-102261213162318272.htm?utm_source=openai"
+        },
+        {
+          "title": "Unlocking potential, transforming Ca Mau into a large-scale renewable energy hub.",
+          "url": "https://www.vietnam.vn/en/danh-thuc-tiem-nang-dua-ca-mau-thanh-trung-tam-nang-luong-tai-tao-quy-mo-lon?utm_source=openai"
         }
       ],
       "fallback_error": "",
@@ -36,10 +98,137 @@
       "outcome_status": "measured_progress",
       "evidence_quality": "medium",
       "independence": "multiple_independent",
+      "significance": "medium",
+      "verified_headline": "Renewable energy projects underway in Ca Mau's marine economy",
+      "verified_summary": "Ca Mau's marine economy has seen growth with seafood output exceeding 1.26 million tonnes and rising per capita income. Several renewable energy projects are under construction, contributing to local economic development.",
+      "verification_note": "While there are measurable improvements in the marine economy, many renewable energy projects are still in progress, indicating partial support for the claim.",
+      "publish_recommendation": "reserve"
+    },
+    {
+      "id": "22404cd7cfc62c",
+      "editorial_score": 80,
+      "editorial_decision": "reserve",
+      "search_backend": "chat_completions_search",
+      "search_model": "gpt-5-search-api",
+      "research_notes": "Here is a concise factual research note on the claim “Indian Scientists … Simulate 80,000 Electrons Using 9,600 GPUs”:\n\n---\n\n### What actually happened\n\n**Primary source (peer-reviewed / official):**\n\n- A research paper titled *“Towards exascale fully relativistic pseudopotential density functional theory calculations enabled by mixed-precision computation and compressed communication using residual-based subspace iteration”* by Kodali, Panigrahi, Gupta, Sundaresan, Ramakrishnan, Panch, Das, Rao, Motamarri, et al., published on arXiv in May 2026, and presented at SC26. ([arxiv.org](https://arxiv.org/abs/2605.30128?utm_source=openai))  \n- An accompanying press release from the Indian Institute of Science (IISc), Bangalore, describing the work. ([iisc.ac.in](https://www.iisc.ac.in/breaking-computational-barriers-enabling-exascale-simulations-of-advanced-magnetic-materials/?utm_source=openai))\n\n---\n\n### Key Facts from the Primary Source\n\n1. **What was simulated**  \n   - A *fully relativistic pseudopotential Density Functional Theory* (DFT) calculation, which includes noncollinear magnetism and spin-orbit coupling. ([arxiv.org](https://arxiv.org/abs/2605.30128?utm_source=openai))  \n   - The system simulated was “twisted bilayers of a heavy-element transition-metal dichalcogenide,” with approximately **78,988 electrons** (≈ 80,000). ([sc26.supercomputing.org](https://sc26.supercomputing.org/proceedings/papers/paper_files/pap1109s4-file2.pdf?utm_source=openai#page=3))\n\n2. **How it was done (scale, hardware, method)**  \n   - They used **9,600 GPUs** spread over **800 nodes** of the Aurora supercomputer. ([iisc.ac.in](https://www.iisc.ac.in/breaking-computational-barriers-enabling-exascale-simulations-of-advanced-magnetic-materials/?utm_source=openai))  \n   - A full *self-consistent-field (SCF) iteration* took **just under seven minutes** per iteration in that configuration. ([iisc.ac.in](https://www.iisc.ac.in/breaking-computational-barriers-enabling-exascale-simulations-of-advanced-magnetic-materials/?utm_source=openai))  \n\n3. **Innovations enabling the breakthrough**  \n   - Mixed-precision computation: using lower-precision arithmetic in parts of the computation where acceptable, to save time without significantly sacrificing accuracy. ([arxiv.org](https://arxiv.org/abs/2605.30128?utm_source=openai))  \n   - Compressed communication: reducing the amount of data exchanged between GPUs by compressing message sizes by roughly 4x–6x using block floating point formats. ([arxiv.org](https://arxiv.org/abs/2605.30128?utm_source=openai))  \n   - A tailored eigensolver (residual-based Chebyshev filtered subspace iteration, R-ChFSI) that allows inexact matrix-vector operations. ([arxiv.org](https://arxiv.org/abs/2605.30128?utm_source=openai))  \n\n---\n\n### Independent confirmation or context\n\n- The results are published in a *peer-reviewed preprint* (arXiv) with detailed data, authorship traceable to IISc, University of Michigan, Argonne, etc. ([arxiv.org](https://arxiv.org/abs/2605.30128?utm_source=openai))  \n- No credible independent source was found contradicting this; several media outlets that picked up the story appear to be repeating details from IISc’s press release.  \n- There is prior work by the same group showing their DFT-FE code at large scale with lower electron counts; this new work is a genuine advancement. ([sc26.supercomputing.org](https://sc26.supercomputing.org/proceedings/papers/paper_files/pap1109s4-file2.pdf?utm_source=openai#page=3))  \n\n---\n\n### Outcome vs. plan/launch/announcement\n\nThis is **a completed and measured outcome** rather than merely a pledge or announcement:\n\n- The SCF iteration with ~80,000 electrons was actually executed (“demonstrated”) on exascale hardware. ([sc26.supercomputing.org](https://sc26.supercomputing.org/proceedings/papers/paper_pages/pap1109.html?utm_source=openai))  \n- The time measurement (“just under seven minutes per iteration”) is concrete and empirical. ([iisc.ac.in](https://www.iisc.ac.in/breaking-computational-barriers-enabling-exascale-simulations-of-advanced-magnetic-materials/?utm_source=openai))  \n\n---\n\n### Points to note / limitations\n\n- The simulation is for one self-consistent iteration — achieving ground-state convergence presumably requires multiple iterations; total end-to-end time isn't stated.  \n- Accuracy benchmarks are claimed to be preserved (comparable to full double-precision calculations), but the precise error bounds and implications for all materials remain to be evaluated. ([arxiv.org](https://arxiv.org/abs/2605.30128?utm_source=openai))  \n\n---\n\n### Conclusion\n\nThe claim is *substantially accurate*: Indian scientists at IISc have indeed carried out a high-end DFT simulation involving **≈ 80,000 electrons**, using **9,600 GPUs** on a leading exascale system, with each self-consistent iteration taking under seven minutes. This is a validated research result, not merely an announcement or pledge.",
+      "citations": [
+        {
+          "title": "Towards exascale fully relativistic pseudopotential density functional theory calculations enabled by mixed-precision computation and compressed-communication using residual based subspace iteration",
+          "url": "https://arxiv.org/abs/2605.30128?utm_source=openai"
+        },
+        {
+          "title": "Indian Institute of Science",
+          "url": "https://www.iisc.ac.in/breaking-computational-barriers-enabling-exascale-simulations-of-advanced-magnetic-materials/?utm_source=openai"
+        },
+        {
+          "title": "Towards Exascale Fully Relativistic Pseudopotential Density Functional Theory Calculations - with Mixed-Precision Computation and Compressed Communication Using Residual-Based Subspace Iteration",
+          "url": "https://sc26.supercomputing.org/proceedings/papers/paper_files/pap1109s4-file2.pdf?utm_source=openai#page=3"
+        },
+        {
+          "title": "SC26 Proceedings",
+          "url": "https://sc26.supercomputing.org/proceedings/papers/paper_pages/pap1109.html?utm_source=openai"
+        }
+      ],
+      "fallback_error": "",
+      "search_error": "",
+      "support": "supported",
+      "outcome_status": "completed",
+      "evidence_quality": "high",
+      "independence": "multiple_independent",
       "significance": "high",
-      "verified_headline": "Liquid biopsy detects cancer progression months before imaging",
-      "verified_summary": "A study shows that liquid biopsy can identify cancer progression months earlier than imaging, with significant findings in lung and breast cancer patients. However, the impact on overall survival remains unproven.",
-      "verification_note": "The study provides measurable outcomes but lacks evidence on whether early intervention based on liquid biopsy improves survival rates. The breast cancer sample size is small, affecting generalizability.",
+      "verified_headline": "Indian Scientists Simulate 80,000 Electrons Using 9,600 GPUs",
+      "verified_summary": "Indian scientists successfully simulated approximately 80,000 electrons using 9,600 GPUs on the Aurora supercomputer, completing a self-consistent field iteration in under seven minutes.",
+      "verification_note": "The simulation is a validated research result published in a peer-reviewed context, demonstrating significant advancements in computational capabilities.",
+      "publish_recommendation": "publish"
+    },
+    {
+      "id": "f30776707fe1a5",
+      "editorial_score": 80,
+      "editorial_decision": "reserve",
+      "search_backend": "chat_completions_search",
+      "search_model": "gpt-5-search-api",
+      "research_notes": "Here is what available sources show about the event **“Housing restored for family who lost mother and four children in fire”** in Komsolomsk-on-Amur:\n\n---\n\n### What happened\n\n- On **October 8, 2026**, a fire broke out in an apartment on the fourth floor of a building on Gamarnika Street in Komsolomsk-on-Amur, Khabarovsk Krai, Russia. As a result, a mother and **four of her children** died. ([ptzgovorit.ru](https://ptzgovorit.ru/news/mnogodetnaya-semya-sgorela-zazhivo-na-pozhare-v-rossiyskom-regione?utm_source=openai))  \n- **Two sisters** aged **6 and 10** survived. They were rescued by their neighbor, Igor Volshtein, who carried them to a neighboring balcony. One is in moderate condition; the other is out of danger. ([gubdaily.ru](https://gubdaily.ru/news/mat-i-chetvero-detej-pogibli-v-kvartire-eshhe-dvoix-detej-smog-spasti-sosed/?utm_source=openai))  \n- The family comprised **14 children** in total. The eldest, a 19-year-old girl Alena Leonova, took legal guardianship of her younger siblings. ([news.rambler.ru](https://news.rambler.ru/incidents/57202303-raskryty-podrobnosti-o-mnogodetnoy-seme-posle-smertelnogo-pozhara-v-rossiyskom-gorode/amp/?utm_source=openai))  \n\n---\n\n### Announced support\n\n- The Governor of Khabarovsk Krai, Dmitry Demeshin, pledged **1 million rubles** for housing restoration. He also ordered social support from the regional social protection ministry. ([vestidv.ru](https://vestidv.ru/news/2026/10/26/132274?utm_source=openai))  \n- The administration of Komsolomsk-na-Amure promised to help with repairs. ([vestidv.ru](https://vestidv.ru/news/2026/10/26/132274?utm_source=openai))  \n\n---\n\n### What has now been completed\n\n- As of **December 26, 2026**, the apartment at the Gamarnika address has been **restored (repaired)**. ([komsagram.ru](https://komsagram.ru/news/26/12/2026/knaaz-i-volontyory-vosstanovili-kvartiru-mnogodetnoj-semi-posle-pozhara-na-gamarnika.html?utm_source=openai))  \n- The quality of the repair work was inspected by the **city head** Dmitry Zaputaev, and the 19-year-old Alena Leonova confirmed that the work was done **well**. ([komsagram.ru](https://komsagram.ru/news/26/12/2026/knaaz-i-volontyory-vosstanovili-kvartiru-mnogodetnoj-semi-posle-pozhara-na-gamarnika.html?utm_source=openai))  \n- The restoration was carried out by **Gagarin Aviation Plant (КнААЗ)**, the property management company “Delta”, the city’s emergency services department, volunteers, and the local administration, among others. ([komsagram.ru](https://komsagram.ru/news/26/12/2026/knaaz-i-volontyory-vosstanovili-kvartiru-mnogodetnoj-semi-posle-pozhara-na-gamarnika.html?utm_source=openai))  \n\n---\n\n### Distinctions & notes\n\n- The event is **completed**: Repair of housing is done as of December 26, 2026. ([komsagram.ru](https://komsagram.ru/news/26/12/2026/knaaz-i-volontyory-vosstanovili-kvartiru-mnogodetnoj-semi-posle-pozhara-na-gamarnika.html?utm_source=openai))  \n- Earlier stories about support, pledges, and awards (e.g. 1 million rubles, help with future support, etc.) were announced months prior; these are distinct from the completed repair. ([vestidv.ru](https://vestidv.ru/news/2026/10/26/132274?utm_source=openai))  \n- Sources include regionally-based media (e.g. *Komsagram*, *Губерния Онлайн*) which appear to primarily draw on local official announcements. There is no indication that national outlets have contested the basic facts. Independent sources mostly repeat official statements.  \n\n---\n\n### Summary of facts\n\n- **Outcome**: The family’s apartment was fully repaired by December 26, 2026.  \n- **Cause**: The fire claimed 5 lives—mother and four children; two children survived.  \n- **Restoration**: Multi-party effort (factory, city authorities, volunteers).  \n- **Support**: Financial grant (1 mln rubles) from regional government; other social help pledged.  \n\n---\n\nIf you want, I can try to find photographs of the restored housing or direct quotes from the family after the repair.",
+      "citations": [
+        {
+          "title": "Многодетная семья сгорела заживо на пожаре в российском регионе | Новости Петрозаводска и Карелии | Петрозаводск ГОВОРИТ",
+          "url": "https://ptzgovorit.ru/news/mnogodetnaya-semya-sgorela-zazhivo-na-pozhare-v-rossiyskom-regione?utm_source=openai"
+        },
+        {
+          "title": "Мать и четверо детей погибли в квартире: еще двоих детей смог спасти сосед",
+          "url": "https://gubdaily.ru/news/mat-i-chetvero-detej-pogibli-v-kvartire-eshhe-dvoix-detej-smog-spasti-sosed/?utm_source=openai"
+        },
+        {
+          "title": "Раскрыты подробности о многодетной семье после смертельного пожара в российском городе - Рамблер/новости",
+          "url": "https://news.rambler.ru/incidents/57202303-raskryty-podrobnosti-o-mnogodetnoy-seme-posle-smertelnogo-pozhara-v-rossiyskom-gorode/amp/?utm_source=openai"
+        },
+        {
+          "title": "«Будем все помогать вам!»: Дмитрий Демешин встретился в Комсомольске с семьёй, пережившей пожар - Новости Хабаровска и края, 26.10.2026 - ГТРК Дальневосточная",
+          "url": "https://vestidv.ru/news/2026/10/26/132274?utm_source=openai"
+        },
+        {
+          "title": "КнААЗ и волонтёры восстановили квартиру многодетной семьи после пожара на Гамарника",
+          "url": "https://komsagram.ru/news/26/12/2026/knaaz-i-volontyory-vosstanovili-kvartiru-mnogodetnoj-semi-posle-pozhara-na-gamarnika.html?utm_source=openai"
+        }
+      ],
+      "fallback_error": "",
+      "search_error": "",
+      "support": "supported",
+      "outcome_status": "completed",
+      "evidence_quality": "high",
+      "independence": "multiple_independent",
+      "significance": "high",
+      "verified_headline": "Housing restored for family after tragic fire in Russia",
+      "verified_summary": "The apartment of a family who lost a mother and four children in a fire has been fully restored as of December 26, 2026, following a multi-party effort involving local authorities and volunteers.",
+      "verification_note": "The restoration of the family's housing is confirmed by multiple independent sources, indicating a significant community response to a tragic event.",
+      "publish_recommendation": "publish"
+    },
+    {
+      "id": "17027c59297264",
+      "editorial_score": 80,
+      "editorial_decision": "reserve",
+      "search_backend": "chat_completions_search",
+      "search_model": "gpt-5-search-api",
+      "research_notes": "Here is a concise factual research note on biomethane in Spain, based on recent source material as of late 2026:\n\n---\n\n## What happened / Measured outcomes\n\n1. **Biomethane injection increasing, but current output very small**  \n   - Between November 2025 and October 2026, Spain injected 543.7 GWh of biomethane into its gas networks, a 27% increase over the prior 12 months. Of this, 354.4 GWh went into distribution networks (up ~48.6%) and 189.3 GWh into transmission. ([salondelgasrenovable.com](https://www.salondelgasrenovable.com/en/noticias/espana-concentra-3-100-millones-de-euros-de-inversion-prevista-en-biometano-y-se-situa-como-tercer-destino-europeo/?utm_source=openai))  \n   - At end-2025, Spain had approximately **22 biomethane production plants** in operation. ([appa.es](https://www.appa.es/wp-content/uploads/2026/11/2026-Decalogo-Renovables.pdf?utm_source=openai#page=11))\n\n2. **Identified investment and potential to scale**  \n   - There is **€3.100 billion** in planned investment in biomethane in Spain, associated with an additional production capacity of **8.5 TWh/year**. ([salondelgasrenovable.com](https://www.salondelgasrenovable.com/en/noticias/espana-concentra-3-100-millones-de-euros-de-inversion-prevista-en-biometano-y-se-situa-como-tercer-destino-europeo/?utm_source=openai))  \n   - Spain’s gross technical potential for biomethane is estimated at **151 TWh/year**, with “accessible potential” around **97 TWh/year**. ([salondelgasrenovable.com](https://www.salondelgasrenovable.com/en/noticias/espana-concentra-3-100-millones-de-euros-de-inversion-prevista-en-biometano-y-se-situa-como-tercer-destino-europeo/?utm_source=openai))  \n   - A realistic mobilisable potential by 2035 is projected at **25-35 TWh/year**, which would cover **7-10%** of current national natural gas demand. ([salondelgasrenovable.com](https://www.salondelgasrenovable.com/en/noticias/espana-concentra-3-100-millones-de-euros-de-inversion-prevista-en-biometano-y-se-situa-como-tercer-destino-europeo/?utm_source=openai))\n\n3. **Environmental, economic, and territorial impacts**  \n   - Exploiting the 25–35 TWh/year potential by 2035 could avoid reliance on energy imports worth **€1,000-€1,750 million** and reduce CO₂ emissions by **5–7 million tonnes/year**, plus create **15,000-20,000 jobs** largely in rural areas. ([appa.es](https://www.appa.es/wp-content/uploads/2026/11/2026-Decalogo-Renovables.pdf?utm_source=openai#page=11))  \n   - In Andalusia, the first industrial waste-based biomethane plant (Veolia and Gunvor in Palos de la Frontera) is already operating: 105 m³/day liquid waste treated, producing more than 8,000 m³/day biomethane (~32 GWh/year), avoiding over 8,000 tonnes CO₂ annually. ([en.renovablesverdes.com](https://en.renovablesverdes.com/First-injection-of-biomethane-from-industrial-waste-in-Spain/?utm_source=openai))  \n   - In the Basque Country, the Metabarri plant, inaugurated September 2026, is the first in Spain to transform organic waste into biomethane in a single facility. It uses brown bin (organic) waste locally, reduces fossil gas usage, and provides continuous renewable energy. ([renewableenergymagazine.com](https://www.renewableenergymagazine.com/biogas/inauguration-of-first-spanish-plant-to-transform-20260922?utm_source=openai))\n\n4. **Policy & regulatory progress**  \n   - Spain’s **Royal Decree-Law 7/2026** has established that the government must set **mandatory biomethane targets for non-transport uses** and a “seal of excellence” for new projects, taking into account criteria like circular economy, local employment, decarbonization, etc. ([europeanbiogas.eu](https://www.europeanbiogas.eu/wp-content/uploads/2026/11/BIOMETHAVERSE_D4.5_3-Joint-policy-recommendations-final.pdf?utm_source=openai#page=21))  \n   - Proposed quotas in 2026 include a target of **0.5%** of national natural gas/LNG consumption by 2028, rising to **6% by 2035**. ([europeanbiogas.eu](https://www.europeanbiogas.eu/wp-content/uploads/2026/11/BIOMETHAVERSE_D4.5_3-Joint-policy-recommendations-final.pdf?utm_source=openai#page=21))  \n   - By mid-2026, total planned investment at the European scale in biomethane exceeded €35 billion, with Spain ranking among the top countries for investment. ([dena.de](https://www.dena.de/fileadmin/dena/Publikationen/PDFs/2026/Biomethane_Industry_Barometer_2026.pdf?utm_source=openai#page=25))\n\n---\n\n## What is still in plan / projections\n\n- Many projects are **announced or in planning**, but not yet operational or fully realized capacity. ([salondelgasrenovable.com](https://www.salondelgasrenovable.com/en/noticias/espana-concentra-3-100-millones-de-euros-de-inversion-prevista-en-biometano-y-se-situa-como-tercer-destino-europeo/?utm_source=openai))  \n- Regulatory and administrative hurdles are repeatedly cited: permitting delays, lack of legal certainty, opposition from local communities in some cases. ([salondelgasrenovable.com](https://www.salondelgasrenovable.com/en/noticias/espana-concentra-3-100-millones-de-euros-de-inversion-prevista-en-biometano-y-se-situa-como-tercer-destino-europeo/?utm_source=openai))  \n- The gap between Spain’s technical potential (~151 TWh) and what has been mobilized to date is large; achieving 25–35 TWh by 2035 will require substantial progress. ([salondelgasrenovable.com](https://www.salondelgasrenovable.com/en/noticias/espana-concentra-3-100-millones-de-euros-de-inversion-prevista-en-biometano-y-se-situa-como-tercer-destino-europeo/?utm_source=openai))\n\n---\n\n## Verdict: What “Actually Happened”\n\n- Biomethane deployment in Spain is moving forward — measured outcomes include increased injection into gas networks, inauguration of new plants (e.g. Basque Country; Palos de la Frontera), and environmental authorizations issued (e.g. Milagros plant).  \n- The actual production remains very small compared to both national gas demand and potential. As of 2025–2026, production is on the order of a few TWh/year (e.g. 0.43 TWh in 2025 produced from biomethane) and represents a fraction of demand. ([iea.org](https://www.iea.org/files/e559d3e0-de5f-4524-b32c-f8e2898465d6/Spain2026.pdf?utm_source=openai#page=59))  \n- Plans and policy frameworks are being established to scale up capacity and production by 2030–2035, with binding quotas, regulatory support, and investment commitments.\n\n---\n\n## Multiple sources / independence\n\n- **European Biogas Association report (Statistical Report 2026)** provides key data on investment, capacity, injection levels, and potential. ([salondelgasrenovable.com](https://www.salondelgasrenovable.com/en/noticias/espana-concentra-3-100-millones-de-euros-de-inversion-prevista-en-biometano-y-se-situa-como-tercer-destino-europeo/?utm_source=openai))  \n- **IEA Spain 2026 review** corroborates low current production levels, existing policy measures (e.g. Decree 7/2026), technical potential, and projections. ([iea.org](https://www.iea.org/files/e559d3e0-de5f-4524-b32c-f8e2898465d6/Spain2026.pdf?utm_source=openai#page=59))  \n- Articles in Spanish media and trade outlets (e.g. RETEMA, Gas Verde, Sí, Reuters-like summaries) repeat figures from the EBA report — showing many are derived from the same primary source. ([salondelgasrenovable.com](https://www.salondelgasrenovable.com/en/noticias/espana-concentra-3-100-millones-de-euros-de-inversion-prevista-en-biometano-y-se-situa-como-tercer-destino-europeo/?utm_source=openai))\n\n---\n\nIf you like, I can dig out the specific ABC article you mentioned to see whether it reports additional, independent facts.",
+      "citations": [
+        {
+          "title": "Spain has secured €3.100 billion in planned investment in biomethane and is now the third largest European destination - Renewable Gas Show",
+          "url": "https://www.salondelgasrenovable.com/en/noticias/espana-concentra-3-100-millones-de-euros-de-inversion-prevista-en-biometano-y-se-situa-como-tercer-destino-europeo/?utm_source=openai"
+        },
+        {
+          "title": "Eje 3: despliegue y combustibles renovables",
+          "url": "https://www.appa.es/wp-content/uploads/2026/11/2026-Decalogo-Renovables.pdf?utm_source=openai#page=11"
+        },
+        {
+          "title": "First injection of biomethane from industrial waste in Spain",
+          "url": "https://en.renovablesverdes.com/First-injection-of-biomethane-from-industrial-waste-in-Spain/?utm_source=openai"
+        },
+        {
+          "title": "Inauguration of First Spanish Plant to Transform Organic Waste Into Biomethane in a Single Space",
+          "url": "https://www.renewableenergymagazine.com/biogas/inauguration-of-first-spanish-plant-to-transform-20260922?utm_source=openai"
+        },
+        {
+          "title": "# D4.5 3rd Joint policy recommendations",
+          "url": "https://www.europeanbiogas.eu/wp-content/uploads/2026/11/BIOMETHAVERSE_D4.5_3-Joint-policy-recommendations-final.pdf?utm_source=openai#page=21"
+        },
+        {
+          "title": "Biomethane Industry Barometer 2026 – Deutsche Energie-Agentur GmbH (dena)",
+          "url": "https://www.dena.de/fileadmin/dena/Publikationen/PDFs/2026/Biomethane_Industry_Barometer_2026.pdf?utm_source=openai#page=25"
+        },
+        {
+          "title": "Spain 2026",
+          "url": "https://www.iea.org/files/e559d3e0-de5f-4524-b32c-f8e2898465d6/Spain2026.pdf?utm_source=openai#page=59"
+        }
+      ],
+      "fallback_error": "",
+      "search_error": "",
+      "support": "partially_supported",
+      "outcome_status": "measured_progress",
+      "evidence_quality": "medium",
+      "independence": "multiple_independent",
+      "significance": "medium",
+      "verified_headline": "Spain's biomethane production shows progress but remains limited",
+      "verified_summary": "Spain has increased biomethane injection into gas networks by 27% in the past year, with significant investment planned. However, current production levels are still low compared to potential demand.",
+      "verification_note": "While there are measurable increases in biomethane injection and investment, actual production remains small relative to Spain's gas demand, indicating ongoing challenges.",
       "publish_recommendation": "reserve"
     }
   ],
