@@ -1,35 +1,35 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-26T13:05:24.016838Z",
-  "fingerprint": "5e59fdedcd6137e56e404898",
+  "last_attempt_utc": "2026-12-26T21:51:40.786045Z",
+  "fingerprint": "ee9add44c9e74cb60a6e8682",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
   "input_candidate_count": 24,
-  "event_candidate_count": 21,
+  "event_candidate_count": 20,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
     "model_pair_proposals": 8,
-    "accepted_pair_connections": 3,
-    "rejected_pair_proposals": 5,
+    "accepted_pair_connections": 4,
+    "rejected_pair_proposals": 4,
     "multi_claim_groups": 3,
-    "claims_in_multi_groups": 6,
+    "claims_in_multi_groups": 7,
     "all_input_ids_retained": true,
-    "auditor_approved_pairs": 3,
+    "auditor_approved_pairs": 4,
     "rule_rejected_pairs": 0,
     "unreviewed_pair_proposals": 0,
     "veto_examples": [],
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-26T13:05:24.016838Z",
+    "recorded_at": "2026-12-26T21:51:40.786045Z",
     "groups": [
       {
         "ids": [
-          "8c5caad831e46b",
-          "8e311957a6a0e3"
+          "e158598a0c9708",
+          "00b22288439214"
         ],
-        "label_nl": "Claim: Iran Claims Strike on US Patriot System in Kuwait - Sada Elbalad English",
+        "label_nl": "Claim: Horror as Iran launches strikes on tanker off coast of Dubai - AOL.co.uk",
         "actor": "",
         "action": "",
         "place": "",
@@ -38,42 +38,34 @@
       },
       {
         "ids": [
+          "d88ba483bd7ea2",
+          "8f518f7d2e23a4",
           "3bd031f05125f6"
         ],
-        "label_nl": "Claim: No serious US-Iran ceasefire talks currently under way — top diplomat - Armenpress",
+        "label_nl": "Claim: Iran says no serious ceasefire talks underway with US - Latest news from Azerbaijan",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
-          "7d3477db9e7cee"
+          "7d3477db9e7cee",
+          "f546e64fa35736"
         ],
         "label_nl": "Claim: US warns Americans of Iran, Houthi attack threats, cautions of flight disruptions - The News Pakistan",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
           "d79cedcd499c97"
         ],
         "label_nl": "Claim: Oil prices fall slightly after Trump says no Iran attack plan - Aaj English TV",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "00b22288439214"
-        ],
-        "label_nl": "Claim: UKMTO reports more attacks as Iran targets STS near Oman - Quantum Commodity Intelligence",
         "actor": "",
         "action": "",
         "place": "",
@@ -115,32 +107,9 @@
       },
       {
         "ids": [
-          "e158598a0c9708"
+          "8c5caad831e46b"
         ],
-        "label_nl": "Claim: Horror as Iran launches strikes on tanker off coast of Dubai - AOL.co.uk",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "d88ba483bd7ea2",
-          "0d490dcde5ffba"
-        ],
-        "label_nl": "Claim: Iran says no serious ceasefire talks underway with US - Latest news from Azerbaijan",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
-      },
-      {
-        "ids": [
-          "f546e64fa35736"
-        ],
-        "label_nl": "Claim: US issues fresh security alert for Middle East, warns of possible attacks, flight cancellations - Geo News",
+        "label_nl": "Claim: Iran Claims Strike on US Patriot System in Kuwait - Sada Elbalad English",
         "actor": "",
         "action": "",
         "place": "",
@@ -193,15 +162,14 @@
       },
       {
         "ids": [
-          "b10b1d66baee89",
-          "006d0f965cf61b"
+          "b10b1d66baee89"
         ],
         "label_nl": "Claim: Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
       },
       {
         "ids": [
@@ -257,26 +225,48 @@
         "place": "",
         "event_date": null,
         "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "006d0f965cf61b"
+        ],
+        "label_nl": "Claim: استقرار أسعار النفط بعد استبعاد ترامب ضربة وشيكة ضد إيران - مبتدا",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "8e311957a6a0e3"
+        ],
+        "label_nl": "Claim: Iran says it targeted Patriot missile defense system at Kuwaiti air base - Bol News",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
       }
     ],
     "input_claim_ids": [
-      "8c5caad831e46b",
-      "3bd031f05125f6",
+      "e158598a0c9708",
+      "d88ba483bd7ea2",
       "7d3477db9e7cee",
       "d79cedcd499c97",
       "00b22288439214",
       "eeded536239175",
       "5bb1a05f3086e1",
       "d248e906d9b953",
-      "e158598a0c9708",
-      "d88ba483bd7ea2",
+      "8c5caad831e46b",
+      "8f518f7d2e23a4",
       "f546e64fa35736",
       "ede32bd397cc96",
       "3fb34e8329021e",
       "7fa24a07e89817",
       "6538d688a22539",
       "b10b1d66baee89",
-      "0d490dcde5ffba",
+      "3bd031f05125f6",
       "54d8582c3acaf2",
       "a467e69da673a9",
       "2d25f6c73be447",
@@ -290,26 +280,24 @@
   "direct_official_match_count": 0,
   "events": [
     {
-      "id": "163a7513b05059df5eb89259",
-      "label_nl": "Claim: Iran Claims Strike on US Patriot System in Kuwait - Sada Elbalad English",
+      "id": "6dece3e48c4a7b516f961146",
+      "label_nl": "Claim: Horror as Iran launches strikes on tanker off coast of Dubai - AOL.co.uk",
       "headline_claim_ids": [
-        "8c5caad831e46b",
-        "8e311957a6a0e3"
+        "e158598a0c9708",
+        "00b22288439214"
       ],
       "headline_claims": [
-        "Iran Claims Strike on US Patriot System in Kuwait - Sada Elbalad English",
-        "Iran says it targeted Patriot missile defense system at Kuwaiti air base - Bol News"
+        "Horror as Iran launches strikes on tanker off coast of Dubai - AOL.co.uk",
+        "UKMTO reports more attacks as Iran targets STS near Oman - Quantum Commodity Intelligence"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2SnhCUTRBNHhBMzFJVjBJZzVkMXZfcXh6eHV6X3NKVHg1RXpTOTZ2eFQwRmdlNklPTFhIQjZBZHFCU1h1MGxJd3lsR25wcFFZcVk3djQzLS1GaUZqV1ZlaTVQT25UWFZPZHd3WWZzdWZKaTl4?oc=5",
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0lsckVSQUEtUU9tSjlxdHNxWkNLWTRMRkhqRk5wdEVub2dKeFFuVUNNcDF5NWNCaDJuRFlKbEhXb2M1bVVkQmQ5T0JDaEFGa2daUHdTWjlyRjIwRi1haHU5bWFiZm9jX0xDcXo3c2xjUENHa3k1UHZCamZxU3NMdVFpaFJHUlZ5M2dFWVdQWEl5Zw?oc=5",
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NYUZZMXhfeDVMNWtYdjlpbkFUZ3Y1dEJ6Q1A3dTFKWEVScHUzWE9XUmxQMENWR09ncnhkMDQtbHhNakJXLTd0eW9JTzJnVGI2ajZwLVNnMDlJUUp1OUdWMjY3b2NDU0NpeUxfVHlHMA?oc=5",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSTZpd2NWdDVNR1ZMTm1sVy1qVTVSQzZtOUJNVG5KaW9OaFh5TlE2aGhwcC1LVVNIcG9sMHpVdXZIeGYxNFBJNWVsbjdpOURkeXdpanRoRm05NzdGbWprVS0tRElwV1NkaUtYcHBrYmRMUDVGelZhLXhMV0RPN0Z6cGtuZEhlTklGVEx5cXlydExLaldwLVZF?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3NnUmlkQUNIM2hkMk4wSjFrOXpLSnhIcHNKd1pPQ2FhZ1NQRVg3ZlpfSF80U3ZJeHN0cjBEZkh6RDJjYTBYaTdKWk43VUM2dEdLUGxQX1JYbVlPQkFIWUhRZFE5MmQzMzJQcGt1ckQ5c0JoZGtoMW1WU2VHaUxuYjRVMHR5V1dySHZvYXFEWlBWb1pFekVtZmtPNFdOM1E?oc=5",
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQME5Hc2twRi0wd25YUVJkMXJTM2g0Yk9fanhwa0h1eFdsdUhXcXRENU1Oa0pJZDFNemRqcTJsVzFPTDlJOHdpTWFNMXRiaE9GemhUY0VFUmotVDd2NVlUZlBHRWFFVE96NUJ2Mno3SUxXcldBRGV6T2lUSEZNWUNvWFlvMExMZjBDOWw5dHhEbU9tUkFZclNFUFlPLVRWSDdhdnpkNExvZkdLbFcyVnc?oc=5"
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkZlQlkyX2RKaHdTOW1TVk4teGphRGhqcndiMDliVl8wWXRHbGJCQWt5RjhDUW0wVzQxMFdEUjZ2MXRIa2dLblpwZ3p5c1h6bklEeFlVY2xBS0docG9LenQ2VENRVGtWOU5tMm1CTjc5OUdkQmdNTjBTc2RxemJPUHpfOGcxYktO?oc=5",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSTlSeHlYVjFfc3ozRUdmN0MwVjlZRUp2NGIzdUtfVUhYenRJSXhMR2ZZLU9OZmUyRWZiYVRSdDhWMC1VVTdjR2NoSFNvYWZlbVBrVmhxaV9lX2RaNXVORy0xQUJOaU0yLTBFanZER1JOOFVQWjVLRlQ5dUF0QllLLUhYeGVjUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTVdyMGlXeEVJZU9UZjRUYUZoZ1VqR1VTYWptVkU5Sk9oOURVVldpVW50UFN6blFhTzhyVGJqWUhyalJtX09kYmZ1NGlRMkFRUkdNMWFNWklDVmFfRTlwYmd4TVU1VU4zV05lOGw2MWZnQ1NMUW1IOWFoYk9YakdCemxpblNCM2_SAYwBQVVfeXFMTWZFY3Fzc2RCVlJDWndYaHJxTzlVVG5qZ3d0LVZkYXl0enFuSHJrUGFRWmtjNXM1WTZXVHF5N2RTdHZYTF9faTdiT3JqMm5fY2xGRW8yN1ExUkJrd3prYW9fWVpoVXp2UjBPT0ZLcERvbGRTWV9hRjV0eG5NNFpnV056S1ZxTVI4LXhzZTk?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRXpwNU5SNlQwNUMwOXlfVk5vYkFZLU5LYWZ4M0FBenQxSW5lTmc1TGNrSGZFMi1DT3BiQ0tWd2dqRjZYZVpCdGtCOEU4VUxjcUlCcTVHaHRVUUtwS2FzemF5MmdvV0t4Zmlmb1BLWlRhMEg4ampIVDBXWEROYmhfSnFUM2RlT0tHajVTZUFqcjRrMHhDN1BRaUtDa0ZUVkNt?oc=5"
       ],
       "article_group_count": 2,
-      "news_url_count": 6,
+      "news_url_count": 4,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -323,52 +311,29 @@
       "probability_estimate": null
     },
     {
-      "id": "80bf7bb00215daa761da7c73",
+      "id": "229625b04ecde15bfaba1eec",
       "label_nl": "Claim: US warns Americans of Iran, Houthi attack threats, cautions of flight disruptions - The News Pakistan",
       "headline_claim_ids": [
-        "7d3477db9e7cee"
+        "7d3477db9e7cee",
+        "f546e64fa35736"
       ],
       "headline_claims": [
-        "US warns Americans of Iran, Houthi attack threats, cautions of flight disruptions - The News Pakistan"
+        "US warns Americans of Iran, Houthi attack threats, cautions of flight disruptions - The News Pakistan",
+        "US issues fresh security alert for Middle East, warns of possible attacks, flight cancellations - Geo News"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPenhlS3VfOGNiWXJqWm11LTdZa2swQUhlcE8zUk9aeG9KcENrbHg1dzBPRTN1R0drTEJVS2ZKV0F5S1I0QVhVOE1OUUdHWkprMXN4QUUwZlhUbUxmTDk5Znc2a1JLR3FMYWFYNDJGYjlTai05b3Z3eGo3NmpEQXZqZ3hEV2toM0dqNVBkZnJNVmJKZUl1VExpaEI1REFmRy1mS3B1aUtYeTQyMDRhV0RfTmVwb043UU0?oc=5"
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPenhlS3VfOGNiWXJqWm11LTdZa2swQUhlcE8zUk9aeG9KcENrbHg1dzBPRTN1R0drTEJVS2ZKV0F5S1I0QVhVOE1OUUdHWkprMXN4QUUwZlhUbUxmTDk5Znc2a1JLR3FMYWFYNDJGYjlTai05b3Z3eGo3NmpEQXZqZ3hEV2toM0dqNVBkZnJNVmJKZUl1VExpaEI1REFmRy1mS3B1aUtYeTQyMDRhV0RfTmVwb043UU0?oc=5",
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLXNlM0RIbGd2dTN1SmJmWF85WmZ1bXBpSkhtX2V4aks2bTk5dXluVG0teDZmWlZvWkNQTzd6SXJiRWRyTjBybW5HSWZpZmZoWkowbFl1N01ZOVFDVEtXZW5aRlBFb3Q2Z0EzMkhmOF9sTGowaUNSNUg1UWpMVHdYTnh3ZU5lWkZOQU02LXpmYnU3YVFsSXhNLURybXIydFFsLS1oVmNyZHlLOUVoNFE5ZWFiQmllb3RvZ29wTGxyVnFxZDRs?oc=5"
       ],
-      "article_group_count": 1,
-      "news_url_count": 1,
+      "article_group_count": 2,
+      "news_url_count": 2,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
       "place_if_stated": null,
       "event_date_if_stated": null,
       "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "3e8c4e0a48115ea9d4b353b8",
-      "label_nl": "Claim: UKMTO reports more attacks as Iran targets STS near Oman - Quantum Commodity Intelligence",
-      "headline_claim_ids": [
-        "00b22288439214"
-      ],
-      "headline_claims": [
-        "UKMTO reports more attacks as Iran targets STS near Oman - Quantum Commodity Intelligence"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRXpwNU5SNlQwNUMwOXlfVk5vYkFZLU5LYWZ4M0FBenQxSW5lTmc1TGNrSGZFMi1DT3BiQ0tWd2dqRjZYZVpCdGtCOEU4VUxjcUlCcTVHaHRVUUtwS2FzemF5MmdvV0t4Zmlmb1BLWlRhMEg4ampIVDBXWEROYmhfSnFUM2RlT0tHajVTZUFqcjRrMHhDN1BRaUtDa0ZUVkNt?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
       "primary_evidence": null,
       "research_status": "no_matching_primary_evidence",
       "verified_event": false,
@@ -401,46 +366,21 @@
       "probability_estimate": null
     },
     {
-      "id": "9b156557ee95cc1aab226a94",
-      "label_nl": "Claim: Horror as Iran launches strikes on tanker off coast of Dubai - AOL.co.uk",
+      "id": "f494f550ae3f19ad618bab82",
+      "label_nl": "Claim: Iran Claims Strike on US Patriot System in Kuwait - Sada Elbalad English",
       "headline_claim_ids": [
-        "e158598a0c9708"
+        "8c5caad831e46b"
       ],
       "headline_claims": [
-        "Horror as Iran launches strikes on tanker off coast of Dubai - AOL.co.uk"
+        "Iran Claims Strike on US Patriot System in Kuwait - Sada Elbalad English"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkZlQlkyX2RKaHdTOW1TVk4teGphRGhqcndiMDliVl8wWXRHbGJCQWt5RjhDUW0wVzQxMFdEUjZ2MXRIa2dLblpwZ3p5c1h6bklEeFlVY2xBS0docG9LenQ2VENRVGtWOU5tMm1CTjc5OUdkQmdNTjBTc2RxemJPUHpfOGcxYktO?oc=5",
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTVdyMGlXeEVJZU9UZjRUYUZoZ1VqR1VTYWptVkU5Sk9oOURVVldpVW50UFN6blFhTzhyVGJqWUhyalJtX09kYmZ1NGlRMkFRUkdNMWFNWklDVmFfRTlwYmd4TVU1VU4zV05lOGw2MWZnQ1NMUW1IOWFoYk9YakdCemxpblNCM2_SAYwBQVVfeXFMTWZFY3Fzc2RCVlJDWndYaHJxTzlVVG5qZ3d0LVZkYXl0enFuSHJrUGFRWmtjNXM1WTZXVHF5N2RTdHZYTF9faTdiT3JqMm5fY2xGRW8yN1ExUkJrd3prYW9fWVpoVXp2UjBPT0ZLcERvbGRTWV9hRjV0eG5NNFpnV056S1ZxTVI4LXhzZTk?oc=5"
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2SnhCUTRBNHhBMzFJVjBJZzVkMXZfcXh6eHV6X3NKVHg1RXpTOTZ2eFQwRmdlNklPTFhIQjZBZHFCU1h1MGxJd3lsR25wcFFZcVk3djQzLS1GaUZqV1ZlaTVQT25UWFZPZHd3WWZzdWZKaTl4?oc=5",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0lsckVSQUEtUU9tSjlxdHNxWkNLWTRMRkhqRk5wdEVub2dKeFFuVUNNcDF5NWNCaDJuRFlKbEhXb2M1bVVkQmQ5T0JDaEFGa2daUHdTWjlyRjIwRi1haHU5bWFiZm9jX0xDcXo3c2xjUENHa3k1UHZCamZxU3NMdVFpaFJHUlZ5M2dFWVdQWEl5Zw?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NYUZZMXhfeDVMNWtYdjlpbkFUZ3Y1dEJ6Q1A3dTFKWEVScHUzWE9XUmxQMENWR09ncnhkMDQtbHhNakJXLTd0eW9JTzJnVGI2ajZwLVNnMDlJUUp1OUdWMjY3b2NDU0NpeUxfVHlHMA?oc=5"
       ],
       "article_group_count": 1,
-      "news_url_count": 2,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "a18af755d0d52459c9a02bd4",
-      "label_nl": "Claim: US issues fresh security alert for Middle East, warns of possible attacks, flight cancellations - Geo News",
-      "headline_claim_ids": [
-        "f546e64fa35736"
-      ],
-      "headline_claims": [
-        "US issues fresh security alert for Middle East, warns of possible attacks, flight cancellations - Geo News"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLXNlM0RIbGd2dTN1SmJmWF85WmZ1bXBpSkhtX2V4aks2bTk5dXluVG0teDZmWlZvWkNQTzd6SXJiRWRyTjBybW5HSWZpZmZoWkowbFl1N01ZOVFDVEtXZW5aRlBFb3Q2Z0EzMkhmOF9sTGowaUNSNUg1UWpMVHdYTnh3ZU5lWkZOQU02LXpmYnU3YVFsSXhNLURybXIydFFsLS1oVmNyZHlLOUVoNFE5ZWFiQmllb3RvZ29wTGxyVnFxZDRs?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
+      "news_url_count": 3,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -532,77 +472,17 @@
       "probability_estimate": null
     },
     {
-      "id": "6eb20e6f85d176e2072465a2",
-      "label_nl": "Claim: Iran says no serious ceasefire talks underway with US - Latest news from Azerbaijan",
+      "id": "771fc5997f49d833e993197b",
+      "label_nl": "Claim: Iran says it targeted Patriot missile defense system at Kuwaiti air base - Bol News",
       "headline_claim_ids": [
-        "d88ba483bd7ea2",
-        "0d490dcde5ffba"
+        "8e311957a6a0e3"
       ],
       "headline_claims": [
-        "Iran says no serious ceasefire talks underway with US - Latest news from Azerbaijan",
-        "Iran’s foreign minister says no serious US ceasefire talks are under way - Antigua News"
+        "Iran says it targeted Patriot missile defense system at Kuwaiti air base - Bol News"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RZHAtOFJxNUowTjBrZFpEOWFiN3ZZVGtrVG44ZmwxMVVRcmxfcG5rdkFuWjZDODZDTGJwZndUcGFrdXM0QjdzMGhMUkQxNFk3V0czSkQyYUpBeDFKRXVRT09mR2toZEVKSV9uREZpVEZnVHBJakRxMmhtV3RsRUk?oc=5",
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGJfQTRvS2ZtZzhjSTNpWllzbVRPcFByR3lfZUlNTFI0czlVendRMy11SlBTcWZQRGtQQkxLc3hLMlVtY2NGWUlfVVozZWJ4LUxfQURTbzFJWFRvYURuWXVRMVVNTE9KVjZyV3pPLWJQNXYyZmNNSFNEczlRU2FaNUszZnhaU01WN0thNUxRakhnQ01VZTlaaVhPaWh3dw?oc=5",
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdzBwNTc3cTlJYTlsV1hnbEZ4ZmVYUTNpQXBNUE9VUGZTLTMzUG9VcFZ1Mm5yLV9seEt4U3VyUy12TXFWSDJCWXJtMGNfemFUbHhsMTFqV0lMclZKMDdKYWpWcVM1SVMwRnZobUUySXhjV19pbjFEWDd3ZndSaDgyUA?oc=5"
-      ],
-      "article_group_count": 2,
-      "news_url_count": 3,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "9f2394bcf84a4e489bc3b604",
-      "label_nl": "Claim: Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
-      "headline_claim_ids": [
-        "b10b1d66baee89",
-        "006d0f965cf61b"
-      ],
-      "headline_claims": [
-        "Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
-        "استقرار أسعار النفط بعد استبعاد ترامب ضربة وشيكة ضد إيران - مبتدا"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUHVJWk1SZEFCMjhteE1CaWtxUXlxT2tPNFZDTWF6QWpHd2FVTzJ0QS1RUmo3eGFMU1p1VnRqVkZ3T3ZldGQ0QjlWdTJqMHJpVmI5b1ppSnBQLXh3QlpLaDQxWjVWRVhyY0wyQlQtZW9VdUw2dlVrTDI0UHd1OHFuNUxZSktmU2NadGgyaU9Dcw?oc=5",
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEs4MVBsQVNmNHdZN3hKd0ZSZ1pxdHF6b3pzQjQtTWdHR1g1SmlDZlgyQzY3b0ZPdmJ4Ri1BSk5SVEVCVW1FUzR6MS1QcGdiQnV5YVN6cTM2RWpaOUFKYUxoaTNFRlJrYzN1WFVpejNtRFZwa3pjRzlWdk5qcGJYN3RuamVDY0JsOXBnQ012OUlhcHVfdXZNa2hsbFhpNWlJcGx5VXhJeERWTlN1SXZWYXRhRQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi3gNBVV95cUxQSVgwMkRzX3VhRG96UmhZdVVSZFNfN0RlM1lJbElRbk9KR2JDTTc4T0FLSUFYdHF3ZXRCMEFnQ3dmWFNkX1dRaUtyNUMxUU4zYW8yQVA3WkRKS0hWOGlqQ0RVcW95N3F4WHZvQ05oQ2h3ZGRGSE1icTZVZFdtR05VUy1ENzBQeWlaMkRPYjlOU0poUmgwbEFWeV9GUHBsTGNOWWlUVWt3MTdwOFlmSGpaVGVRaFZ1bkg4MEdTclFrcjBFNXVyYW1mbXBsR1dHanktSHRRRHNLUEFqeU5hQ0RiOGpMTjJodEVVeXRFQ2hPNzhWU05qa2Z5ZTFnUjVFUXM4SjB0NE84U0U2LVd1NUdvTVczWjc2UXMwZ3BGYlRBOEhfNGRFbktoV0xSRUZVTWg4bE1takN1M1U0SUZ5YzQ4QXpReEpCUkVHZEFaRXBLMmpaYlYzTWhHZjd6OV9FWFBYcXlBT2FYMUdrV0hobkcycGx0XzFlWDQwaER2WUp5eDN0MERKem80LS1Pd1VNdWk2a2g2NGF1LUpfN2lSOEN1Qjl0ZXE0TVBIQXk2SlRUSmxXLV8xODNoTTg1eTgyaEljV1JTdWRYd09pWExHSnZSclh1QVpCVHltZWtad0JR?oc=5"
-      ],
-      "article_group_count": 2,
-      "news_url_count": 3,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "b577f542c0383fe1459a0037",
-      "label_nl": "Claim: No serious US-Iran ceasefire talks currently under way — top diplomat - Armenpress",
-      "headline_claim_ids": [
-        "3bd031f05125f6"
-      ],
-      "headline_claims": [
-        "No serious US-Iran ceasefire talks currently under way — top diplomat - Armenpress"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JemVJRkFTcjBqU19Gd19JcERJR3JVRmtsdEpHRkpudWhkSWlIazhEZFZFSVJCMks2UzF4bHRDdUZmN1J4QVJaSEE3eUtNTGpPWVHSAVdBVV95cUxNc3EwRXpGQlRvZW9nLWRKMnhKYmlnOF9QSFBlZkZTOHU5R0RFSnNBSGViYnRiaHJDU1lyRUdQdjVWWjAwLVdISDVUdEpub1pfNkZMelUxSXc?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaFZuZjlENnl2d2pLZVVHaUthc1hVQy1vLXVfSm0weHdPanNpdVRza1pUZlR2SXdRS1JzWUhLUEY3MElhYzNERzdjOEFnWTNySTdqZFVZbFc2djVHSUxyRkpqOVlZRW9VVlAtVmwwdl9hTC1MOGNNYjlpdWVfbkpsOVdWd1JGQks2cEx3dVNrRTZiRXNZcUFqS1BtTExONzRQd0dTajFkLWE?oc=5"
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3NnUmlkQUNIM2hkMk4wSjFrOXpLSnhIcHNKd1pPQ2FhZ1NQRVg3ZlpfSF80U3ZJeHN0cjBEZkh6RDJjYTBYaTdKWk43VUM2dEdLUGxQX1JYbVlPQkFIWUhRZFE5MmQzMzJQcGt1ckQ5c0JoZGtoMW1WU2VHaUxuYjRVMHR5V1dySHZvYXFEWlBWb1pFekVtZmtPNFdOM1E?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQME5Hc2twRi0wd25YUVJkMXJTM2g0Yk9fanhwa0h1eFdsdUhXcXRENU1Oa0pJZDFNemRqcTJsVzFPTDlJOHdpTWFNMXRiaE9GemhUY0VFUmotVDd2NVlUZlBHRWFFVE96NUJ2Mno3SUxXcldBRGV6T2lUSEZNWUNvWFlvMExMZjBDOWw5dHhEbU9tUkFZclNFUFlPLVRWSDdhdnpkNExvZkdLbFcyVnc?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 2,
@@ -611,8 +491,44 @@
       "action_if_stated": null,
       "place_if_stated": null,
       "event_date_if_stated": null,
-      "editorial_importance": "medium",
+      "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "425cf3d0efee2cdc541b20ab",
+      "label_nl": "Claim: Iran says no serious ceasefire talks underway with US - Latest news from Azerbaijan",
+      "headline_claim_ids": [
+        "d88ba483bd7ea2",
+        "8f518f7d2e23a4",
+        "3bd031f05125f6"
+      ],
+      "headline_claims": [
+        "Iran says no serious ceasefire talks underway with US - Latest news from Azerbaijan",
+        "No serious US-Iran ceasefire talks currently underway – Iranian FM - The Malaysian Reserve",
+        "No serious US-Iran ceasefire talks currently under way — top diplomat - Armenpress"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RZHAtOFJxNUowTjBrZFpEOWFiN3ZZVGtrVG44ZmwxMVVRcmxfcG5rdkFuWjZDODZDTGJwZndUcGFrdXM0QjdzMGhMUkQxNFk3V0czSkQyYUpBeDFKRXVRT09mR2toZEVKSV9uREZpVEZnVHBJakRxMmhtV3RsRUk?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGJfQTRvS2ZtZzhjSTNpWllzbVRPcFByR3lfZUlNTFI0czlVendRMy11SlBTcWZQRGtQQkxLc3hLMlVtY2NGWUlfVVozZWJ4LUxfQURTbzFJWFRvYURuWXVRMVVNTE9KVjZyV3pPLWJQNXYyZmNNSFNEczlRU2FaNUszZnhaU01WN0thNUxRakhnQ01VZTlaaVhPaWh3dw?oc=5",
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vZUxXSnhlemxYMnFmc1ZhdGxQdGRYNjFLVV82YnJOc3BsNkZISnk5REp0bnpWczZtTGxkM2p2eVdNTTVlYjBMQlR2ZXlhei1HVmc?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnB3bFZEUHROTjlNTDlJeXZ3UnhLMHhKZnE3ZTNXZlVPRmtCMVF6Y1ZsRVFPdV90bDdfaEVOdVpBS191cVFoWDFUdHVzT256ZGJHeHd3QWJHajQwMC0xcWtqMFhqZ1BKS2FLZnU4ZnN3Z29MT1oxdFhSaVZBM08wTnZDTWM1Y0FTbVgtYV92dEVuQS1aMzlHakg5cjdLbkl4OEFOckJGLXl0eV9a?oc=5",
+        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50VWxNTFh2MnJjMm9lMS0waEVvOUlCM1NIU2ZSRHlZdy1Tdm9yZXJCYzhzNHFKM19ySXZlQkFSWktuTWNOOHNQN1pyOTZCSk5fU1NvOE9Sd21VV0ZhV3RtQVB3?oc=5",
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JemVJRkFTcjBqU19Gd19JcERJR3JVRmtsdEpHRkpudWhkSWlIazhEZFZFSVJCMks2UzF4bHRDdUZmN1J4QVJaSEE3eUtNTGpPWVHSAVdBVV95cUxNc3EwRXpGQlRvZW9nLWRKMnhKYmlnOF9QSFBlZkZTOHU5R0RFSnNBSGViYnRiaHJDU1lyRUdQdjVWWjAwLVdISDVUdEpub1pfNkZMelUxSXc?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaFZuZjlENnl2d2pLZVVHaUthc1hVQy1vLXVfSm0weHdPanNpdVRza1pUZlR2SXdRS1JzWUhLUEY3MElhYzNERzdjOEFnWTNySTdqZFVZbFc2djVHSUxyRkpqOVlZRW9VVlAtVmwwdl9hTC1MOGNNYjlpdWVfbkpsOVdWd1JGQks2cEx3dVNrRTZiRXNZcUFqS1BtTExONzRQd0dTajFkLWE?oc=5"
+      ],
+      "article_group_count": 3,
+      "news_url_count": 7,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
       "primary_evidence": null,
       "research_status": "no_matching_primary_evidence",
       "verified_event": false,
@@ -778,6 +694,33 @@
       "probability_estimate": null
     },
     {
+      "id": "f5fa7a6698a25777036f7604",
+      "label_nl": "Claim: Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
+      "headline_claim_ids": [
+        "b10b1d66baee89"
+      ],
+      "headline_claims": [
+        "Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUHVJWk1SZEFCMjhteE1CaWtxUXlxT2tPNFZDTWF6QWpHd2FVTzJ0QS1RUmo3eGFMU1p1VnRqVkZ3T3ZldGQ0QjlWdTJqMHJpVmI5b1ppSnBQLXh3QlpLaDQxWjVWRVhyY0wyQlQtZW9VdUw2dlVrTDI0UHd1OHFuNUxZSktmU2NadGgyaU9Dcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEs4MVBsQVNmNHdZN3hKd0ZSZ1pxdHF6b3pzQjQtTWdHR1g1SmlDZlgyQzY3b0ZPdmJ4Ri1BSk5SVEVCVW1FUzR6MS1QcGdiQnV5YVN6cTM2RWpaOUFKYUxoaTNFRlJrYzN1WFVpejNtRFZwa3pjRzlWdk5qcGJYN3RuamVDY0JsOXBnQ012OUlhcHVfdXZNa2hsbFhpNWlJcGx5VXhJeERWTlN1SXZWYXRhRQ?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 2,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
       "id": "2264b101971c03ca7c46c2aa",
       "label_nl": "Claim: U.S. Mission UAE warns Americans of possible Middle East flight disruptions - NewsBreak: Local News & Alerts",
       "headline_claim_ids": [
@@ -854,6 +797,32 @@
       "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
+    },
+    {
+      "id": "6fa4a7b6a437aad0f935fcea",
+      "label_nl": "Claim: استقرار أسعار النفط بعد استبعاد ترامب ضربة وشيكة ضد إيران - مبتدا",
+      "headline_claim_ids": [
+        "006d0f965cf61b"
+      ],
+      "headline_claims": [
+        "استقرار أسعار النفط بعد استبعاد ترامب ضربة وشيكة ضد إيران - مبتدا"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMi3gNBVV95cUxQSVgwMkRzX3VhRG96UmhZdVVSZFNfN0RlM1lJbElRbk9KR2JDTTc4T0FLSUFYdHF3ZXRCMEFnQ3dmWFNkX1dRaUtyNUMxUU4zYW8yQVA3WkRKS0hWOGlqQ0RVcW95N3F4WHZvQ05oQ2h3ZGRGSE1icTZVZFdtR05VUy1ENzBQeWlaMkRPYjlOU0poUmgwbEFWeV9GUHBsTGNOWWlUVWt3MTdwOFlmSGpaVGVRaFZ1bkg4MEdTclFrcjBFNXVyYW1mbXBsR1dHanktSHRRRHNLUEFqeU5hQ0RiOGpMTjJodEVVeXRFQ2hPNzhWU05qa2Z5ZTFnUjVFUXM4SjB0NE84U0U2LVd1NUdvTVczWjc2UXMwZ3BGYlRBOEhfNGRFbktoV0xSRUZVTWg4bE1takN1M1U0SUZ5YzQ4QXpReEpCUkVHZEFaRXBLMmpaYlYzTWhHZjd6OV9FWFBYcXlBT2FYMUdrV0hobkcycGx0XzFlWDQwaER2WUp5eDN0MERKem80LS1Pd1VNdWk2a2g2NGF1LUpfN2lSOEN1Qjl0ZXE0TVBIQXk2SlRUSmxXLV8xODNoTTg1eTgyaEljV1JTdWRYd09pWExHSnZSclh1QVpCVHltZWtad0JR?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
     }
   ],
   "usage_by_day": {
@@ -866,8 +835,8 @@
       "total_tokens": 24539
     },
     "2026-12-26": {
-      "requests": 6,
-      "total_tokens": 20257
+      "requests": 9,
+      "total_tokens": 29212
     }
   }
 }

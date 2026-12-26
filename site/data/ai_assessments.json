@@ -1,6 +1,6 @@
 {
   "description": "AI classification based on unverified headlines only; NOT event verification or risk scoring",
-  "last_attempt_utc": "2026-12-26T13:05:18.628242Z",
+  "last_attempt_utc": "2026-12-26T21:51:36.379925Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "prompt_version": "headline-evaluation-v1",
@@ -15479,6 +15479,22 @@
       "model": "gpt-4o-mini",
       "prompt_version": "headline-evaluation-v1",
       "assessed_at": "2026-12-26T13:05:17.628037Z"
+    },
+    "8f518f7d2e23a4": {
+      "id": "8f518f7d2e23a4",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "neutral",
+      "kind": "event_claim",
+      "summary_nl": "De Iraanse minister van Buitenlandse Zaken claimt dat er momenteel geen serieuze gesprekken over een staakt-het-vuren tussen de VS en Iran plaatsvinden.",
+      "claimed_event_nl": "Geen serieuze gesprekken over een staakt-het-vuren tussen de VS en Iran.",
+      "reason_nl": "Dit is relevant omdat het de huidige diplomatieke situatie tussen de VS en Iran weerspiegelt, wat invloed kan hebben op regionale stabiliteit.",
+      "limitations_nl": "De claim is afkomstig van een enkele bron en er zijn geen onafhankelijke bevestigingen.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-26T21:51:35.379619Z"
     }
   },
   "usage_by_day": {
@@ -15491,8 +15507,8 @@
       "total_tokens": 2824
     },
     "2026-12-26": {
-      "requests": 2,
-      "total_tokens": 3179
+      "requests": 3,
+      "total_tokens": 3891
     }
   }
 }
