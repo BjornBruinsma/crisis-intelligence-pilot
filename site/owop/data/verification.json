@@ -1,256 +1,53 @@
 {
-  "generated_at": "2026-12-26T18:30:49.645504Z",
+  "generated_at": "2026-12-26T23:06:55.815099Z",
   "search_model": "gpt-5-search-api",
   "responses_search_model": "gpt-6-luna",
   "verify_model": "gpt-4o-mini",
   "ai_configured": true,
-  "candidate_count": 6,
+  "candidate_count": 1,
   "recommendation_counts": {
-    "publish": 3,
-    "reject": 1,
-    "reserve": 2
+    "reserve": 1
   },
   "stories": [
     {
-      "id": "23e123754975f7",
-      "editorial_score": 80,
+      "id": "fe490561d4dca4",
+      "editorial_score": 85,
       "editorial_decision": "publish",
       "search_backend": "chat_completions_search",
       "search_model": "gpt-5-search-api",
-      "research_notes": "Here is a concise, sourced research note on what is *actually* known as of December 26, 2026, regarding the claim \"India’s renewable energy capacity crosses 300 GW\":\n\n---\n\n## What the evidence shows\n\n### Primary/government sources\n\n- According to a press release by India’s Ministry of New & Renewable Energy (MNRE) published on August 9, 2026, India had crossed **300.50 GW** of *non-fossil fuel-based* electricity generation capacity as of **31 July 2026**. This included solar, wind, hydro (large & small), bio-power, and nuclear. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296782&lang=2&reg=48&utm_source=openai))  \n  - Breakdown (as of July 31, 2026): Solar ~ 164.59 GW; Wind ~ 58.14 GW; Hydro (large + small) ~ 57.24 GW; Bio-power ~ 11.75 GW; Nuclear ~ 8.78 GW. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296782&lang=2&reg=48&utm_source=openai))\n\n- A later government update (via MNRE’s “Year-End Review 2026”) says that by **30 November 2026**, India’s *renewable energy capacity* totaled **309.70 GW**, while *non-fossil fuel-based installed capacity* was **318.48 GW**. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353070&lang=1&reg=3&utm_source=openai))  \n  - In that period (January-November 2026), India added **51.69 GW** of renewable energy capacity, compared to about **44.58 GW** added in the same period of 2025. ([newindianexpress.com](https://www.newindianexpress.com/business/2026/Dec/26/india-adds-5169-gw-re-capacity-in-11-months?utm_source=openai))  \n  - Of that addition, solar accounted for **44.73 GW**, and wind **5.26 GW**. ([newindianexpress.com](https://www.newindianexpress.com/business/2026/Dec/26/india-adds-5169-gw-re-capacity-in-11-months?utm_source=openai))\n\n### Independent sources\n\n- Multiple independent outlets confirm these figures:  \n  - *The New Indian Express* reports India added **51.69 GW** renewables through November 2026, raising renewable capacity to **309.70 GW**, with non-fossil capacity at **318.48 GW**. ([newindianexpress.com](https://www.newindianexpress.com/business/2026/Dec/26/india-adds-5169-gw-re-capacity-in-11-months?utm_source=openai))  \n  - *Business Standard* similarly reports the 51.69 GW addition, split between solar (44.73 GW) and wind (5.26 GW), and total non-fossil capacity reaching **318.48 GW** in November. ([business-standard.com](https://www.business-standard.com/amp/economy/news/india-s-re-capacity-addition-hits-52-gw-in-2026-solar-accounts-for-45-gw-126122500542_1.html?utm_source=openai))  \n\n---\n\n## What differs from the candidate summary and what's missing/corrected\n\n| Element | Candidate summary | Verified by sources | Notes |\n|---|---|---|---|\n| “India’s renewable energy capacity crosses 300 GW” | States renewable energy capacity crossed 300 GW | Partially accurate: **non-fossil fuel-based capacity** crossed 300 GW by **31 July 2026**. **Renewable energy capacity** (excluding nuclear) reached ~309.70 GW only by **30 November 2026**. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296782&lang=2&reg=48&utm_source=openai)) |\n| “Adding a record 51.69 GW in 2026” | Said “adds record 51.69 GW in 2026” | Verified: **51.69 GW** added during Jan-Nov 2026. ([currentaffairs.adda247.com](https://currentaffairs.adda247.com/india-adds-record-51-69-gw-renewable-energy-capacity-in-2026/?utm_source=openai)) |\n| Date “2026-12-26” | As of “today / 2026-12-26” | Sources cite data up to **30 November 2026**. No verified additions cited for December 2026 yet. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353070&lang=1&reg=3&utm_source=openai)) |\n\n---\n\n## Completed/measured outcomes vs announcements\n\n- **Completed/measured**:  \n  - Installed non-fossil fuel capacity exceeded 300 GW as of **31 July 2026**. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296782&lang=2&reg=48&utm_source=openai))  \n  - By end-November 2026, India had measured renewable energy installed capacity of **309.70 GW**, and total non-fossil capacity (including nuclear) of **318.48 GW**. ([pib.gov.in](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355165&lang=1&reg=3&utm_source=openai))  \n  - The growth in 2026 (Jan-Nov) — 51.69 GW added — is a measured figure. ([currentaffairs.adda247.com](https://currentaffairs.adda247.com/india-adds-record-51-69-gw-renewable-energy-capacity-in-2026/?utm_source=openai))\n\n- **Announcements / targets**:  \n  - The government’s target of **500 GW non-fossil fuel capacity by 2030** is a policy goal, not already achieved. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353070&lang=1&reg=3&utm_source=openai))  \n  - No verified milestone confirming “by end December 2026” or “full calendar year 2026” addition beyond November is reported yet.\n\n---\n\n## Summary: What is *true* as of late December 2026\n\n- As of **31 July 2026**, India had crossed **300 GW** of *non-fossil fuel-based* electricity generation capacity. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296782&lang=2&reg=48&utm_source=openai))  \n- By **30 November 2026**, India had:\n  - **309.70 GW** installed renewable energy capacity;\n  - **318.48 GW** installed non-fossil fuel-based capacity (renewables + nuclear);\n  - Added a record **51.69 GW** renewable capacity during Jan-Nov 2026. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353070&lang=1&reg=3&utm_source=openai))  \n\n- Solar power is the main driver: 44.73 GW added; wind added 5.26 GW in that period. ([newindianexpress.com](https://www.newindianexpress.com/business/2026/Dec/26/india-adds-5169-gw-re-capacity-in-11-months?utm_source=openai))\n\n---\n\n## Conclusion\n\nThe claim “India’s renewable energy capacity crosses 300 GW, adding record 51.69 GW in 2026” is **mostly accurate**, but with some nuances:\n\n- It is correct that *non-fossil fuel-based* installed capacity crossed 300 GW in **July 2026**.\n- The **309.70 GW** figure refers to *renewable energy* capacity (excluding nuclear) as of **30 November 2026**, not necessarily “by the end of 2026” (full calendar year data for December isn’t yet confirmed).\n- The record addition of **51.69 GW** refers to Jan-Nov 2026, not yet a full-year measurement.\n\nIf you like, I can check whether there is data for December 2026 to confirm a full-year total.",
+      "research_notes": "Here’s a factual research note on published reports about ecological protection at Swan Lake / Swan Spring / Swan habitat areas in Emin-/Ex-amin (额敏), Xinjiang. I did *not* find any reliable reports exactly matching the candidate’s headline referencing a recent “Central Asian media” visit. But I found multiple Chinese government / media sources that confirm related outcomes.\n\n---\n\n## What actually happened — key findings\n\n1. **Growth in Swan populations & habitat**  \n   - In 2024, reports said that the number of swans “settling” (定居) at E’min River (额敏河), after ecological restoration, supplement feeding by volunteers, etc., rose from 7 in 2019 to **164 in 2023**. ([difang.neamco.com](https://difang.neamco.com/xj/2024-10/24/content_37634261.htm?utm_source=openai))  \n   - Another source, year 2025, counting during winter/overwintering, records around **175–180 swans** in E’min River’s wetland or river mouth areas. ([xjtc.gov.cn](https://www.xjtc.gov.cn/zzb/bmdt1__ywdt/jrtc/bmdt/content_58703?utm_source=openai))  \n\n2. **Ecological restoration measures completed / underway**  \n   - The river/riverbank has been subject to environment reforms—improving water clarity (“水清了”), the sky (“天蓝了”), and restoration of native vegetation. ([difang.neamco.com](https://difang.neamco.com/xj/2024-10/24/content_37634261.htm?utm_source=openai))  \n   - Infrastructure: ecological replenishment of water (“生态补水”工程), river channel governance, flood bank / river bank greening, footpaths, viewing platforms built. For example, over 6 km of urban river section plus waterfront parks; investment exceeding ≈ 300 million yuan in those river-governance/restoration works. ([xjtc.gov.cn](https://www.xjtc.gov.cn/ywdt/jrtc/xsdt/content_56873?utm_source=openai))  \n\n3. **Institutional / volunteer protection actions**  \n   - Volunteer protection teams exist: established in 2016 in E’min County, growing from small group to nearly 30 core volunteers across several ethnicities. They perform monitoring (counting swans and bird species), patrolling, feeding, rescuing injured birds. ([xjtc.gov.cn](https://www.xjtc.gov.cn/zzb/bmdt1__ywdt/jrtc/bmdt/content_58703?utm_source=openai))  \n   - Multiple government departments are cooperating: forestry/grassland/wildlife protection, environmental policing, agricultural and natural resources agencies. Regulations are in place for ecological protection of the E’min River watershed (e.g. “额敏河流域生态保护条例”) and enforcement mechanisms (anti-hunting, anti-pollution). ([xjtc.gov.cn](https://xjtc.gov.cn/upload/history/main/_local/7/a8/0d/169cb274c4da2257ec2c8561535_e4510130_eb5013.pdf?utm_source=openai#page=137))  \n\n4. **Tourism / public engagement outcomes**  \n   - The “Swan Lake” / riverside park has become a popular scenic / tourism site. For instance, over 3,000 visitors per day during holiday periods; livestreaming daily viewership exceeding 20,000 people nationally. ([xjtc.gov.cn](https://xjtc.gov.cn/zzb/xsdt1__ywdt/jrtc/xsdt/content_47077?utm_source=openai))  \n   - Residents see the Swan Lake as an evolving landscape: water more abundant, shores greener, habitat more attractive both for birds and people. ([xjtc.gov.cn](https://www.xjtc.gov.cn/ywdt/jrtc/xsdt/content_56873?utm_source=openai))  \n\n---\n\n## Was the candidate story verified?\n\n- **Original / primary sources**: I did *not* locate articles explicitly titled “中亚媒体走进新疆额敏天鹅湖 感受生态保护成效” in 中国新闻网 or 搜狐网 (based on my searches). The closest hits are local government or regionally focused Chinese media sources reporting ecological improvements in E’min River / Swan Lake in E’min County.  \n- **Independent confirmation**: All the sources I found are from Chinese state, regional, or local official media—no clearly independent foreign or non-Chinese news outlets verifying in parallel were found in my search.  \n\n---\n\n## Completed / measured outcomes (not just pledges or plans)\n\nThese are things that have *already been delivered or measured*:\n\n- Increase in Swan numbers: from ~7 (2019) → ~164 (2023) → ≈175-180 in recent winter counts. ([difang.neamco.com](https://difang.neamco.com/xj/2024-10/24/content_37634261.htm?utm_source=openai))  \n- Habitat area restoration, river channel renewal and greening, footpaths/viewpoints constructed. ([xjtc.gov.cn](https://www.xjtc.gov.cn/ywdt/jrtc/xsdt/content_56873?utm_source=openai))  \n- Legislation/regulation implemented (watershed ecological protection ordinances etc.), enforcement actions (patrols, anti-hunting, monitoring). ([xjtc.gov.cn](https://xjtc.gov.cn/upload/history/main/_local/7/a8/0d/169cb274c4da2257ec2c8561535_e4510130_eb5013.pdf?utm_source=openai#page=137))  \n\n---\n\n## What *isn’t* clearly supported yet\n\n- The candidate’s claim “Central Asian media” involvement: I found no specific report of foreign Central Asian media outlets doing the reporting described.  \n- Numbers for habitat size expansion, when exactly, area hectares etc., are not always well quantified (beyond the river length / park extent provided).  \n- Environmental data like water quality metrics, biodiversity counts beyond swans, migratory bird species counts in recent years, etc., are not comprehensively shown in independent sources.\n\n---\n\n## Summary\n\nWhile I found no primary source matching exactly the “Central Asian media highlights ecological protection efforts in Swan Lake of Xinjiang” story, there is strong evidence from local official Chinese media that:\n\n- Ecosystem restoration in E’min River, Xinjiang has led to measurable improvements: clean water, greening banks, increased habitat quality.\n\n- The Swan population has grown significantly over recent years.\n\n- Protection programs involving volunteers and government bodies have been implemented, with real outcomes.\n\nThus, most claims in the candidate summary are reflected in local Chinese media reports — the story appears based on true, measured ecological successes in E’min / Swan habitat. Let me know if you want me to check for any foreign source verifications or satellite/environmental-data-based analyses.",
       "citations": [
         {
-          "title": "Press Release Page | Press Information Bureau",
-          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296782&lang=2&reg=48&utm_source=openai"
+          "title": "〖中国有约〗天蓝了 水绿了 环境治理让天鹅在额敏县“安家落户” _光明网",
+          "url": "https://difang.neamco.com/xj/2024-10/24/content_37634261.htm?utm_source=openai"
         },
         {
-          "title": "Press Release Page | Press Information Bureau",
-          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353070&lang=1&reg=3&utm_source=openai"
+          "title": "有他们温情守护，越冬水鸟在塔城幸福“安居”_部门动态_长者版_塔城地区行政公署",
+          "url": "https://www.xjtc.gov.cn/zzb/bmdt1__ywdt/jrtc/bmdt/content_58703?utm_source=openai"
         },
         {
-          "title": "India adds 51.69 GW RE capacity in 11 months",
-          "url": "https://www.newindianexpress.com/business/2026/Dec/26/india-adds-5169-gw-re-capacity-in-11-months?utm_source=openai"
+          "title": "油画塔城生态美（6） | 人水相依悠想自然逸趣~一起邂逅额敏河生态之美_县市动态_今日塔城_要闻动态_塔城地区行政公署",
+          "url": "https://www.xjtc.gov.cn/ywdt/jrtc/xsdt/content_56873?utm_source=openai"
         },
         {
-          "title": "India's RE capacity addition hits 52 GW in 2026, solar accounts for 45 GW | Economy & Policy News - Business Standard",
-          "url": "https://www.business-standard.com/amp/economy/news/india-s-re-capacity-addition-hits-52-gw-in-2026-solar-accounts-for-45-gw-126122500542_1.html?utm_source=openai"
+          "title": "塔城地区特色文化系列丛书",
+          "url": "https://xjtc.gov.cn/upload/history/main/_local/7/a8/0d/169cb274c4da2257ec2c8561535_e4510130_eb5013.pdf?utm_source=openai#page=137"
         },
         {
-          "title": "India Adds Record 51.69 GW Renewable Energy in 2026",
-          "url": "https://currentaffairs.adda247.com/india-adds-record-51-69-gw-renewable-energy-capacity-in-2026/?utm_source=openai"
-        },
-        {
-          "title": "Press Release: Press Information Bureau",
-          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355165&lang=1&reg=3&utm_source=openai"
-        }
-      ],
-      "fallback_error": "",
-      "search_error": "",
-      "support": "partially_supported",
-      "outcome_status": "measured_progress",
-      "evidence_quality": "high",
-      "independence": "multiple_independent",
-      "significance": "high",
-      "verified_headline": "India's renewable energy capacity exceeds 300 GW",
-      "verified_summary": "As of November 30, 2026, India’s renewable energy capacity reached 309.70 GW, with a record addition of 51.69 GW in 2026. Non-fossil fuel-based capacity crossed 300 GW by July 31, 2026.",
-      "verification_note": "The claim is mostly accurate but specifies that the 309.70 GW figure excludes nuclear energy and is as of November 2026, not December.",
-      "publish_recommendation": "publish"
-    },
-    {
-      "id": "f9e1424f52f74d",
-      "editorial_score": 90,
-      "editorial_decision": "reserve",
-      "search_backend": "chat_completions_search",
-      "search_model": "gpt-5-search-api",
-      "research_notes": "Here is a concise factual research note on the claim “Cuba approves medication for Alzheimer’s disease,” based on current sources:\n\n---\n\n**What happened:**\n\n- Cuba’s regulatory authority, the Center for State Control of Medicines, Medical Equipment and Devices (CECMED), has granted *definitive sanitary registration* for **NeuralCIM**. This medication is developed in Havana by the Center for Molecular Immunology (CIM) for treating mild to moderate Alzheimer’s disease. ([telesurenglish.net](https://www.telesurenglish.net/cubas-cecmed-approves-havana-developed-alzheimers-drug-neuralcim/?utm_source=openai))\n\n- The decision follows the results of a **Phase III clinical trial** conducted in Cuba. ([sdpnoticias.com](https://www.sdpnoticias.com/internacional/cuba-otorga-registro-definitivo-a-neuralcim-medicamento-contra-el-alzheimer/?utm_source=openai))\n\n- The active ingredient is a low-sialic-acid recombinant human erythropoietin (also called “NeuroEPO plus”), delivered via the **nasal route**. ([eldemocratico.com](https://eldemocratico.com/medicamento-cubano-neuralcim-obtiene-registro-sanitario-para-tratar-el-alzheimer/?utm_source=openai))\n\n---\n\n**Outcomes and measured results:**\n\n- In the Phase III trial involving **174 patients**, NeuralCIM showed significant cognitive improvements, with effects that were sustained for *more than one year*. Most adverse effects were reported as mild, reversible, and not requiring the treatment to be stopped. ([sdpnoticias.com](https://www.sdpnoticias.com/internacional/cuba-otorga-registro-definitivo-a-neuralcim-medicamento-contra-el-alzheimer/?utm_source=openai))\n\n- With definitive registration granted, NeuralCIM can now be produced in Cuba’s facilities and distributed to patients in Cuba. Plans are also in motion to respond to requests from other countries. Integration into the national health system will be gradual and coordinated with the Ministry of Public Health. ([informaya.mx](https://www.informaya.mx/el-cecmed-de-cuba-concede-el-registro-sanitario-definitivo-a-neuralcim-medicamento-contra/?utm_source=openai))\n\n---\n\n**What it does *not* (yet) mean:**\n\n- NeuralCIM is **not a cure** for Alzheimer’s disease. It does not prevent the disease; its purpose is to slow cognitive decline or stabilize the disease in patients with mild or moderate stages. ([cibercuba.com](https://www.cibercuba.com/noticias/2026-12-26-u1-e209395-s27061-nid349203-diaz-canel-utiliza-promocion-nuevo-farmaco-hablar?utm_source=openai))\n\n- It has been approved in Cuba only; it does **not yet have international regulatory approval** (for example, from the FDA in the United States). ([en.cibercuba.com](https://en.cibercuba.com/noticias/2026-12-26-u1-e209395-s27061-nid349203-diaz-canel-utiliza-promocion-nuevo-farmaco-hablar?utm_source=openai))\n\n- The definitive sanitary registration was granted by CECMED between **December 23 and December 25, 2026**. Thus the regulatory process is now considered complete in Cuba. ([en.cibercuba.com](https://en.cibercuba.com/noticias/2026-12-26-u1-e209395-s27061-nid349203-diaz-canel-utiliza-promocion-nuevo-farmaco-hablar?utm_source=openai))\n\n---\n\n**Primary sources / independent verification:**\n\n- **Primary information** comes from BioCubaFarma (Cuba’s state biotech group), CIM (Center for Molecular Immunology), and CECMED. These are official Cuban institutions involved in drug development and regulation. ([telesurenglish.net](https://www.telesurenglish.net/cubas-cecmed-approves-havana-developed-alzheimers-drug-neuralcim/?utm_source=openai))\n\n- **Independent media outlets** including SDPNoticias, EFE, Informaya, El Democrático, 24Horas, Cubanoticias360 have reported on the approval, citing official Cuban statements and summarizing trial data. ([sdpnoticias.com](https://www.sdpnoticias.com/internacional/cuba-otorga-registro-definitivo-a-neuralcim-medicamento-contra-el-alzheimer/?utm_source=openai))\n\n- One source (teleSUR) refers to an earlier published ATHENEA trial (with 174 participants, average age ~74) in Alzheimer’s Research & Therapy. That provides a peer-reviewed context. ([telesurenglish.net](https://www.telesurenglish.net/neuralcim-receives-health-registration-in-cuba-for-the-treatment-of-alzheimers-patients/?utm_source=openai))\n\n---\n\n**Summary judgment:**\n\nThe claim that “Cuba has approved a new medication aimed at treating Alzheimer’s disease” is **true**, as of December 2026. The medication, NeuralCIM (NeuroEPO plus), has been legally registered for domestic use in Cuba following Phase III trial data showing cognitive benefit and good safety in mild to moderate Alzheimer’s.\n\nHowever, the approval is local (Cuba only), not international; the drug does not cure Alzheimer’s; and availability to patients—as well as access outside Cuba—is subject to production capacity and regulatory approvals elsewhere.",
-      "citations": [
-        {
-          "title": "Cuba’s Cecmed Approves Havana-Developed Alzheimer’s Drug NeuralCIM - teleSUR English",
-          "url": "https://www.telesurenglish.net/cubas-cecmed-approves-havana-developed-alzheimers-drug-neuralcim/?utm_source=openai"
-        },
-        {
-          "title": "Cuba otorga registro definitivo a NeuralCIM, medicamento contra el Alzheimer",
-          "url": "https://www.sdpnoticias.com/internacional/cuba-otorga-registro-definitivo-a-neuralcim-medicamento-contra-el-alzheimer/?utm_source=openai"
-        },
-        {
-          "title": "Medicamento cubano NeuralCIM obtiene registro sanitario para tratar el Alzheimer - Periódico El Democrático",
-          "url": "https://eldemocratico.com/medicamento-cubano-neuralcim-obtiene-registro-sanitario-para-tratar-el-alzheimer/?utm_source=openai"
-        },
-        {
-          "title": "El CECMED de Cuba concede el Registro Sanitario Definitivo a NeuralCim, medicamento contra el Alzheimer · Informaya",
-          "url": "https://www.informaya.mx/el-cecmed-de-cuba-concede-el-registro-sanitario-definitivo-a-neuralcim-medicamento-contra/?utm_source=openai"
-        },
-        {
-          "title": "Díaz-Canel utiliza promoción de nuevo fármaco para hablar de «lo que Cuba y Estados Unidos pueden alcanzar cuando priman el respeto y la colaboración»",
-          "url": "https://www.cibercuba.com/noticias/2026-12-26-u1-e209395-s27061-nid349203-diaz-canel-utiliza-promocion-nuevo-farmaco-hablar?utm_source=openai"
-        },
-        {
-          "title": "Díaz-Canel uses the promotion of a new drug to discuss \"what Cuba and the United States can achieve when respect and collaboration prevail.\"",
-          "url": "https://en.cibercuba.com/noticias/2026-12-26-u1-e209395-s27061-nid349203-diaz-canel-utiliza-promocion-nuevo-farmaco-hablar?utm_source=openai"
-        },
-        {
-          "title": "NeuralCIM Receives Health Registration in Cuba for the Treatment of Alzheimer’s Patients - teleSUR English",
-          "url": "https://www.telesurenglish.net/neuralcim-receives-health-registration-in-cuba-for-the-treatment-of-alzheimers-patients/?utm_source=openai"
-        }
-      ],
-      "fallback_error": "",
-      "search_error": "",
-      "support": "supported",
-      "outcome_status": "completed",
-      "evidence_quality": "high",
-      "independence": "multiple_independent",
-      "significance": "high",
-      "verified_headline": "Cuba approves NeuralCIM medication for Alzheimer's treatment",
-      "verified_summary": "Cuba's CECMED has granted definitive registration for NeuralCIM, a medication for mild to moderate Alzheimer's disease, following a Phase III trial showing significant cognitive improvements in 174 patients.",
-      "verification_note": "The approval of NeuralCIM is based on robust clinical trial results and multiple independent sources confirm its registration and intended use.",
-      "publish_recommendation": "publish"
-    },
-    {
-      "id": "c00d262712dfcf",
-      "editorial_score": 80,
-      "editorial_decision": "reserve",
-      "search_backend": "chat_completions_search",
-      "search_model": "gpt-5-search-api",
-      "research_notes": "I searched extensively but **found no credible evidence** confirming the existence of an initiative called *“رفاه بلا حواجز”* (“Well-being Without Barriers”) that specifically enhances mental health and inclusion for people with disabilities in Jenin, as described in the candidate summary. Here’s a detailed breakdown:\n\n---\n\n### What I searched\n\n- Arabic search terms of the exact headline and summary from الجريدة القدس (“جريدة القدس”) including *رفاه بلا حواجز جنين* and *مبادرة رفاه بلا حواجز*.\n- Any news, official statements, NGO reports, or institutional announcements using that name or a name very similar.\n- References in government, local municipality, and civil society documents in Jenin and Palestine listing programs that match that description.\n\n---\n\n### What I found\n\n- **No hits**: None of the searches yielded any article or documentation exactly matching *“مبادرة رفاه بلا حواجز تعزز الصحة النفسية والدمج للأشخاص ذوي الإعاقة في جنين”*.\n- Some related programs were found (e.g. *“لأجل جنين” تدخل تأهيلي طارئ لدعم ذوي الإعاقة في مدينة جنين*), but these do not appear to be called “رفاه بلا حواجز”, nor do they match the exact description. ([tasharuky.com](https://tasharuky.com/p/223?lang=ar&utm_source=openai))\n- Local planning documents (e.g. Jenin’s Local Development Plan 2023-2026) mention the needs and priorities for people with disabilities—such as inclusion, rehabilitation, public buildings’ accessibility, health services, but **without naming any “رفاه بلا حواجز” initiative**. ([jenin.city](https://www.jenin.city/upload/09-2023/article/64f45c77624b8.pdf?utm_source=openai#page=52))\n\n---\n\n### Evaluation of the candidate story\n\nGiven what I found:\n\n- **Original/primary sources**: None located for *رفاه بلا حواجز*. No verified article or NGO release using that name was found.\n- **Independent confirmation**: None available. No reports outside of the candidate summary referencing that specific initiative.\n- **Claims vs outcome**: Because there is no source, there are no measurable outcomes, such as number of people served, funding disbursed, or program duration. \n\n---\n\n### Conclusion\n\nBased on available evidence, the story as stated in the candidate summary appears to be **unsupported**. There is **no reliable confirmation** that an initiative by the name “رفاه بلا حواجز” was launched or is in operation in Jenin, nor that it has led to concrete measured outcomes.\n\n---\n\nIf you like, I can try to contact local news sources or search in less common archives to see if anything emerges, or check whether there was perhaps a misnaming (a different similar name) that the summary conflated. Do you want me to follow up that way?",
-      "citations": [
-        {
-          "title": "\"لأجل جنين\" تدخل تأهيلي طارئ لدعم ذوي الإعاقة في مدينة جنين",
-          "url": "https://tasharuky.com/p/223?lang=ar&utm_source=openai"
-        },
-        {
-          "title": "الخطة التنموية المحلية لمدينة جنين 2023-2026",
-          "url": "https://www.jenin.city/upload/09-2023/article/64f45c77624b8.pdf?utm_source=openai#page=52"
-        }
-      ],
-      "fallback_error": "",
-      "search_error": "",
-      "support": "unsupported",
-      "outcome_status": "unclear",
-      "evidence_quality": "high",
-      "independence": "multiple_independent",
-      "significance": "high",
-      "verified_headline": "No evidence for mental health initiative in Jenin",
-      "verified_summary": "No credible evidence confirms the existence of the initiative 'رفاه بلا حواجز' in Jenin, nor its impact on mental health and inclusion for disabled individuals.",
-      "verification_note": "Extensive searches yielded no verification of the initiative or measurable outcomes, leading to a conclusion of unsupported claims.",
-      "publish_recommendation": "reject"
-    },
-    {
-      "id": "a64e72da9267a8",
-      "editorial_score": 80,
-      "editorial_decision": "reserve",
-      "search_backend": "chat_completions_search",
-      "search_model": "gpt-5-search-api",
-      "research_notes": "Here is a concise factual research note based on the live reporting, regarding the event in question:\n\n---\n\n### What actually happened\n\n- A Spix’s macaw (Cyanopsitta spixii), known in Brazil as **ararinha-azul**, hatched on **October 18, 2026** at São Paulo Zoo. ([gov.br](https://www.gov.br/icmbio/pt-br/assuntos/noticias/nascimento-inedito-de-ararinha-azul-no-zoo-de-sao-paulo-marca-avanco-na-conservacao-da-especie/?utm_source=openai))  \n- The chick is female and has been named **Hope**. ([otempo.com.br](https://www.otempo.com.br/brasil/2026/11/24/hope-pela-1-vez-ararinha-azul-nasce-em-zoologico-brasileiro-e-renova-esperanca-para-especie?utm_source=openai))  \n- This is the **first time** a Spix’s macaw has been born in any zoo in Brazil. ([agenciabrasil.ebc.com.br](https://agenciabrasil.ebc.com.br/en/meio-ambiente/noticia/2026-11/extinct-wild-spixs-macaw-chick-hatches-sao-paulo-zoo?utm_source=openai))  \n\n---\n\n### How it was done / conditions\n\n- The egg underwent **assisted or artificial incubation**. When Hope struggled to hatch—partly due to being mispositioned in the egg—biologists intervened to help. ([arabnews.com](https://www.arabnews.com/offbeat/brazil-zoo-hails-birth-of-spixs-macaw-chick-as-boost-for-species-recovery-3013931?utm_source=openai))  \n- At birth she weighed **12.4 grams**, is being hand-fed, and remains under close technical and veterinary monitoring. ([agenciabrasil.ebc.com.br](https://agenciabrasil.ebc.com.br/en/meio-ambiente/noticia/2026-11/extinct-wild-spixs-macaw-chick-hatches-sao-paulo-zoo?utm_source=openai))  \n\n---\n\n### Context & scale\n\n- This birth is part of a national conservation program, coordinated by Brazil’s Ministry of the Environment and Climate Change and ICMBio, involving the São Paulo Zoo. ([gov.br](https://www.gov.br/icmbio/pt-br/assuntos/noticias/nascimento-inedito-de-ararinha-azul-no-zoo-de-sao-paulo-marca-avanco-na-conservacao-da-especie/?utm_source=openai))  \n- As of this birth, the zoo holds **28 Spix’s macaws** under human care. ([gov.br](https://www.gov.br/icmbio/pt-br/assuntos/noticias/nascimento-inedito-de-ararinha-azul-no-zoo-de-sao-paulo-marca-avanco-na-conservacao-da-especie/?utm_source=openai))  \n- Globally, the Spix’s macaw population in captivity is estimated at about **330 individuals**. ([english.elpais.com](https://english.elpais.com/international/2026-11-25/hope-the-macaw-chick-that-could-bring-back-a-species-that-has-been-extinct-in-brazil-for-over-two-decades.html?outputType=amp&utm_source=openai))  \n\n---\n\n### Conservation status and implications\n\n- The Spix’s macaw is classified as **Extinct in the Wild** (EW) by the IUCN; its natural occurrences ceased around the year 2000. ([agenciabrasil.ebc.com.br](https://agenciabrasil.ebc.com.br/en/meio-ambiente/noticia/2026-11/extinct-wild-spixs-macaw-chick-hatches-sao-paulo-zoo?utm_source=openai))  \n- In response to disease risks (notably circovirus) among reintroduced birds, ICMBio has paused reintroductions and redirected efforts toward strengthening captive breeding within Brazil. ([gov.br](https://www.gov.br/icmbio/pt-br/assuntos/noticias/nascimento-inedito-de-ararinha-azul-no-zoo-de-sao-paulo-marca-avanco-na-conservacao-da-especie/?utm_source=openai))  \n- São Paulo Zoo opened a dedicated **Conservation Center** for this species in May 2024, cost about **R$ 5 million**, spans **900 m²** and has capacity for up to 44 individuals. ([gov.br](https://www.gov.br/icmbio/pt-br/assuntos/noticias/nascimento-inedito-de-ararinha-azul-no-zoo-de-sao-paulo-marca-avanco-na-conservacao-da-especie/?utm_source=openai))  \n\n---\n\n### What *didn’t* happen / what remains\n\n- The report does *not* support the claim in the candidate: it is **not** two blue macaw chicks born; rather, a **single chick** was born. ([gov.br](https://www.gov.br/icmbio/pt-br/assuntos/noticias/nascimento-inedito-de-ararinha-azul-no-zoo-de-sao-paulo-marca-avanco-na-conservacao-da-especie/?utm_source=openai))  \n- It is the first such birth in a *Brazilian zoo*, not one of many. ([agenciabrasil.ebc.com.br](https://agenciabrasil.ebc.com.br/en/meio-ambiente/noticia/2026-11/extinct-wild-spixs-macaw-chick-hatches-sao-paulo-zoo?utm_source=openai))  \n\n---\n\nIf you like, I can also retrieve the original press statement from Zoo São Paulo or ICMBio, and any peer-reviewed data connected to this birth.",
-      "citations": [
-        {
-          "title": "Nascimento inédito de ararinha-azul no Zoo de São Paulo marca avanço na conservação da espécie — Instituto Chico Mendes de Conservação da Biodiversidade",
-          "url": "https://www.gov.br/icmbio/pt-br/assuntos/noticias/nascimento-inedito-de-ararinha-azul-no-zoo-de-sao-paulo-marca-avanco-na-conservacao-da-especie/?utm_source=openai"
-        },
-        {
-          "title": "Ararinha-azul nasce em zoológico brasileiro pela 1ª vez",
-          "url": "https://www.otempo.com.br/brasil/2026/11/24/hope-pela-1-vez-ararinha-azul-nasce-em-zoologico-brasileiro-e-renova-esperanca-para-especie?utm_source=openai"
-        },
-        {
-          "title": "Extinct in the wild, Spix’s macaw chick hatches at São Paulo zoo | Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/en/meio-ambiente/noticia/2026-11/extinct-wild-spixs-macaw-chick-hatches-sao-paulo-zoo?utm_source=openai"
-        },
-        {
-          "title": "Arab News | Brazil zoo hails birth of Spix’s macaw chick as boost for species’ recovery",
-          "url": "https://www.arabnews.com/offbeat/brazil-zoo-hails-birth-of-spixs-macaw-chick-as-boost-for-species-recovery-3013931?utm_source=openai"
-        },
-        {
-          "title": "Hope, the macaw chick that could bring back a species that has been extinct in Brazil for over two decades | International | EL PAÍS English",
-          "url": "https://english.elpais.com/international/2026-11-25/hope-the-macaw-chick-that-could-bring-back-a-species-that-has-been-extinct-in-brazil-for-over-two-decades.html?outputType=amp&utm_source=openai"
+          "title": "春节假期额敏天鹅湖人气爆棚_县市动态_长者版_塔城地区行政公署",
+          "url": "https://xjtc.gov.cn/zzb/xsdt1__ywdt/jrtc/xsdt/content_47077?utm_source=openai"
         }
       ],
       "fallback_error": "",
       "search_error": "",
       "support": "partially_supported",
       "outcome_status": "completed",
-      "evidence_quality": "high",
-      "independence": "multiple_independent",
-      "significance": "medium",
-      "verified_headline": "São Paulo zoo celebrates birth of endangered Spix's macaw chick",
-      "verified_summary": "A Spix’s macaw chick, named Hope, was born at São Paulo Zoo, marking the first such birth in a Brazilian zoo and contributing to conservation efforts for this endangered species.",
-      "verification_note": "The claim of two chicks is incorrect; only one chick was born. This event is significant for conservation but is part of ongoing efforts rather than a completed recovery.",
-      "publish_recommendation": "reserve"
-    },
-    {
-      "id": "981da3d8602821",
-      "editorial_score": 80,
-      "editorial_decision": "reserve",
-      "search_backend": "chat_completions_search",
-      "search_model": "gpt-5-search-api",
-      "research_notes": "Research summary: the claim about an Egyptian women’s health initiative reporting “74 million visits” and “70% early detection” is approximately accurate but with important clarifications and deviations. Here's what solid evidence confirms, what is misstated, and what is likely a misunderstanding or simplification of the available data.\n\n---\n\n## What actually happened (verified from primary or official sources)\n\n- **Initiative name & setting**: The claim refers to Egypt’s Presidential Initiative to Support Women’s Health, launched in July 2019, as part of broader public-health campaigns. ([sis.gov.eg](https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%B3%D8%AA%D9%82%D8%A8%D9%84-676-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA-%D8%B6%D9%85%D9%86-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9-%D9%84%D8%AF%D8%B9%D9%85-%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9/?utm_source=openai))  \n- **“Visits” or “services”**: As of October 2026, the initiative has recorded **approximately 74 million visits** (or services to women) for screening, awareness, clinical exams, etc. ([elmadaar.com](https://elmadaar.com/article/3675?utm_source=openai))  \n- **Breast cancer detection**: Around **40,000 breast cancer cases** have been detected since launch. ([dostor.org](https://www.dostor.org/5705445?utm_source=openai))  \n\n---\n\n## What claims are overstated or require correction\n\n- **“70% early detection”** is not supported as a stable official statistic. Recent sources report a lower rate:\n\n  - A health-economics study (covering data up to September 2024, from about 24 million women and over 53 million visits) found the proportion of breast cancer cases detected **at early stages** under the initiative was **61.3%**, compared to about 41.6% in a theoretical “comparator scenario”. ([100millionseha-v3.engagmic.com](https://100millionseha-v3.engagmic.com/en/news/300?utm_source=openai))  \n  - Another earlier report from October 2022 claimed a rate of **70.5%** early detection. ([egypttoday.com](https://www.egypttoday.com/Article/1/119932/Rate-of-detection-of-tumor-in-early-stages-rise-to?utm_source=openai))  \n\n- **“74 million visits and 70% early detection”** seems to conflate the high cumulative visit count (~74 million) with an earlier estimate for early detection (~70.5%), but the more recent and methodologically robust figure is ~61.3%. So the “70%” is outdated or upper-bound rather than current.\n\n---\n\n## Additional outcomes / measured impacts\n\n- **Time to treatment**: The average interval between diagnosis and start of treatment has dropped dramatically—from **180-280 days** before the initiative to about **49 days** under it. ([dostor.org](https://www.dostor.org/5705445?utm_source=openai))  \n- **Reduction of late-stage cases**: The percentage of breast cancer detected in advanced stages fell from ~60% to ~19.5%. ([dostor.org](https://www.dostor.org/5705445?utm_source=openai))  \n- **Scope of services & women reached**: The initiative has delivered over **70 million services/visits** benefiting over **23 million women**. It operates via thousands of primary care units, mobile clinics, and dozens of referral hospitals. ([economickey.com](https://economickey.com/2026/10/25/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-74-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%AF%D8%B9%D9%85-%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%85/?utm_source=openai))  \n\n---\n\n## Interpretation & assessment\n\n- The initiative has achieved **measurable, completed outcomes**: the number of visits, the number of breast cancer cases found, the reduction in time to treatment, and reduction in late-stage diagnoses are all concrete results.  \n- The “70% early detection” figure is **not the most current** official rate—it was accurate for some earlier years but replaced by a more precise measurement (~61.3%) in 2026.  \n- There is no credible source confirming that **exactly 70%** of current cases are being caught early (as of late 2026)—the best-supported figure is the 61.3% from the study published in November 2026. ([100millionseha-v3.engagmic.com](https://100millionseha-v3.engagmic.com/en/news/300?utm_source=openai))  \n\n---\n\nIf you want, I can pull up a timeline of how the early detection rate changed year by year to see exactly when “70%” was reached and when it shifted.",
-      "citations": [
-        {
-          "title": "«الصحة» تستقبل ٦٧.٦ مليون زيارة من السيدات ضمن مبادرة رئيس الجمهورية المستدامة لدعم صحة المرأة",
-          "url": "https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%B3%D8%AA%D9%82%D8%A8%D9%84-676-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA-%D8%B6%D9%85%D9%86-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9-%D9%84%D8%AF%D8%B9%D9%85-%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9/?utm_source=openai"
-        },
-        {
-          "title": "«الصحة»: 74 مليون زيارة ضمن مبادرة دعم صحة المرأة منذ إطلاقها | موقع المدار",
-          "url": "https://elmadaar.com/article/3675?utm_source=openai"
-        },
-        {
-          "title": "متحدث الصحة: 72.8 مليون زيارة ضمن مبادرة دعم صحة المرأة منذ إطلاق المبادرة",
-          "url": "https://www.dostor.org/5705445?utm_source=openai"
-        },
-        {
-          "title": "Health Ministry: The Presidential Initiative to Support Women's Health raises early breast cancer detection rates to 61.3% and achieves about EGP 12 billion in economic benefits.",
-          "url": "https://100millionseha-v3.engagmic.com/en/news/300?utm_source=openai"
-        },
-        {
-          "title": "Rate of detection of tumor in early stages rise to 70.5% in Egypt: Ministry - EgyptToday",
-          "url": "https://www.egypttoday.com/Article/1/119932/Rate-of-detection-of-tumor-in-early-stages-rise-to?utm_source=openai"
-        },
-        {
-          "title": "الصحة: 74 مليون زيارة لمبادرة دعم صحة المرأة وفحص 3129 سيدة خلال أكتوبر الوردي",
-          "url": "https://economickey.com/2026/10/25/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-74-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%AF%D8%B9%D9%85-%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%85/?utm_source=openai"
-        }
-      ],
-      "fallback_error": "",
-      "search_error": "",
-      "support": "partially_supported",
-      "outcome_status": "measured_progress",
       "evidence_quality": "medium",
-      "independence": "multiple_independent",
-      "significance": "high",
-      "verified_headline": "Egypt's women's health initiative reports 74 million visits",
-      "verified_summary": "Egypt's Presidential Initiative to Support Women's Health has recorded approximately 74 million visits and detected around 40,000 breast cancer cases. The early detection rate is currently reported at 61.3%.",
-      "verification_note": "While the visit count is accurate, the early detection rate of 70% is outdated; the current figure is 61.3%.",
-      "publish_recommendation": "publish"
-    },
-    {
-      "id": "5a6bbd93e83c50",
-      "editorial_score": 80,
-      "editorial_decision": "reserve",
-      "search_backend": "chat_completions_search",
-      "search_model": "gpt-5-search-api",
-      "research_notes": "Here is a research note on the claim “Power restored to 90% of consumers in Dagestan after severe weather”, based on live sources:\n\n---\n\n## What Happened\n\nAccording to an Interfax report on **December 26, 2026**, the Ministry of Energy and Tariffs of Dagestan stated that **\"more than 90% of consumers** who were disconnected due to squall winds have had their electricity restored. ([interfax.ru](https://www.interfax.ru/russia/1139116?utm_source=openai))  \n\n- As of **19:00 Moscow time**, roughly **8,644 people** were still without power, across **7 feeders**, with a combined disconnected capacity of **4.28 MW**. ([interfax.ru](https://www.interfax.ru/russia/1139116?utm_source=openai))  \n- At the peak of outages, approximately **111,000 residents** were without electricity across several cities and districts. ([interfax.ru](https://www.interfax.ru/russia/1139116?utm_source=openai))  \n\nEarlier in the day, Interfax also reported that by **15:00 Moscow time** over **50,000 people** were still without power. ([interfax.ru](https://www.interfax.ru/russia/1139099?utm_source=openai))  \n\n---\n\n## Causes and Context\n\n- The outages were caused by **squall winds** reaching speeds up to **27 m/s**, which damaged electrical grid components. Specifically, falling trees, branches, roof elements, and other debris hit power lines, causing multiple line breaks. ([interfax.ru](https://www.interfax.ru/russia/1139099?utm_source=openai))  \n- Affected areas include **Makhachkala**, **Kizlyar**, **Yuzhno-Sukhokumsk**, and the **Kizlyarsky**, **Tarumovsky**, and **Kumtorkalinsky** districts. ([interfax.ru](https://www.interfax.ru/russia/1139099?utm_source=openai))  \n\n---\n\n## Measured Outcome vs. Ongoing Action\n\n- The claim refers to a **measured outcome**: as of 19:00 MSK (Dec 26), over 90% of consumers who had lost power due to the storm have been reconnected. ([interfax.ru](https://www.interfax.ru/russia/1139116?utm_source=openai))  \n- However, about **8,600 people** remained without power at that time, and full restoration was not yet complete. ([interfax.ru](https://www.interfax.ru/russia/1139116?utm_source=openai))  \n\n---\n\n## Independent Corroboration\n\n- A local outlet, **Vestnik Kavkaza**, also reported that dozens of settlements were without power due to strong winds, and mentioned **39 settlements** lacking electricity as of the time of reporting, with power expected to be restored by **around 22:00 MSK on December 28**. ([en.vestikavkaza.ru](https://en.vestikavkaza.ru/news/39-settlements-in-Dagestan-left-without-power-due-bad-weather.html?utm_source=openai))  \n- Though this article speaks about settlements and restoration timing, it does not directly state the “90% restored” figure but is consistent with widespread outage and restoration efforts in Dagestan. ([en.vestikavkaza.ru](https://en.vestikavkaza.ru/news/39-settlements-in-Dagestan-left-without-power-due-bad-weather.html?utm_source=openai))  \n\n---\n\n## Summary\n\n- The claim **“Power restored to 90% of consumers in Dagestan after severe weather”** is **true as of late afternoon/evening on December 26, 2026**, per primary source (Interfax via regional energy ministry and Dagenegro).  \n- More than **90% of disconnected consumers** were reconnected by ~19:00 MSK; yet around **8,644 people** remained without power at that moment.  \n- Earlier in the day, outage set-offs were higher (~50,000+), and full restoration was still in progress.  \n- Independent sources align with the scale of damage and ongoing recovery but do not contradict the “90% restored” figure.\n\n---\n\nIf you want, I can follow up later to see when **100%** was restored, if ever officially reported.",
-      "citations": [
-        {
-          "title": "Восстановлено электроснабжение 90% потребителей в Дагестане, обесточенных из-за непогоды",
-          "url": "https://www.interfax.ru/russia/1139116?utm_source=openai"
-        },
-        {
-          "title": "Более 50 тыс. жителей Дагестана остаются без света из-за последствий непогоды",
-          "url": "https://www.interfax.ru/russia/1139099?utm_source=openai"
-        },
-        {
-          "title": "39 settlements in Dagestan left without power due bad weather | Vestnik Kavkaza",
-          "url": "https://en.vestikavkaza.ru/news/39-settlements-in-Dagestan-left-without-power-due-bad-weather.html?utm_source=openai"
-        }
-      ],
-      "fallback_error": "",
-      "search_error": "",
-      "support": "partially_supported",
-      "outcome_status": "measured_progress",
-      "evidence_quality": "high",
-      "independence": "multiple_independent",
+      "independence": "single_source",
       "significance": "medium",
-      "verified_headline": "Power restored to over 90% of Dagestan consumers after severe weather",
-      "verified_summary": "As of December 26, 2026, over 90% of consumers in Dagestan have had their power restored following severe weather, although approximately 8,644 people remained without electricity at that time.",
-      "verification_note": "The claim is partially supported as power restoration to 90% is confirmed, but full restoration was still in progress.",
+      "verified_headline": "Ecological Protection Efforts Lead to Swan Population Growth in Xinjiang",
+      "verified_summary": "Ecological restoration in Xinjiang's Swan Lake area has resulted in a significant increase in swan populations, from 7 in 2019 to approximately 175-180 in 2025. Various restoration measures and volunteer programs have been implemented successfully.",
+      "verification_note": "While the ecological improvements are supported by local reports, the claim of Central Asian media involvement lacks independent verification.",
       "publish_recommendation": "reserve"
     }
   ],
