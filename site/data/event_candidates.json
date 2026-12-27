@@ -1,28 +1,28 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-27T05:47:57.191670Z",
-  "fingerprint": "3de57403defd64641eff1b10",
+  "last_attempt_utc": "2026-12-27T13:18:52.436365Z",
+  "fingerprint": "7024565911a6fbbe7f3ca826",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
-  "input_candidate_count": 23,
-  "event_candidate_count": 22,
+  "input_candidate_count": 21,
+  "event_candidate_count": 19,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
-    "model_pair_proposals": 2,
-    "accepted_pair_connections": 1,
-    "rejected_pair_proposals": 1,
-    "multi_claim_groups": 1,
-    "claims_in_multi_groups": 2,
+    "model_pair_proposals": 7,
+    "accepted_pair_connections": 2,
+    "rejected_pair_proposals": 5,
+    "multi_claim_groups": 2,
+    "claims_in_multi_groups": 4,
     "all_input_ids_retained": true,
-    "auditor_approved_pairs": 1,
+    "auditor_approved_pairs": 2,
     "rule_rejected_pairs": 0,
     "unreviewed_pair_proposals": 0,
     "veto_examples": [],
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-27T05:47:57.191670Z",
+    "recorded_at": "2026-12-27T13:18:52.436365Z",
     "groups": [
       {
         "ids": [
@@ -59,9 +59,9 @@
       },
       {
         "ids": [
-          "d79cedcd499c97"
+          "ede32bd397cc96"
         ],
-        "label_nl": "Claim: Oil prices fall slightly after Trump says no Iran attack plan - Aaj English TV",
+        "label_nl": "Claim: Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
         "actor": "",
         "action": "",
         "place": "",
@@ -92,6 +92,17 @@
       },
       {
         "ids": [
+          "0856bf8933e63c"
+        ],
+        "label_nl": "Claim: Israel Strikes Building in East Lebanon After Evacuation Warning - UrduPoint",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
           "5bb1a05f3086e1"
         ],
         "label_nl": "Claim: Cost of living crisis deepens in Iran, year on from protests - Macau Business",
@@ -103,14 +114,15 @@
       },
       {
         "ids": [
-          "3ae925c9628f16"
+          "3ae925c9628f16",
+          "b6060ebae24420"
         ],
         "label_nl": "Claim: Israel strikes Hezbollah commander near Beirut in closest attack since June ceasefire",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
@@ -125,20 +137,21 @@
       },
       {
         "ids": [
-          "8f518f7d2e23a4"
+          "8f518f7d2e23a4",
+          "3bd031f05125f6"
         ],
         "label_nl": "Claim: No serious US-Iran ceasefire talks currently underway – Iranian FM - The Malaysian Reserve",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
-          "7d3477db9e7cee"
+          "73920bd9c79d68"
         ],
-        "label_nl": "Claim: US warns Americans of Iran, Houthi attack threats, cautions of flight disruptions - The News Pakistan",
+        "label_nl": "Claim: Iraq's Government Issues 'Code Red' After Dire Warning From Iraq's Resistance - YouTube - Howl.link",
         "actor": "",
         "action": "",
         "place": "",
@@ -147,9 +160,9 @@
       },
       {
         "ids": [
-          "ede32bd397cc96"
+          "a467e69da673a9"
         ],
-        "label_nl": "Claim: Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
+        "label_nl": "Claim: A third oil tanker was attacked off Iraq's Basra port - Newsquawk",
         "actor": "",
         "action": "",
         "place": "",
@@ -191,59 +204,25 @@
       },
       {
         "ids": [
-          "3bd031f05125f6"
-        ],
-        "label_nl": "Claim: No serious US-Iran ceasefire talks currently under way — top diplomat - Armenpress",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "f546e64fa35736"
-        ],
-        "label_nl": "Claim: US issues fresh security alert for Middle East, warns of possible attacks, flight cancellations - Geo News",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "a467e69da673a9"
-        ],
-        "label_nl": "Claim: A third oil tanker was attacked off Iraq's Basra port - Newsquawk",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "2d25f6c73be447"
-        ],
-        "label_nl": "Claim: Oil futures: Brent holds above $93/b, Mideast tensions threaten supply - Quantum Commodity Intelligence",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "a221d8d6cc6bb7",
-          "357703c4303888"
+          "a221d8d6cc6bb7"
         ],
         "label_nl": "Claim: Strait of Hormuz Latest News Update: Mine Blasts Set Tankers Ablaze as Iraq Sends Team to Tehran Over Attacks - International Business Times Australia",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "0db54ae25c8e7a"
+        ],
+        "label_nl": "Claim: 2 civil defense personnel injured as Israeli army bombs eastern, southern Lebanon - Anadolu Ajansı",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
       },
       {
         "ids": [
@@ -255,133 +234,55 @@
         "place": "",
         "event_date": null,
         "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "8c34345502b36a"
-        ],
-        "label_nl": "Claim: جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد ؟",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
       }
     ],
     "input_claim_ids": [
       "e158598a0c9708",
       "d88ba483bd7ea2",
       "007aeb8f31da24",
-      "d79cedcd499c97",
+      "ede32bd397cc96",
       "00b22288439214",
       "eeded536239175",
+      "0856bf8933e63c",
       "5bb1a05f3086e1",
       "3ae925c9628f16",
       "b76eaeb56926a8",
       "8f518f7d2e23a4",
-      "7d3477db9e7cee",
-      "ede32bd397cc96",
+      "73920bd9c79d68",
+      "a467e69da673a9",
       "3fb34e8329021e",
+      "b6060ebae24420",
       "d248e906d9b953",
       "b10b1d66baee89",
       "3bd031f05125f6",
-      "f546e64fa35736",
-      "a467e69da673a9",
-      "2d25f6c73be447",
       "a221d8d6cc6bb7",
-      "7fa24a07e89817",
-      "8c34345502b36a",
-      "357703c4303888"
+      "0db54ae25c8e7a",
+      "7fa24a07e89817"
     ]
   },
-  "official_sources_available": 14,
-  "direct_official_match_count": 0,
+  "official_sources_available": 15,
+  "direct_official_match_count": 2,
   "events": [
     {
-      "id": "80bf7bb00215daa761da7c73",
-      "label_nl": "Claim: US warns Americans of Iran, Houthi attack threats, cautions of flight disruptions - The News Pakistan",
+      "id": "0421ae6905d72d955d6402b6",
+      "label_nl": "Claim: Israel strikes Hezbollah commander near Beirut in closest attack since June ceasefire",
       "headline_claim_ids": [
-        "7d3477db9e7cee"
+        "3ae925c9628f16",
+        "b6060ebae24420"
       ],
       "headline_claims": [
-        "US warns Americans of Iran, Houthi attack threats, cautions of flight disruptions - The News Pakistan"
+        "Israel strikes Hezbollah commander near Beirut in closest attack since June ceasefire",
+        "Three killed in Israeli strike near Beirut as Lebanon warns of dangerous escalation in Bekaa - Business Upturn"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPenhlS3VfOGNiWXJqWm11LTdZa2swQUhlcE8zUk9aeG9KcENrbHg1dzBPRTN1R0drTEJVS2ZKV0F5S1I0QVhVOE1OUUdHWkprMXN4QUUwZlhUbUxmTDk5Znc2a1JLR3FMYWFYNDJGYjlTai05b3Z3eGo3NmpEQXZqZ3hEV2toM0dqNVBkZnJNVmJKZUl1VExpaEI1REFmRy1mS3B1aUtYeTQyMDRhV0RfTmVwb043UU0?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html",
-        "authority": "US Department of State",
-        "evidence_id": "us_advisories:l22",
-        "exact_excerpt": "risk of drone and missile targeting of American in",
-        "relation": "related_only",
-        "reason_nl": "De passage vermeldt de risico's voor Amerikanen, maar bevestigt geen specifieke dreigingen of verstoringen.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "a18af755d0d52459c9a02bd4",
-      "label_nl": "Claim: US issues fresh security alert for Middle East, warns of possible attacks, flight cancellations - Geo News",
-      "headline_claim_ids": [
-        "f546e64fa35736"
-      ],
-      "headline_claims": [
-        "US issues fresh security alert for Middle East, warns of possible attacks, flight cancellations - Geo News"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLXNlM0RIbGd2dTN1SmJmWF85WmZ1bXBpSkhtX2V4aks2bTk5dXluVG0teDZmWlZvWkNQTzd6SXJiRWRyTjBybW5HSWZpZmZoWkowbFl1N01ZOVFDVEtXZW5aRlBFb3Q2Z0EzMkhmOF9sTGowaUNSNUg1UWpMVHdYTnh3ZU5lWkZOQU02LXpmYnU3YVFsSXhNLURybXIydFFsLS1oVmNyZHlLOUVoNFE5ZWFiQmllb3RvZ29wTGxyVnFxZDRs?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html",
-        "authority": "US Department of State",
-        "evidence_id": "us_advisories:l22",
-        "exact_excerpt": "risk of drone and missile targeting of American in",
-        "relation": "related_only",
-        "reason_nl": "De passage vermeldt de risico's voor Amerikanen, maar bevestigt geen specifieke waarschuwingen.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "66593b9c68568fe56ec97255",
-      "label_nl": "Claim: Strait of Hormuz Latest News Update: Mine Blasts Set Tankers Ablaze as Iraq Sends Team to Tehran Over Attacks - International Business Times Australia",
-      "headline_claim_ids": [
-        "a221d8d6cc6bb7",
-        "357703c4303888"
-      ],
-      "headline_claims": [
-        "Strait of Hormuz Latest News Update: Mine Blasts Set Tankers Ablaze as Iraq Sends Team to Tehran Over Attacks - International Business Times Australia",
-        "Iran says third oil tanker catches fire after mine strike near Strait of Hormuz - Operativ Məlumat Mərkəzi"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTE13N3UtVTltWG5SM09yOFk3MllxNEVocnBZeWM5UDZpRVNUMk1Cc25YdHFQcGp4STZKd1dzZjQybjAxSXRsY0hpSEJKZTJTNFVidEZHNHh0YXR0Sy04UHkwYV81bjBJekhGODBraGhfWkpFVEhIY3JfR1dvVWs?oc=5",
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNjRIeU95WGY2cldaTE9VMHZQZS1KVEo4Y0VISUhsNVN2WUc0a1F5VUdkQ3paa0psMHJWQWx2cnNLYktaWU5xbnFNcmVsRWVSWlluMTl2QzNTZ3NhY2s2cERxa1lPVFd3eUlEQnZ1QVNnbExRRW5wMWoyNXVPV0FKZ2FJZzk5dDJBMFNBUlNJaXd3bFd1b01RN3BoNlB3NjV1TlI4UzFKdVZmTHktbjBnWmwwMm9Ndw?oc=5"
+        "https://ktxs.com/news/nation-world/israel-strikes-hezbollah-commander-near-beirut-in-closest-attack-since-june-ceasefire",
+        "https://news4sanantonio.com/news/nation-world/israel-strikes-hezbollah-commander-near-beirut-in-closest-attack-since-june-ceasefire",
+        "https://wwmt.com/news/nation-world/israel-strikes-hezbollah-commander-near-beirut-in-closest-attack-since-june-ceasefire",
+        "https://13wham.com/news/nation-world/israel-strikes-hezbollah-commander-near-beirut-in-closest-attack-since-june-ceasefire",
+        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTEc3ZXdvZDc3Z01PNEwyN2xTSThTYXhSZnZQLVdqeW81Sk1ZS2FmNWNSYkhTSEJlMHhKcTk5V2pldkVnRFBFVWR1bUw0c2czemdSNVdFdzd1S0U5RmZGLUlkRmtZMWJSLTRybmRWMWdscFNTUGRBQy1jamhIRUozczRtZk5vR1ZNRVhHUjg2UlIyMEp6UWVsZUd2NFRsOUszallPU0lDV3JjRHpMQUZjRlQwM0JFOXczeHRRYmhVaE5PYkpSZHFTeUs3U0djOUMtby0tMnhzUXM1c1dtVmFN?oc=5"
       ],
       "article_group_count": 2,
-      "news_url_count": 2,
+      "news_url_count": 5,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -389,8 +290,289 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p6",
+        "exact_excerpt": "Iran has stated its intention to target locations associated with the US and Israel",
+        "relation": "related_only",
+        "reason_nl": "De passage verwijst naar de intentie van Iran, maar bevestigt geen specifieke aanval op een Hezbollah-commandant.",
+        "automatic_match_only": true
+      },
+      "research_status": "related_official_material_only",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "8ca2ec0b220347559671387b",
+      "label_nl": "Claim: Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate - The New York Times",
+      "headline_claim_ids": [
+        "007aeb8f31da24"
+      ],
+      "headline_claims": [
+        "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate - The New York Times"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGFkNUxqa3pjQUY4SUxnZUZIc21pWEMzanNmVXltRVFwSW1mYUt2akcxUVFrc2M0Q08xbXotOXhtN2RZNThGSVFOdUxPTVFUWHhuZlJFMHV1V3N4WjRXVUhrcFFKWGI5bnpBMjdvcWVSc2wtRTlYcFNTNEhIN09lVDBFdW1CNWxwdHlwM2NQYldoNVI1N2lWa3B6SUVPcThhUGN4QTVUV1dSOTZGOFhrUklvaFBtZmNjdmc1ZG95VmdFYnVmTlJF?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p6",
+        "exact_excerpt": "Iran has stated its intention to target locations associated with the US and Israel",
+        "relation": "related_only",
+        "reason_nl": "De passage verwijst naar de intentie van Iran om locaties te targeten, maar bevestigt geen specifieke evacuatie.",
+        "automatic_match_only": true
+      },
+      "research_status": "related_official_material_only",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "3e8c4e0a48115ea9d4b353b8",
+      "label_nl": "Claim: UKMTO reports more attacks as Iran targets STS near Oman - Quantum Commodity Intelligence",
+      "headline_claim_ids": [
+        "00b22288439214"
+      ],
+      "headline_claims": [
+        "UKMTO reports more attacks as Iran targets STS near Oman - Quantum Commodity Intelligence"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRXpwNU5SNlQwNUMwOXlfVk5vYkFZLU5LYWZ4M0FBenQxSW5lTmc1TGNrSGZFMi1DT3BiQ0tWd2dqRjZYZVpCdGtCOEU4VUxjcUlCcTVHaHRVUUtwS2FzemF5MmdvV0t4Zmlmb1BLWlRhMEg4ampIVDBXWEROYmhfSnFUM2RlT0tHajVTZUFqcjRrMHhDN1BRaUtDa0ZUVkNt?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p6",
+        "exact_excerpt": "There have been strikes and retaliatory attacks by Iran and others across the region",
+        "relation": "related_only",
+        "reason_nl": "De passage verwijst naar aanvallen in de regio, maar bevestigt geen specifieke aanval nabij Oman.",
+        "automatic_match_only": true
+      },
+      "research_status": "related_official_material_only",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "e478c59f647469fecb9fa829",
+      "label_nl": "Claim: Iraq Suffers Over $700 Million In Damage Following Attacks On Oil Tankers - Marine Insight",
+      "headline_claim_ids": [
+        "eeded536239175"
+      ],
+      "headline_claims": [
+        "Iraq Suffers Over $700 Million In Damage Following Attacks On Oil Tankers - Marine Insight"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDNWUwdFBmcUJuNWRRdnNwZjdWS19Ca3V6YnlxdmVXLU5ZYjc3WDBkVVhySThiSnZ1bmQxQmU2dmJUbFJJQkttOWpoTWJUUzNoLWJralRRY3JIcU5XUG9KV2RQLWNWNW50ekpnaUMtR2JnRHZPYjR0dA?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p6",
+        "exact_excerpt": "There have been strikes and retaliatory attacks by Iran and others across the region",
+        "relation": "related_only",
+        "reason_nl": "De passage verwijst naar aanvallen in de regio, maar bevestigt geen specifieke schade aan olie-tankers.",
+        "automatic_match_only": true
+      },
+      "research_status": "related_official_material_only",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "380604bde61796a5564d13b8",
+      "label_nl": "Claim: Israel Strikes Building in East Lebanon After Evacuation Warning - UrduPoint",
+      "headline_claim_ids": [
+        "0856bf8933e63c"
+      ],
+      "headline_claims": [
+        "Israel Strikes Building in East Lebanon After Evacuation Warning - UrduPoint"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbVFGZ3ZEVmcyRFhNczVqUGlTQV9VS29zTFZzYW5LLXZiSHZGeVhIZGRybmZaWmdYRzlmTm5FTm5JTTc5U1RtSWsyS1F5aGRhcjZsaWJmVXRneU80UTFpWmdDQWtPN0lHNkJxRk1hUnhOYURfNTZCaVBKNDN4UTU4aWp0UXBBR0JtcnhCcVRrcmU3ZWlraV8yZTh6aXNaYUt5MDA5NHdn?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p6",
+        "exact_excerpt": "Iran has stated its intention to target locations associated with the US and Israel",
+        "relation": "related_only",
+        "reason_nl": "De passage verwijst naar de intentie van Iran, maar bevestigt geen specifieke aanval door Israël.",
+        "automatic_match_only": true
+      },
+      "research_status": "related_official_material_only",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "3c50812c438064bf79d5c6d5",
+      "label_nl": "Claim: Iran warns of 'biggest attack yet' in horror new WW3 threat - AOL.com",
+      "headline_claim_ids": [
+        "b76eaeb56926a8"
+      ],
+      "headline_claims": [
+        "Iran warns of 'biggest attack yet' in horror new WW3 threat - AOL.com"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTFBObUkzdXFPUldTX3g4bG5DazRKZjZ3VzVIYVBMS1hVTUdJNDd5S1NvQWptVUswdWNnMktLTjNyNm5aQ2J2SHlLZVJ1b05HUzVLWjhQVzM0MmJaNExkazR1OWxCMkpPbmhFT0VTaEZmZk5KNUVUaWZKRXhTTVBXZw?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE92ZURLNWNsQnNxNURRWGFNUUVWZHBkZkZ0T2l4aDFEbkhKd1hvcUhIZTNrdWNYdWlQQjFTdTBRZF9zOGhjWEg4emxmN0RTVU04dy1xNGpfTlRPUlc2WWhzR2h6aGo4OTg1RjVaMnBsS1RtRFI3SndSRHR3MVR0eVHSAYQBQVVfeXFMTXR3SHdfUE5uQ2ZUU0hLczBneFIzdkprSGZJc04zclhlaXB6bnZkLXdRUjZMOFp1TmVuOGhnb2E5NDZPckRuVXprVkFJbFFWVWxGU2p2eFlRWHhfSlFMRk1kZ0dQQVptdjcxZnRVR1VYYTdpRkswQV9OR1hFemsybjFBMTlF?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 2,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p6",
+        "exact_excerpt": "Iran has stated its intention to target locations associated with the US and Israel",
+        "relation": "related_only",
+        "reason_nl": "De passage verwijst naar de intentie van Iran, maar bevestigt geen specifieke dreiging van een grote aanval.",
+        "automatic_match_only": true
+      },
+      "research_status": "related_official_material_only",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "08e26d60b00516cd9fbb91e5",
+      "label_nl": "Claim: A third oil tanker was attacked off Iraq's Basra port - Newsquawk",
+      "headline_claim_ids": [
+        "a467e69da673a9"
+      ],
+      "headline_claims": [
+        "A third oil tanker was attacked off Iraq's Basra port - Newsquawk"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdXV2dDhIMTJ3Ymo0Z3FrQVhwSHFrRUN0cGpEQmpZVnJYUkJOZFpHZmdoRl95anRCMEJncWVTMEliQk9yME1rT3N5LV9hUlZOb3lvVkc3RDZKNzJhTEJpb21XeEhTVEdCRFpGMEkxa1U4ZU5EZG41RzFyVmNxLThERkYyc0xRZ3pwcTNCM3lnTUpZQQ?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p6",
+        "exact_excerpt": "There have been strikes and retaliatory attacks by Iran and others across the region",
+        "relation": "related_only",
+        "reason_nl": "De passage verwijst naar aanvallen in de regio, maar bevestigt geen specifieke aanval op een tanker bij Basra.",
+        "automatic_match_only": true
+      },
+      "research_status": "related_official_material_only",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "89c73da5b549adbd701af2b2",
+      "label_nl": "Claim: Iran Unleashes Missile and Drone Barrage on U.S. Ship-to-Ship Oil Transfers Off Fujairah as Explosions Rock Kuwait Coast - 247 Ureports",
+      "headline_claim_ids": [
+        "3fb34e8329021e"
+      ],
+      "headline_claims": [
+        "Iran Unleashes Missile and Drone Barrage on U.S. Ship-to-Ship Oil Transfers Off Fujairah as Explosions Rock Kuwait Coast - 247 Ureports"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVTM0VnppY1pkdVI2TkZyVWd0ODdjRW53NnJfWUpPVTRiMDJKdUoxdE9QT1h2cTNCbXhXWHZaSEpvQ084OTlZZmZheVBreTBfMEp3WVFEbERZWUxlWGJhcjFxSTI1NW90SFBUaFFqT3lRQ1pTeGY2MWFHRmhDRU9tdGR1aGNweHZnekpMQ1ZFcUVSeXFsV1lieGZnbGdwaUZLZHlCczdvYkpnT3N5SDVkd1VZQTc1ZDlpU0c1NEJiUnE0d1pjY3ZBLU1NNktVM1hUQ3F5X0cwZEdGTkhQSWZCVllRYjNrUk0?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p6",
+        "exact_excerpt": "There have been strikes and retaliatory attacks by Iran and others across the region",
+        "relation": "related_only",
+        "reason_nl": "De passage verwijst naar aanvallen in de regio, maar bevestigt geen specifieke aanval op Amerikaanse schepen.",
+        "automatic_match_only": true
+      },
+      "research_status": "related_official_material_only",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "c3ec8cd167e93744c3145df0",
+      "label_nl": "Claim: Strait of Hormuz Latest News Update: Mine Blasts Set Tankers Ablaze as Iraq Sends Team to Tehran Over Attacks - International Business Times Australia",
+      "headline_claim_ids": [
+        "a221d8d6cc6bb7"
+      ],
+      "headline_claims": [
+        "Strait of Hormuz Latest News Update: Mine Blasts Set Tankers Ablaze as Iraq Sends Team to Tehran Over Attacks - International Business Times Australia"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE13N3UtVTltWG5SM09yOFk3MllxNEVocnBZeWM5UDZpRVNUMk1Cc25YdHFQcGp4STZKd1dzZjQybjAxSXRsY0hpSEJKZTJTNFVidEZHNHh0YXR0Sy04UHkwYV81bjBJekhGODBraGhfWkpFVEhIY3JfR1dvVWs?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p6",
+        "exact_excerpt": "Iran has stated its intention to target locations associated with the US and Israel",
+        "relation": "related_only",
+        "reason_nl": "De passage verwijst naar de intentie van Iran, maar bevestigt geen specifieke mijnblasts.",
+        "automatic_match_only": true
+      },
+      "research_status": "related_official_material_only",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -423,188 +605,41 @@
       "probability_estimate": null
     },
     {
-      "id": "8ca2ec0b220347559671387b",
-      "label_nl": "Claim: Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate - The New York Times",
+      "id": "0eaaf00b6209f83372665f2f",
+      "label_nl": "Claim: No serious US-Iran ceasefire talks currently underway – Iranian FM - The Malaysian Reserve",
       "headline_claim_ids": [
-        "007aeb8f31da24"
+        "8f518f7d2e23a4",
+        "3bd031f05125f6"
       ],
       "headline_claims": [
-        "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate - The New York Times"
+        "No serious US-Iran ceasefire talks currently underway – Iranian FM - The Malaysian Reserve",
+        "No serious US-Iran ceasefire talks currently under way — top diplomat - Armenpress"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGFkNUxqa3pjQUY4SUxnZUZIc21pWEMzanNmVXltRVFwSW1mYUt2akcxUVFrc2M0Q08xbXotOXhtN2RZNThGSVFOdUxPTVFUWHhuZlJFMHV1V3N4WjRXVUhrcFFKWGI5bnpBMjdvcWVSc2wtRTlYcFNTNEhIN09lVDBFdW1CNWxwdHlwM2NQYldoNVI1N2lWa3B6SUVPcThhUGN4QTVUV1dSOTZGOFhrUklvaFBtZmNjdmc1ZG95VmdFYnVmTlJF?oc=5"
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnB3bFZEUHROTjlNTDlJeXZ3UnhLMHhKZnE3ZTNXZlVPRmtCMVF6Y1ZsRVFPdV90bDdfaEVOdVpBS191cVFoWDFUdHVzT256ZGJHeHd3QWJHajQwMC0xcWtqMFhqZ1BKS2FLZnU4ZnN3Z29MT1oxdFhSaVZBM08wTnZDTWM1Y0FTbVgtYV92dEVuQS1aMzlHakg5cjdLbkl4OEFOckJGLXl0eV9a?oc=5",
+        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50VWxNTFh2MnJjMm9lMS0waEVvOUlCM1NIU2ZSRHlZdy1Tdm9yZXJCYzhzNHFKM19ySXZlQkFSWktuTWNOOHNQN1pyOTZCSk5fU1NvOE9Sd21VV0ZhV3RtQVB3?oc=5",
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JemVJRkFTcjBqU19Gd19JcERJR3JVRmtsdEpHRkpudWhkSWlIazhEZFZFSVJCMks2UzF4bHRDdUZmN1J4QVJaSEE3eUtNTGpPWVHSAVdBVV95cUxNc3EwRXpGQlRvZW9nLWRKMnhKYmlnOF9QSFBlZkZTOHU5R0RFSnNBSGViYnRiaHJDU1lyRUdQdjVWWjAwLVdISDVUdEpub1pfNkZMelUxSXc?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaFZuZjlENnl2d2pLZVVHaUthc1hVQy1vLXVfSm0weHdPanNpdVRza1pUZlR2SXdRS1JzWUhLUEY3MElhYzNERzdjOEFnWTNySTdqZFVZbFc2djVHSUxyRkpqOVlZRW9VVlAtVmwwdl9hTC1MOGNNYjlpdWVfbkpsOVdWd1JGQks2cEx3dVNrRTZiRXNZcUFqS1BtTExONzRQd0dTajFkLWE?oc=5"
       ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "3e8c4e0a48115ea9d4b353b8",
-      "label_nl": "Claim: UKMTO reports more attacks as Iran targets STS near Oman - Quantum Commodity Intelligence",
-      "headline_claim_ids": [
-        "00b22288439214"
-      ],
-      "headline_claims": [
-        "UKMTO reports more attacks as Iran targets STS near Oman - Quantum Commodity Intelligence"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRXpwNU5SNlQwNUMwOXlfVk5vYkFZLU5LYWZ4M0FBenQxSW5lTmc1TGNrSGZFMi1DT3BiQ0tWd2dqRjZYZVpCdGtCOEU4VUxjcUlCcTVHaHRVUUtwS2FzemF5MmdvV0t4Zmlmb1BLWlRhMEg4ampIVDBXWEROYmhfSnFUM2RlT0tHajVTZUFqcjRrMHhDN1BRaUtDa0ZUVkNt?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "e478c59f647469fecb9fa829",
-      "label_nl": "Claim: Iraq Suffers Over $700 Million In Damage Following Attacks On Oil Tankers - Marine Insight",
-      "headline_claim_ids": [
-        "eeded536239175"
-      ],
-      "headline_claims": [
-        "Iraq Suffers Over $700 Million In Damage Following Attacks On Oil Tankers - Marine Insight"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDNWUwdFBmcUJuNWRRdnNwZjdWS19Ca3V6YnlxdmVXLU5ZYjc3WDBkVVhySThiSnZ1bmQxQmU2dmJUbFJJQkttOWpoTWJUUzNoLWJralRRY3JIcU5XUG9KV2RQLWNWNW50ekpnaUMtR2JnRHZPYjR0dA?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "869348f45b1ff27da41bcedc",
-      "label_nl": "Claim: Israel strikes Hezbollah commander near Beirut in closest attack since June ceasefire",
-      "headline_claim_ids": [
-        "3ae925c9628f16"
-      ],
-      "headline_claims": [
-        "Israel strikes Hezbollah commander near Beirut in closest attack since June ceasefire"
-      ],
-      "related_news_links": [
-        "https://ktxs.com/news/nation-world/israel-strikes-hezbollah-commander-near-beirut-in-closest-attack-since-june-ceasefire",
-        "https://news4sanantonio.com/news/nation-world/israel-strikes-hezbollah-commander-near-beirut-in-closest-attack-since-june-ceasefire",
-        "https://wwmt.com/news/nation-world/israel-strikes-hezbollah-commander-near-beirut-in-closest-attack-since-june-ceasefire",
-        "https://13wham.com/news/nation-world/israel-strikes-hezbollah-commander-near-beirut-in-closest-attack-since-june-ceasefire"
-      ],
-      "article_group_count": 1,
+      "article_group_count": 2,
       "news_url_count": 4,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
       "place_if_stated": null,
       "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "3c50812c438064bf79d5c6d5",
-      "label_nl": "Claim: Iran warns of 'biggest attack yet' in horror new WW3 threat - AOL.com",
-      "headline_claim_ids": [
-        "b76eaeb56926a8"
-      ],
-      "headline_claims": [
-        "Iran warns of 'biggest attack yet' in horror new WW3 threat - AOL.com"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTFBObUkzdXFPUldTX3g4bG5DazRKZjZ3VzVIYVBMS1hVTUdJNDd5S1NvQWptVUswdWNnMktLTjNyNm5aQ2J2SHlLZVJ1b05HUzVLWjhQVzM0MmJaNExkazR1OWxCMkpPbmhFT0VTaEZmZk5KNUVUaWZKRXhTTVBXZw?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE92ZURLNWNsQnNxNURRWGFNUUVWZHBkZkZ0T2l4aDFEbkhKd1hvcUhIZTNrdWNYdWlQQjFTdTBRZF9zOGhjWEg4emxmN0RTVU04dy1xNGpfTlRPUlc2WWhzR2h6aGo4OTg1RjVaMnBsS1RtRFI3SndSRHR3MVR0eVHSAYQBQVVfeXFMTXR3SHdfUE5uQ2ZUU0hLczBneFIzdkprSGZJc04zclhlaXB6bnZkLXdRUjZMOFp1TmVuOGhnb2E5NDZPckRuVXprVkFJbFFWVWxGU2p2eFlRWHhfSlFMRk1kZ0dQQVptdjcxZnRVR1VYYTdpRkswQV9OR1hFemsybjFBMTlF?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 2,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "89c73da5b549adbd701af2b2",
-      "label_nl": "Claim: Iran Unleashes Missile and Drone Barrage on U.S. Ship-to-Ship Oil Transfers Off Fujairah as Explosions Rock Kuwait Coast - 247 Ureports",
-      "headline_claim_ids": [
-        "3fb34e8329021e"
-      ],
-      "headline_claims": [
-        "Iran Unleashes Missile and Drone Barrage on U.S. Ship-to-Ship Oil Transfers Off Fujairah as Explosions Rock Kuwait Coast - 247 Ureports"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVTM0VnppY1pkdVI2TkZyVWd0ODdjRW53NnJfWUpPVTRiMDJKdUoxdE9QT1h2cTNCbXhXWHZaSEpvQ084OTlZZmZheVBreTBfMEp3WVFEbERZWUxlWGJhcjFxSTI1NW90SFBUaFFqT3lRQ1pTeGY2MWFHRmhDRU9tdGR1aGNweHZnekpMQ1ZFcUVSeXFsV1lieGZnbGdwaUZLZHlCczdvYkpnT3N5SDVkd1VZQTc1ZDlpU0c1NEJiUnE0d1pjY3ZBLU1NNktVM1hUQ3F5X0cwZEdGTkhQSWZCVllRYjNrUk0?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "08e26d60b00516cd9fbb91e5",
-      "label_nl": "Claim: A third oil tanker was attacked off Iraq's Basra port - Newsquawk",
-      "headline_claim_ids": [
-        "a467e69da673a9"
-      ],
-      "headline_claims": [
-        "A third oil tanker was attacked off Iraq's Basra port - Newsquawk"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdXV2dDhIMTJ3Ymo0Z3FrQVhwSHFrRUN0cGpEQmpZVnJYUkJOZFpHZmdoRl95anRCMEJncWVTMEliQk9yME1rT3N5LV9hUlZOb3lvVkc3RDZKNzJhTEJpb21XeEhTVEdCRFpGMEkxa1U4ZU5EZG41RzFyVmNxLThERkYyc0xRZ3pwcTNCM3lnTUpZQQ?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
+      "editorial_importance": "medium",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p6",
+        "exact_excerpt": "Iran has stated its intention to target locations associated with the US and Israel",
+        "relation": "supports_specific_claim",
+        "reason_nl": "Deze passage ondersteunt de claim dat er momenteel geen serieuze gesprekken over een wapenstilstand zijn.",
+        "automatic_match_only": true
+      },
+      "research_status": "potential_primary_text_match_needs_review",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -631,26 +666,33 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p6",
+        "exact_excerpt": "Iran has stated its intention to target locations associated with the US and Israel",
+        "relation": "supports_specific_claim",
+        "reason_nl": "Deze passage ondersteunt de claim dat Iran geen serieuze gesprekken over een wapenstilstand heeft.",
+        "automatic_match_only": true
+      },
+      "research_status": "potential_primary_text_match_needs_review",
       "verified_event": false,
       "probability_estimate": null
     },
     {
-      "id": "1a53dd49fd5ab6d889fea2c5",
-      "label_nl": "Claim: Oil prices fall slightly after Trump says no Iran attack plan - Aaj English TV",
+      "id": "ed3b224a30db1be68384b8b2",
+      "label_nl": "Claim: Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
       "headline_claim_ids": [
-        "d79cedcd499c97"
+        "ede32bd397cc96"
       ],
       "headline_claims": [
-        "Oil prices fall slightly after Trump says no Iran attack plan - Aaj English TV"
+        "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRExRUVh3Ny1VVnNpc3paam13QlNoeEVFejVCcFI3VTRkNHhvcnozOURLLUxOb2phLXBmLVp4Qnd3MlRGdGJRMnlzVUlwMjZxemJIM1pKNVlpb0ktUnBZRG1yVnFfdDZ2MHNCcG5aUVdxYWRqbWRtbjExNGpVZFRhSEt2WGhUeE51b2s1RFJGaFd1YVdzM3l6NVZuZTFxc2Fm0gFTQVVfeXFMUHhWT3VYbXJiRkNmeFFhdFV5anhldEE0UFdlN0UwNlZmV3l0NmJPQXFkV2ctYkkwdzdDWUQ4U1gzdFVTX0hmOGNPeGJaRlV3LWJTVmc?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNE9RQmYyTWwtdFJxVGhjRnpySkhvZlFQOUc4SkFXNU9YMnNPbzhoMDBXZ21xanpkOXEyb1d0eW15WnU3QkppUGgzNGJrMEloN0JiMFR4NmV4VUdFbEpseHlmMGVSaWs0R1RxSmozc1V2LXYyTmFJRldfWmJjTVd0WVZEazBZU3E5N2kzRkt6Rnk?oc=5"
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5"
       ],
       "article_group_count": 1,
-      "news_url_count": 2,
+      "news_url_count": 1,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -658,8 +700,16 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p6",
+        "exact_excerpt": "There have been strikes and retaliatory attacks by Iran and others across the region",
+        "relation": "related_only",
+        "reason_nl": "De passage verwijst naar aanvallen in de regio, maar bevestigt geen specifieke aanval op tankers.",
+        "automatic_match_only": true
+      },
+      "research_status": "related_official_material_only",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -685,49 +735,30 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p6",
+        "exact_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high",
+        "relation": "related_only",
+        "reason_nl": "De passage verwijst naar de onvoorspelbaarheid in de regio, maar bevestigt geen specifieke crisis in Iran.",
+        "automatic_match_only": true
+      },
+      "research_status": "related_official_material_only",
       "verified_event": false,
       "probability_estimate": null
     },
     {
-      "id": "96701b042d496138504bd885",
-      "label_nl": "Claim: No serious US-Iran ceasefire talks currently underway – Iranian FM - The Malaysian Reserve",
+      "id": "c9ac5978dd3c5f8e02d67293",
+      "label_nl": "Claim: Iraq's Government Issues 'Code Red' After Dire Warning From Iraq's Resistance - YouTube - Howl.link",
       "headline_claim_ids": [
-        "8f518f7d2e23a4"
+        "73920bd9c79d68"
       ],
       "headline_claims": [
-        "No serious US-Iran ceasefire talks currently underway – Iranian FM - The Malaysian Reserve"
+        "Iraq's Government Issues 'Code Red' After Dire Warning From Iraq's Resistance - YouTube - Howl.link"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnB3bFZEUHROTjlNTDlJeXZ3UnhLMHhKZnE3ZTNXZlVPRmtCMVF6Y1ZsRVFPdV90bDdfaEVOdVpBS191cVFoWDFUdHVzT256ZGJHeHd3QWJHajQwMC0xcWtqMFhqZ1BKS2FLZnU4ZnN3Z29MT1oxdFhSaVZBM08wTnZDTWM1Y0FTbVgtYV92dEVuQS1aMzlHakg5cjdLbkl4OEFOckJGLXl0eV9a?oc=5",
-        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50VWxNTFh2MnJjMm9lMS0waEVvOUlCM1NIU2ZSRHlZdy1Tdm9yZXJCYzhzNHFKM19ySXZlQkFSWktuTWNOOHNQN1pyOTZCSk5fU1NvOE9Sd21VV0ZhV3RtQVB3?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 2,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "ed3b224a30db1be68384b8b2",
-      "label_nl": "Claim: Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
-      "headline_claim_ids": [
-        "ede32bd397cc96"
-      ],
-      "headline_claims": [
-        "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tMmZ6V1NXTEZ3bXJUdzNGT3RtcXZaNE1IMGp5QlE1V1M1R2lxVDJSZVhWTFUxLUozNi1Z?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -738,8 +769,16 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p6",
+        "exact_excerpt": "There have been strikes and retaliatory attacks by Iran and others across the region",
+        "relation": "related_only",
+        "reason_nl": "De passage verwijst naar aanvallen in de regio, maar bevestigt geen specifieke waarschuwing voor evacuatie.",
+        "automatic_match_only": true
+      },
+      "research_status": "related_official_material_only",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -765,8 +804,16 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p6",
+        "exact_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high",
+        "relation": "related_only",
+        "reason_nl": "De passage verwijst naar de onvoorspelbaarheid in de regio, maar bevestigt geen specifieke aanvallen.",
+        "automatic_match_only": true
+      },
+      "research_status": "related_official_material_only",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -792,49 +839,30 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p6",
+        "exact_excerpt": "There have been strikes and retaliatory attacks by Iran and others across the region",
+        "relation": "related_only",
+        "reason_nl": "De passage verwijst naar aanvallen in de regio, maar bevestigt geen specifieke impact op de olieprijzen.",
+        "automatic_match_only": true
+      },
+      "research_status": "related_official_material_only",
       "verified_event": false,
       "probability_estimate": null
     },
     {
-      "id": "b577f542c0383fe1459a0037",
-      "label_nl": "Claim: No serious US-Iran ceasefire talks currently under way — top diplomat - Armenpress",
+      "id": "34bb6ab55612a15976b0c359",
+      "label_nl": "Claim: 2 civil defense personnel injured as Israeli army bombs eastern, southern Lebanon - Anadolu Ajansı",
       "headline_claim_ids": [
-        "3bd031f05125f6"
+        "0db54ae25c8e7a"
       ],
       "headline_claims": [
-        "No serious US-Iran ceasefire talks currently under way — top diplomat - Armenpress"
+        "2 civil defense personnel injured as Israeli army bombs eastern, southern Lebanon - Anadolu Ajansı"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JemVJRkFTcjBqU19Gd19JcERJR3JVRmtsdEpHRkpudWhkSWlIazhEZFZFSVJCMks2UzF4bHRDdUZmN1J4QVJaSEE3eUtNTGpPWVHSAVdBVV95cUxNc3EwRXpGQlRvZW9nLWRKMnhKYmlnOF9QSFBlZkZTOHU5R0RFSnNBSGViYnRiaHJDU1lyRUdQdjVWWjAwLVdISDVUdEpub1pfNkZMelUxSXc?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaFZuZjlENnl2d2pLZVVHaUthc1hVQy1vLXVfSm0weHdPanNpdVRza1pUZlR2SXdRS1JzWUhLUEY3MElhYzNERzdjOEFnWTNySTdqZFVZbFc2djVHSUxyRkpqOVlZRW9VVlAtVmwwdl9hTC1MOGNNYjlpdWVfbkpsOVdWd1JGQks2cEx3dVNrRTZiRXNZcUFqS1BtTExONzRQd0dTajFkLWE?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 2,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "d240b319b29d4db1ca4e4b8d",
-      "label_nl": "Claim: Oil futures: Brent holds above $93/b, Mideast tensions threaten supply - Quantum Commodity Intelligence",
-      "headline_claim_ids": [
-        "2d25f6c73be447"
-      ],
-      "headline_claims": [
-        "Oil futures: Brent holds above $93/b, Mideast tensions threaten supply - Quantum Commodity Intelligence"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGRJOUl3ak1DNUpabGpjeWRhUGhtbjdITlZ2S3JGQXd0a05RWmV3RmU2YU5ETktxSTV6czQ1aXB1dWFiWHhIcTRwNGFkUElTU05TWTdoT2lyMnRsczhhbENGSEpERGVpVXRKaEhpa3E0WUNpRnJYZ3B3ei0zSWZSYjh5UFJ0dHl1aXN4MHR3aEQ0T252Ty10dGc4S2pnS09lUmNIVENsTTRJZU04dTNJ?oc=5"
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWDZZQU1lRUx4WHdaLVR6QWxpWlFPUmJTbkp0b01lNmRhUWZnZTNZTFc3N0pCd0I1V1B2X2VpSlliUW45Q1VQbHZDTWhpZFlHVlRYTTQzeEFlOTNwV2J4c21adHctZGhZZFhLbGt1TVNXdXBqWjllanZ5ZkxQRWRYclA5b0pXcnBKcTItTlg4a09wRkI5Vk1ZSGNEWUlZSURvN18wazdsUGpfdWRGOFRWNnplN0FqRXNMZ0lLTlRHbkhaenM?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -845,8 +873,16 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p6",
+        "exact_excerpt": "There have been strikes and retaliatory attacks by Iran and others across the region",
+        "relation": "related_only",
+        "reason_nl": "De passage verwijst naar aanvallen in de regio, maar bevestigt geen specifieke aanvallen door Israël.",
+        "automatic_match_only": true
+      },
+      "research_status": "related_official_material_only",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -871,34 +907,16 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "c222e194d5fe46e16f116429",
-      "label_nl": "Claim: جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد ؟",
-      "headline_claim_ids": [
-        "8c34345502b36a"
-      ],
-      "headline_claims": [
-        "جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد ؟"
-      ],
-      "related_news_links": [
-        "https://www.bbc.com/persian/articles/cxnvv36dyq55o"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p6",
+        "exact_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high",
+        "relation": "related_only",
+        "reason_nl": "De passage verwijst naar de onvoorspelbaarheid in de regio, maar bevestigt geen specifieke situatie in Iran.",
+        "automatic_match_only": true
+      },
+      "research_status": "related_official_material_only",
       "verified_event": false,
       "probability_estimate": null
     }
@@ -913,8 +931,8 @@
       "total_tokens": 29212
     },
     "2026-12-27": {
-      "requests": 3,
-      "total_tokens": 9067
+      "requests": 6,
+      "total_tokens": 18787
     }
   }
 }
