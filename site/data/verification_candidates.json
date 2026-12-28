@@ -1,7 +1,7 @@
 {
   "description": "Manually reviewable headline claims; no event verification, no risk scoring",
-  "source_generated_from": "2026-12-27T22:16:54.246886Z",
-  "source_groups_count": 534,
+  "source_generated_from": "2026-12-28T06:34:16.755349Z",
+  "source_groups_count": 529,
   "selection_method": "Category-balanced high/medium editorial candidates; NOT trained or calibrated",
   "candidates": [
     {
@@ -53,21 +53,24 @@
       ]
     },
     {
-      "id": "d88ba483bd7ea2",
-      "headline_claim": "Iran says no serious ceasefire talks underway with US - Latest news from Azerbaijan",
+      "id": "a75305034df7bf",
+      "headline_claim": "Yearender : Iran through 2026 -- weathering war and sanctions",
       "discovered_via": "Politiek & diplomatie",
       "other_search_labels": [
+        "Brede GDELT-detectie",
         "Politiek & diplomatie"
       ],
-      "publication_day": "2026-12-26",
+      "publication_day": "2026-12-28",
       "publication_day_is_event_date": false,
       "editorial_priority": "hoog",
       "editorial_reason": "Relevante regio/markt + mogelijke concrete actie",
-      "article_count": 3,
+      "article_count": 5,
       "publisher_names": [
-        "iran international",
-        "latest news from azerbaijan",
-        "türkiye today"
+        "batonrougepost.com",
+        "english.news.cn",
+        "iranherald.com",
+        "kenyastar.com",
+        "people's daily online"
       ],
       "independent_corrob_count": null,
       "verification_status": "unreviewed",
@@ -78,24 +81,38 @@
       "possible_same_event_ids": [],
       "sources": [
         {
-          "title": "Iran says no serious ceasefire talks underway with US - Latest news from Azerbaijan",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RZHAtOFJxNUowTjBrZFpEOWFiN3ZZVGtrVG44ZmwxMVVRcmxfcG5rdkFuWjZDODZDTGJwZndUcGFrdXM0QjdzMGhMUkQxNFk3V0czSkQyYUpBeDFKRXVRT09mR2toZEVKSV9uREZpVEZnVHBJakRxMmhtV3RsRUk?oc=5",
-          "publisher": "Latest news from Azerbaijan",
-          "published_at": "2026-12-26T07:12:17Z",
-          "source_provider": "google_news_rss"
+          "title": "Yearender : Iran through 2026 -- weathering war and sanctions",
+          "url": "http://www.batonrougepost.com/news/279528505/yearender-iran-through-2026-weathering-war-and-sanctions",
+          "publisher": "batonrougepost.com",
+          "published_at": "2026-12-28T02:30:00Z",
+          "source_provider": "gdelt_doc2"
         },
         {
-          "title": "No serious ceasefire talks underway with US, Iran says - Türkiye Today",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGJfQTRvS2ZtZzhjSTNpWllzbVRPcFByR3lfZUlNTFI0czlVendRMy11SlBTcWZQRGtQQkxLc3hLMlVtY2NGWUlfVVozZWJ4LUxfQURTbzFJWFRvYURuWXVRMVVNTE9KVjZyV3pPLWJQNXYyZmNNSFNEczlRU2FaNUszZnhaU01WN0thNUxRakhnQ01VZTlaaVhPaWh3dw?oc=5",
-          "publisher": "Türkiye Today",
-          "published_at": "2026-12-26T05:33:14Z",
-          "source_provider": "google_news_rss"
+          "title": "Yearender : Iran through 2026 -- weathering war and sanctions - Xinhua",
+          "url": "https://english.news.cn/20261228/bfdc5ce09edb488bbd9b0a25f3aa1756/c.html",
+          "publisher": "english.news.cn",
+          "published_at": "2026-12-28T01:00:00Z",
+          "source_provider": "gdelt_doc2"
         },
         {
-          "title": "Iran says no serious ceasefire talks underway with US - Iran International",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vZUxXSnhlemxYMnFmc1ZhdGxQdGRYNjFLVV82YnJOc3BsNkZISnk5REp0bnpWczZtTGxkM2p2eVdNTTVlYjBMQlR2ZXlhei1HVmc?oc=5",
-          "publisher": "Iran International",
-          "published_at": "2026-12-26T04:18:54Z",
+          "title": "Yearender : Iran through 2026 -- weathering war and sanctions",
+          "url": "http://www.iranherald.com/news/279528505/yearender-iran-through-2026-weathering-war-and-sanctions",
+          "publisher": "iranherald.com",
+          "published_at": "2026-12-28T01:00:00Z",
+          "source_provider": "gdelt_doc2"
+        },
+        {
+          "title": "Yearender : Iran through 2026 -- weathering war and sanctions",
+          "url": "http://www.kenyastar.com/news/279528505/yearender-iran-through-2026-weathering-war-and-sanctions",
+          "publisher": "kenyastar.com",
+          "published_at": "2026-12-28T00:30:00Z",
+          "source_provider": "gdelt_doc2"
+        },
+        {
+          "title": "Iran through 2026 -- weathering war and sanctions - People's Daily Online",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tcnZzdFQ4UmxuZ3d1d182N3J3RnpMV1FfUnhSZFFiNk0yUjdmTTBKNmJjZHZud18yd1RzYkQySDFacEFvSHhQTnc1M09zVGlPUTNudlBsLWJlcmhnckxDVGtvcDM?oc=5",
+          "publisher": "People's Daily Online",
+          "published_at": "2026-12-28T00:23:00Z",
           "source_provider": "google_news_rss"
         }
       ]
@@ -133,19 +150,19 @@
       ]
     },
     {
-      "id": "ede32bd397cc96",
-      "headline_claim": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
+      "id": "ad83df9a110bcc",
+      "headline_claim": "Would a US Attack on Cuba Raise Oil Prices? Everything To Know - Yahoo Finance",
       "discovered_via": "Financiële markten",
       "other_search_labels": [
         "Financiële markten"
       ],
-      "publication_day": "2026-12-24",
+      "publication_day": "2026-12-27",
       "publication_day_is_event_date": false,
       "editorial_priority": "hoog",
       "editorial_reason": "Relevante regio/markt + mogelijke concrete actie",
       "article_count": 1,
       "publisher_names": [
-        "bloomberg.com"
+        "yahoo finance"
       ],
       "independent_corrob_count": null,
       "verification_status": "unreviewed",
@@ -156,28 +173,28 @@
       "possible_same_event_ids": [],
       "sources": [
         {
-          "title": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",
-          "publisher": "Bloomberg.com",
-          "published_at": "2026-12-24T19:54:03Z",
+          "title": "Would a US Attack on Cuba Raise Oil Prices? Everything To Know - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFZ6c3VLbmhlTVNHN29yZWlCNHpLUGgyMVRkS2s5MHJGRWxUWEV3bk8tOHNTbTdnNkd3T3dmMlFFOWc2YTdvSHZxSy12akdPYTBPSHowZWE2OVNBWDNTT2JCOFRQSU1NTGVKTnJ2Vl9fNVNmQy1NNDVScFhjcXZyUjlFLUJQdXdO?oc=5",
+          "publisher": "Yahoo Finance",
+          "published_at": "2026-12-27T13:01:00Z",
           "source_provider": "google_news_rss"
         }
       ]
     },
     {
-      "id": "00b22288439214",
-      "headline_claim": "UKMTO reports more attacks as Iran targets STS near Oman - Quantum Commodity Intelligence",
+      "id": "4fdc4037483ae7",
+      "headline_claim": "OPEC Sees Oil Demand Rebounding to 108.2 Million Barrels a Day in 2027, but Refining Is the Tight Spot - Energy News Beat",
       "discovered_via": "Energie & grondstoffen",
       "other_search_labels": [
         "Energie & grondstoffen"
       ],
-      "publication_day": "2026-12-24",
+      "publication_day": "2026-12-28",
       "publication_day_is_event_date": false,
-      "editorial_priority": "hoog",
-      "editorial_reason": "Relevante regio/markt + mogelijke concrete actie",
+      "editorial_priority": "middel",
+      "editorial_reason": "Relevante regio/markt; aard van ontwikkeling controleren",
       "article_count": 1,
       "publisher_names": [
-        "quantum commodity intelligence"
+        "energy news beat"
       ],
       "independent_corrob_count": null,
       "verification_status": "unreviewed",
@@ -188,10 +205,10 @@
       "possible_same_event_ids": [],
       "sources": [
         {
-          "title": "UKMTO reports more attacks as Iran targets STS near Oman - Quantum Commodity Intelligence",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRXpwNU5SNlQwNUMwOXlfVk5vYkFZLU5LYWZ4M0FBenQxSW5lTmc1TGNrSGZFMi1DT3BiQ0tWd2dqRjZYZVpCdGtCOEU4VUxjcUlCcTVHaHRVUUtwS2FzemF5MmdvV0t4Zmlmb1BLWlRhMEg4ampIVDBXWEROYmhfSnFUM2RlT0tHajVTZUFqcjRrMHhDN1BRaUtDa0ZUVkNt?oc=5",
-          "publisher": "Quantum Commodity Intelligence",
-          "published_at": "2026-12-24T10:15:58Z",
+          "title": "OPEC Sees Oil Demand Rebounding to 108.2 Million Barrels a Day in 2027, but Refining Is the Tight Spot - Energy News Beat",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ0xZVXllRktsRUhNeUJRaGh5Tm55aXZjQzh1M3NzMUE2aFZycWl0T0RJcUxJQTZzR2ZPQkJzQ3lvRVhKQzNnSjN2UXZsZ0RPSTZtSXI4V2VhN2NBQUZ3R0t3QURpTWZwdHM3TTZxaGMxdExxUmdBYnk0WkNUdkZIMkZjNEhVY0M1NUNsb1lTUnZBSFFZNGZYNkN4VWhXU0Z0U0g1aGRhcjlMV29nMTZQTk5YWG5hYkE2ZDJWeWJTQjg2cXJQWUE3TW9FUjdDeGZCNktVWQ?oc=5",
+          "publisher": "Energy News Beat",
+          "published_at": "2026-12-28T01:05:32Z",
           "source_provider": "google_news_rss"
         }
       ]
@@ -389,8 +406,8 @@
       ]
     },
     {
-      "id": "8f518f7d2e23a4",
-      "headline_claim": "No serious US-Iran ceasefire talks currently underway – Iranian FM - The Malaysian Reserve",
+      "id": "d88ba483bd7ea2",
+      "headline_claim": "Iran says no serious ceasefire talks underway with US - Latest news from Azerbaijan",
       "discovered_via": "Politiek & diplomatie",
       "other_search_labels": [
         "Politiek & diplomatie"
@@ -399,10 +416,11 @@
       "publication_day_is_event_date": false,
       "editorial_priority": "hoog",
       "editorial_reason": "Relevante regio/markt + mogelijke concrete actie",
-      "article_count": 2,
+      "article_count": 3,
       "publisher_names": [
-        "bernama",
-        "the malaysian reserve"
+        "iran international",
+        "latest news from azerbaijan",
+        "türkiye today"
       ],
       "independent_corrob_count": null,
       "verification_status": "unreviewed",
@@ -413,17 +431,24 @@
       "possible_same_event_ids": [],
       "sources": [
         {
-          "title": "No serious US-Iran ceasefire talks currently underway – Iranian FM - The Malaysian Reserve",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnB3bFZEUHROTjlNTDlJeXZ3UnhLMHhKZnE3ZTNXZlVPRmtCMVF6Y1ZsRVFPdV90bDdfaEVOdVpBS191cVFoWDFUdHVzT256ZGJHeHd3QWJHajQwMC0xcWtqMFhqZ1BKS2FLZnU4ZnN3Z29MT1oxdFhSaVZBM08wTnZDTWM1Y0FTbVgtYV92dEVuQS1aMzlHakg5cjdLbkl4OEFOckJGLXl0eV9a?oc=5",
-          "publisher": "The Malaysian Reserve",
-          "published_at": "2026-12-26T13:32:37Z",
+          "title": "Iran says no serious ceasefire talks underway with US - Latest news from Azerbaijan",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RZHAtOFJxNUowTjBrZFpEOWFiN3ZZVGtrVG44ZmwxMVVRcmxfcG5rdkFuWjZDODZDTGJwZndUcGFrdXM0QjdzMGhMUkQxNFk3V0czSkQyYUpBeDFKRXVRT09mR2toZEVKSV9uREZpVEZnVHBJakRxMmhtV3RsRUk?oc=5",
+          "publisher": "Latest news from Azerbaijan",
+          "published_at": "2026-12-26T07:12:17Z",
           "source_provider": "google_news_rss"
         },
         {
-          "title": "No Serious US-Iran Ceasefire Talks Currently Underway -- Iranian FM - Bernama",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50VWxNTFh2MnJjMm9lMS0waEVvOUlCM1NIU2ZSRHlZdy1Tdm9yZXJCYzhzNHFKM19ySXZlQkFSWktuTWNOOHNQN1pyOTZCSk5fU1NvOE9Sd21VV0ZhV3RtQVB3?oc=5",
-          "publisher": "Bernama",
-          "published_at": "2026-12-26T06:52:38Z",
+          "title": "No serious ceasefire talks underway with US, Iran says - Türkiye Today",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGJfQTRvS2ZtZzhjSTNpWllzbVRPcFByR3lfZUlNTFI0czlVendRMy11SlBTcWZQRGtQQkxLc3hLMlVtY2NGWUlfVVozZWJ4LUxfQURTbzFJWFRvYURuWXVRMVVNTE9KVjZyV3pPLWJQNXYyZmNNSFNEczlRU2FaNUszZnhaU01WN0thNUxRakhnQ01VZTlaaVhPaWh3dw?oc=5",
+          "publisher": "Türkiye Today",
+          "published_at": "2026-12-26T05:33:14Z",
+          "source_provider": "google_news_rss"
+        },
+        {
+          "title": "Iran says no serious ceasefire talks underway with US - Iran International",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vZUxXSnhlemxYMnFmc1ZhdGxQdGRYNjFLVV82YnJOc3BsNkZISnk5REp0bnpWczZtTGxkM2p2eVdNTTVlYjBMQlR2ZXlhei1HVmc?oc=5",
+          "publisher": "Iran International",
+          "published_at": "2026-12-26T04:18:54Z",
           "source_provider": "google_news_rss"
         }
       ]
@@ -461,19 +486,19 @@
       ]
     },
     {
-      "id": "5e8df05c8504f9",
-      "headline_claim": "What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List - Livemint",
+      "id": "ede32bd397cc96",
+      "headline_claim": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
       "discovered_via": "Financiële markten",
       "other_search_labels": [
         "Financiële markten"
       ],
-      "publication_day": "2026-12-27",
+      "publication_day": "2026-12-24",
       "publication_day_is_event_date": false,
-      "editorial_priority": "middel",
-      "editorial_reason": "Relevante regio/markt; aard van ontwikkeling controleren",
+      "editorial_priority": "hoog",
+      "editorial_reason": "Relevante regio/markt + mogelijke concrete actie",
       "article_count": 1,
       "publisher_names": [
-        "livemint"
+        "bloomberg.com"
       ],
       "independent_corrob_count": null,
       "verification_status": "unreviewed",
@@ -484,17 +509,17 @@
       "possible_same_event_ids": [],
       "sources": [
         {
-          "title": "What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSUR0NnRLdDBSU0lhdVV0S0xoR0xZRVhidlhGbWVYdnQ4Nlh2RjRtaXR0eFV0c0l5VFFUNkpJaTlxc2k4Qm5wcHc5QkNqNFJJQ0NzYjdQcjVjejloU2gtRy1tYVJIS2Z5OE9CWEFtUGJHTURDX0g4enZyZFBEMzlpQWZCa3dQNE0ydzl4TXQ1dE1fdGxPbGRhMzJOX05kT1JyRzFfYnZHRm54TlRzcVBfME8wUGxRdFdHUXR1TjdpVmU3ZGdkdzY2WTB6NFBrV1prXzdDeUFDNHpabXpIdTZqVW1jSlZKdjRzdkRQWVRpUm5peE9GOVhvUEd3dmZGOURiUjdVaV9n0gGLAkFVX3lxTE5CczM2MU43cGRLclJZZHY2Nk5WY1FYVGxFOE9tQnFiYXp4NlR2bGQ1WFVpOUYzYnBCdllTaEVBSDRGak1BOEctZXU2cnFxT3NBM1l2Q1R2NU9KR25CRG9wZDFXZlJCS1kyZDFtMDYwa2FjblhnMm5Ib2EyUVN3LWh1Sk82NXNpYmFTVS1RdjNpY2FpU29odXgxVXN1YzdSMG9VS2x3dEdiOEZCTXQ0Q01UUDNoSm5fQXlhRHlITHV4eVphNC1nNVNqMVEtVzZsQ2I1b2FBNWJTQXJmcVZTR1g2RndLaEdWcFlTSVVWeDRNUUJjaEdoTGRZbk5YTzBSaHNNNHRwYVBHOS01Zw?oc=5",
-          "publisher": "Livemint",
-          "published_at": "2026-12-27T11:09:56Z",
+          "title": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",
+          "publisher": "Bloomberg.com",
+          "published_at": "2026-12-24T19:54:03Z",
           "source_provider": "google_news_rss"
         }
       ]
     },
     {
-      "id": "d7949fc047cc41",
-      "headline_claim": "India's oil & gas sector in 2027: The big risks that haven't gone away - The Economic Times",
+      "id": "17932ac95c74ac",
+      "headline_claim": "12 Predictions for Global Energy Markets in 2027 - Crude Oil Prices Today | OilPrice.com",
       "discovered_via": "Energie & grondstoffen",
       "other_search_labels": [
         "Energie & grondstoffen"
@@ -503,9 +528,9 @@
       "publication_day_is_event_date": false,
       "editorial_priority": "middel",
       "editorial_reason": "Relevante regio/markt; aard van ontwikkeling controleren",
-      "article_count": 2,
+      "article_count": 1,
       "publisher_names": [
-        "the economic times"
+        "crude oil prices today | oilprice.com"
       ],
       "independent_corrob_count": null,
       "verification_status": "unreviewed",
@@ -516,17 +541,10 @@
       "possible_same_event_ids": [],
       "sources": [
         {
-          "title": "India's oil & gas sector in 2027: The big risks that haven't gone away - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQV3hCWHUxRUdvMHJOYUV6cngwWWVSY0J5ZkE4WUNNalpteWF2SnhHeE5hY1doZjNaSW51Mzd2Z3RmWmIxUzdkWTMzanlsZ3p3OVBmZzBCUWRWU3ZvTUliaGY5VzZndlpWb1ZZSGNFTDZmbFc3Rnl4eW1MeUxnanRyX2xSeEVvcW1KckxyWXdJSjdEUzZaWnc3ZWswazlkanZWOVNFY0RldnI1Q293T1Fia1dGbU8wQ3FUdTVJTFpEYzJFeGxHQ2dVRTFxT2p6aWM0b3l5WGpIcHNrU0FiSW4xNlhDSFB3Z19OUHZwejlCdFVnWFNha1HSAfsBQVVfeXFMUEdLZm9OeDA0cFV5WUJjVWUwUkZfREdGVVloVGFDXzhzd1ZaNTYtZFQ4UXpldmhWYVY5X2YteXpMdF9lZF9VbmdhZW1PcHZtWWM4TEhOYlB2cUY2RjI2OWxoaTB4eFRzU1ZLMC1MRGVrTXJzX1BTZXZGUXJzYlQ5QlVqWGRkWkJCaFBKQV9kMkh1TWFCcEotZExaZjNHX013ai1fWU81d2FQYm91SHY3bnpXUXJsOENWUWhRT2lvVVBtVzJNdndVbW5yNUd4MTJSa1VnR2N2STU5ZjcxdWhxZGRXaU9aZGtPTi0yWnEtWmhnby1RWC1KN29pbXc?oc=5",
-          "publisher": "The Economic Times",
-          "published_at": "2026-12-27T06:36:56Z",
-          "source_provider": "google_news_rss"
-        },
-        {
-          "title": "India's oil & gas sector in 2027: The big risks that haven't gone away - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQV3hCWHUxRUdvMHJOYUV6cngwWWVSY0J5ZkE4WUNNalpteWF2SnhHeE5hY1doZjNaSW51Mzd2Z3RmWmIxUzdkWTMzanlsZ3p3OVBmZzBCUWRWU3ZvTUliaGY5VzZndlpWb1ZZSGNFTDZmbFc3Rnl4eW1MeUxnanRyX2xSeEVvcW1KckxyWXdJSjdEUzZaWnc3ZWswazlkanZWOVNFY0RldnI1Q293T1Fia1dGbU8wQ3FUdTVJTFpEYzJFeGxHQ2dVRTFxT2p6aWM0b3l5WGpIcHNrU0FiSW4xNlhDSFB3Z19OUHZwejlCdFVnWFNha1E?oc=5",
-          "publisher": "The Economic Times",
-          "published_at": "2026-12-27T06:36:56Z",
+          "title": "12 Predictions for Global Energy Markets in 2027 - Crude Oil Prices Today | OilPrice.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeDVHM1VzQkJRM18zN3ZoTGdaUDROZUF4Vlh3M3RiVTg0aWRaVmROYVVUZUdaZlFPSEMzMkQxWEQwZU9KbG1hUW9sTDNrRzVDS3JyYVBXbGRaMThSZHp2MU8tV3owV2JWanpiYnNZeWE0WmRUSUxjRmNIUE9BUlltUUZsMG5Ibm9NbXBELVFsX0lNdlR1MVdZb1dHOWfSAaIBQVVfeXFMT3Zxb19oczVXcjJLZTZNbkFWUW81TkVnSm83eXdvQ2tZaG5abTBVZVpPN1Z4Z2czY3c4WlM0bkV6VU9jRGc5cVhwRUkxNHNvZUp3ZDRQTWhqZEdoekVJUWo4dmdEdThKelhfUzdzWE8xU3pUcTZMVnJ2bVg3MzRlWXNTQVRpWUtWX3M0Ry1sY2pZby14dkxwOFhFckFsbnJzUEx3?oc=5",
+          "publisher": "Crude Oil Prices Today | OilPrice.com",
+          "published_at": "2026-12-27T22:00:00Z",
           "source_provider": "google_news_rss"
         }
       ]
@@ -596,38 +614,6 @@
       ]
     },
     {
-      "id": "7fa24a07e89817",
-      "headline_claim": "Iran’s answer to its energy crisis is more sacrifice from citizens - Iran International",
-      "discovered_via": "Economie & samenleving",
-      "other_search_labels": [
-        "Economie & samenleving"
-      ],
-      "publication_day": "2026-12-24",
-      "publication_day_is_event_date": false,
-      "editorial_priority": "middel",
-      "editorial_reason": "Relevante regio/markt; aard van ontwikkeling controleren",
-      "article_count": 1,
-      "publisher_names": [
-        "iran international"
-      ],
-      "independent_corrob_count": null,
-      "verification_status": "unreviewed",
-      "primary_evidence_confirmed": false,
-      "named_event_actor": null,
-      "claimed_event_action": null,
-      "event_date": null,
-      "possible_same_event_ids": [],
-      "sources": [
-        {
-          "title": "Iran’s answer to its energy crisis is more sacrifice from citizens - Iran International",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAteUxsTmQteHBKQnZXMW9CUV9vNW9GWmk5c2dxMWVzYzdQM3NXeThDRU1ReDR4c0lIM0NfS0g2cWszdTR1X0swR0tLNVpwUm81QkE?oc=5",
-          "publisher": "Iran International",
-          "published_at": "2026-12-24T03:27:43Z",
-          "source_provider": "google_news_rss"
-        }
-      ]
-    },
-    {
       "id": "d248e906d9b953",
       "headline_claim": "Attacks hit Gaza and Saudi Arabia , Beirut Christmas tree replaced , and other Mideast news",
       "discovered_via": "Regionale perspectieven",
@@ -668,20 +654,90 @@
       ]
     },
     {
-      "id": "b10b1d66baee89",
-      "headline_claim": "Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
+      "id": "50684a45fe4b0f",
+      "headline_claim": "Israel launches three airstrikes on Beirut’s Dahiyeh - Iran International",
       "discovered_via": "Militair & veiligheid",
       "other_search_labels": [
-        "Financiële markten",
         "Militair & veiligheid"
       ],
-      "publication_day": "2026-12-24",
+      "publication_day": "2026-12-27",
+      "publication_day_is_event_date": false,
+      "editorial_priority": "hoog",
+      "editorial_reason": "Relevante regio/markt + mogelijke concrete actie",
+      "article_count": 1,
+      "publisher_names": [
+        "iran international"
+      ],
+      "independent_corrob_count": null,
+      "verification_status": "unreviewed",
+      "primary_evidence_confirmed": false,
+      "named_event_actor": null,
+      "claimed_event_action": null,
+      "event_date": null,
+      "possible_same_event_ids": [],
+      "sources": [
+        {
+          "title": "Israel launches three airstrikes on Beirut’s Dahiyeh - Iran International",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5NHBGTDBRRThMb1d4MzZja2pwUVVpYUdaOFdNR29sN0F4dkV5cTc1MjJrODhmWEE3eXdVRTNJUWZNaDFZckVBYWhxT0VydDBHa1E?oc=5",
+          "publisher": "Iran International",
+          "published_at": "2026-12-27T23:40:22Z",
+          "source_provider": "google_news_rss"
+        }
+      ]
+    },
+    {
+      "id": "8f518f7d2e23a4",
+      "headline_claim": "No serious US-Iran ceasefire talks currently underway – Iranian FM - The Malaysian Reserve",
+      "discovered_via": "Politiek & diplomatie",
+      "other_search_labels": [
+        "Politiek & diplomatie"
+      ],
+      "publication_day": "2026-12-26",
       "publication_day_is_event_date": false,
       "editorial_priority": "hoog",
       "editorial_reason": "Relevante regio/markt + mogelijke concrete actie",
       "article_count": 2,
       "publisher_names": [
-        "newsbreak: local news & alerts",
+        "bernama",
+        "the malaysian reserve"
+      ],
+      "independent_corrob_count": null,
+      "verification_status": "unreviewed",
+      "primary_evidence_confirmed": false,
+      "named_event_actor": null,
+      "claimed_event_action": null,
+      "event_date": null,
+      "possible_same_event_ids": [],
+      "sources": [
+        {
+          "title": "No serious US-Iran ceasefire talks currently underway – Iranian FM - The Malaysian Reserve",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnB3bFZEUHROTjlNTDlJeXZ3UnhLMHhKZnE3ZTNXZlVPRmtCMVF6Y1ZsRVFPdV90bDdfaEVOdVpBS191cVFoWDFUdHVzT256ZGJHeHd3QWJHajQwMC0xcWtqMFhqZ1BKS2FLZnU4ZnN3Z29MT1oxdFhSaVZBM08wTnZDTWM1Y0FTbVgtYV92dEVuQS1aMzlHakg5cjdLbkl4OEFOckJGLXl0eV9a?oc=5",
+          "publisher": "The Malaysian Reserve",
+          "published_at": "2026-12-26T13:32:37Z",
+          "source_provider": "google_news_rss"
+        },
+        {
+          "title": "No Serious US-Iran Ceasefire Talks Currently Underway -- Iranian FM - Bernama",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50VWxNTFh2MnJjMm9lMS0waEVvOUlCM1NIU2ZSRHlZdy1Tdm9yZXJCYzhzNHFKM19ySXZlQkFSWktuTWNOOHNQN1pyOTZCSk5fU1NvOE9Sd21VV0ZhV3RtQVB3?oc=5",
+          "publisher": "Bernama",
+          "published_at": "2026-12-26T06:52:38Z",
+          "source_provider": "google_news_rss"
+        }
+      ]
+    },
+    {
+      "id": "b10b1d66baee89",
+      "headline_claim": "Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
+      "discovered_via": "Financiële markten",
+      "other_search_labels": [
+        "Financiële markten"
+      ],
+      "publication_day": "2026-12-24",
+      "publication_day_is_event_date": false,
+      "editorial_priority": "hoog",
+      "editorial_reason": "Relevante regio/markt + mogelijke concrete actie",
+      "article_count": 1,
+      "publisher_names": [
         "yahoo finance"
       ],
       "independent_corrob_count": null,
@@ -698,102 +754,23 @@
           "publisher": "Yahoo Finance",
           "published_at": "2026-12-24T12:10:26Z",
           "source_provider": "google_news_rss"
-        },
-        {
-          "title": "Oil steadies as Trump eases Iran fears amid tanker attacks - NewsBreak: Local News & Alerts",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEs4MVBsQVNmNHdZN3hKd0ZSZ1pxdHF6b3pzQjQtTWdHR1g1SmlDZlgyQzY3b0ZPdmJ4Ri1BSk5SVEVCVW1FUzR6MS1QcGdiQnV5YVN6cTM2RWpaOUFKYUxoaTNFRlJrYzN1WFVpejNtRFZwa3pjRzlWdk5qcGJYN3RuamVDY0JsOXBnQ012OUlhcHVfdXZNa2hsbFhpNWlJcGx5VXhJeERWTlN1SXZWYXRhRQ?oc=5",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "published_at": "2026-12-24T02:25:30Z",
-          "source_provider": "google_news_rss"
         }
       ]
     },
     {
-      "id": "3bd031f05125f6",
-      "headline_claim": "No serious US-Iran ceasefire talks currently under way — top diplomat - Armenpress",
-      "discovered_via": "Politiek & diplomatie",
-      "other_search_labels": [
-        "Politiek & diplomatie"
-      ],
-      "publication_day": "2026-12-26",
-      "publication_day_is_event_date": false,
-      "editorial_priority": "hoog",
-      "editorial_reason": "Relevante regio/markt + mogelijke concrete actie",
-      "article_count": 2,
-      "publisher_names": [
-        "apa.az",
-        "armenpress"
-      ],
-      "independent_corrob_count": null,
-      "verification_status": "unreviewed",
-      "primary_evidence_confirmed": false,
-      "named_event_actor": null,
-      "claimed_event_action": null,
-      "event_date": null,
-      "possible_same_event_ids": [],
-      "sources": [
-        {
-          "title": "No serious US-Iran ceasefire talks currently under way — top diplomat - Armenpress",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JemVJRkFTcjBqU19Gd19JcERJR3JVRmtsdEpHRkpudWhkSWlIazhEZFZFSVJCMks2UzF4bHRDdUZmN1J4QVJaSEE3eUtNTGpPWVHSAVdBVV95cUxNc3EwRXpGQlRvZW9nLWRKMnhKYmlnOF9QSFBlZkZTOHU5R0RFSnNBSGViYnRiaHJDU1lyRUdQdjVWWjAwLVdISDVUdEpub1pfNkZMelUxSXc?oc=5",
-          "publisher": "Armenpress",
-          "published_at": "2026-12-26T08:38:00Z",
-          "source_provider": "google_news_rss"
-        },
-        {
-          "title": "No serious US-Iran ceasefire talks currently under way — top Iranian diplomat - Apa.az",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaFZuZjlENnl2d2pLZVVHaUthc1hVQy1vLXVfSm0weHdPanNpdVRza1pUZlR2SXdRS1JzWUhLUEY3MElhYzNERzdjOEFnWTNySTdqZFVZbFc2djVHSUxyRkpqOVlZRW9VVlAtVmwwdl9hTC1MOGNNYjlpdWVfbkpsOVdWd1JGQks2cEx3dVNrRTZiRXNZcUFqS1BtTExONzRQd0dTajFkLWE?oc=5",
-          "publisher": "Apa.az",
-          "published_at": "2026-12-26T04:49:00Z",
-          "source_provider": "google_news_rss"
-        }
-      ]
-    },
-    {
-      "id": "6bf31c54384d2d",
-      "headline_claim": "US President Trump says more oil is being exported through the Strait of Hormuz than before the war - Newsquawk",
-      "discovered_via": "Financiële markten",
-      "other_search_labels": [
-        "Financiële markten"
-      ],
-      "publication_day": "2026-12-23",
-      "publication_day_is_event_date": false,
-      "editorial_priority": "middel",
-      "editorial_reason": "Relevante regio/markt; aard van ontwikkeling controleren",
-      "article_count": 1,
-      "publisher_names": [
-        "newsquawk"
-      ],
-      "independent_corrob_count": null,
-      "verification_status": "unreviewed",
-      "primary_evidence_confirmed": false,
-      "named_event_actor": null,
-      "claimed_event_action": null,
-      "event_date": null,
-      "possible_same_event_ids": [],
-      "sources": [
-        {
-          "title": "US President Trump says more oil is being exported through the Strait of Hormuz than before the war - Newsquawk",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQWVxLWhMcDFMTWhBUVg5OEZRQWFiZ08yVnAzRzFNYnMwM2xnOTdSN0piY2hQNHBjbUhSdXhQT0pUYlRqZUlkWkpZcU1YNXIwSUk5RDNsRWpySVlCTmcwRmc5SGpTdE81eHpydkw0UXdpRUZ5T0d5dVN5WGtmY0lncnNRMnM0dDZDbno3cHlxMUQtOExHaHR3QklHYXJwWkVQSVBSek9rdG9DY2ttaC0wSWtRVWEwUXZvV3lUTDV4TTJCV0xsdTdHVTZVbXhiSHJl?oc=5",
-          "publisher": "Newsquawk",
-          "published_at": "2026-12-23T22:12:58Z",
-          "source_provider": "google_news_rss"
-        }
-      ]
-    },
-    {
-      "id": "808b9851e1204b",
-      "headline_claim": "India diversifies oil and gas supplies amid Hormuz crisis; what’s changing in 2027? - The Financial Express",
+      "id": "47012b107429b4",
+      "headline_claim": "Here’s a List of Gulf Energy Infrastructure Damaged in Iran War - EnergyNow.com",
       "discovered_via": "Energie & grondstoffen",
       "other_search_labels": [
         "Energie & grondstoffen"
       ],
-      "publication_day": "2026-12-26",
+      "publication_day": "2026-12-27",
       "publication_day_is_event_date": false,
       "editorial_priority": "middel",
       "editorial_reason": "Relevante regio/markt; aard van ontwikkeling controleren",
       "article_count": 1,
       "publisher_names": [
-        "the financial express"
+        "energynow.com"
       ],
       "independent_corrob_count": null,
       "verification_status": "unreviewed",
@@ -804,10 +781,10 @@
       "possible_same_event_ids": [],
       "sources": [
         {
-          "title": "India diversifies oil and gas supplies amid Hormuz crisis; what’s changing in 2027? - The Financial Express",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUDBXNDk2LV9kcUpyWklKVm04c0NPMlB4eWRUemJWaGlhc2lSWFNlOVNERkZMNVpaRDlwRUFKWVNFQ0FNQnczNF9UMEtTLUZyZHJ1UXlDMDdiYzcxS05Bc2FnUmtOcHJXaVpVTlpoaExmcTdQMXNLMTNYeTZYUW9tbFpWcmc5VU9xNjZjNTFnU3lySmo0MnJBR1FsMncyVmJwMjZNQ0tLWUtPa3Z1MFY2czAyMlZTVkZPa1BNdi13LXFiLXBDQ2tWNXFMUDg5MkY4Qmd30gHaAUFVX3lxTE9WeDBueFBVXzJTZDg0OURwYTlSVWJldlFrR3VsTUxGZm5VSWF0UDI0Q3Q3c0wwaGVtTnQtZEc2REkwNUVtME42SEsyM3l0Nmx3UkVTRFB2RHp4QzlvaFdZWmU2d2o3NVZWci1idGNRU0xNOFlJNlh4OWVKaGgtdUNwb20xd3JmVnNoQ29PbDR4N1pRZ0VyZ2tvRkIzMTVuWmtXQ1IzaE13dkctYXEtbE5qUHlzZXZoMk9aMEphSFk3UnZSbW85QjZ2RGpaSjBUZ2I5czE5TmZfRE1B?oc=5",
-          "publisher": "The Financial Express",
-          "published_at": "2026-12-26T14:58:40Z",
+          "title": "Here’s a List of Gulf Energy Infrastructure Damaged in Iran War - EnergyNow.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQlM1bDVLeU5NUC1WRGZEY3YzX2twOTJROEczM2QwX3YwbTNTQzh0aWhOS0V5RV96ZGx1TGJOYjE0UkZVUFVJYWIzNWtYQXJ0VmdSWWc2ZXBEcVlHWTZUM0dDcE5TS1JWWkJ6c0RuWHQxZEJDT0ZDd2hFbU9IY1lKVmhKQXlVQ09hd0R1XzRhRkZwajVpOTNsZWo2WQ?oc=5",
+          "publisher": "EnergyNow.com",
+          "published_at": "2026-12-27T19:07:36Z",
           "source_provider": "google_news_rss"
         }
       ]
@@ -877,19 +854,19 @@
       ]
     },
     {
-      "id": "3229ea4deb9d65",
-      "headline_claim": "Iran war plunges Sri Lanka tea industry into crisis - DW.com",
-      "discovered_via": "Economie & samenleving",
+      "id": "ca5087a697364e",
+      "headline_claim": "Maritime security center warns of further attacks in Hormuz",
+      "discovered_via": "Regionale perspectieven",
       "other_search_labels": [
-        "Economie & samenleving"
+        "Brede GDELT-detectie"
       ],
-      "publication_day": "2026-12-24",
+      "publication_day": "2026-12-28",
       "publication_day_is_event_date": false,
-      "editorial_priority": "middel",
-      "editorial_reason": "Relevante regio/markt; aard van ontwikkeling controleren",
+      "editorial_priority": "hoog",
+      "editorial_reason": "Relevante regio/markt + mogelijke concrete actie",
       "article_count": 1,
       "publisher_names": [
-        "dw.com"
+        "israelnationalnews.com"
       ],
       "independent_corrob_count": null,
       "verification_status": "unreviewed",
@@ -900,10 +877,42 @@
       "possible_same_event_ids": [],
       "sources": [
         {
-          "title": "Iran war plunges Sri Lanka tea industry into crisis - DW.com",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOV9tdU1Cc2xZTXNVbUtrTGtDSjdDdUxXUHFiQUlWcE9ZLUJycG1FZEtkX2dxYzJrc2JTM1RucnQwdjFRUVlpdmVaRWUyZi1EaXR4ZGdld2FTV2R5cXlmc0lfUkpYLXlHS0hBUnBoM0QwS2FRWks3UEVjVWlYOTVTcmpFVnAzc2l0NnZPTQ?oc=5",
-          "publisher": "DW.com",
-          "published_at": "2026-12-24T00:29:49Z",
+          "title": "Maritime security center warns of further attacks in Hormuz",
+          "url": "https://www.israelnationalnews.com/news/439736",
+          "publisher": "israelnationalnews.com",
+          "published_at": "2026-12-28T05:45:00Z",
+          "source_provider": "gdelt_doc2"
+        }
+      ]
+    },
+    {
+      "id": "1b86ac5dc50576",
+      "headline_claim": "JMIC warns of further attacks in Strait of Hormuz as regional maritime incidents reach 251 - Iran International",
+      "discovered_via": "Militair & veiligheid",
+      "other_search_labels": [
+        "Militair & veiligheid"
+      ],
+      "publication_day": "2026-12-27",
+      "publication_day_is_event_date": false,
+      "editorial_priority": "hoog",
+      "editorial_reason": "Relevante regio/markt + mogelijke concrete actie",
+      "article_count": 1,
+      "publisher_names": [
+        "iran international"
+      ],
+      "independent_corrob_count": null,
+      "verification_status": "unreviewed",
+      "primary_evidence_confirmed": false,
+      "named_event_actor": null,
+      "claimed_event_action": null,
+      "event_date": null,
+      "possible_same_event_ids": [],
+      "sources": [
+        {
+          "title": "JMIC warns of further attacks in Strait of Hormuz as regional maritime incidents reach 251 - Iran International",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxM0xUZGJCLTBibGJmMlZtMDZ1Z2xBaXZHaEhkN0pacGo5Wl9BaGFaenctSGRsclhJVUN5ckk2N0N1TTd1SDFuOFJJQmFBQjBhU2c?oc=5",
+          "publisher": "Iran International",
+          "published_at": "2026-12-27T22:10:37Z",
           "source_provider": "google_news_rss"
         }
       ]
