@@ -1,6 +1,6 @@
 {
   "description": "AI classification based on unverified headlines only; NOT event verification or risk scoring",
-  "last_attempt_utc": "2026-12-28T22:30:16.276697Z",
+  "last_attempt_utc": "2026-12-29T07:09:13.996361Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "prompt_version": "headline-evaluation-v1",
@@ -16071,13 +16071,73 @@
       "model": "gpt-4o-mini",
       "prompt_version": "headline-evaluation-v1",
       "assessed_at": "2026-12-28T22:30:15.276466Z"
+    },
+    "91e2668fa9b085": {
+      "id": "91e2668fa9b085",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "escalation",
+      "kind": "market_move",
+      "summary_nl": "De olieprijzen stijgen door zorgen over de aanvoer als gevolg van aanvallen in de Straat van Hormuz.",
+      "claimed_event_nl": "Aanvallen in de Straat van Hormuz hebben geleid tot stijgende olieprijzen.",
+      "reason_nl": "De stijging van olieprijzen kan wijzen op een verhoogd risico op regionale conflicten.",
+      "limitations_nl": "De informatie is gebaseerd op een enkele bron zonder onafhankelijke bevestiging.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-29T07:09:12.996098Z"
+    },
+    "e569a9981b858a": {
+      "id": "e569a9981b858a",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Trump beweert dat de VS volledige controle heeft over de Straat van Hormuz en dat Iran voorwaarden stelt voor onderhandelingen.",
+      "claimed_event_nl": "De VS zou volledige controle hebben over de Straat van Hormuz.",
+      "reason_nl": "Deze claim kan de spanningen in de regio verhogen en heeft invloed op de geopolitieke situatie.",
+      "limitations_nl": "De bewering is afkomstig van een enkele bron zonder onafhankelijke verificatie.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-29T07:09:12.996125Z"
+    },
+    "808c066988b98e": {
+      "id": "808c066988b98e",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Iran zegt niet te willen onderhandelen met de VS voordat sancties en maritieme blokkades zijn opgeheven.",
+      "claimed_event_nl": "Iran zal niet onderhandelen met de VS zonder opheffing van sancties.",
+      "reason_nl": "Dit kan leiden tot verdere escalatie van de spanningen tussen Iran en de VS.",
+      "limitations_nl": "De informatie is gebaseerd op een enkele bron zonder onafhankelijke bevestiging.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-29T07:09:12.996130Z"
+    },
+    "e2d1970156a111": {
+      "id": "e2d1970156a111",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "mixed",
+      "kind": "event_claim",
+      "summary_nl": "Iran veroordeelt Amerikaanse luchtaanvallen op Cuba, terwijl Trump Iran waarschuwt over activiteiten in de Golf.",
+      "claimed_event_nl": "Iran heeft de Amerikaanse luchtaanvallen op Cuba veroordeeld en Trump heeft Iran gewaarschuwd.",
+      "reason_nl": "Deze uitwisselingen kunnen zowel de spanningen als de mogelijkheid voor dialoog beïnvloeden.",
+      "limitations_nl": "De informatie is afkomstig van een enkele bron zonder onafhankelijke verificatie.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2026-12-29T07:09:12.996133Z"
     }
   },
   "usage_by_day": {
-    "2026-12-26": {
-      "requests": 3,
-      "total_tokens": 3891
-    },
     "2026-12-27": {
       "requests": 5,
       "total_tokens": 5655
@@ -16085,6 +16145,10 @@
     "2026-12-28": {
       "requests": 5,
       "total_tokens": 7192
+    },
+    "2026-12-29": {
+      "requests": 1,
+      "total_tokens": 1419
     }
   }
 }

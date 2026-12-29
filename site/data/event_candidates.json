@@ -1,17 +1,17 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-28T22:30:21.527728Z",
-  "fingerprint": "555a9241952ba4b664f3e366",
+  "last_attempt_utc": "2026-12-29T07:09:19.387820Z",
+  "fingerprint": "e2fd1345e9797868c99cd035",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
-  "input_candidate_count": 17,
-  "event_candidate_count": 16,
+  "input_candidate_count": 19,
+  "event_candidate_count": 18,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
-    "model_pair_proposals": 2,
+    "model_pair_proposals": 3,
     "accepted_pair_connections": 1,
-    "rejected_pair_proposals": 1,
+    "rejected_pair_proposals": 2,
     "multi_claim_groups": 1,
     "claims_in_multi_groups": 2,
     "all_input_ids_retained": true,
@@ -22,7 +22,7 @@
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-28T22:30:21.527728Z",
+    "recorded_at": "2026-12-29T07:09:19.387820Z",
     "groups": [
       {
         "ids": [
@@ -59,6 +59,17 @@
       },
       {
         "ids": [
+          "91e2668fa9b085"
+        ],
+        "label_nl": "Claim: Oil edges up as Hormuz attacks stoke supply concern - Yahoo Finance",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
           "8bda57740497cf"
         ],
         "label_nl": "Claim: Iraq, Pakistan Strike Energy Deals With Iran as Tehran Flexes Hormuz Control - EnergyNow.com",
@@ -81,14 +92,15 @@
       },
       {
         "ids": [
-          "e158598a0c9708"
+          "e158598a0c9708",
+          "65ab7b1d509792"
         ],
         "label_nl": "Claim: Horror as Iran launches strikes on tanker off coast of Dubai - AOL.co.uk",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
@@ -114,9 +126,9 @@
       },
       {
         "ids": [
-          "589c59cd647e13"
+          "0856bf8933e63c"
         ],
-        "label_nl": "Claim: Oil Prices Hold Steady as US Pushes for Direct Talks With Iran - Yahoo Finance",
+        "label_nl": "Claim: Israel Strikes Building in East Lebanon After Evacuation Warning - UrduPoint",
         "actor": "",
         "action": "",
         "place": "",
@@ -125,21 +137,9 @@
       },
       {
         "ids": [
-          "65ab7b1d509792",
-          "97d6f30a33aea9"
+          "e569a9981b858a"
         ],
-        "label_nl": "Claim: Tanker struck in Strait of Hormuz in latest round of attacks - Quantum Commodity Intelligence",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
-      },
-      {
-        "ids": [
-          "0856bf8933e63c"
-        ],
-        "label_nl": "Claim: Israel Strikes Building in East Lebanon After Evacuation Warning - UrduPoint",
+        "label_nl": "Claim: 特朗普称美国已「完全控制」霍尔木兹海峡伊朗为谈判设条件美股US Stocks Quote - 外围新闻内容Golbal News Content - AASTOCKS.com",
         "actor": "",
         "action": "",
         "place": "",
@@ -170,6 +170,17 @@
       },
       {
         "ids": [
+          "589c59cd647e13"
+        ],
+        "label_nl": "Claim: Oil Prices Hold Steady as US Pushes for Direct Talks With Iran - Yahoo Finance",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
           "befc6210074362"
         ],
         "label_nl": "Claim: Oil Prices Unlikely to Fall as Houthi Attacks Threaten Saudi Export Routes, Middle East Expert Warns - EnergyNow",
@@ -192,9 +203,20 @@
       },
       {
         "ids": [
-          "6484edb68989d0"
+          "808c066988b98e"
         ],
-        "label_nl": "Claim: Oil shrugs off Cuba strikes despite risk of Hormuz replay - Al-Monitor",
+        "label_nl": "Claim: 伊朗在制裁和海上封锁取消之前不会与美国谈判 - Uza.uz",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "e2d1970156a111"
+        ],
+        "label_nl": "Claim: Day 305 | Iran condemns US strikes on Cuba, Trump warns Tehran over Gulf activity - Roya News English",
         "actor": "",
         "action": "",
         "place": "",
@@ -206,122 +228,27 @@
       "585a025c15646e",
       "a75305034df7bf",
       "007aeb8f31da24",
+      "91e2668fa9b085",
       "8bda57740497cf",
       "3ae925c9628f16",
       "e158598a0c9708",
       "d88ba483bd7ea2",
       "73920bd9c79d68",
-      "589c59cd647e13",
       "65ab7b1d509792",
       "0856bf8933e63c",
+      "e569a9981b858a",
       "b76eaeb56926a8",
       "5a530fd716f6d2",
+      "589c59cd647e13",
       "befc6210074362",
       "b6060ebae24420",
-      "97d6f30a33aea9",
-      "6484edb68989d0"
+      "808c066988b98e",
+      "e2d1970156a111"
     ]
   },
   "official_sources_available": 15,
-  "direct_official_match_count": 2,
+  "direct_official_match_count": 1,
   "events": [
-    {
-      "id": "380604bde61796a5564d13b8",
-      "label_nl": "Claim: Israel Strikes Building in East Lebanon After Evacuation Warning - UrduPoint",
-      "headline_claim_ids": [
-        "0856bf8933e63c"
-      ],
-      "headline_claims": [
-        "Israel Strikes Building in East Lebanon After Evacuation Warning - UrduPoint"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbVFGZ3ZEVmcyRFhNczVqUGlTQV9VS29zTFZzYW5LLXZiSHZGeVhIZGRybmZaWmdYRzlmTm5FTm5JTTc5U1RtSWsyS1F5aGRhcjZsaWJmVXRneU80UTFpWmdDQWtPN0lHNkJxRk1hUnhOYURfNTZCaVBKNDN4UTU4aWp0UXBBR0JtcnhCcVRrcmU3ZWlraV8yZTh6aXNaYUt5MDA5NHdn?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p11",
-        "exact_excerpt": "King Khalid International Airport was struck by a missile",
-        "relation": "supports_specific_claim",
-        "reason_nl": "Deze passage bevestigt een specifieke aanval op een locatie in Saudi-Arabië.",
-        "automatic_match_only": true
-      },
-      "research_status": "potential_primary_text_match_needs_review",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "ba281c85457b11b1e4c5c841",
-      "label_nl": "Claim: Three killed in Israeli strike near Beirut as Lebanon warns of dangerous escalation in Bekaa - Business Upturn",
-      "headline_claim_ids": [
-        "b6060ebae24420"
-      ],
-      "headline_claims": [
-        "Three killed in Israeli strike near Beirut as Lebanon warns of dangerous escalation in Bekaa - Business Upturn"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTEc3ZXdvZDc3Z01PNEwyN2xTSThTYXhSZnZQLVdqeW81Sk1ZS2FmNWNSYkhTSEJlMHhKcTk5V2pldkVnRFBFVWR1bUw0c2czemdSNVdFdzd1S0U5RmZGLUlkRmtZMWJSLTRybmRWMWdscFNTUGRBQy1jamhIRUozczRtZk5vR1ZNRVhHUjg2UlIyMEp6UWVsZUd2NFRsOUszallPU0lDV3JjRHpMQUZjRlQwM0JFOXczeHRRYmhVaE5PYkpSZHFTeUs3U0djOUMtby0tMnhzUXM1c1dtVmFN?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_saudi:p11",
-        "exact_excerpt": "killing 14 people and injuring over 300",
-        "relation": "supports_specific_claim",
-        "reason_nl": "Deze passage bevestigt het aantal slachtoffers van een specifieke aanval.",
-        "automatic_match_only": true
-      },
-      "research_status": "potential_primary_text_match_needs_review",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "8b02c0dce5ec0b2f332ff71d",
-      "label_nl": "Claim: Tanker struck in Strait of Hormuz in latest round of attacks - Quantum Commodity Intelligence",
-      "headline_claim_ids": [
-        "65ab7b1d509792",
-        "97d6f30a33aea9"
-      ],
-      "headline_claims": [
-        "Tanker struck in Strait of Hormuz in latest round of attacks - Quantum Commodity Intelligence",
-        "إصابة بحار في هجوم على ناقلة نفط في مضيق هرمز - عكاظ"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaG5WckpDcFlfSlFjODF3dU9XMXJsUUVseTdzaHh0SkdqY3M4b05WdjZZRjF4QWpjRlVxa3JGLWlYWTVucTdIT3lqVU5RVmJPR0hBYlREcFFqT245T21KVHBGUkItYW1CUEJNOWFGMTFjc2lFa0ZvOG1lMXkxQ2wwTFREYW53Nms4b3BxLVgtTDFWQXlDb0FHVDV4SnRNbzJQdERfZ3hR?oc=5",
-        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03eEhyQk1SNXZUbVhzX1FJdmpjQzJQdnpJY0ZVUWtzVGVCbWlrMnpqY2otYXV6Sk9VTzBab0NWS1prQ0xWckt1NVFfdUl4a09GVHdXMEdR0gFUQVVfeXFMTm1GQ0JMQWY5cG5RY3RycExJb1dHdjJBVktjMVpZbnFKSFVNMmwwelNDNDFjNUw1NTJRazJTMElUNTJjaXZ3UkliSlgzblNvVmR3a3A3?oc=5"
-      ],
-      "article_group_count": 2,
-      "news_url_count": 2,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
     {
       "id": "8ca2ec0b220347559671387b",
       "label_nl": "Claim: Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate - The New York Times",
@@ -343,6 +270,45 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": {
+        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
+        "authority": "UK Foreign, Commonwealth & Development Office",
+        "evidence_id": "uk_iran:p11",
+        "exact_excerpt": "if you are advised to take shelter, stay indoors or find the nearest safe building or designated shelter.",
+        "relation": "supports_specific_claim",
+        "reason_nl": "Deze passage ondersteunt de claim dat er waarschuwingen zijn voor bewoners in de buurt van de Amerikaanse ambassade in Irak om te evacueren.",
+        "automatic_match_only": true
+      },
+      "research_status": "potential_primary_text_match_needs_review",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "dddcdfb8e1cd7948a2a851b6",
+      "label_nl": "Claim: Horror as Iran launches strikes on tanker off coast of Dubai - AOL.co.uk",
+      "headline_claim_ids": [
+        "e158598a0c9708",
+        "65ab7b1d509792"
+      ],
+      "headline_claims": [
+        "Horror as Iran launches strikes on tanker off coast of Dubai - AOL.co.uk",
+        "Tanker struck in Strait of Hormuz in latest round of attacks - Quantum Commodity Intelligence"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkZlQlkyX2RKaHdTOW1TVk4teGphRGhqcndiMDliVl8wWXRHbGJCQWt5RjhDUW0wVzQxMFdEUjZ2MXRIa2dLblpwZ3p5c1h6bklEeFlVY2xBS0docG9LenQ2VENRVGtWOU5tMm1CTjc5OUdkQmdNTjBTc2RxemJPUHpfOGcxYktO?oc=5",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSTlSeHlYVjFfc3ozRUdmN0MwVjlZRUp2NGIzdUtfVUhYenRJSXhMR2ZZLU9OZmUyRWZiYVRSdDhWMC1VVTdjR2NoSFNvYWZlbVBrVmhxaV9lX2RaNXVORy0xQUJOaU0yLTBFanZER1JOOFVQWjVLRlQ5dUF0QllLLUhYeGVjUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTVdyMGlXeEVJZU9UZjRUYUZoZ1VqR1VTYWptVkU5Sk9oOURVVldpVW50UFN6blFhTzhyVGJqWUhyalJtX09kYmZ1NGlRMkFRUkdNMWFNWklDVmFfRTlwYmd4TVU1VU4zV05lOGw2MWZnQ1NMUW1IOWFoYk9YakdCemxpblNCM2_SAYwBQVVfeXFMTWZFY3Fzc2RCVlJDWndYaHJxTzlVVG5qZ3d0LVZkYXl0enFuSHJrUGFRWmtjNXM1WTZXVHF5N2RTdHZYTF9faTdiT3JqMm5fY2xGRW8yN1ExUkJrd3prYW9fWVpoVXp2UjBPT0ZLcERvbGRTWV9hRjV0eG5NNFpnV056S1ZxTVI4LXhzZTk?oc=5",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaG5WckpDcFlfSlFjODF3dU9XMXJsUUVseTdzaHh0SkdqY3M4b05WdjZZRjF4QWpjRlVxa3JGLWlYWTVucTdIT3lqVU5RVmJPR0hBYlREcFFqT245T21KVHBGUkItYW1CUEJNOWFGMTFjc2lFa0ZvOG1lMXkxQ2wwTFREYW53Nms4b3BxLVgtTDFWQXlDb0FHVDV4SnRNbzJQdERfZ3hR?oc=5"
+      ],
+      "article_group_count": 2,
+      "news_url_count": 4,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
       "primary_evidence": null,
       "research_status": "no_matching_primary_evidence",
       "verified_event": false,
@@ -378,21 +344,19 @@
       "probability_estimate": null
     },
     {
-      "id": "9b156557ee95cc1aab226a94",
-      "label_nl": "Claim: Horror as Iran launches strikes on tanker off coast of Dubai - AOL.co.uk",
+      "id": "380604bde61796a5564d13b8",
+      "label_nl": "Claim: Israel Strikes Building in East Lebanon After Evacuation Warning - UrduPoint",
       "headline_claim_ids": [
-        "e158598a0c9708"
+        "0856bf8933e63c"
       ],
       "headline_claims": [
-        "Horror as Iran launches strikes on tanker off coast of Dubai - AOL.co.uk"
+        "Israel Strikes Building in East Lebanon After Evacuation Warning - UrduPoint"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkZlQlkyX2RKaHdTOW1TVk4teGphRGhqcndiMDliVl8wWXRHbGJCQWt5RjhDUW0wVzQxMFdEUjZ2MXRIa2dLblpwZ3p5c1h6bklEeFlVY2xBS0docG9LenQ2VENRVGtWOU5tMm1CTjc5OUdkQmdNTjBTc2RxemJPUHpfOGcxYktO?oc=5",
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSTlSeHlYVjFfc3ozRUdmN0MwVjlZRUp2NGIzdUtfVUhYenRJSXhMR2ZZLU9OZmUyRWZiYVRSdDhWMC1VVTdjR2NoSFNvYWZlbVBrVmhxaV9lX2RaNXVORy0xQUJOaU0yLTBFanZER1JOOFVQWjVLRlQ5dUF0QllLLUhYeGVjUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTVdyMGlXeEVJZU9UZjRUYUZoZ1VqR1VTYWptVkU5Sk9oOURVVldpVW50UFN6blFhTzhyVGJqWUhyalJtX09kYmZ1NGlRMkFRUkdNMWFNWklDVmFfRTlwYmd4TVU1VU4zV05lOGw2MWZnQ1NMUW1IOWFoYk9YakdCemxpblNCM2_SAYwBQVVfeXFMTWZFY3Fzc2RCVlJDWndYaHJxTzlVVG5qZ3d0LVZkYXl0enFuSHJrUGFRWmtjNXM1WTZXVHF5N2RTdHZYTF9faTdiT3JqMm5fY2xGRW8yN1ExUkJrd3prYW9fWVpoVXp2UjBPT0ZLcERvbGRTWV9hRjV0eG5NNFpnV056S1ZxTVI4LXhzZTk?oc=5"
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbVFGZ3ZEVmcyRFhNczVqUGlTQV9VS29zTFZzYW5LLXZiSHZGeVhIZGRybmZaWmdYRzlmTm5FTm5JTTc5U1RtSWsyS1F5aGRhcjZsaWJmVXRneU80UTFpWmdDQWtPN0lHNkJxRk1hUnhOYURfNTZCaVBKNDN4UTU4aWp0UXBBR0JtcnhCcVRrcmU3ZWlraV8yZTh6aXNaYUt5MDA5NHdn?oc=5"
       ],
       "article_group_count": 1,
-      "news_url_count": 3,
+      "news_url_count": 1,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -420,6 +384,58 @@
       ],
       "article_group_count": 1,
       "news_url_count": 2,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "ba281c85457b11b1e4c5c841",
+      "label_nl": "Claim: Three killed in Israeli strike near Beirut as Lebanon warns of dangerous escalation in Bekaa - Business Upturn",
+      "headline_claim_ids": [
+        "b6060ebae24420"
+      ],
+      "headline_claims": [
+        "Three killed in Israeli strike near Beirut as Lebanon warns of dangerous escalation in Bekaa - Business Upturn"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTEc3ZXdvZDc3Z01PNEwyN2xTSThTYXhSZnZQLVdqeW81Sk1ZS2FmNWNSYkhTSEJlMHhKcTk5V2pldkVnRFBFVWR1bUw0c2czemdSNVdFdzd1S0U5RmZGLUlkRmtZMWJSLTRybmRWMWdscFNTUGRBQy1jamhIRUozczRtZk5vR1ZNRVhHUjg2UlIyMEp6UWVsZUd2NFRsOUszallPU0lDV3JjRHpMQUZjRlQwM0JFOXczeHRRYmhVaE5PYkpSZHFTeUs3U0djOUMtby0tMnhzUXM1c1dtVmFN?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "52d5eae0e4674d7c251f83b1",
+      "label_nl": "Claim: 伊朗在制裁和海上封锁取消之前不会与美国谈判 - Uza.uz",
+      "headline_claim_ids": [
+        "808c066988b98e"
+      ],
+      "headline_claims": [
+        "伊朗在制裁和海上封锁取消之前不会与美国谈判 - Uza.uz"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9obUJqQnVVckJqcFV2c2lRTUs5S251OGZYTmtJUUhOZXlERERsSnJsemNSYWQxVTgwSWVBalZDSEY0Y3NZS3NQeEpIVQ?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -478,6 +494,32 @@
       ],
       "article_group_count": 1,
       "news_url_count": 5,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "75e8a897b73c817503fa0b78",
+      "label_nl": "Claim: Oil edges up as Hormuz attacks stoke supply concern - Yahoo Finance",
+      "headline_claim_ids": [
+        "91e2668fa9b085"
+      ],
+      "headline_claims": [
+        "Oil edges up as Hormuz attacks stoke supply concern - Yahoo Finance"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcnNCMXM1LU8yX2JyTFFNZ2xJejRRRVg3M0tkeEpobnlhVGY2TzlMczdQVXpGemF4T0VhNEdVY0RueWsxYVhXQ2hSOVBHODhRTEs0YnYxTkluS0lPQzlGcnQ3alZuaXd4b0R2Vk1ITkdQT0NxOVlqeDNRYW1OSVNkODk0ZWk2TE1zV2huMWVfYlY?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -571,16 +613,16 @@
       "probability_estimate": null
     },
     {
-      "id": "a2fca85686f188116a6435b7",
-      "label_nl": "Claim: Oil Prices Hold Steady as US Pushes for Direct Talks With Iran - Yahoo Finance",
+      "id": "edd708161c9aaf9b54b4fca4",
+      "label_nl": "Claim: 特朗普称美国已「完全控制」霍尔木兹海峡伊朗为谈判设条件美股US Stocks Quote - 外围新闻内容Golbal News Content - AASTOCKS.com",
       "headline_claim_ids": [
-        "589c59cd647e13"
+        "e569a9981b858a"
       ],
       "headline_claims": [
-        "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran - Yahoo Finance"
+        "特朗普称美国已「完全控制」霍尔木兹海峡伊朗为谈判设条件美股US Stocks Quote - 外围新闻内容Golbal News Content - AASTOCKS.com"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWkdoRU9oZm82MUJudy04cVdTWmpseEQwVTVaOWtmdzJOZnVhZ3VKRHQ1Y0pwdlQySFk0S3haTkIwVzZjSDc2TzdrVzhiSTEzV0FwLTdCbjlhRmMtblM4RUZyamJnMmppUGg3R3JBRnVRQlJYV3pvcEJtZUNFcGZtSTcyekpIanktNkE?oc=5"
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNekxPNUV6RDFNQVBfUXBSZUNQa0tfLWU3WlNyUnpqZGR5dW9KR0lDbVZFaXJpNy1GUkhETXB1M2RfTnpwMUlraDJtcDFvb1hIWFNfTU4xVkNjZDRLTnpybFVqeVFxaTJ0TGpHRGxYTGhVLTFLbjJYTGd1Y2NCbURjVWpWakVNREtfQ2VN?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -624,6 +666,32 @@
       "probability_estimate": null
     },
     {
+      "id": "a2fca85686f188116a6435b7",
+      "label_nl": "Claim: Oil Prices Hold Steady as US Pushes for Direct Talks With Iran - Yahoo Finance",
+      "headline_claim_ids": [
+        "589c59cd647e13"
+      ],
+      "headline_claims": [
+        "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran - Yahoo Finance"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWkdoRU9oZm82MUJudy04cVdTWmpseEQwVTVaOWtmdzJOZnVhZ3VKRHQ1Y0pwdlQySFk0S3haTkIwVzZjSDc2TzdrVzhiSTEzV0FwLTdCbjlhRmMtblM4RUZyamJnMmppUGg3R3JBRnVRQlJYV3pvcEJtZUNFcGZtSTcyekpIanktNkE?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
       "id": "5e07a2792b8d5e7164907396",
       "label_nl": "Claim: Oil Prices Unlikely to Fall as Houthi Attacks Threaten Saudi Export Routes, Middle East Expert Warns - EnergyNow",
       "headline_claim_ids": [
@@ -650,16 +718,16 @@
       "probability_estimate": null
     },
     {
-      "id": "19bc1e07ce3fe51748f05f10",
-      "label_nl": "Claim: Oil shrugs off Cuba strikes despite risk of Hormuz replay - Al-Monitor",
+      "id": "ca0e7500a578dd3172016d70",
+      "label_nl": "Claim: Day 305 | Iran condemns US strikes on Cuba, Trump warns Tehran over Gulf activity - Roya News English",
       "headline_claim_ids": [
-        "6484edb68989d0"
+        "e2d1970156a111"
       ],
       "headline_claims": [
-        "Oil shrugs off Cuba strikes despite risk of Hormuz replay - Al-Monitor"
+        "Day 305 | Iran condemns US strikes on Cuba, Trump warns Tehran over Gulf activity - Roya News English"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeVhyazNySTZ3MkdHZ21JN0RhVWdUeDIwTFVFdjNPbm5aNElNOUdDc2xaWEtqSlZ5d0Zfc1hJUmc2UGEza3FEQlBySHcxbVphQThmdTJGVHdwMktlVDVfaHhpRV91UVR3SkgxbjlySXN4OF8xSUJjOVRuc2hOd1Q0M1lEbUp3Z0NOeU5XenZOSkkzeVpDVlVmRzVyTQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWWZqcjQ4N2R0ZnhoeXJOQU9TS29jTGFIaVhNLThXR1VXcHFYTElRTkRkaXI0ckxGc04tWTVJc2hJSUl4SXZxZzRFUDQtX0lzaTBtbFBmZGlXalB0SkRJdG10R09HSXVQc0k4SHljMExid2FqU3A0SzhPZXZiZGw1dmVHNzZBbmxKTGM2TG0yX1RfTFo2M3JmbHBVUFBXN2tGUFhnakZySnJvSnJORUYwd01OMHhLbnd0ZGZj?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -677,10 +745,6 @@
     }
   ],
   "usage_by_day": {
-    "2026-12-26": {
-      "requests": 9,
-      "total_tokens": 29212
-    },
     "2026-12-27": {
       "requests": 9,
       "total_tokens": 28170
@@ -688,6 +752,10 @@
     "2026-12-28": {
       "requests": 6,
       "total_tokens": 16410
+    },
+    "2026-12-29": {
+      "requests": 3,
+      "total_tokens": 7504
     }
   }
 }
