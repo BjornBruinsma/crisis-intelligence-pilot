@@ -1,34 +1,34 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-29T19:59:30.577943Z",
-  "fingerprint": "2f91ac9eb9fa48d683c26b2f",
+  "last_attempt_utc": "2026-12-30T06:29:28.149088Z",
+  "fingerprint": "662ff270b1d5e851c693e07d",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
-  "input_candidate_count": 22,
-  "event_candidate_count": 21,
+  "input_candidate_count": 23,
+  "event_candidate_count": 19,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
-    "model_pair_proposals": 4,
-    "accepted_pair_connections": 1,
-    "rejected_pair_proposals": 3,
-    "multi_claim_groups": 1,
-    "claims_in_multi_groups": 2,
+    "model_pair_proposals": 6,
+    "accepted_pair_connections": 4,
+    "rejected_pair_proposals": 2,
+    "multi_claim_groups": 4,
+    "claims_in_multi_groups": 8,
     "all_input_ids_retained": true,
-    "auditor_approved_pairs": 1,
+    "auditor_approved_pairs": 4,
     "rule_rejected_pairs": 0,
     "unreviewed_pair_proposals": 0,
     "veto_examples": [],
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-29T19:59:30.577943Z",
+    "recorded_at": "2026-12-30T06:29:28.149088Z",
     "groups": [
       {
         "ids": [
-          "585a025c15646e"
+          "7e60a701d1bf37"
         ],
-        "label_nl": "Claim: Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - WNWN-FM",
+        "label_nl": "Claim: Iran through 2026 -- weathering war and sanctions - CCTV.com English",
         "actor": "",
         "action": "",
         "place": "",
@@ -37,20 +37,21 @@
       },
       {
         "ids": [
-          "a75305034df7bf"
+          "5a530fd716f6d2",
+          "c628743c71cd4e"
         ],
-        "label_nl": "Claim: Yearender : Iran through 2026 -- weathering war and sanctions",
+        "label_nl": "Claim: Iran says direct talks with US ‘meaningless’ without addressing sanctions - A News",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
-          "458404eef74424"
+          "79a658474afca6"
         ],
-        "label_nl": "Claim: Is it safe to travel to Saudi Arabia? The latest advice amid ongoing Houthi attacks - Condé Nast Traveller Middle East",
+        "label_nl": "Claim: Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports - Al Jazeera",
         "actor": "",
         "action": "",
         "place": "",
@@ -70,26 +71,26 @@
       },
       {
         "ids": [
-          "41155f584303ee",
-          "6df194ae52558c"
+          "41155f584303ee"
         ],
         "label_nl": "Claim: Oil prices rise as Hormuz risks, US strikes on Cuba stoke supply concerns - Anadolu Ajansı",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
       },
       {
         "ids": [
-          "4839da12979265"
+          "4839da12979265",
+          "dcc1cef0c9ac8c"
         ],
         "label_nl": "Claim: Iran Strikes Kill Sailors as Hormuz Shipping Attacks Rise - BeritaJejaring.co.id",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
@@ -115,9 +116,9 @@
       },
       {
         "ids": [
-          "5a530fd716f6d2"
+          "585a025c15646e"
         ],
-        "label_nl": "Claim: Iran says direct talks with US ‘meaningless’ without addressing sanctions - A News",
+        "label_nl": "Claim: Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - WNWN-FM",
         "actor": "",
         "action": "",
         "place": "",
@@ -126,9 +127,9 @@
       },
       {
         "ids": [
-          "007aeb8f31da24"
+          "2bc6219525c202"
         ],
-        "label_nl": "Claim: Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate - The New York Times",
+        "label_nl": "Claim: Saudi Arabia Travel Warning: Flight Cancellations, Airport Disruptions and Possible Airspace Restrictions - KarloBag.eu",
         "actor": "",
         "action": "",
         "place": "",
@@ -137,14 +138,15 @@
       },
       {
         "ids": [
-          "1a1ae1f304e561"
+          "1a1ae1f304e561",
+          "4f72a25ad103a5"
         ],
         "label_nl": "Claim: Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz - Yahoo Finance",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
@@ -159,6 +161,18 @@
       },
       {
         "ids": [
+          "6df194ae52558c",
+          "91e2668fa9b085"
+        ],
+        "label_nl": "Claim: Crude Oil Prices Rise Over 1% As Hormuz Shipping Attacks, US-Iran Tensions Fuel Supply Disruption Concerns - Free Press Journal",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
+      },
+      {
+        "ids": [
           "0856bf8933e63c"
         ],
         "label_nl": "Claim: Israel Strikes Building in East Lebanon After Evacuation Warning - UrduPoint",
@@ -170,9 +184,9 @@
       },
       {
         "ids": [
-          "99caf9ecf36ac3"
+          "0d8733e071095e"
         ],
-        "label_nl": "Claim: 川普称美完全控制霍峡 伊朗提谈判条件 - 阿波罗新闻网",
+        "label_nl": "Claim: Iran Strike: U.S. Eyes Hormuz Military Sites, Missile Launchers… - JFeed",
         "actor": "",
         "action": "",
         "place": "",
@@ -181,9 +195,9 @@
       },
       {
         "ids": [
-          "c94270d70a85f7"
+          "c00d9a85ad880c"
         ],
-        "label_nl": "Claim: US Military Strikes Iranian Sea Drone Possibly Trying 'To Lay Mines in the Strait of Hormuz', CENTCOM Says - International Business Times UK",
+        "label_nl": "Claim: Iran rejects US offer for direct talks as sanctions and naval blockade deepen diplomatic deadlock - Business Upturn",
         "actor": "",
         "action": "",
         "place": "",
@@ -192,31 +206,9 @@
       },
       {
         "ids": [
-          "8f518f7d2e23a4"
+          "7fcfc09c908057"
         ],
-        "label_nl": "Claim: No serious US-Iran ceasefire talks currently underway – Iranian FM - The Malaysian Reserve",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "73920bd9c79d68"
-        ],
-        "label_nl": "Claim: Iraq's Government Issues 'Code Red' After Dire Warning From Iraq's Resistance - YouTube - Howl.link",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "91e2668fa9b085"
-        ],
-        "label_nl": "Claim: Oil edges up as Hormuz attacks stoke supply concern - Yahoo Finance",
+        "label_nl": "Claim: Houthi-run organization calls for evacuation of all Saudi ports on Red Sea - The Jerusalem Post",
         "actor": "",
         "action": "",
         "place": "",
@@ -236,17 +228,6 @@
       },
       {
         "ids": [
-          "4f72a25ad103a5"
-        ],
-        "label_nl": "Claim: Brent Crude Hits $91.21 As Tanker Attacks Raise Fears Of Hormuz Disruption - BW Businessworld",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
           "b6060ebae24420"
         ],
         "label_nl": "Claim: Three killed in Israeli strike near Beirut as Lebanon warns of dangerous escalation in Bekaa - Business Upturn",
@@ -258,24 +239,25 @@
       }
     ],
     "input_claim_ids": [
-      "585a025c15646e",
-      "a75305034df7bf",
-      "458404eef74424",
+      "7e60a701d1bf37",
+      "5a530fd716f6d2",
+      "79a658474afca6",
       "a2865e73dfa7c4",
       "41155f584303ee",
       "4839da12979265",
       "922eeb5d4034dd",
       "3ae925c9628f16",
-      "5a530fd716f6d2",
-      "007aeb8f31da24",
+      "585a025c15646e",
+      "c628743c71cd4e",
+      "2bc6219525c202",
       "1a1ae1f304e561",
       "8bda57740497cf",
       "6df194ae52558c",
       "0856bf8933e63c",
-      "99caf9ecf36ac3",
-      "c94270d70a85f7",
-      "8f518f7d2e23a4",
-      "73920bd9c79d68",
+      "dcc1cef0c9ac8c",
+      "0d8733e071095e",
+      "c00d9a85ad880c",
+      "7fcfc09c908057",
       "91e2668fa9b085",
       "65ab7b1d509792",
       "4f72a25ad103a5",
@@ -286,19 +268,19 @@
   "direct_official_match_count": 0,
   "events": [
     {
-      "id": "d3104d5fb8e4b51ad8f4c3f6",
-      "label_nl": "Claim: Oil prices rise as Hormuz risks, US strikes on Cuba stoke supply concerns - Anadolu Ajansı",
+      "id": "13aa2cca51285d3e4ba98fcd",
+      "label_nl": "Claim: Iran Strikes Kill Sailors as Hormuz Shipping Attacks Rise - BeritaJejaring.co.id",
       "headline_claim_ids": [
-        "41155f584303ee",
-        "6df194ae52558c"
+        "4839da12979265",
+        "dcc1cef0c9ac8c"
       ],
       "headline_claims": [
-        "Oil prices rise as Hormuz risks, US strikes on Cuba stoke supply concerns - Anadolu Ajansı",
-        "Crude Oil Prices Rise Over 1% As Hormuz Shipping Attacks, US-Iran Tensions Fuel Supply Disruption Concerns - Free Press Journal"
+        "Iran Strikes Kill Sailors as Hormuz Shipping Attacks Rise - BeritaJejaring.co.id",
+        "伊朗加大袭击力度，海员单月死亡人数创3月以来新高 - 华尔街日报中文网"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbnpqbWNXWWwtWWhReFpld2tPMy1oQUV5NkNMR1ZFMGM3MG9tUVoxaktQT19YZFhOaHJVREhITXRrcEVYTWV3dnh0OW05Y09QUnI3U2xyTVVpZHdzVmpad0hnWi1vMEIxNjdwZjFJXzQxSXRMQTRNSFRJcVE2R0xtTHZub1lhNmV4UTBTSHFkS3ZFdkU1Slc0ZmZianZoNldlMXp1Y3VEdVk0bXpUVnZRaDN4QUPSAbwBQVVfeXFMT1JvdWtTNG04eW9uTEhOTFh5VEdnelV5X0tZV0NiandzTDdsY1duNnJEbjhIWnVSUnhkbndqVnNTTVdsM3Rqa1RIb1d4RGpGV0pqOE1mN2VLcE5zbTUyMXNsdjNCQkczU3g4Z2U2Y2I5bnpoVFhFdUFBb1ZPZ01ZVDBSTVoxM2lwWFZRZk9DVm1Kb05lV29fb2h4V3diR2VSUXR3Um1xeTlacS15WlZpQnp3TldQWFVYNC1ZbTI?oc=5",
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcXYtb2t6MkFXSXFUeWhVdWhCdjI0ODNfR05JZnZYV3BKLVNtelFIeXdZREdqdFJBTjg2U1QxenR0anR3cE54MTNlLUxlV0Zlak1semJmVWRtRW9DWEJqT3pocVE3N1RiT3UwLVpjc0JIemhVZ1NpWnZFNkE3ZmNPODAwMU9GMy1Yc0RwZ1B0Q1BMdE5oZm1SZUo3cjVSQ0MycmxaUXVTWGVpSTJhTHlaaG1Rb19aWkFvUTkySFYzdmZfVnZvdEFZZkFCZE5qbml5cWFMbVlXaVlMbDFtc0HSAeMBQVVfeXFMTTRGcDNXZFcyczVncXZ2Y3h2c05zZWlEWmlYZG5GQUtERzA5VUtSYWhyNklMVmNyQkVudGVXamFuTk90VVN4ekVuMmNSUC1aNzZpei1vUFhyYXcyVVVZTl95ZTNxVjBBdnlOYk9feG1RZ3U4UHF1TG50SFZzNXJUZVRSOUdVM1hJU2FyaXdRRGNVZUdmRkVVbEhUMVJCT0JidWYzQUZadnlXano3VkNpaUpsOE15X3JRXzN1TDZzRVVpU1dPUkxiQkpRdUxqTk85LXhNS19jUkFVSzNfSDFHaFhBMTQ?oc=5"
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE80cWtUM1M3SUN6WWRRcEtuVFkxenBBbUpyWkRTdW9wbHN1VmFJN2ZHcjFsNzFUaG9MMXUyUUJ0MzVkbjZXd003R1ZMQzRtUGx6dll0ZW95YUtQbFhOUVM0aVo0MUI0MUUzRllBYzhrMkg0ZzhxT1h3?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcV8zVTRoRE9LS1VZSDZobTYxUkpqU3lDTHZtZ2I2V1UyWEhpTzZ0NWR5SHY0Znd3dEJSVlJicGZkcFNTYnpTMDJTUGVuN29aVVFzRkFWaVZLNGN0dnRrRTdScUpqSTlWS3VHNjZsN0QwNTNiS0RVbHhpR2llY1FHNnVXdllMd3pUT05PSmc5VmdYc2dha1FWTXNxSWpFV09KQ2o5cXFvOVN4QQ?oc=5"
       ],
       "article_group_count": 2,
       "news_url_count": 2,
@@ -315,16 +297,74 @@
       "probability_estimate": null
     },
     {
-      "id": "a4f92871089fd897b8f2f458",
-      "label_nl": "Claim: Iran Strikes Kill Sailors as Hormuz Shipping Attacks Rise - BeritaJejaring.co.id",
+      "id": "bd3fe45818418c29cb2954ba",
+      "label_nl": "Claim: Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz - Yahoo Finance",
       "headline_claim_ids": [
-        "4839da12979265"
+        "1a1ae1f304e561",
+        "4f72a25ad103a5"
       ],
       "headline_claims": [
-        "Iran Strikes Kill Sailors as Hormuz Shipping Attacks Rise - BeritaJejaring.co.id"
+        "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz - Yahoo Finance",
+        "Brent Crude Hits $91.21 As Tanker Attacks Raise Fears Of Hormuz Disruption - BW Businessworld"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE80cWtUM1M3SUN6WWRRcEtuVFkxenBBbUpyWkRTdW9wbHN1VmFJN2ZHcjFsNzFUaG9MMXUyUUJ0MzVkbjZXd003R1ZMQzRtUGx6dll0ZW95YUtQbFhOUVM0aVo0MUI0MUUzRllBYzhrMkg0ZzhxT1h3?oc=5"
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDUyc3E1TUVHQnVwLV9BdXVQRWpkY3BYQ0tEUUpybzd5SkxIYjhDbm9wYTViM3g3RGRXdnc3bl9YNWlraXA3bEFUYTF0cG53Sk9JbE54TXlNYWM2MVhFZHdidGxmR3luWGRPQmJCZnl0SWp5a3E0eVJiLUJlMzNnRnZNamd6dF9pNjdwTXRn?oc=5",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVDJIQU1lcDh0MUM1M0Jla0V6UXFuNXFaT2ZqRnY1SVhWRUlmTjBwSE84NWJ3YXJ2UjJocTJfaHdWQ3RxU2Y5UmNRVGJ3ekVSYWswTDZKMGh6aGgzZEpUYUhhT1VzUTlhTDVHYkxyaDc4Z0dnQWtZY3BIN2h6aDlPLU1BVGpzS2dEMGE2aVBGancxdDJqUUFFQkVtNUxuNVhaNENZYWxzZDdYY1pxN2JYNjJiYjVFbko4?oc=5"
+      ],
+      "article_group_count": 2,
+      "news_url_count": 2,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "17e725110175cc186e364f9a",
+      "label_nl": "Claim: Crude Oil Prices Rise Over 1% As Hormuz Shipping Attacks, US-Iran Tensions Fuel Supply Disruption Concerns - Free Press Journal",
+      "headline_claim_ids": [
+        "6df194ae52558c",
+        "91e2668fa9b085"
+      ],
+      "headline_claims": [
+        "Crude Oil Prices Rise Over 1% As Hormuz Shipping Attacks, US-Iran Tensions Fuel Supply Disruption Concerns - Free Press Journal",
+        "Oil edges up as Hormuz attacks stoke supply concern - Yahoo Finance"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcXYtb2t6MkFXSXFUeWhVdWhCdjI0ODNfR05JZnZYV3BKLVNtelFIeXdZREdqdFJBTjg2U1QxenR0anR3cE54MTNlLUxlV0Zlak1semJmVWRtRW9DWEJqT3pocVE3N1RiT3UwLVpjc0JIemhVZ1NpWnZFNkE3ZmNPODAwMU9GMy1Yc0RwZ1B0Q1BMdE5oZm1SZUo3cjVSQ0MycmxaUXVTWGVpSTJhTHlaaG1Rb19aWkFvUTkySFYzdmZfVnZvdEFZZkFCZE5qbml5cWFMbVlXaVlMbDFtc0HSAeMBQVVfeXFMTTRGcDNXZFcyczVncXZ2Y3h2c05zZWlEWmlYZG5GQUtERzA5VUtSYWhyNklMVmNyQkVudGVXamFuTk90VVN4ekVuMmNSUC1aNzZpei1vUFhyYXcyVVVZTl95ZTNxVjBBdnlOYk9feG1RZ3U4UHF1TG50SFZzNXJUZVRSOUdVM1hJU2FyaXdRRGNVZUdmRkVVbEhUMVJCT0JidWYzQUZadnlXano3VkNpaUpsOE15X3JRXzN1TDZzRVVpU1dPUkxiQkpRdUxqTk85LXhNS19jUkFVSzNfSDFHaFhBMTQ?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcnNCMXM1LU8yX2JyTFFNZ2xJejRRRVg3M0tkeEpobnlhVGY2TzlMczdQVXpGemF4T0VhNEdVY0RueWsxYVhXQ2hSOVBHODhRTEs0YnYxTkluS0lPQzlGcnQ3alZuaXd4b0R2Vk1ITkdQT0NxOVlqeDNRYW1OSVNkODk0ZWk2TE1zV2huMWVfYlY?oc=5"
+      ],
+      "article_group_count": 2,
+      "news_url_count": 2,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "9680120fed1d9f4de33b7dbb",
+      "label_nl": "Claim: Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports - Al Jazeera",
+      "headline_claim_ids": [
+        "79a658474afca6"
+      ],
+      "headline_claims": [
+        "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports - Al Jazeera"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcdIBtgFBVV95cUxPU1dqbFpKZ2RlM2hjYTlUal9iaUZjUGVjX3BZWUVNdkpoSlp5aXlKa3RaQkpkUnhHY0xELUVrbElRZVJQd3hyQjlEd3hva2YzX0FYV1RZS1BZT25RLTZTcFljYnF6QndqbEZ1ZEJqOGMtb0RCOWFFZWxValhLNldwVldqdUUyYlA3SWxzMmdBV1M0TnFZLU9BcnlybTd3VlR2S09oNjd5SGJTbzYyOXFvNU5lM19ydw?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -370,58 +410,6 @@
       "probability_estimate": null
     },
     {
-      "id": "8ca2ec0b220347559671387b",
-      "label_nl": "Claim: Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate - The New York Times",
-      "headline_claim_ids": [
-        "007aeb8f31da24"
-      ],
-      "headline_claims": [
-        "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate - The New York Times"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGFkNUxqa3pjQUY4SUxnZUZIc21pWEMzanNmVXltRVFwSW1mYUt2akcxUVFrc2M0Q08xbXotOXhtN2RZNThGSVFOdUxPTVFUWHhuZlJFMHV1V3N4WjRXVUhrcFFKWGI5bnpBMjdvcWVSc2wtRTlYcFNTNEhIN09lVDBFdW1CNWxwdHlwM2NQYldoNVI1N2lWa3B6SUVPcThhUGN4QTVUV1dSOTZGOFhrUklvaFBtZmNjdmc1ZG95VmdFYnVmTlJF?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "1fe9b88c7cf4ff9c9cb86448",
-      "label_nl": "Claim: Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz - Yahoo Finance",
-      "headline_claim_ids": [
-        "1a1ae1f304e561"
-      ],
-      "headline_claims": [
-        "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz - Yahoo Finance"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDUyc3E1TUVHQnVwLV9BdXVQRWpkY3BYQ0tEUUpybzd5SkxIYjhDbm9wYTViM3g3RGRXdnc3bl9YNWlraXA3bEFUYTF0cG53Sk9JbE54TXlNYWM2MVhFZHdidGxmR3luWGRPQmJCZnl0SWp5a3E0eVJiLUJlMzNnRnZNamd6dF9pNjdwTXRn?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
       "id": "380604bde61796a5564d13b8",
       "label_nl": "Claim: Israel Strikes Building in East Lebanon After Evacuation Warning - UrduPoint",
       "headline_claim_ids": [
@@ -448,16 +436,16 @@
       "probability_estimate": null
     },
     {
-      "id": "0fb3663509236b2be98ab3e9",
-      "label_nl": "Claim: US Military Strikes Iranian Sea Drone Possibly Trying 'To Lay Mines in the Strait of Hormuz', CENTCOM Says - International Business Times UK",
+      "id": "62273ae1d3f955bab55a055a",
+      "label_nl": "Claim: Iran Strike: U.S. Eyes Hormuz Military Sites, Missile Launchers… - JFeed",
       "headline_claim_ids": [
-        "c94270d70a85f7"
+        "0d8733e071095e"
       ],
       "headline_claims": [
-        "US Military Strikes Iranian Sea Drone Possibly Trying 'To Lay Mines in the Strait of Hormuz', CENTCOM Says - International Business Times UK"
+        "Iran Strike: U.S. Eyes Hormuz Military Sites, Missile Launchers… - JFeed"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRUpWcmFqZVNHVXlIVld3NldpcnUza2IzdDJjSDIxeTJkUGhRbFFMSnFyWFhKWi15S1JyZjZwVTBkOElWTGFqTXdHRVYtX0RLMmx3THZTa29kTzB6ajJPS3hFTE15Vlhha1A1MjNjT2VXa18wYVZZTFVaSjVkNmd1VnJ2RTJmMkVsaVBz?oc=5"
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtNVp2YURaWWo3bk8xdFF4b0RMLUhWRlJNWkRlcElnX3U2dGpFaXBjVTU0RzlSQkJEWEhUcjJ5RWdwYlE3Q3V5U3lKS3lDSWtXT2c2bEdHdXd1TGRCeDB2ZExiV3hlSDRHdHBHTkpaMXBqbGdW?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -500,32 +488,6 @@
       "probability_estimate": null
     },
     {
-      "id": "4d26f498ffbafcd389f9acc5",
-      "label_nl": "Claim: Brent Crude Hits $91.21 As Tanker Attacks Raise Fears Of Hormuz Disruption - BW Businessworld",
-      "headline_claim_ids": [
-        "4f72a25ad103a5"
-      ],
-      "headline_claims": [
-        "Brent Crude Hits $91.21 As Tanker Attacks Raise Fears Of Hormuz Disruption - BW Businessworld"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVDJIQU1lcDh0MUM1M0Jla0V6UXFuNXFaT2ZqRnY1SVhWRUlmTjBwSE84NWJ3YXJ2UjJocTJfaHdWQ3RxU2Y5UmNRVGJ3ekVSYWswTDZKMGh6aGgzZEpUYUhhT1VzUTlhTDVHYkxyaDc4Z0dnQWtZY3BIN2h6aDlPLU1BVGpzS2dEMGE2aVBGancxdDJqUUFFQkVtNUxuNVhaNENZYWxzZDdYY1pxN2JYNjJiYjVFbko4?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
       "id": "ba281c85457b11b1e4c5c841",
       "label_nl": "Claim: Three killed in Israeli strike near Beirut as Lebanon warns of dangerous escalation in Bekaa - Business Upturn",
       "headline_claim_ids": [
@@ -552,20 +514,22 @@
       "probability_estimate": null
     },
     {
-      "id": "cce6d5d1dd5b424a09d42c01",
-      "label_nl": "Claim: Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - WNWN-FM",
+      "id": "c275dcba2597bba145ba3d01",
+      "label_nl": "Claim: Iran says direct talks with US ‘meaningless’ without addressing sanctions - A News",
       "headline_claim_ids": [
-        "585a025c15646e"
+        "5a530fd716f6d2",
+        "c628743c71cd4e"
       ],
       "headline_claims": [
-        "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - WNWN-FM"
+        "Iran says direct talks with US ‘meaningless’ without addressing sanctions - A News",
+        "Iran says direct talks with US ‘meaningless’ without addressing sanctions - Muslim Network TV"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTJCeXlwbV9EUHl5X193TVJLWXpGZ3NFVmZvLTJaOXZzVEphb1IzUlFqNVlBSERLeXFsaGxKUHhxV2JUbkFSLTgtZ0Nra0FpWGsyZWlOVE0zRXJ5WW1DQ0xaZjU2UWw5bFFPQXpmYnNVU3ptZmtMY3VZOHpfbWp3S3VBMk5PeDVtcG5tZ0xEeTh6dktCcHNpcnF5UVNuNmFPdTRERjJrMzdBYl9Sd0JsUw?oc=5",
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSms0ZHpFQWRtOEFYbE1HZUwtb3g1WERtaUxQNWd1TWNneGZmMDlYLXZobTI3WjJSZ3NaU29MTkU1MGMzTzBMVzgwSkdzaDIwckhTSHRyd0ZLUllqZGFYZ2FQZUF1T3FGNkxOQWxMaUVfdXlMSXh4YmN3d3M5SlBoRk1Xb1p6RFVE?oc=5",
-        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54RlJBcFB5WEI4Nl9XSnhQcHJEblFJalpsdHNsaXpLWDRIbFZ5LTljemxFUVZ5X3hGYndGaGh0cGs3YVM2b0xpMExCUEVEQjIz0gFWQVVfeXFMTmZvb05rRVpXck5ZWWZXQWdaQkstdXJvTi1ZVkRoNDl6bzJSdUlrYlRBOWtsbFBTanpxclNLRUVnYkxMT1NqWlNjZFFrZEtRQWp2Rk9tMXc?oc=5"
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcms5RXcycU16M3FNLUlkbVNEV2JGSkRteklwZGllek93azBZZ0FLbk4xMDdjZ19mekpUUkJ1Q1U0STdCQVc2aUR3Z2NyVHQtVWhTcEQ2ZmRYQTVTcmhhb3c4MFpXbEoybHhrVDhvVlpyUWRJNjJDdU8xY3pLNWJUWlFzRFVhX1VKbXY3U21zTzNxMjc4WW5wdHNZWVRFVWtITTQzSmtGV2FtMVhYbWdtTElXVGh0RFFmMi15WlgtYlplUdIBxwFBVV95cUxPYmQzTHd2RndvN1lpek44akk1cXN3a2F0SndBeFUyNXJrNEhzT2dOcEZiS0ppbVhQQjRDMUpkTk9TVEhzVW9UN0FsdDFFSWFDTktmOFdlZm14VlhQdm05ME1wZnBFRjlDcF85cXJiUnBuRVhLN1RHeElhVUt0MGFwWU5UT0Y3UEpTMjZrUkJia2R0SlRyQk5BMVZscDJuZkNiOTBrck1fQXRjMVhfdjRYWVE4d0J3dHNKT3lPdFBEMFVFY1czODlN?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbW5Gd3o0eFlSZl9MVkVMQXRMY19XcXVhaGtMU2lVQWtyR01kMHVqVm1XbEhzV1dyaUhja3hyYjVkZ1FZSGZmZXBidkI5emJ4dkd0RHd4c3A3N0NmUDJVVnFQWktWaVZkMUtBS0NDdnZJaWVBcGZ1TVFsMFd3UC1RdFM5cFU0Z0x3cVpoT2dyb3dDZjVybHkxX255R1V0dzhoT3RaS1phSTVYaHJRd1FGZDBn?oc=5",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVFhIUkp6THJWc3ZzM21xdWFYTVJGYWpoWEctZDZ1bUNMM0dmZWgwdnNsR0VaMVp2S1JoQktSMGZ3TnNrRmRQVGlzZHVjS1U1WXNMYTRYTlA5dFRxMDNWR0I5WU1HbHg3cU1rZk1ka2k0QjI5S2M2VUFQN3RXa3NYbWhkX3lsa3VQTlg5c1BCZ0FfU2xfaFVVcWlINkpFRzVvUTdR?oc=5"
       ],
-      "article_group_count": 1,
+      "article_group_count": 2,
       "news_url_count": 3,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
@@ -573,63 +537,7 @@
       "place_if_stated": null,
       "event_date_if_stated": null,
       "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "4ae6a0b2c11f6cc3bef081c2",
-      "label_nl": "Claim: Yearender : Iran through 2026 -- weathering war and sanctions",
-      "headline_claim_ids": [
-        "a75305034df7bf"
-      ],
-      "headline_claims": [
-        "Yearender : Iran through 2026 -- weathering war and sanctions"
-      ],
-      "related_news_links": [
-        "http://www.batonrougepost.com/news/279528505/yearender-iran-through-2026-weathering-war-and-sanctions",
-        "https://english.news.cn/20261228/bfdc5ce09edb488bbd9b0a25f3aa1756/c.html",
-        "http://www.iranherald.com/news/279528505/yearender-iran-through-2026-weathering-war-and-sanctions",
-        "http://www.kenyastar.com/news/279528505/yearender-iran-through-2026-weathering-war-and-sanctions",
-        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tcnZzdFQ4UmxuZ3d1d182N3J3RnpMV1FfUnhSZFFiNk0yUjdmTTBKNmJjZHZud18yd1RzYkQySDFacEFvSHhQTnc1M09zVGlPUTNudlBsLWJlcmhnckxDVGtvcDM?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 5,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "20b9fdf2075cdc829f8f13c1",
-      "label_nl": "Claim: Is it safe to travel to Saudi Arabia? The latest advice amid ongoing Houthi attacks - Condé Nast Traveller Middle East",
-      "headline_claim_ids": [
-        "458404eef74424"
-      ],
-      "headline_claims": [
-        "Is it safe to travel to Saudi Arabia? The latest advice amid ongoing Houthi attacks - Condé Nast Traveller Middle East"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa24zNmtSUkpmekhjOWEzNVFSQzNLdVFJeGlDZzJsWGdsNnU2RDVFQ2o4NGZMQnM0NXhnTERhQWpHVzZPakEzVFhQdW5VZ0Y2SThEUzE1YmJFRmxxMW9SZHM2WGlTbjlMNUtZLUk4ZURTNkxNVjFYM0ZPX0FUYXo2OUJnQnMzeXNISDloSFFSajltek9WVmlMQUwyS1hzS083c0c5YUstYVU4VmdpSWRPWGRqTWVzNjBrOHc?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
       "primary_evidence": null,
       "research_status": "no_matching_primary_evidence",
       "verified_event": false,
@@ -646,6 +554,32 @@
       ],
       "related_news_links": [
         "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVWRnNm43YzJlZWo1ZTR5dlJXSl9aeW91OGROWVNlaWRwOVFqRUdtRC1wY3dhWDFnZG1sV2xZNk5IaU82c0ZrSzdXLTU5QW91MmR2cTlDWEZOMHE2OU1yd1VBckp2ZUxmQVhwWnBMMXViYkhVRnhoV3BPYjRZSEpORHA2Q09SalBzbG5kY2pJS2dYRDg?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "3d5336d6e42fa8acc7c53e73",
+      "label_nl": "Claim: Oil prices rise as Hormuz risks, US strikes on Cuba stoke supply concerns - Anadolu Ajansı",
+      "headline_claim_ids": [
+        "41155f584303ee"
+      ],
+      "headline_claims": [
+        "Oil prices rise as Hormuz risks, US strikes on Cuba stoke supply concerns - Anadolu Ajansı"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbnpqbWNXWWwtWWhReFpld2tPMy1oQUV5NkNMR1ZFMGM3MG9tUVoxaktQT19YZFhOaHJVREhITXRrcEVYTWV3dnh0OW05Y09QUnI3U2xyTVVpZHdzVmpad0hnWi1vMEIxNjdwZjFJXzQxSXRMQTRNSFRJcVE2R0xtTHZub1lhNmV4UTBTSHFkS3ZFdkU1Slc0ZmZianZoNldlMXp1Y3VEdVk0bXpUVnZRaDN4QUPSAbwBQVVfeXFMT1JvdWtTNG04eW9uTEhOTFh5VEdnelV5X0tZV0NiandzTDdsY1duNnJEbjhIWnVSUnhkbndqVnNTTVdsM3Rqa1RIb1d4RGpGV0pqOE1mN2VLcE5zbTUyMXNsdjNCQkczU3g4Z2U2Y2I5bnpoVFhFdUFBb1ZPZ01ZVDBSTVoxM2lwWFZRZk9DVm1Kb05lV29fb2h4V3diR2VSUXR3Um1xeTlacS15WlZpQnp3TldQWFVYNC1ZbTI?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -688,20 +622,47 @@
       "probability_estimate": null
     },
     {
-      "id": "0242e5ce1c2ee8ecf902410b",
-      "label_nl": "Claim: Iran says direct talks with US ‘meaningless’ without addressing sanctions - A News",
+      "id": "cce6d5d1dd5b424a09d42c01",
+      "label_nl": "Claim: Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - WNWN-FM",
       "headline_claim_ids": [
-        "5a530fd716f6d2"
+        "585a025c15646e"
       ],
       "headline_claims": [
-        "Iran says direct talks with US ‘meaningless’ without addressing sanctions - A News"
+        "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - WNWN-FM"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcms5RXcycU16M3FNLUlkbVNEV2JGSkRteklwZGllek93azBZZ0FLbk4xMDdjZ19mekpUUkJ1Q1U0STdCQVc2aUR3Z2NyVHQtVWhTcEQ2ZmRYQTVTcmhhb3c4MFpXbEoybHhrVDhvVlpyUWRJNjJDdU8xY3pLNWJUWlFzRFVhX1VKbXY3U21zTzNxMjc4WW5wdHNZWVRFVWtITTQzSmtGV2FtMVhYbWdtTElXVGh0RFFmMi15WlgtYlplUdIBxwFBVV95cUxPYmQzTHd2RndvN1lpek44akk1cXN3a2F0SndBeFUyNXJrNEhzT2dOcEZiS0ppbVhQQjRDMUpkTk9TVEhzVW9UN0FsdDFFSWFDTktmOFdlZm14VlhQdm05ME1wZnBFRjlDcF85cXJiUnBuRVhLN1RHeElhVUt0MGFwWU5UT0Y3UEpTMjZrUkJia2R0SlRyQk5BMVZscDJuZkNiOTBrck1fQXRjMVhfdjRYWVE4d0J3dHNKT3lPdFBEMFVFY1czODlN?oc=5",
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbW5Gd3o0eFlSZl9MVkVMQXRMY19XcXVhaGtMU2lVQWtyR01kMHVqVm1XbEhzV1dyaUhja3hyYjVkZ1FZSGZmZXBidkI5emJ4dkd0RHd4c3A3N0NmUDJVVnFQWktWaVZkMUtBS0NDdnZJaWVBcGZ1TVFsMFd3UC1RdFM5cFU0Z0x3cVpoT2dyb3dDZjVybHkxX255R1V0dzhoT3RaS1phSTVYaHJRd1FGZDBn?oc=5"
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTJCeXlwbV9EUHl5X193TVJLWXpGZ3NFVmZvLTJaOXZzVEphb1IzUlFqNVlBSERLeXFsaGxKUHhxV2JUbkFSLTgtZ0Nra0FpWGsyZWlOVE0zRXJ5WW1DQ0xaZjU2UWw5bFFPQXpmYnNVU3ptZmtMY3VZOHpfbWp3S3VBMk5PeDVtcG5tZ0xEeTh6dktCcHNpcnF5UVNuNmFPdTRERjJrMzdBYl9Sd0JsUw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSms0ZHpFQWRtOEFYbE1HZUwtb3g1WERtaUxQNWd1TWNneGZmMDlYLXZobTI3WjJSZ3NaU29MTkU1MGMzTzBMVzgwSkdzaDIwckhTSHRyd0ZLUllqZGFYZ2FQZUF1T3FGNkxOQWxMaUVfdXlMSXh4YmN3d3M5SlBoRk1Xb1p6RFVE?oc=5",
+        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54RlJBcFB5WEI4Nl9XSnhQcHJEblFJalpsdHNsaXpLWDRIbFZ5LTljemxFUVZ5X3hGYndGaGh0cGs3YVM2b0xpMExCUEVEQjIz0gFWQVVfeXFMTmZvb05rRVpXck5ZWWZXQWdaQkstdXJvTi1ZVkRoNDl6bzJSdUlrYlRBOWtsbFBTanpxclNLRUVnYkxMT1NqWlNjZFFrZEtRQWp2Rk9tMXc?oc=5"
       ],
       "article_group_count": 1,
-      "news_url_count": 2,
+      "news_url_count": 3,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "e2fc1ce3db0b506ef98808f3",
+      "label_nl": "Claim: Saudi Arabia Travel Warning: Flight Cancellations, Airport Disruptions and Possible Airspace Restrictions - KarloBag.eu",
+      "headline_claim_ids": [
+        "2bc6219525c202"
+      ],
+      "headline_claims": [
+        "Saudi Arabia Travel Warning: Flight Cancellations, Airport Disruptions and Possible Airspace Restrictions - KarloBag.eu"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3F3dlkxUjZvazVBTmV4TmVmWnBtWGt3c3ZVWm5HekhMRWdMVVFrZWpTY1NXMkVzNVF1Z25RY2ZWMVJCYlBTaFE1NE9zWGluMHNwdWM2SnM2ZVpvYlRJVWt4dk14VVRhNDkxWTBqMFBvZVpRbERLUGE0RzkwSkZud2xhMkYyWW5Hd0hWVW9xOGVFVUpvU3Jiamt6QXdPN1hSMXZVaHk5YmhJM2pmbTNPWktfT1hkNkhp?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -741,16 +702,16 @@
       "probability_estimate": null
     },
     {
-      "id": "16e35567c5489ef8a0774b23",
-      "label_nl": "Claim: 川普称美完全控制霍峡 伊朗提谈判条件 - 阿波罗新闻网",
+      "id": "15c39124dbb2376c41b7f886",
+      "label_nl": "Claim: Iran rejects US offer for direct talks as sanctions and naval blockade deepen diplomatic deadlock - Business Upturn",
       "headline_claim_ids": [
-        "99caf9ecf36ac3"
+        "c00d9a85ad880c"
       ],
       "headline_claims": [
-        "川普称美完全控制霍峡 伊朗提谈判条件 - 阿波罗新闻网"
+        "Iran rejects US offer for direct talks as sanctions and naval blockade deepen diplomatic deadlock - Business Upturn"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pQUNYd2FpanAyWS04NGY1RVpMR2YzbVByTWxPUlgyR2xSTjk4cnFDVUtPRDBwN3BhNEFyU2FNSnNqQW92cUpsRkRmUzBPZ1N5NzRNUVFNb1pUdWRaVnc?oc=5"
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM1YwZ09oYXpJOWc5V05LX1o3dmdfZFc5TS15TXRJeXRrQXJMdmdlLXI3NGhRcFhGRmpWa2RITjh1RkpRUzRUX0hpY0VEcWswTUsxZmlySnlVTHRoT2FUVWhZVUl5dEdCbk9ad0FNaHpfQmxmTzAwb3ZwT3ZodTJ3ZXNRdW5HczZGLVFEeGpqVjJwaDJoRjFHOUlFQURiWGtWWHRZdDdydnA2ZzNjUlJSd1Nac002TGZ5cVAxZ0lCMEtTaWdhSlNIYnVSNXhGd29O?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -767,43 +728,16 @@
       "probability_estimate": null
     },
     {
-      "id": "96701b042d496138504bd885",
-      "label_nl": "Claim: No serious US-Iran ceasefire talks currently underway – Iranian FM - The Malaysian Reserve",
+      "id": "2ee1230ebf3ce6aadee779b5",
+      "label_nl": "Claim: Houthi-run organization calls for evacuation of all Saudi ports on Red Sea - The Jerusalem Post",
       "headline_claim_ids": [
-        "8f518f7d2e23a4"
+        "7fcfc09c908057"
       ],
       "headline_claims": [
-        "No serious US-Iran ceasefire talks currently underway – Iranian FM - The Malaysian Reserve"
+        "Houthi-run organization calls for evacuation of all Saudi ports on Red Sea - The Jerusalem Post"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnB3bFZEUHROTjlNTDlJeXZ3UnhLMHhKZnE3ZTNXZlVPRmtCMVF6Y1ZsRVFPdV90bDdfaEVOdVpBS191cVFoWDFUdHVzT256ZGJHeHd3QWJHajQwMC0xcWtqMFhqZ1BKS2FLZnU4ZnN3Z29MT1oxdFhSaVZBM08wTnZDTWM1Y0FTbVgtYV92dEVuQS1aMzlHakg5cjdLbkl4OEFOckJGLXl0eV9a?oc=5",
-        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50VWxNTFh2MnJjMm9lMS0waEVvOUlCM1NIU2ZSRHlZdy1Tdm9yZXJCYzhzNHFKM19ySXZlQkFSWktuTWNOOHNQN1pyOTZCSk5fU1NvOE9Sd21VV0ZhV3RtQVB3?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 2,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "c9ac5978dd3c5f8e02d67293",
-      "label_nl": "Claim: Iraq's Government Issues 'Code Red' After Dire Warning From Iraq's Resistance - YouTube - Howl.link",
-      "headline_claim_ids": [
-        "73920bd9c79d68"
-      ],
-      "headline_claims": [
-        "Iraq's Government Issues 'Code Red' After Dire Warning From Iraq's Resistance - YouTube - Howl.link"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tMmZ6V1NXTEZ3bXJUdzNGT3RtcXZaNE1IMGp5QlE1V1M1R2lxVDJSZVhWTFUxLUozNi1Z?oc=5"
+        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zanh3YmxhRy1mdmI0blFMTERIZ1gyTm5ZeElpOHpyUkVBbU43c2ctUlduX0c0VDlYY0hkZW5KS0FBZDRyWnh2S2ZmakswcE0wSGRaX2xOb1p6Z05P?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -820,25 +754,30 @@
       "probability_estimate": null
     },
     {
-      "id": "75e8a897b73c817503fa0b78",
-      "label_nl": "Claim: Oil edges up as Hormuz attacks stoke supply concern - Yahoo Finance",
+      "id": "5ba80f73a72fa0d8e60a458d",
+      "label_nl": "Claim: Iran through 2026 -- weathering war and sanctions - CCTV.com English",
       "headline_claim_ids": [
-        "91e2668fa9b085"
+        "7e60a701d1bf37"
       ],
       "headline_claims": [
-        "Oil edges up as Hormuz attacks stoke supply concern - Yahoo Finance"
+        "Iran through 2026 -- weathering war and sanctions - CCTV.com English"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcnNCMXM1LU8yX2JyTFFNZ2xJejRRRVg3M0tkeEpobnlhVGY2TzlMczdQVXpGemF4T0VhNEdVY0RueWsxYVhXQ2hSOVBHODhRTEs0YnYxTkluS0lPQzlGcnQ3alZuaXd4b0R2Vk1ITkdQT0NxOVlqeDNRYW1OSVNkODk0ZWk2TE1zV2huMWVfYlY?oc=5"
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lLVN3ZVlNaDNPWlpfbzZsUnVRaGFRWnZuRnZBTzlza1otT1htakhHek84d1hLbEpRSzRZaU9qaWNjOHZ6MkcxcGJuU3l1T09YMTBRRk5yaFBCcl8xU0Q5SGVFMmhVQVhQVXF4dUZ4VEpiV2lxN2F5cGZ3aW4?oc=5",
+        "http://www.batonrougepost.com/news/279528505/yearender-iran-through-2026-weathering-war-and-sanctions",
+        "https://english.news.cn/20261228/bfdc5ce09edb488bbd9b0a25f3aa1756/c.html",
+        "http://www.iranherald.com/news/279528505/yearender-iran-through-2026-weathering-war-and-sanctions",
+        "http://www.kenyastar.com/news/279528505/yearender-iran-through-2026-weathering-war-and-sanctions",
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tcnZzdFQ4UmxuZ3d1d182N3J3RnpMV1FfUnhSZFFiNk0yUjdmTTBKNmJjZHZud18yd1RzYkQySDFacEFvSHhQTnc1M09zVGlPUTNudlBsLWJlcmhnckxDVGtvcDM?oc=5"
       ],
       "article_group_count": 1,
-      "news_url_count": 1,
+      "news_url_count": 6,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
       "place_if_stated": null,
       "event_date_if_stated": null,
-      "editorial_importance": "medium",
+      "editorial_importance": "low",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
       "primary_evidence": null,
       "research_status": "no_matching_primary_evidence",
@@ -847,10 +786,6 @@
     }
   ],
   "usage_by_day": {
-    "2026-12-27": {
-      "requests": 9,
-      "total_tokens": 28170
-    },
     "2026-12-28": {
       "requests": 6,
       "total_tokens": 16410
@@ -858,6 +793,10 @@
     "2026-12-29": {
       "requests": 6,
       "total_tokens": 16053
+    },
+    "2026-12-30": {
+      "requests": 3,
+      "total_tokens": 10387
     }
   }
 }
