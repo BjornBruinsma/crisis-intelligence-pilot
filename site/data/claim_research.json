@@ -1,82 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-30T06:30:14.269077Z",
+  "last_attempt_utc": "2026-12-30T19:34:35.436909Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 19,
-  "active_checked": 6,
-  "direct_matches": 0,
+  "active_total": 20,
+  "active_checked": 7,
+  "direct_matches": 1,
   "contradictions": 0,
-  "requests_today": 3,
-  "model_requests_today": 1,
+  "requests_today": 6,
+  "model_requests_today": 2,
   "records": {
-    "754222245d323ea8664fc4cf": {
-      "event_id": "754222245d323ea8664fc4cf",
-      "checked_at": "2026-12-10T22:46:54.218799Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "Er zijn geen relevante passages gevonden die de claim over de stijgende olieprijzen in verband met de risico's van de Hormuz-straat ondersteunen of weerleggen.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 6,
-      "search_errors": [
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/guidance/managing-future-flood-risk-and-thames-barrier-thames-estuary-2100",
-          "title": "Managing future flood risk and Thames Barrier: Thames Estuary 2100 - GOV.UKGOV.UK",
-          "source_publication_date": "2025-12-05T12:36:23Z",
-          "text_excerpt": "Over the coming decades, climate change will make average sea levels rise. High tides will be higher and storm tides bigger and more frequent. This will increase the risk of water going over the estuary’s tidal flood defences (overtopping)."
-        },
-        {
-          "url": "https://www.gov.uk/search-property-information-land-registry",
-          "title": "Search for land and property information - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "You can get a flood risk report for properties in England from the Environment Agency."
-        }
-      ]
-    },
-    "35e5f30b740d1d03ec9c3748": {
-      "event_id": "35e5f30b740d1d03ec9c3748",
-      "checked_at": "2026-12-11T15:09:09.579609Z",
-      "version": "official-original-document-v1",
-      "research_status": "documents_found_unassessed",
-      "verified_event": false,
-      "official_matches": [],
-      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim ondersteunen of tegenspreken.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 1,
-      "official_link_candidates": 6,
-      "search_errors": [
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError",
-        "document: ValueError"
-      ],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/make-court-claim-for-money",
-          "title": "Make a court claim for money: What a court claim is - GOV.UK\nGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "This is known as making a court claim. It often used to be known as taking someone to a ‘small claims court’. You can apply online or by post."
-        }
-      ]
-    },
     "2bbdf82f5b91d316871de268": {
       "event_id": "2bbdf82f5b91d316871de268",
       "checked_at": "2026-12-13T04:28:47.364370Z",
@@ -3406,7 +3339,7 @@
     },
     "380604bde61796a5564d13b8": {
       "event_id": "380604bde61796a5564d13b8",
-      "checked_at": "2026-12-28T22:30:40.217643Z",
+      "checked_at": "2026-12-30T19:34:35.436875Z",
       "version": "official-original-document-v1",
       "research_status": "related_official_material",
       "verified_event": false,
@@ -3415,26 +3348,15 @@
           "source_url": "https://www.gov.uk/foreign-travel-advice/lebanon",
           "original_document_title": "Lebanon travel advice - GOV.UKGOV.UK",
           "source_date": null,
-          "retrieved_at": "2026-12-28T22:30:30.864005Z",
-          "exact_quote": "Widespread evacuation warnings led to a mass movement of people from conflict-affected areas.",
+          "retrieved_at": "2026-12-30T19:34:26.263191Z",
+          "exact_quote": "Since 2 March, conflict in Lebanon escalated in response to regional events.",
           "relation": "related_only",
           "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt evacuatiewaarschuwingen, maar bevestigt niet specifiek een Israëlische aanval op een gebouw in Oost-Libanon.",
-          "claim_validated_as_fact": false
-        },
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/israel",
-          "original_document_title": "Israel travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-12-28T22:30:31.094699Z",
-          "exact_quote": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high.",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "Deze passage geeft context over de situatie in het Midden-Oosten, maar ondersteunt de specifieke claim niet.",
+          "reason_nl": "Deze passage verwijst naar de escalatie van het conflict in Libanon, maar ondersteunt niet specifiek de claim over een Israëlische aanval na een evacuatiewaarschuwing.",
           "claim_validated_as_fact": false
         }
       ],
-      "summary_nl": "De gevonden teksten verwijzen naar evacuatiewaarschuwingen en de onvoorspelbaarheid van de situatie in het Midden-Oosten, maar er is geen directe bevestiging van een Israëlische aanval op een gebouw in Oost-Libanon.",
+      "summary_nl": "De tekst beschrijft de escalatie van het conflict in Libanon, maar biedt geen specifieke bevestiging van de Israëlische aanval na evacuatiewaarschuwingen.",
       "search_status": "ok",
       "search_providers": {
         "govuk_official_search": "ok",
@@ -3971,6 +3893,83 @@
           "text_excerpt": "And this government continues to work with our allies to end the conflict and restore shipping through the Strait of Hormuz."
         }
       ]
+    },
+    "b267154a7e0eb7b011107672": {
+      "event_id": "b267154a7e0eb7b011107672",
+      "checked_at": "2026-12-30T19:34:35.436852Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/yemen",
+          "original_document_title": "Yemen travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2026-12-30T19:34:24.640256Z",
+          "exact_quote": "Since July 2026, the Houthis have launched air strikes against Saudi territory and Saudi shipping vessels in the Red Sea.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "Niet voldoende specifiek: Algemeen reisadvies is geen directe bevestiging van een afzonderlijke gebeurtenis.",
+          "claim_validated_as_fact": false,
+          "specificity_check": "downgraded"
+        }
+      ],
+      "summary_nl": "Gerelateerd officieel materiaal gevonden, maar geen specifieke bevestiging van deze nieuwsclaim.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/find-energy-certificate",
+          "title": "Find an energy certificate - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "We also use cookies set by other sites to help us deliver content from their services."
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/yemen",
+          "title": "Yemen travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Since July 2026, the Houthis have launched air strikes against Saudi territory and Saudi shipping vessels in the Red Sea. There is an ongoing risk of further military escalation, including in Yemen and the Red Sea, which could occur at short notice."
+        }
+      ]
+    },
+    "b22e5ff7c68be4298b838907": {
+      "event_id": "b22e5ff7c68be4298b838907",
+      "checked_at": "2026-12-30T19:34:35.436881Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "De tekst bevestigt een actie van de VS tegen een IRGC-drone in de Straat van Hormuz, maar biedt geen bewijs voor aanvallen op olietankers.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+          "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlo",
+          "source_publication_date": "Nov. 29, 2026",
+          "text_excerpt": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz"
+        },
+        {
+          "url": "https://www.gov.uk/universal-credit",
+          "title": "Universal Credit: What Universal Credit is - GOV.UK\nGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "If you’re getting these benefits, you do not need to do anything unless either:"
+        }
+      ]
     }
   },
   "usage_by_day": {
@@ -3985,9 +3984,9 @@
       "model_tokens": 3885
     },
     "2026-12-30": {
-      "claims_checked": 3,
-      "model_requests": 1,
-      "model_tokens": 2052
+      "claims_checked": 6,
+      "model_requests": 2,
+      "model_tokens": 4143
     }
   },
   "last_error": null
