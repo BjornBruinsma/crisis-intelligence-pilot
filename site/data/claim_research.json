@@ -1,147 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2027-01-01T06:58:08.322293Z",
+  "last_attempt_utc": "2027-01-01T19:54:41.159290Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "active_total": 18,
   "active_checked": 5,
   "direct_matches": 0,
   "contradictions": 0,
-  "requests_today": 3,
-  "model_requests_today": 1,
+  "requests_today": 6,
+  "model_requests_today": 2,
   "records": {
-    "7072c7177ed5faad262b6172": {
-      "event_id": "7072c7177ed5faad262b6172",
-      "checked_at": "2026-12-13T21:39:10.142710Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/government/news/uk-steps-up-response-to-renewed-houthi-aggression",
-          "original_document_title": "UK steps up response to renewed Houthi aggression - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-12-13T21:39:01.632680Z",
-          "exact_quote": "Action follows renewed Houthi aggression inside Yemen and strikes targeting Saudi Arabia civilian infrastructure.",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "Deze passage verwijst naar Houthi-agressie en aanvallen op Saoedische infrastructuur, maar ondersteunt niet specifiek de claim over de interceptie van een drone.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De officiële teksten wijzen op Houthi-agressie en reisadviezen voor Yemen, maar bieden geen directe bevestiging van de interceptie van een drone boven Riyadh.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/yemen",
-          "title": "Yemen travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "FCDO advises against all travel to Yemen, including Socotra Island"
-        },
-        {
-          "url": "https://www.gov.uk/government/news/uk-steps-up-response-to-renewed-houthi-aggression",
-          "title": "UK steps up response to renewed Houthi aggression - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Action follows renewed Houthi aggression inside Yemen and strikes targeting Saudi Arabia civilian infrastructure."
-        }
-      ]
-    },
-    "fe94a3cf2f56e886f38179b9": {
-      "event_id": "fe94a3cf2f56e886f38179b9",
-      "checked_at": "2026-12-14T14:08:39.785659Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/kuwait",
-          "original_document_title": "Kuwait travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-12-14T14:08:28.658213Z",
-          "exact_quote": "Iran has stated its intention to target locations associated with the US and Israel",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage vermeldt de intentie van Iran om locaties te targeten, maar bevestigt niet specifiek een aanval op een Amerikaanse militaire faciliteit in Koeweit.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "Iran heeft aangegeven locaties te willen targeten die geassocieerd zijn met de VS en Israël, maar er is geen specifieke bevestiging van een aanval op een militaire faciliteit in Koeweit.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
-          "title": "Kuwait travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        },
-        {
-          "url": "https://www.gov.uk/government/publications/kuwait-country-policy-and-information-notes",
-          "title": "Kuwait: country policy and information notes - GOV.UKGOV.UK",
-          "source_publication_date": "2024-08-22T13:40:55Z",
-          "text_excerpt": "Refugee, asylum and human rights claims"
-        }
-      ]
-    },
-    "485985d2497f0b780cd8d60b": {
-      "event_id": "485985d2497f0b780cd8d60b",
-      "checked_at": "2026-12-14T14:08:39.785682Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/kuwait",
-          "original_document_title": "Kuwait travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-12-14T14:08:30.906550Z",
-          "exact_quote": "There have been strikes and retaliatory attacks by Iran and others across the region",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage verwijst naar aanvallen in de regio, maar biedt geen specifieke details over drones die zijn neergeschoten of een directe link naar Koeweit.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "Er zijn aanvallen en vergeldingsacties door Iran en anderen in de regio, maar er is geen specifieke informatie over neergeschoten drones in Koeweit.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
-          "title": "Kuwait travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
-        },
-        {
-          "url": "https://www.gov.uk/government/news/100-new-uk-jobs-created-as-kuwait-buys-british-made-ai-enabled-air-defence-systems",
-          "title": "100 new UK jobs created as Kuwait buys British-made AI-enabled air defence systems - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "The UK has already supported Kuwait with Rapid Sentry, a ground-based air defence missile system. The RAF’s ORCUS system is also operating in the country, helping personnel detect drones early and take decisive action."
-        }
-      ]
-    },
     "4332a006cd946e6ba4698a79": {
       "event_id": "4332a006cd946e6ba4698a79",
       "checked_at": "2026-12-16T21:06:12.567556Z",
@@ -3956,6 +3824,134 @@
           "text_excerpt": "Pakistani authorities have increased security at major international hotels and Jinnah International Airport in response to security concerns."
         }
       ]
+    },
+    "fb6508a1453b0ae38d8d6426": {
+      "event_id": "fb6508a1453b0ae38d8d6426",
+      "checked_at": "2027-01-01T19:54:41.159231Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/iran",
+          "original_document_title": "Iran travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2027-01-01T19:54:31.732812Z",
+          "exact_quote": "we have taken the precautionary measure to temporarily withdraw UK staff from Iran.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "Niet voldoende specifiek: Algemeen reisadvies is geen directe bevestiging van een afzonderlijke gebeurtenis.",
+          "claim_validated_as_fact": false,
+          "specificity_check": "downgraded"
+        }
+      ],
+      "summary_nl": "Gerelateerd officieel materiaal gevonden, maar geen specifieke bevestiging van deze nieuwsclaim.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 5,
+      "search_errors": [
+        "document: ValueError",
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/iran",
+          "title": "Iran travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Due to the ongoing security situation, we have taken the precautionary measure to temporarily withdraw UK staff from Iran. Our embassy continues to operate remotely."
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/egypt",
+          "title": "Egypt travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "If you are concerned about friends or family, or need support from the UK government, call the British Embassy in Cairo."
+        }
+      ]
+    },
+    "891bb6fd33724d7e07e03b63": {
+      "event_id": "891bb6fd33724d7e07e03b63",
+      "checked_at": "2027-01-01T19:54:41.159253Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "Model gaf geen bruikbare beoordeling.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/universal-credit",
+          "title": "Universal Credit: What Universal Credit is - GOV.UK\nGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "To help us improve GOV.UK, we’d like to know more about your visit today. Please fill in this survey (opens in a new tab)."
+        },
+        {
+          "url": "https://www.gov.uk/change-driving-test",
+          "title": "Change your driving test appointment - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "You can change more than one thing at the same time."
+        }
+      ]
+    },
+    "118121598b5bba5b2f0e2668": {
+      "event_id": "118121598b5bba5b2f0e2668",
+      "checked_at": "2027-01-01T19:54:41.159261Z",
+      "version": "official-original-document-v1",
+      "research_status": "related_official_material",
+      "verified_event": false,
+      "official_matches": [
+        {
+          "source_url": "https://www.gov.uk/foreign-travel-advice/pakistan",
+          "original_document_title": "Pakistan travel advice - GOV.UKGOV.UK",
+          "source_date": null,
+          "retrieved_at": "2027-01-01T19:54:36.908005Z",
+          "exact_quote": "the risk of sudden escalation is high.",
+          "relation": "related_only",
+          "older_document_than_claim": false,
+          "reason_nl": "De bron verwijst naar de onvoorspelbaarheid en het risico van escalatie in de regio, maar ondersteunt de specifieke claim over olieprijzen niet.",
+          "claim_validated_as_fact": false
+        }
+      ],
+      "summary_nl": "De tekst wijst op de onvoorspelbaarheid in het Midden-Oosten en het risico op escalatie, maar biedt geen bewijs voor de claim over olieprijzen.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 6,
+      "search_errors": [
+        "document: ValueError",
+        "document: ValueError",
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/pakistan",
+          "title": "Pakistan travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/iran",
+          "title": "Iran travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited"
+        }
+      ]
     }
   },
   "usage_by_day": {
@@ -3970,9 +3966,9 @@
       "model_tokens": 3846
     },
     "2027-01-01": {
-      "claims_checked": 3,
-      "model_requests": 1,
-      "model_tokens": 1605
+      "claims_checked": 6,
+      "model_requests": 2,
+      "model_tokens": 3166
     }
   },
   "last_error": null
