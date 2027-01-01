@@ -1,78 +1,75 @@
 {
-  "last_attempt_utc": "2026-12-31T20:41:41.818193Z",
+  "last_attempt_utc": "2027-01-01T08:55:26.287947Z",
   "profiles": {
     "nature-en": {
-      "status": "ok",
-      "articles": 100,
-      "new": 96
+      "status": "error",
+      "error": "HTTP 503 Service Unavailable"
     },
     "health-en": {
-      "status": "ok",
-      "articles": 57,
-      "new": 20
+      "status": "error",
+      "error": "HTTP 503 Service Unavailable"
     },
     "science-en": {
-      "status": "ok",
-      "articles": 47,
-      "new": 16
+      "status": "error",
+      "error": "HTTP 503 Service Unavailable"
     },
     "people-en": {
-      "status": "ok",
-      "articles": 100,
-      "new": 77
+      "status": "error",
+      "error": "HTTP 503 Service Unavailable"
     },
     "progress-en": {
-      "status": "ok",
-      "articles": 64,
-      "new": 23
+      "status": "error",
+      "error": "HTTP 503 Service Unavailable"
     },
     "energy-en": {
-      "status": "ok",
-      "articles": 55,
-      "new": 20
+      "status": "error",
+      "error": "HTTP 503 Service Unavailable"
     },
     "spanish": {
-      "status": "ok",
-      "articles": 100,
-      "new": 82
+      "status": "error",
+      "error": "HTTP 503 Service Unavailable"
     },
     "portuguese": {
-      "status": "ok",
-      "articles": 100,
-      "new": 83
+      "status": "error",
+      "error": "HTTP 503 Service Unavailable"
     },
     "french": {
-      "status": "ok",
-      "articles": 100,
-      "new": 58
+      "status": "error",
+      "error": "HTTP 503 Service Unavailable"
     },
     "indonesia": {
-      "status": "ok",
-      "articles": 100,
-      "new": 71
+      "status": "error",
+      "error": "HTTP 503 Service Unavailable"
     },
     "russian": {
-      "status": "ok",
-      "articles": 100,
-      "new": 78
+      "status": "error",
+      "error": "HTTP 503 Service Unavailable"
     },
     "arabic": {
-      "status": "ok",
-      "articles": 100,
-      "new": 92
+      "status": "error",
+      "error": "HTTP 503 Service Unavailable"
     },
     "china": {
-      "status": "ok",
-      "articles": 100,
-      "new": 71
-    },
-    "gdelt-positive-radar": {
-      "status": "ok",
-      "articles": 60,
-      "new": 60
+      "status": "error",
+      "error": "HTTP 503 Service Unavailable"
     }
   },
-  "errors": {},
-  "new_urls": 847,
-  "retained_urls": 22092
+  "errors": {
+    "rss:nature-en": "HTTP 503 Service Unavailable",
+    "rss:health-en": "HTTP 503 Service Unavailable",
+    "rss:science-en": "HTTP 503 Service Unavailable",
+    "rss:people-en": "HTTP 503 Service Unavailable",
+    "rss:progress-en": "HTTP 503 Service Unavailable",
+    "rss:energy-en": "HTTP 503 Service Unavailable",
+    "rss:spanish": "HTTP 503 Service Unavailable",
+    "rss:portuguese": "HTTP 503 Service Unavailable",
+    "rss:french": "HTTP 503 Service Unavailable",
+    "rss:indonesia": "HTTP 503 Service Unavailable",
+    "rss:russian": "HTTP 503 Service Unavailable",
+    "rss:arabic": "HTTP 503 Service Unavailable",
+    "rss:china": "HTTP 503 Service Unavailable",
+    "gdelt-positive-radar": "HTTP 429 Too Many Requests"
+  },
+  "new_urls": 0,
+  "retained_urls": 21255
 }
