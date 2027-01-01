@@ -1,6 +1,6 @@
 {
   "description": "AI classification based on unverified headlines only; NOT event verification or risk scoring",
-  "last_attempt_utc": "2026-12-31T19:52:41.313707Z",
+  "last_attempt_utc": "2027-01-01T06:57:38.018077Z",
   "status": "complete",
   "model": "gpt-4o-mini",
   "prompt_version": "headline-evaluation-v1",
@@ -16807,13 +16807,153 @@
       "model": "gpt-4o-mini",
       "prompt_version": "headline-evaluation-v1",
       "assessed_at": "2026-12-31T19:52:40.313476Z"
+    },
+    "02518ca2521ff5": {
+      "id": "02518ca2521ff5",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Iran waarschuwt dat het klaar is voor een terugkeer naar oorlog, terwijl Trump overweegt om aanvallen te hervatten.",
+      "claimed_event_nl": "Iran is bereid om terug te keren naar oorlog.",
+      "reason_nl": "Deze waarschuwing kan wijzen op een verhoogd risico op militaire escalatie in de regio.",
+      "limitations_nl": "De bewering is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2027-01-01T06:57:26.500728Z"
+    },
+    "b6a46fb5ee0f63": {
+      "id": "b6a46fb5ee0f63",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Houthis claimen aanvallen op Saoedische energie-installaties en geven een evacuatiewaarschuwing voor havens.",
+      "claimed_event_nl": "Houthis hebben aanvallen uitgevoerd op Saoedische energie-installaties.",
+      "reason_nl": "Dit kan leiden tot verhoogde spanningen en risico's voor de energievoorziening in de regio.",
+      "limitations_nl": "De claim is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2027-01-01T06:57:26.500753Z"
+    },
+    "f6544b01a0c68c": {
+      "id": "f6544b01a0c68c",
+      "relevance": "unclear",
+      "importance": "low",
+      "direction": "neutral",
+      "kind": "background",
+      "summary_nl": "Er wordt uitleg gegeven over de versterkte nucleaire site van Iran en de kansen van Trump op een succesvolle aanval.",
+      "claimed_event_nl": "Er zijn kansen voor Trump om een succesvolle aanval uit te voeren op de nucleaire site van Iran.",
+      "reason_nl": "Dit biedt context maar bevat geen directe claims over actuele gebeurtenissen.",
+      "limitations_nl": "De informatie is speculatief en niet geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2027-01-01T06:57:26.500759Z"
+    },
+    "d93a02fe52a28b": {
+      "id": "d93a02fe52a28b",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Jemen geeft een massale evacuatiewaarschuwing voor Saoedische havens.",
+      "claimed_event_nl": "Er is een massale evacuatiewaarschuwing voor Saoedische havens.",
+      "reason_nl": "Dit kan duiden op een verslechterende situatie die de stabiliteit in de regio beïnvloedt.",
+      "limitations_nl": "De claim is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2027-01-01T06:57:26.500763Z"
+    },
+    "9465c981eb0c95": {
+      "id": "9465c981eb0c95",
+      "relevance": "unclear",
+      "importance": "medium",
+      "direction": "neutral",
+      "kind": "event_claim",
+      "summary_nl": "De VS en Iran ontkennen aanvallen na explosies die in het zuiden van Iran zijn gerapporteerd.",
+      "claimed_event_nl": "De VS en Iran hebben aanvallen ontkend na explosies.",
+      "reason_nl": "Dit kan wijzen op een poging om de situatie te de-escaleren, maar de context is onduidelijk.",
+      "limitations_nl": "De ontkenningen zijn niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2027-01-01T06:57:26.500771Z"
+    },
+    "6e6db09ed58acb": {
+      "id": "6e6db09ed58acb",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Trump geeft aan dat er geen onmiddellijke aanvallen op Iran zijn, maar waarschuwt wel voor mogelijke gevolgen van Iraanse retaliatie.",
+      "claimed_event_nl": "Trump signaleert geen onmiddellijke aanvallen op Iran, maar geeft een nieuwe waarschuwing.",
+      "reason_nl": "De waarschuwing van Trump kan leiden tot verhoogde spanningen in de regio.",
+      "limitations_nl": "De informatie is afkomstig van een niet-geverifieerde bron.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2027-01-01T06:57:37.017693Z"
+    },
+    "29c522d9673685": {
+      "id": "29c522d9673685",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Trump stelt dat er niets op handen is met betrekking tot Iran, terwijl een tanker wordt aangevallen nabij Oman.",
+      "claimed_event_nl": "Trump zegt dat er 'niets onmiddellijk' is met betrekking tot Iran.",
+      "reason_nl": "De aanval op de tanker kan de spanningen in de regio verhogen.",
+      "limitations_nl": "De bron is niet onafhankelijk geverifieerd.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2027-01-01T06:57:37.017716Z"
+    },
+    "c8efe9a40555ce": {
+      "id": "c8efe9a40555ce",
+      "relevance": "relevant",
+      "importance": "medium",
+      "direction": "neutral",
+      "kind": "event_claim",
+      "summary_nl": "Een Amerikaanse senator beweert dat nieuwe aanvallen Iran's nucleaire en raketprogramma's niet zouden vernietigen.",
+      "claimed_event_nl": "Herhaalde aanvallen zouden Iran's nucleaire of raketprogramma's niet vernietigen.",
+      "reason_nl": "Dit kan invloed hebben op de besluitvorming over militaire acties tegen Iran.",
+      "limitations_nl": "De bewering is niet onderbouwd met bewijs en komt van een niet-geverifieerde bron.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2027-01-01T06:57:37.017720Z"
+    },
+    "10c5ce6d46e8f4": {
+      "id": "10c5ce6d46e8f4",
+      "relevance": "relevant",
+      "importance": "high",
+      "direction": "escalation",
+      "kind": "event_claim",
+      "summary_nl": "Iran waarschuwt klaar te zijn voor oorlog terwijl Trump over nieuwe aanvallen nadenkt te midden van gespannen onderhandelingen.",
+      "claimed_event_nl": "Iran waarschuwt klaar te zijn voor oorlog.",
+      "reason_nl": "Deze waarschuwing kan leiden tot een verdere escalatie van de situatie in de regio.",
+      "limitations_nl": "De informatie is afkomstig van een niet-geverifieerde bron.",
+      "verification_status": "not_verified_headlines_only",
+      "verified_event": false,
+      "model": "gpt-4o-mini",
+      "prompt_version": "headline-evaluation-v1",
+      "assessed_at": "2027-01-01T06:57:37.017723Z"
     }
   },
   "usage_by_day": {
-    "2026-12-29": {
-      "requests": 4,
-      "total_tokens": 5448
-    },
     "2026-12-30": {
       "requests": 4,
       "total_tokens": 5433
@@ -16821,6 +16961,10 @@
     "2026-12-31": {
       "requests": 4,
       "total_tokens": 5458
+    },
+    "2027-01-01": {
+      "requests": 2,
+      "total_tokens": 3053
     }
   }
 }

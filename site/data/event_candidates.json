@@ -1,39 +1,40 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2026-12-31T19:52:46.615846Z",
-  "fingerprint": "ede6f39de3d217995d37f13e",
+  "last_attempt_utc": "2027-01-01T06:57:43.586568Z",
+  "fingerprint": "7677e8b17a9c8a35a5682ead",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
-  "input_candidate_count": 20,
-  "event_candidate_count": 17,
+  "input_candidate_count": 22,
+  "event_candidate_count": 18,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
     "model_pair_proposals": 4,
-    "accepted_pair_connections": 3,
-    "rejected_pair_proposals": 1,
-    "multi_claim_groups": 3,
-    "claims_in_multi_groups": 6,
+    "accepted_pair_connections": 4,
+    "rejected_pair_proposals": 0,
+    "multi_claim_groups": 4,
+    "claims_in_multi_groups": 8,
     "all_input_ids_retained": true,
-    "auditor_approved_pairs": 3,
+    "auditor_approved_pairs": 4,
     "rule_rejected_pairs": 0,
     "unreviewed_pair_proposals": 0,
     "veto_examples": [],
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2026-12-31T19:52:46.615846Z",
+    "recorded_at": "2027-01-01T06:57:43.586568Z",
     "groups": [
       {
         "ids": [
-          "585a025c15646e"
+          "02518ca2521ff5",
+          "b389a59fb12cad"
         ],
-        "label_nl": "Claim: Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - WNWN-FM",
+        "label_nl": "Claim: 'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes - CBC",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
@@ -48,9 +49,21 @@
       },
       {
         "ids": [
+          "b6a46fb5ee0f63",
           "79a658474afca6"
         ],
-        "label_nl": "Claim: Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports - Al Jazeera",
+        "label_nl": "Claim: Houthis claim strikes on Saudi energy sites, issue port evacuation warning - Jagonews24",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
+      },
+      {
+        "ids": [
+          "f4b58d570d4893"
+        ],
+        "label_nl": "Claim: Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran - Yahoo Finance",
         "actor": "",
         "action": "",
         "place": "",
@@ -59,15 +72,14 @@
       },
       {
         "ids": [
-          "f4b58d570d4893",
           "d715c1394b5dd0"
         ],
-        "label_nl": "Claim: Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran - Yahoo Finance",
+        "label_nl": "Claim: Oil futures: Crude surges over 5% as US considers strikes on Iran - Quantum Commodity Intelligence",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
       },
       {
         "ids": [
@@ -82,26 +94,14 @@
       },
       {
         "ids": [
-          "069748805c4f7b"
+          "f6544b01a0c68c"
         ],
-        "label_nl": "Claim: Trump on renewed strikes against Iran : We havent made a decision",
+        "label_nl": "Claim: Pickaxe Mountain explained : What we know about Iran fortified nuclear site and Trump chances of a successful strike",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
         "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "b389a59fb12cad",
-          "a4f9c1cf421d36"
-        ],
-        "label_nl": "Claim: Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
@@ -116,9 +116,9 @@
       },
       {
         "ids": [
-          "2bc6219525c202"
+          "d93a02fe52a28b"
         ],
-        "label_nl": "Claim: Saudi Arabia Travel Warning: Flight Cancellations, Airport Disruptions and Possible Airspace Restrictions - KarloBag.eu",
+        "label_nl": "Claim: Yemen sends mass evacuation warning for Saudi ports · Near East News - Yakın Doğu Haber",
         "actor": "",
         "action": "",
         "place": "",
@@ -160,9 +160,9 @@
       },
       {
         "ids": [
-          "c2fff74f878c22"
+          "9465c981eb0c95"
         ],
-        "label_nl": "Claim: Donald Trump weighs Iran strikes as tensions in Strait of Hormuz escalate - The Jerusalem Post",
+        "label_nl": "Claim: US and Iran deny strikes after blasts reported in southern Iran",
         "actor": "",
         "action": "",
         "place": "",
@@ -171,14 +171,26 @@
       },
       {
         "ids": [
-          "7fcfc09c908057"
+          "6e6db09ed58acb"
         ],
-        "label_nl": "Claim: Houthi-run organization calls for evacuation of all Saudi ports on Red Sea - The Jerusalem Post",
+        "label_nl": "Claim: Trump Signals No Immediate Iran Strikes, But Issues Fresh Warning as Tehran Threatens Retaliation; Oil Prices Surge - Dynamite News",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
         "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "a4f9c1cf421d36",
+          "10c5ce6d46e8f4"
+        ],
+        "label_nl": "Claim: Iran Warns It Is ‘Ready for War’ as Trump Weighs New Major Strikes - ClashReport",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
@@ -194,9 +206,9 @@
       },
       {
         "ids": [
-          "55fafec82ca79b"
+          "29c522d9673685"
         ],
-        "label_nl": "Claim: Iran warns it is ready for war as Trump weighs resuming strikes",
+        "label_nl": "Claim: Trump says ‘nothing imminent’ on Iran as tanker comes under attack off Oman - Rudaw",
         "actor": "",
         "action": "",
         "place": "",
@@ -205,9 +217,9 @@
       },
       {
         "ids": [
-          "60182ca3fe8a65"
+          "c8efe9a40555ce"
         ],
-        "label_nl": "Claim: US military strikes Iranian sea drone possibly trying ‘to lay mines’ in Strait of Hormuz - NewsBreak: Local News & Alerts",
+        "label_nl": "Claim: Renewed strikes would not destroy Iran’s nuclear or missile programs, US senator says - Iran International",
         "actor": "",
         "action": "",
         "place": "",
@@ -216,45 +228,80 @@
       }
     ],
     "input_claim_ids": [
-      "585a025c15646e",
+      "02518ca2521ff5",
       "c628743c71cd4e",
-      "79a658474afca6",
+      "b6a46fb5ee0f63",
       "f4b58d570d4893",
       "d715c1394b5dd0",
       "dd17c508c304ee",
-      "069748805c4f7b",
+      "f6544b01a0c68c",
       "b389a59fb12cad",
       "5a530fd716f6d2",
-      "2bc6219525c202",
+      "d93a02fe52a28b",
       "a2865e73dfa7c4",
       "4839da12979265",
       "922eeb5d4034dd",
-      "c2fff74f878c22",
+      "9465c981eb0c95",
+      "6e6db09ed58acb",
       "a4f9c1cf421d36",
-      "7fcfc09c908057",
+      "79a658474afca6",
       "1a1ae1f304e561",
       "6df194ae52558c",
-      "55fafec82ca79b",
-      "60182ca3fe8a65"
+      "29c522d9673685",
+      "c8efe9a40555ce",
+      "10c5ce6d46e8f4"
     ]
   },
   "official_sources_available": 15,
   "direct_official_match_count": 0,
   "events": [
     {
-      "id": "c55366a797b3722fef78327a",
-      "label_nl": "Claim: Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran - Yahoo Finance",
+      "id": "70b1447a8e4b12ad8a5ff9b8",
+      "label_nl": "Claim: 'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes - CBC",
       "headline_claim_ids": [
-        "f4b58d570d4893",
-        "d715c1394b5dd0"
+        "02518ca2521ff5",
+        "b389a59fb12cad"
       ],
       "headline_claims": [
-        "Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran - Yahoo Finance",
-        "Oil futures: Crude surges over 5% as US considers strikes on Iran - Quantum Commodity Intelligence"
+        "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes - CBC",
+        "Iran says it is ready for renewed war as Trump weighs resuming strikes - Daily Sun"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYVBwaFN0aGt1WFN2N3lBNWlQeVF2ZFdBRE9ySl9JNGhKMWtBMGlTNFJqMmVCaVNiVXRBQWFWRnBTMmY2TjVuSkRzYWdpRlRnaGNIeDBVNUJQMnVXeVo1LWZwN3VBUm1YTl9FTVhvZmNPOWo0OG1aVi0zYS1RU2ZhWm5ybkRtNHdqNnc?oc=5",
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEdMVmZyS1k0Ump2Y0R2X1lMNVNJOEszQ1Z5WDY0RHRpblNRdHlDTzN1eXZHWXVoQUgxdGd3NUNJZ25pSUw3d3Zjb1E2c3RlS0I3N2xHbzZpWGJTbHpxSUotNnlxc0JTNXRuNjNtVUZ3VHNvUmhuNUVyUlpETXlIOUpoMGsxMG94OXBhWjYySGxodFRaRmdGZGFreEpYZFh2NW94QXpNaTBJUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nX21hLWVWT0o5VTNiYUsxa19DT2ZkX2VJMDBsSThrcmYtRk1GbmN2VThzNEN5YXh5VU5lTUhJLTE3RURGZzYzQkI1NUJvamZlVzZpQnBtblZ2TGphU2Z3S3h5ampwMGkwT1Z0TzZ2cw?oc=5",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNci1nTnhhMXZELTlhNUVoMURBQ2lablNPOTBDcVRJSWxJWFNpZEtCS0VXd1dwMjBFWkU0cGoxZE91N053UGxKQmFrbEdYVFA4ZTAwcGFIQ296dGNmUXB2cTF4TkZTVlRxUWRRYzgyMUlrQnEzY1BTREd2aG44MjgtSFB0TkVRLVM0eXVHR0JENnRsWDE4UEJ2ZVgtWFAxLTlqOWRZ?oc=5",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrWUwxRlBUS2R4eWlDdXByRk5oTmhpS04wNEZ1ZzVsZzZtMWJveWxmb2RGUWhHOThIaGVZd3lucVh2SlVqd0FzQlIxUnlqc1VKcFFudWl6d2tUQzdUZUFYVWZOMkJybUpQMVhmU09pMC1HUnozalM2aTdR0gF_QVVfeXFMUDVtRzlyeWF2VXJsYVloUzJodG5Md2o1YVBuRU5yc25Pd01PdkdraGFJZWZiSXdJeXBzRi0zaUJYSzh6Z1JTTjFUUXlHcnVmRTh5SzdjdVlnUTlQQlp1bGxEVU83Q2ZaSkt5ZXZtc1RtRHFGUU9lSXlCQUh3TjRWaw?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2Y3UjBfWW1ERUNPSWZMUU9jMWkwYkZvVHQySDFHOVRYTjlrMjVFQzgzTDZpRmVLZGpuanl2cXJMU0JFSHhTZTJ1eGl6bU43bmpYYTR0eUVqVmVlT2U2UDl3ekhLRWRiSmRPNWRqYXpHTW1DVVY5TnU3N1FFVm5YYVhnWkd5S0xDc29GMXNic3NablpiVXJLOVZFajVTZjZxNW1yV2xsSGZvZmZQNkE?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRDVkZHRZOGNQTWlWUmJ1RmRFTDlRaE1MaUVRRHJPcjMtX3BNaklpOEM1S2Fob3dfY2UxZUZ4VWdBQml2WEN4a3VfX2JhWV9vMHc4a0hfS2gtQXFjNTZYSmdBLVRld0U5aDRQeFJvQXFlY0ZhZEpGMmlla3VlTEF1dWxCeDM4ZXM?oc=5"
+      ],
+      "article_group_count": 2,
+      "news_url_count": 6,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "68e0c3247862c61bf87cb403",
+      "label_nl": "Claim: Houthis claim strikes on Saudi energy sites, issue port evacuation warning - Jagonews24",
+      "headline_claim_ids": [
+        "b6a46fb5ee0f63",
+        "79a658474afca6"
+      ],
+      "headline_claims": [
+        "Houthis claim strikes on Saudi energy sites, issue port evacuation warning - Jagonews24",
+        "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports - Al Jazeera"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTUmZtZDZjQ1BtNHhUNmhrMC1KWVpNM3JHZG1nRTFTeVFrNEhrQWtiblA1bnY0elI1ODJJZGF4SVJxMVZpa25RRW5vWjlfOFJzNWY2UGl6TkdXbXZWeDF5dEk4SURPQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcdIBtgFBVV95cUxPU1dqbFpKZ2RlM2hjYTlUal9iaUZjUGVjX3BZWUVNdkpoSlp5aXlKa3RaQkpkUnhHY0xELUVrbElRZVJQd3hyQjlEd3hva2YzX0FYV1RZS1BZT25RLTZTcFljYnF6QndqbEZ1ZEJqOGMtb0RCOWFFZWxValhLNldwVldqdUUyYlA3SWxzMmdBV1M0TnFZLU9BcnlybTd3VlR2S09oNjd5SGJTbzYyOXFvNU5lM19ydw?oc=5"
       ],
       "article_group_count": 2,
       "news_url_count": 2,
@@ -271,23 +318,22 @@
       "probability_estimate": null
     },
     {
-      "id": "5fb5c84b145ea43578cb413a",
-      "label_nl": "Claim: Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+      "id": "6a8e3e8ab10e28e31afcd93f",
+      "label_nl": "Claim: Iran Warns It Is ‘Ready for War’ as Trump Weighs New Major Strikes - ClashReport",
       "headline_claim_ids": [
-        "b389a59fb12cad",
-        "a4f9c1cf421d36"
+        "a4f9c1cf421d36",
+        "10c5ce6d46e8f4"
       ],
       "headline_claims": [
-        "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
-        "Iran Warns It Is ‘Ready for War’ as Trump Weighs New Major Strikes - ClashReport"
+        "Iran Warns It Is ‘Ready for War’ as Trump Weighs New Major Strikes - ClashReport",
+        "Iran Warns Ready for War as Trump Weighs Renewed Strikes Amid Stalled Talks and Hormuz Tensions - Newstrack English"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRDVkZHRZOGNQTWlWUmJ1RmRFTDlRaE1MaUVRRHJPcjMtX3BNaklpOEM1S2Fob3dfY2UxZUZ4VWdBQml2WEN4a3VfX2JhWV9vMHc4a0hfS2gtQXFjNTZYSmdBLVRld0U5aDRQeFJvQXFlY0ZhZEpGMmlla3VlTEF1dWxCeDM4ZXM?oc=5",
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZzgtSGp4Y204ZUE3Yk8ycDBvdUh3YTl4aVMxVVFNamFqalQtRWdubkhNR2h3RVdxRHlfSTV6Qnhvc3oyYm9BWFVpRWI3b19LcDBIT1BfZUpuUmdKMmhkRVFMNFBsZmhfTGlpZ1NlMmhmaTZfM0RTVFA3aW11T3o4SzBuZExCczNNenRMWVVHOUlLalFTQ3E4clFtNHZTWG5NOG96MWRYU3lJU3ZUTW9KdTRlaGg?oc=5"
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZzgtSGp4Y204ZUE3Yk8ycDBvdUh3YTl4aVMxVVFNamFqalQtRWdubkhNR2h3RVdxRHlfSTV6Qnhvc3oyYm9BWFVpRWI3b19LcDBIT1BfZUpuUmdKMmhkRVFMNFBsZmhfTGlpZ1NlMmhmaTZfM0RTVFA3aW11T3o4SzBuZExCczNNenRMWVVHOUlLalFTQ3E4clFtNHZTWG5NOG96MWRYU3lJU3ZUTW9KdTRlaGg?oc=5",
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOGlyYWltRlBXLThNeWtiOGdfMndiU21HQ0pfUVVRYUVhYmtydTVBQ3hzUGZBcEF3T1pGUmJ6TEVDUmxGUVh1Z0NBMGpQV3hKSFI0ZVFtT1pheDdPTTFVQmIxcHJkNHpJcFNFbm93d2Y1UkY0TDFKNTBpSmZyNzFBbVI2NlMxTXlaOTQ4cVFLY2Y4QlBRRDFqSTVZekpGWGtDR0xSdklRSnVjTG1sLURLaWRCYnRXX3FydWtacmlzUk9ZVG1mdmNwRlFWN3B6dlNneUEzeE1FRXNvdzDSAeABQVVfeXFMUHg4bFp6TXNFMzlUVm43a0QxTFphaDhlMXVvU3YwM3V1MHlPdmtoVE5CMnpoQ0g3eEdHa3Z0Q01ZU0tHUDJBWVhzVXZmVjVHaHNERnpqd1ZoMjFaLTBZQlhpZnRDbWR4R0E1RjM1Y0o0ZDV6UTlpLVZTU082Tnk3QzlkYVFzUUdKRXBwQ29BbHh1aXA1VElNYXNWRUJ6QWlRQkYxc0JyUDBRNHN0RklINHMzUi0ycEs5T1g0RGZqLW53YURIb0pqb3F3emFnUzJrSm8xbmRmRmVXcmx1Vmo1Zno?oc=5"
       ],
       "article_group_count": 2,
-      "news_url_count": 3,
+      "news_url_count": 2,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
@@ -330,16 +376,42 @@
       "probability_estimate": null
     },
     {
-      "id": "9680120fed1d9f4de33b7dbb",
-      "label_nl": "Claim: Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports - Al Jazeera",
+      "id": "891bb6fd33724d7e07e03b63",
+      "label_nl": "Claim: Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran - Yahoo Finance",
       "headline_claim_ids": [
-        "79a658474afca6"
+        "f4b58d570d4893"
       ],
       "headline_claims": [
-        "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports - Al Jazeera"
+        "Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran - Yahoo Finance"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcdIBtgFBVV95cUxPU1dqbFpKZ2RlM2hjYTlUal9iaUZjUGVjX3BZWUVNdkpoSlp5aXlKa3RaQkpkUnhHY0xELUVrbElRZVJQd3hyQjlEd3hva2YzX0FYV1RZS1BZT25RLTZTcFljYnF6QndqbEZ1ZEJqOGMtb0RCOWFFZWxValhLNldwVldqdUUyYlA3SWxzMmdBV1M0TnFZLU9BcnlybTd3VlR2S09oNjd5SGJTbzYyOXFvNU5lM19ydw?oc=5"
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYVBwaFN0aGt1WFN2N3lBNWlQeVF2ZFdBRE9ySl9JNGhKMWtBMGlTNFJqMmVCaVNiVXRBQWFWRnBTMmY2TjVuSkRzYWdpRlRnaGNIeDBVNUJQMnVXeVo1LWZwN3VBUm1YTl9FTVhvZmNPOWo0OG1aVi0zYS1RU2ZhWm5ybkRtNHdqNnc?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "118121598b5bba5b2f0e2668",
+      "label_nl": "Claim: Oil futures: Crude surges over 5% as US considers strikes on Iran - Quantum Commodity Intelligence",
+      "headline_claim_ids": [
+        "d715c1394b5dd0"
+      ],
+      "headline_claims": [
+        "Oil futures: Crude surges over 5% as US considers strikes on Iran - Quantum Commodity Intelligence"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEdMVmZyS1k0Ump2Y0R2X1lMNVNJOEszQ1Z5WDY0RHRpblNRdHlDTzN1eXZHWXVoQUgxdGd3NUNJZ25pSUw3d3Zjb1E2c3RlS0I3N2xHbzZpWGJTbHpxSUotNnlxc0JTNXRuNjNtVUZ3VHNvUmhuNUVyUlpETXlIOUpoMGsxMG94OXBhWjYySGxodFRaRmdGZGFreEpYZFh2NW94QXpNaTBJUQ?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -382,16 +454,16 @@
       "probability_estimate": null
     },
     {
-      "id": "844df00fd28b6f089e94ff03",
-      "label_nl": "Claim: Donald Trump weighs Iran strikes as tensions in Strait of Hormuz escalate - The Jerusalem Post",
+      "id": "a8236f5672f3330362e0d0a9",
+      "label_nl": "Claim: Trump Signals No Immediate Iran Strikes, But Issues Fresh Warning as Tehran Threatens Retaliation; Oil Prices Surge - Dynamite News",
       "headline_claim_ids": [
-        "c2fff74f878c22"
+        "6e6db09ed58acb"
       ],
       "headline_claims": [
-        "Donald Trump weighs Iran strikes as tensions in Strait of Hormuz escalate - The Jerusalem Post"
+        "Trump Signals No Immediate Iran Strikes, But Issues Fresh Warning as Tehran Threatens Retaliation; Oil Prices Surge - Dynamite News"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kMEY1dzlNR3FTZTFhbDh5cjhhdkdDSVZ3c04yN1lPN1FSQVhnOHkyeWdleC05TDRSUVluNTdSd09kSXRmaEpsWEdQeDBBRENjaWJFUVNoZUNKS2hRZzBSX0NlY0wwNjY5T0E?oc=5"
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR3dTTUxLbTdqcEpGZE5YR2xGUzF2bldyWkZEZ1NzRGxyQll4M1BlWkozYTRmM2JUUlRLTFlJSDI3ZTFiTEppU1g4eDQyWG1TNllwdEZvMi10QzVFWkpHVnBYVmhFZ1NtaG5ZbUEwSWFrSkZGeFNqU0xISFNOLW5DUUFuUlJXSlNDRlljQ1hUNlpKVEdUa1UzVWtwSTJ6aHZkdFQyZNIBqgFBVV95cUxPUTVzR1l5dTIyRkxqZmhROWl6a2hUQjlzV2tUU2dubWswaF9xWWUya0Rjbmx5QkNZUGJ1MDF1NmdWTVpIWnoxanQyNXBuaUd1a3N0dUhvY0tVVmZRbkdxeEtxbjFnclhNUXJKSHBxQnk0Q2JZUDdjc2xNU3dROThTbjdhSGZjZ0RUc3dvcmEyN05QMDJlak8wZ09SZ3dwdUdqTk0wOVozSjdkdw?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -401,86 +473,6 @@
       "place_if_stated": null,
       "event_date_if_stated": null,
       "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "32dbf67151c29077d8456a56",
-      "label_nl": "Claim: Iran warns it is ready for war as Trump weighs resuming strikes",
-      "headline_claim_ids": [
-        "55fafec82ca79b"
-      ],
-      "headline_claims": [
-        "Iran warns it is ready for war as Trump weighs resuming strikes"
-      ],
-      "related_news_links": [
-        "https://www.businessday.co.za/world/middle-east/2026-12-31-iran-warns-it-is-ready-for-war-as-trump-weighs-resuming-strikes/"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "702b0057b7b1ab45357dc05c",
-      "label_nl": "Claim: US military strikes Iranian sea drone possibly trying ‘to lay mines’ in Strait of Hormuz - NewsBreak: Local News & Alerts",
-      "headline_claim_ids": [
-        "60182ca3fe8a65"
-      ],
-      "headline_claims": [
-        "US military strikes Iranian sea drone possibly trying ‘to lay mines’ in Strait of Hormuz - NewsBreak: Local News & Alerts"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMzg1cGhDYmdld1BCNHNnbGUzajl5NmhHXzNSNzdLRUtlYlRiZUZXS3F1LXI1b3ZQSWJhYjU3Sm52MEVHNVRlLXJQWktSTmMzcnpFaWtXZEhZMllmUnp0bHRYa3U4WmVJbllxU1o4UWZNX2xTbVlBdXVuNDlvek9iOXdGV29WV2lMVDlHTXlpcGZNWjRPLUhNN2NNREpjVFhja1hVV25nd21xTldBaE5tNzF6YlVSdHl4RzFwSUV2bGloUDdFNzRvYk9zWjY1TkxxSVNPMGFMN281QmJUdVdGVXNTYw?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "cce6d5d1dd5b424a09d42c01",
-      "label_nl": "Claim: Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - WNWN-FM",
-      "headline_claim_ids": [
-        "585a025c15646e"
-      ],
-      "headline_claims": [
-        "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - WNWN-FM"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTJCeXlwbV9EUHl5X193TVJLWXpGZ3NFVmZvLTJaOXZzVEphb1IzUlFqNVlBSERLeXFsaGxKUHhxV2JUbkFSLTgtZ0Nra0FpWGsyZWlOVE0zRXJ5WW1DQ0xaZjU2UWw5bFFPQXpmYnNVU3ptZmtMY3VZOHpfbWp3S3VBMk5PeDVtcG5tZ0xEeTh6dktCcHNpcnF5UVNuNmFPdTRERjJrMzdBYl9Sd0JsUw?oc=5",
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSms0ZHpFQWRtOEFYbE1HZUwtb3g1WERtaUxQNWd1TWNneGZmMDlYLXZobTI3WjJSZ3NaU29MTkU1MGMzTzBMVzgwSkdzaDIwckhTSHRyd0ZLUllqZGFYZ2FQZUF1T3FGNkxOQWxMaUVfdXlMSXh4YmN3d3M5SlBoRk1Xb1p6RFVE?oc=5",
-        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54RlJBcFB5WEI4Nl9XSnhQcHJEblFJalpsdHNsaXpLWDRIbFZ5LTljemxFUVZ5X3hGYndGaGh0cGs3YVM2b0xpMExCUEVEQjIz0gFWQVVfeXFMTmZvb05rRVpXck5ZWWZXQWdaQkstdXJvTi1ZVkRoNDl6bzJSdUlrYlRBOWtsbFBTanpxclNLRUVnYkxMT1NqWlNjZFFrZEtRQWp2Rk9tMXc?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 3,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
       "primary_evidence": null,
       "research_status": "no_matching_primary_evidence",
@@ -541,32 +533,6 @@
       "probability_estimate": null
     },
     {
-      "id": "7aae9176467c04a4aedb2728",
-      "label_nl": "Claim: Trump on renewed strikes against Iran : We havent made a decision",
-      "headline_claim_ids": [
-        "069748805c4f7b"
-      ],
-      "headline_claims": [
-        "Trump on renewed strikes against Iran : We havent made a decision"
-      ],
-      "related_news_links": [
-        "https://www.israelnationalnews.com/news/440145"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": null,
-      "research_status": "no_matching_primary_evidence",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
       "id": "0242e5ce1c2ee8ecf902410b",
       "label_nl": "Claim: Iran says direct talks with US ‘meaningless’ without addressing sanctions - A News",
       "headline_claim_ids": [
@@ -594,16 +560,16 @@
       "probability_estimate": null
     },
     {
-      "id": "e2fc1ce3db0b506ef98808f3",
-      "label_nl": "Claim: Saudi Arabia Travel Warning: Flight Cancellations, Airport Disruptions and Possible Airspace Restrictions - KarloBag.eu",
+      "id": "c5decba2751fd478a0a4f023",
+      "label_nl": "Claim: Yemen sends mass evacuation warning for Saudi ports · Near East News - Yakın Doğu Haber",
       "headline_claim_ids": [
-        "2bc6219525c202"
+        "d93a02fe52a28b"
       ],
       "headline_claims": [
-        "Saudi Arabia Travel Warning: Flight Cancellations, Airport Disruptions and Possible Airspace Restrictions - KarloBag.eu"
+        "Yemen sends mass evacuation warning for Saudi ports · Near East News - Yakın Doğu Haber"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3F3dlkxUjZvazVBTmV4TmVmWnBtWGt3c3ZVWm5HekhMRWdMVVFrZWpTY1NXMkVzNVF1Z25RY2ZWMVJCYlBTaFE1NE9zWGluMHNwdWM2SnM2ZVpvYlRJVWt4dk14VVRhNDkxWTBqMFBvZVpRbERLUGE0RzkwSkZud2xhMkYyWW5Hd0hWVW9xOGVFVUpvU3Jiamt6QXdPN1hSMXZVaHk5YmhJM2pmbTNPWktfT1hkNkhp?oc=5"
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdXoyQlh2TVBFZGE2cmt6S282MHlfSTVrQ29VaXpaSkdiOFJpSUJrbkU1cXZlQUdoREY2cTdSUGhmQzkxT1UzdzJrS1hoOURPWHhIanBNRHEteHI3SXlGajU5TlY5U04yeFNiV2pzVlRReWxzNTFEOHd6Ml9jT0M5VWxzdEJmR3ZY?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -672,16 +638,16 @@
       "probability_estimate": null
     },
     {
-      "id": "2ee1230ebf3ce6aadee779b5",
-      "label_nl": "Claim: Houthi-run organization calls for evacuation of all Saudi ports on Red Sea - The Jerusalem Post",
+      "id": "1b1be9fb23090e6726afc0aa",
+      "label_nl": "Claim: US and Iran deny strikes after blasts reported in southern Iran",
       "headline_claim_ids": [
-        "7fcfc09c908057"
+        "9465c981eb0c95"
       ],
       "headline_claims": [
-        "Houthi-run organization calls for evacuation of all Saudi ports on Red Sea - The Jerusalem Post"
+        "US and Iran deny strikes after blasts reported in southern Iran"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zanh3YmxhRy1mdmI0blFMTERIZ1gyTm5ZeElpOHpyUkVBbU43c2ctUlduX0c0VDlYY0hkZW5KS0FBZDRyWnh2S2ZmakswcE0wSGRaX2xOb1p6Z05P?oc=5"
+        "https://horseedmedia.net/en/us-iran-deny-strikes-bandar-abbas/429900/"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -696,13 +662,87 @@
       "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
+    },
+    {
+      "id": "8043582f87df75e094ad787b",
+      "label_nl": "Claim: Trump says ‘nothing imminent’ on Iran as tanker comes under attack off Oman - Rudaw",
+      "headline_claim_ids": [
+        "29c522d9673685"
+      ],
+      "headline_claims": [
+        "Trump says ‘nothing imminent’ on Iran as tanker comes under attack off Oman - Rudaw"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRHo5RzNTLWR0VmVMX294ODFSVW5ROV9vYlR5V0YxR2EzSjRCREVlSHhHdHRJaHlicjY0SlRLeVlJdlFES3BacXlGYjkxNlhlR19pZG05elM2NmIwajNCbEdHa0FLZ2hGUVc1Y3lrdXlVc0FtcmVRejJNdkJhbjdHMnR6cHNnT0tqS1o1dDRWdXBsZUZMMFFaZmk5ajV1eGY5RS0ydnMtZ1hZOFIxd3MxT19jNnpsdTRsdGRkLUdWMVNjYmpScVFR?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "5310e81cafcdf84371046149",
+      "label_nl": "Claim: Renewed strikes would not destroy Iran’s nuclear or missile programs, US senator says - Iran International",
+      "headline_claim_ids": [
+        "c8efe9a40555ce"
+      ],
+      "headline_claims": [
+        "Renewed strikes would not destroy Iran’s nuclear or missile programs, US senator says - Iran International"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3NjZES2NqUkdKQXFWUU1kei1aZXA1TVZKMElwek5BMUpIZFpyaWFuczdrMlNmVkJESGFraUNVeGEtZ0tvVTl0aC1PUFZ1N09zZUE?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "e5e2c9512491a1d1b97aa53e",
+      "label_nl": "Claim: Pickaxe Mountain explained : What we know about Iran fortified nuclear site and Trump chances of a successful strike",
+      "headline_claim_ids": [
+        "f6544b01a0c68c"
+      ],
+      "headline_claims": [
+        "Pickaxe Mountain explained : What we know about Iran fortified nuclear site and Trump chances of a successful strike"
+      ],
+      "related_news_links": [
+        "https://www.brisbanetimes.com.au/world/middle-east/why-is-trump-threatening-iran-s-mysterious-pickaxe-mountain-site-20270101-p61pn5.html"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "low",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
     }
   ],
   "usage_by_day": {
-    "2026-12-29": {
-      "requests": 6,
-      "total_tokens": 16053
-    },
     "2026-12-30": {
       "requests": 6,
       "total_tokens": 19823
@@ -710,6 +750,10 @@
     "2026-12-31": {
       "requests": 6,
       "total_tokens": 16813
+    },
+    "2027-01-01": {
+      "requests": 3,
+      "total_tokens": 8222
     }
   }
 }

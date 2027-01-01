@@ -1,148 +1,15 @@
 {
   "description": "Evidence trails for official-source claims; NOT objective event verification",
-  "last_attempt_utc": "2026-12-31T19:53:14.532069Z",
+  "last_attempt_utc": "2027-01-01T06:58:08.322293Z",
   "status": "complete",
   "model": "gpt-4o-mini",
-  "active_total": 17,
-  "active_checked": 4,
+  "active_total": 18,
+  "active_checked": 5,
   "direct_matches": 0,
   "contradictions": 0,
-  "requests_today": 6,
-  "model_requests_today": 2,
+  "requests_today": 3,
+  "model_requests_today": 1,
   "records": {
-    "a9b0e997112a7a18a893b211": {
-      "event_id": "a9b0e997112a7a18a893b211",
-      "checked_at": "2026-12-13T04:28:47.364343Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-          "original_document_title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
-          "source_date": null,
-          "retrieved_at": "2026-12-13T04:28:40.230781Z",
-          "exact_quote": "the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia.",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "Niet voldoende specifiek: Algemeen reisadvies is geen directe bevestiging van een afzonderlijke gebeurtenis.",
-          "claim_validated_as_fact": false,
-          "specificity_check": "downgraded"
-        }
-      ],
-      "summary_nl": "Gerelateerd officieel materiaal gevonden, maar geen specifieke bevestiging van deze nieuwsclaim.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Since 13 July, the Houthis (a military group in Yemen) have launched missiles and drones targeting several locations in Saudi Arabia. There is a heightened threat against airports, Saudi military and defence buildings, military bases, ports and energ"
-        },
-        {
-          "url": "https://www.gov.uk/guidance/employment-disputes-in-saudi-arabia",
-          "title": "Employment disputes in Saudi Arabia - GOV.UKGOV.UK",
-          "source_publication_date": null,
-          "text_excerpt": "Employment disputes in Saudi Arabia"
-        }
-      ]
-    },
-    "99d2fcd204a4c6f7a0284097": {
-      "event_id": "99d2fcd204a4c6f7a0284097",
-      "checked_at": "2026-12-13T04:28:47.364366Z",
-      "version": "official-original-document-v1",
-      "research_status": "official_statement_located",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
-          "original_document_title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlo",
-          "source_date": "Nov. 29, 2026",
-          "retrieved_at": "2026-12-13T04:28:41.607608Z",
-          "exact_quote": "U.S. Central Command (CENTCOM) forces struck an Iranian unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, Nov. 29.",
-          "relation": "direct_statement",
-          "older_document_than_claim": false,
-          "reason_nl": "De passage bevestigt dat de Amerikaanse strijdkrachten een Iraanse drone hebben aangevallen in de Straat van Hormuz, wat relevant is voor de claim over aanvallen in dat gebied.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De officiële tekst bevestigt dat Amerikaanse strijdkrachten een Iraanse drone hebben aangevallen in de Straat van Hormuz, wat de claim over aanvallen in dat gebied ondersteunt.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
-          "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlo",
-          "source_publication_date": "Nov. 29, 2026",
-          "text_excerpt": "TAMPA, Fla. — U.S. Central Command (CENTCOM) forces struck an Iranian unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, Nov. 29."
-        },
-        {
-          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
-          "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
-          "source_publication_date": "Oct. 25, 2026",
-          "text_excerpt": "\"Today, primary transit routes in the Strait of Hormuz remain free and clear of Iranian sea mines thanks to incredible efforts by our people,\" said Cooper. \"We remain intensely focused on keeping commercial traffic flowing as we work with our teammat"
-        }
-      ]
-    },
-    "539f9625ae365296250fee83": {
-      "event_id": "539f9625ae365296250fee83",
-      "checked_at": "2026-12-13T21:39:10.142692Z",
-      "version": "official-original-document-v1",
-      "research_status": "related_official_material",
-      "verified_event": false,
-      "official_matches": [
-        {
-          "source_url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
-          "original_document_title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
-          "source_date": "Oct. 25, 2026",
-          "retrieved_at": "2026-12-13T21:39:00.540041Z",
-          "exact_quote": "primary transit routes in the Strait of Hormuz remain free and clear of Iranian sea mines thanks to incredible efforts by our people",
-          "relation": "related_only",
-          "older_document_than_claim": false,
-          "reason_nl": "Deze passage bevestigt dat de belangrijkste transportroutes vrij zijn van mijnen, maar biedt geen bewijs voor de claim dat tankers mijnen hebben geraakt.",
-          "claim_validated_as_fact": false
-        }
-      ],
-      "summary_nl": "De officiële teksten bevestigen dat de Amerikaanse strijdkrachten actief betrokken zijn bij het voorkomen van mijnen in de Straat van Hormuz, maar er is geen bewijs dat vijf tankers mijnen hebben geraakt.",
-      "search_status": "ok",
-      "search_providers": {
-        "govuk_official_search": "ok",
-        "bing_issuer_queries": "ok"
-      },
-      "documents_fetched": 2,
-      "official_link_candidates": 3,
-      "search_errors": [],
-      "ai_error": null,
-      "original_documents_retrieved": [
-        {
-          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
-          "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlo",
-          "source_publication_date": "Nov. 29, 2026",
-          "text_excerpt": "In August, U.S. forces struck two Iranian launchers on Larak Island that were loaded with rockets carrying sea mines. The strike occurred a week after CENTCOM completed clearing all international shipping routes in the Strait of Hormuz of IRGC mines,"
-        },
-        {
-          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4633061/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
-          "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week > U.S. Central Command > U.S. Central Command (CENTCOM) Official Public Releases\r\nlock",
-          "source_publication_date": "Oct. 25, 2026",
-          "text_excerpt": "\"Today, primary transit routes in the Strait of Hormuz remain free and clear of Iranian sea mines thanks to incredible efforts by our people,\" said Cooper. \"We remain intensely focused on keeping commercial traffic flowing as we work with our teammat"
-        }
-      ]
-    },
     "7072c7177ed5faad262b6172": {
       "event_id": "7072c7177ed5faad262b6172",
       "checked_at": "2026-12-13T21:39:10.142710Z",
@@ -3985,14 +3852,113 @@
           "text_excerpt": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week"
         }
       ]
+    },
+    "70b1447a8e4b12ad8a5ff9b8": {
+      "event_id": "70b1447a8e4b12ad8a5ff9b8",
+      "checked_at": "2027-01-01T06:58:08.322230Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "Er zijn geen relevante officiële teksten gevonden die de claim over Iran's waarschuwing en Trump's overwegingen ondersteunen of tegenspreken.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 6,
+      "search_errors": [
+        "document: ValueError",
+        "document: ValueError",
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/log-in-file-self-assessment-tax-return",
+          "title": "File your Self Assessment tax return online - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "File your Self Assessment tax return online"
+        },
+        {
+          "url": "https://www.gov.uk/self-assessment-tax-returns",
+          "title": "Self Assessment tax returns: Overview - GOV.UK\nGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "If you no longer need to send a tax return"
+        }
+      ]
+    },
+    "68e0c3247862c61bf87cb403": {
+      "event_id": "68e0c3247862c61bf87cb403",
+      "checked_at": "2027-01-01T06:58:08.322255Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "De officiële tekst bevestigt dat de Houthis aanvallen hebben uitgevoerd op Saoedische energie-infrastructuur, wat de claim ondersteunt.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 3,
+      "search_errors": [],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/find-energy-certificate",
+          "title": "Find an energy certificate - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "We also use cookies set by other sites to help us deliver content from their services."
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+          "title": "Saudi Arabia travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "follow advice from the local authorities. Saudi Civil Defence may issue early warning alerts to people in affected areas"
+        }
+      ]
+    },
+    "6a8e3e8ab10e28e31afcd93f": {
+      "event_id": "6a8e3e8ab10e28e31afcd93f",
+      "checked_at": "2027-01-01T06:58:08.322261Z",
+      "version": "official-original-document-v1",
+      "research_status": "documents_found_unassessed",
+      "verified_event": false,
+      "official_matches": [],
+      "summary_nl": "De tekst verwijst naar de onvoorspelbaarheid van de situatie in het Midden-Oosten, maar biedt geen directe ondersteuning voor de claim over Iran's bereidheid voor oorlog.",
+      "search_status": "ok",
+      "search_providers": {
+        "govuk_official_search": "ok",
+        "bing_issuer_queries": "ok"
+      },
+      "documents_fetched": 2,
+      "official_link_candidates": 6,
+      "search_errors": [
+        "document: ValueError",
+        "document: ValueError",
+        "document: ValueError"
+      ],
+      "ai_error": null,
+      "original_documents_retrieved": [
+        {
+          "url": "https://www.gov.uk/make-a-sorn",
+          "title": "Register your vehicle as off the road (SORN) - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Start when you’re ready to take your vehicle off the road."
+        },
+        {
+          "url": "https://www.gov.uk/foreign-travel-advice/pakistan",
+          "title": "Pakistan travel advice - GOV.UKGOV.UK",
+          "source_publication_date": null,
+          "text_excerpt": "Pakistani authorities have increased security at major international hotels and Jinnah International Airport in response to security concerns."
+        }
+      ]
     }
   },
   "usage_by_day": {
-    "2026-12-29": {
-      "claims_checked": 6,
-      "model_requests": 2,
-      "model_tokens": 3885
-    },
     "2026-12-30": {
       "claims_checked": 6,
       "model_requests": 2,
@@ -4002,6 +3968,11 @@
       "claims_checked": 6,
       "model_requests": 2,
       "model_tokens": 3846
+    },
+    "2027-01-01": {
+      "claims_checked": 3,
+      "model_requests": 1,
+      "model_tokens": 1605
     }
   },
   "last_error": null
