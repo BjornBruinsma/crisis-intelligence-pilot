@@ -1,34 +1,33 @@
 {
   "description": "Unverified AI-grouped headline claims and exact official-source text matches",
-  "last_attempt_utc": "2027-01-01T19:54:08.145072Z",
-  "fingerprint": "724040bb62657c8a18c2107b",
+  "last_attempt_utc": "2027-01-02T06:18:51.186936Z",
+  "fingerprint": "23fef10b06b24599609dd1cd",
   "status": "complete",
   "errors": [],
   "model": "gpt-4o-mini",
-  "input_candidate_count": 20,
+  "input_candidate_count": 21,
   "event_candidate_count": 18,
   "clustering_method": "ai_pairwise_double_review",
   "clustering_metrics": {
-    "model_pair_proposals": 4,
-    "accepted_pair_connections": 2,
-    "rejected_pair_proposals": 2,
-    "multi_claim_groups": 1,
-    "claims_in_multi_groups": 3,
+    "model_pair_proposals": 3,
+    "accepted_pair_connections": 3,
+    "rejected_pair_proposals": 0,
+    "multi_claim_groups": 3,
+    "claims_in_multi_groups": 6,
     "all_input_ids_retained": true,
-    "auditor_approved_pairs": 2,
+    "auditor_approved_pairs": 3,
     "rule_rejected_pairs": 0,
     "unreviewed_pair_proposals": 0,
     "veto_examples": [],
     "independent_auditor_ran": true
   },
   "last_successful_grouping": {
-    "recorded_at": "2027-01-01T19:54:08.145072Z",
+    "recorded_at": "2027-01-02T06:18:51.186936Z",
     "groups": [
       {
         "ids": [
           "02518ca2521ff5",
-          "b389a59fb12cad",
-          "a4f9c1cf421d36"
+          "b389a59fb12cad"
         ],
         "label_nl": "Claim: 'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes - CBC",
         "actor": "",
@@ -39,9 +38,9 @@
       },
       {
         "ids": [
-          "c628743c71cd4e"
+          "192955f53c3cf7"
         ],
-        "label_nl": "Claim: Iran says direct talks with US meaningless without addressing sanctions - Qatar Tribune",
+        "label_nl": "Claim: PM Anwar Condemns US-Israeli Strikes On Iran, Calls For Immediate Ceasefire And Resumption Of Peace Talks - BusinessToday Malaysia",
         "actor": "",
         "action": "",
         "place": "",
@@ -50,9 +49,9 @@
       },
       {
         "ids": [
-          "6d241e6d2549b3"
+          "6003cf6aba2671"
         ],
-        "label_nl": "Claim: U.K. Temporarily Withdraws Embassy Staff From Iran, Keeps Embassy Operating Remotely: 9 outlets compared - NewsCord",
+        "label_nl": "Claim: Iran Conflict: Flights Disrupted, IRGC Announces Missile Barrage After Strikes | TOP UPDATES - News Mobile",
         "actor": "",
         "action": "",
         "place": "",
@@ -61,25 +60,26 @@
       },
       {
         "ids": [
+          "0ac6f32df2ad92"
+        ],
+        "label_nl": "Claim: Global Oil Prices Jump on Renewed Strikes on Iran; Will Brent Crude Top $100? - 매일경제",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "d715c1394b5dd0",
           "f4b58d570d4893"
-        ],
-        "label_nl": "Claim: Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran - Yahoo Finance",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "d715c1394b5dd0"
         ],
         "label_nl": "Claim: Oil futures: Crude surges over 5% as US considers strikes on Iran - Quantum Commodity Intelligence",
         "actor": "",
         "action": "",
         "place": "",
         "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
       },
       {
         "ids": [
@@ -105,9 +105,9 @@
       },
       {
         "ids": [
-          "ed4813fd353307"
+          "0d09cbc94647fe"
         ],
-        "label_nl": "Claim: Iran to host 6-nation talks as Trump weighs strikes - Daily Times Of Bangladesh",
+        "label_nl": "Claim: As US strikes Iran , White House claims Tehran assassination plot against Trump , senior officials",
         "actor": "",
         "action": "",
         "place": "",
@@ -116,9 +116,21 @@
       },
       {
         "ids": [
-          "57465d2e1ee2eb"
+          "bf0827136597bc",
+          "c7b9efb3e50789"
         ],
-        "label_nl": "Claim: Trump downplays immediate Iran strikes as Tehran plans talks involving Pakistan - HUM News English",
+        "label_nl": "Claim: US, Israel resume war with fresh strikes on Iran; Tehran launches missile attacks across Mideast - Dunya News",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd."
+      },
+      {
+        "ids": [
+          "77ce72cd87d9df"
+        ],
+        "label_nl": "Claim: US State Department Sets Level 4 Do Not Travel Advisories for Seven Middle East Countries - Travel And Tour World",
         "actor": "",
         "action": "",
         "place": "",
@@ -127,20 +139,9 @@
       },
       {
         "ids": [
-          "b6a46fb5ee0f63"
+          "2973aa12c071f0"
         ],
-        "label_nl": "Claim: Houthis claim strikes on Saudi energy sites, issue port evacuation warning - Jagonews24",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "a2865e73dfa7c4"
-        ],
-        "label_nl": "Claim: Oil Prices Steady as Hormuz Tanker Attacks Raise Supply Fears - Global Banking & Finance Review",
+        "label_nl": "Claim: US and Israel launch major new round of strikes on Iran, raising prospect of renewed market disruption - Yahoo Finance",
         "actor": "",
         "action": "",
         "place": "",
@@ -160,64 +161,64 @@
       },
       {
         "ids": [
+          "4ab810328c3727"
+        ],
+        "label_nl": "Claim: In the context of economic crisis and security threats: Iran's budget proposal for next year - Aurora Israel",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "c4db75d1c33aa4"
+        ],
+        "label_nl": "Claim: Saudi Arabia : Qatar - Pakistan mediation should be resumed",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "43d672304472bc"
+        ],
+        "label_nl": "Claim: US-Iran two-week ceasefire nears expiration amid fresh negotiations - News On AIR",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "33487bb4c932a7"
+        ],
+        "label_nl": "Claim: Trump Vows Prolonged Iran Strikes, Warns Pickaxe Mountain Could Be Targeted | TOP UPDATES - News Mobile",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
+          "6788161ff0becf"
+        ],
+        "label_nl": "Claim: US-Iran War Resumes: Risks for Shipping, Oil and Aviation - Logistics Insider",
+        "actor": "",
+        "action": "",
+        "place": "",
+        "event_date": null,
+        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
+      },
+      {
+        "ids": [
           "9e48bc3dfdc355"
         ],
         "label_nl": "Claim: Israeli Defense Official: Decision on War With Iran Rests Entirely With Trump - Haaretz",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "922eeb5d4034dd"
-        ],
-        "label_nl": "Claim: Iran War, Trump Tariffs, AI Bubble: Five Risks That Could Shake Global Economy In 2027 - ABP Live English",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "724ba367e87c79"
-        ],
-        "label_nl": "Claim: More Than 20 US Warships Enforce Naval Blockade on Iran - صحيفة سبق الإلكترونية",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "d93a02fe52a28b"
-        ],
-        "label_nl": "Claim: Yemen sends mass evacuation warning for Saudi ports · Near East News - Yakın Doğu Haber",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "1a1ae1f304e561"
-        ],
-        "label_nl": "Claim: Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz - Yahoo Finance",
-        "actor": "",
-        "action": "",
-        "place": "",
-        "event_date": null,
-        "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld."
-      },
-      {
-        "ids": [
-          "4839da12979265"
-        ],
-        "label_nl": "Claim: Iran Strikes Kill Sailors as Hormuz Shipping Attacks Rise - BeritaJejaring.co.id",
         "actor": "",
         "action": "",
         "place": "",
@@ -227,109 +228,133 @@
     ],
     "input_claim_ids": [
       "02518ca2521ff5",
-      "c628743c71cd4e",
-      "6d241e6d2549b3",
-      "f4b58d570d4893",
+      "192955f53c3cf7",
+      "6003cf6aba2671",
+      "0ac6f32df2ad92",
       "d715c1394b5dd0",
       "2e90106557aba6",
       "6ea648993b483b",
-      "ed4813fd353307",
+      "0d09cbc94647fe",
       "b389a59fb12cad",
-      "57465d2e1ee2eb",
-      "b6a46fb5ee0f63",
-      "a2865e73dfa7c4",
+      "bf0827136597bc",
+      "77ce72cd87d9df",
+      "2973aa12c071f0",
       "dd17c508c304ee",
-      "9e48bc3dfdc355",
-      "922eeb5d4034dd",
-      "724ba367e87c79",
-      "a4f9c1cf421d36",
-      "d93a02fe52a28b",
-      "1a1ae1f304e561",
-      "4839da12979265"
+      "4ab810328c3727",
+      "c4db75d1c33aa4",
+      "c7b9efb3e50789",
+      "43d672304472bc",
+      "33487bb4c932a7",
+      "f4b58d570d4893",
+      "6788161ff0becf",
+      "9e48bc3dfdc355"
     ]
   },
   "official_sources_available": 15,
-  "direct_official_match_count": 2,
+  "direct_official_match_count": 0,
   "events": [
     {
-      "id": "fb6508a1453b0ae38d8d6426",
-      "label_nl": "Claim: U.K. Temporarily Withdraws Embassy Staff From Iran, Keeps Embassy Operating Remotely: 9 outlets compared - NewsCord",
+      "id": "70b1447a8e4b12ad8a5ff9b8",
+      "label_nl": "Claim: 'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes - CBC",
       "headline_claim_ids": [
-        "6d241e6d2549b3"
+        "02518ca2521ff5",
+        "b389a59fb12cad"
       ],
       "headline_claims": [
-        "U.K. Temporarily Withdraws Embassy Staff From Iran, Keeps Embassy Operating Remotely: 9 outlets compared - NewsCord"
+        "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes - CBC",
+        "Iran says it is ready for renewed war as Trump weighs resuming strikes - Daily Sun"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdVlmTEJ3VmdhS1owQ2Q4czZ4S1htczRySWFweUNxa3RmQnJBYTJ5RVhsX0laZUYxRUVxRXpnT3djQzVEczhzTS1zT1FxWkp1alhXcmxRSmhpTWpNZmhKRS1PeUdUZ1p0dzB4UzhPVFpHclVxQkhCWk1VY2NXeUFnVmxCX1JCYUVTREtSR1NGUmItczY2TjNocjItS2tRdUR2SmM1V2tYSjFZN3NiMmxYam91eHkyQ2Jfd3J0NnY4XzU1N182TXdQX2VvaGhIY3BlbW9ZZjlmS3BUMVVrc0xwZS0zeWxLM2VjZkE?oc=5"
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nX21hLWVWT0o5VTNiYUsxa19DT2ZkX2VJMDBsSThrcmYtRk1GbmN2VThzNEN5YXh5VU5lTUhJLTE3RURGZzYzQkI1NUJvamZlVzZpQnBtblZ2TGphU2Z3S3h5ampwMGkwT1Z0TzZ2cw?oc=5",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNci1nTnhhMXZELTlhNUVoMURBQ2lablNPOTBDcVRJSWxJWFNpZEtCS0VXd1dwMjBFWkU0cGoxZE91N053UGxKQmFrbEdYVFA4ZTAwcGFIQ296dGNmUXB2cTF4TkZTVlRxUWRRYzgyMUlrQnEzY1BTREd2aG44MjgtSFB0TkVRLVM0eXVHR0JENnRsWDE4UEJ2ZVgtWFAxLTlqOWRZ?oc=5",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrWUwxRlBUS2R4eWlDdXByRk5oTmhpS04wNEZ1ZzVsZzZtMWJveWxmb2RGUWhHOThIaGVZd3lucVh2SlVqd0FzQlIxUnlqc1VKcFFudWl6d2tUQzdUZUFYVWZOMkJybUpQMVhmU09pMC1HUnozalM2aTdR0gF_QVVfeXFMUDVtRzlyeWF2VXJsYVloUzJodG5Md2o1YVBuRU5yc25Pd01PdkdraGFJZWZiSXdJeXBzRi0zaUJYSzh6Z1JTTjFUUXlHcnVmRTh5SzdjdVlnUTlQQlp1bGxEVU83Q2ZaSkt5ZXZtc1RtRHFGUU9lSXlCQUh3TjRWaw?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2Y3UjBfWW1ERUNPSWZMUU9jMWkwYkZvVHQySDFHOVRYTjlrMjVFQzgzTDZpRmVLZGpuanl2cXJMU0JFSHhTZTJ1eGl6bU43bmpYYTR0eUVqVmVlT2U2UDl3ekhLRWRiSmRPNWRqYXpHTW1DVVY5TnU3N1FFVm5YYVhnWkd5S0xDc29GMXNic3NablpiVXJLOVZFajVTZjZxNW1yV2xsSGZvZmZQNkE?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRDVkZHRZOGNQTWlWUmJ1RmRFTDlRaE1MaUVRRHJPcjMtX3BNaklpOEM1S2Fob3dfY2UxZUZ4VWdBQml2WEN4a3VfX2JhWV9vMHc4a0hfS2gtQXFjNTZYSmdBLVRld0U5aDRQeFJvQXFlY0ZhZEpGMmlla3VlTEF1dWxCeDM4ZXM?oc=5"
       ],
-      "article_group_count": 1,
-      "news_url_count": 1,
+      "article_group_count": 2,
+      "news_url_count": 6,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
       "place_if_stated": null,
       "event_date_if_stated": null,
       "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p34",
-        "exact_excerpt": "we have taken the precautionary measure to temporarily withdraw UK staff from Iran",
-        "relation": "supports_specific_claim",
-        "reason_nl": "De passage bevestigt de tijdelijke terugtrekking van personeel uit Iran, wat de claim ondersteunt.",
-        "automatic_match_only": true
-      },
-      "research_status": "potential_primary_text_match_needs_review",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
     {
-      "id": "891bb6fd33724d7e07e03b63",
-      "label_nl": "Claim: Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran - Yahoo Finance",
+      "id": "c55366a797b3722fef78327a",
+      "label_nl": "Claim: Oil futures: Crude surges over 5% as US considers strikes on Iran - Quantum Commodity Intelligence",
       "headline_claim_ids": [
+        "d715c1394b5dd0",
         "f4b58d570d4893"
       ],
       "headline_claims": [
+        "Oil futures: Crude surges over 5% as US considers strikes on Iran - Quantum Commodity Intelligence",
         "Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran - Yahoo Finance"
       ],
       "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEdMVmZyS1k0Ump2Y0R2X1lMNVNJOEszQ1Z5WDY0RHRpblNRdHlDTzN1eXZHWXVoQUgxdGd3NUNJZ25pSUw3d3Zjb1E2c3RlS0I3N2xHbzZpWGJTbHpxSUotNnlxc0JTNXRuNjNtVUZ3VHNvUmhuNUVyUlpETXlIOUpoMGsxMG94OXBhWjYySGxodFRaRmdGZGFreEpYZFh2NW94QXpNaTBJUQ?oc=5",
         "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYVBwaFN0aGt1WFN2N3lBNWlQeVF2ZFdBRE9ySl9JNGhKMWtBMGlTNFJqMmVCaVNiVXRBQWFWRnBTMmY2TjVuSkRzYWdpRlRnaGNIeDBVNUJQMnVXeVo1LWZwN3VBUm1YTl9FTVhvZmNPOWo0OG1aVi0zYS1RU2ZhWm5ybkRtNHdqNnc?oc=5"
       ],
-      "article_group_count": 1,
-      "news_url_count": 1,
+      "article_group_count": 2,
+      "news_url_count": 2,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
       "place_if_stated": null,
       "event_date_if_stated": null,
       "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "the risk of sudden escalation is high",
-        "relation": "related_only",
-        "reason_nl": "De passage verwijst naar de onvoorspelbaarheid in de regio, maar niet specifiek naar olieprijzen.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
     {
-      "id": "118121598b5bba5b2f0e2668",
-      "label_nl": "Claim: Oil futures: Crude surges over 5% as US considers strikes on Iran - Quantum Commodity Intelligence",
+      "id": "699cd45f6eef4f351196f7a7",
+      "label_nl": "Claim: US, Israel resume war with fresh strikes on Iran; Tehran launches missile attacks across Mideast - Dunya News",
       "headline_claim_ids": [
-        "d715c1394b5dd0"
+        "bf0827136597bc",
+        "c7b9efb3e50789"
       ],
       "headline_claims": [
-        "Oil futures: Crude surges over 5% as US considers strikes on Iran - Quantum Commodity Intelligence"
+        "US, Israel resume war with fresh strikes on Iran; Tehran launches missile attacks across Mideast - Dunya News",
+        "US, Israel strike Iran in major escalation of 10-month-old war - Reuters"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEdMVmZyS1k0Ump2Y0R2X1lMNVNJOEszQ1Z5WDY0RHRpblNRdHlDTzN1eXZHWXVoQUgxdGd3NUNJZ25pSUw3d3Zjb1E2c3RlS0I3N2xHbzZpWGJTbHpxSUotNnlxc0JTNXRuNjNtVUZ3VHNvUmhuNUVyUlpETXlIOUpoMGsxMG94OXBhWjYySGxodFRaRmdGZGFreEpYZFh2NW94QXpNaTBJUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4ydVFNOEVwNFQwY0otdVR1RkhIem10cEpMejF6Um5jT3duV1FkdXFLa0lFRGdwQTMtSjFOUjJYYUdGYndadm1LYmlzSG5YbkxVcjc0dkZn?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5"
+      ],
+      "article_group_count": 2,
+      "news_url_count": 2,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "1659c43e4fa58e40f532a901",
+      "label_nl": "Claim: PM Anwar Condemns US-Israeli Strikes On Iran, Calls For Immediate Ceasefire And Resumption Of Peace Talks - BusinessToday Malaysia",
+      "headline_claim_ids": [
+        "192955f53c3cf7"
+      ],
+      "headline_claims": [
+        "PM Anwar Condemns US-Israeli Strikes On Iran, Calls For Immediate Ceasefire And Resumption Of Peace Talks - BusinessToday Malaysia"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPY0JOcUo3V2xzRFpSVi1ZcXNRMWNaeDFWMWN5TmpiRUVyZUlvSjAxUVhRdU5hQ0N5MnhndERhUFZXYlVvMWZJdUU5UEFTVUN0VDVwWW9OdzZxaGdWb1d6Tzc2bnVzQk1kNkdXT20yMHluMlprbm9TZHhieW0yNG8yUEtlZ0hJVFVKMkxmVk9Wc0RNX3ozTk9PRFMtZkdTS3dqSUJDcVJoN0V5VFFjVVJUcHdtUkl0MTBzTVdfU09ERDl3RlBQMG5vMmw2SUFsUHpVWFZrOXdXa3lqLWxvQkdoTnZZaw?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -340,16 +365,34 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "the risk of sudden escalation is high",
-        "relation": "related_only",
-        "reason_nl": "De passage verwijst naar de onvoorspelbaarheid in de regio, maar niet specifiek naar olieprijzen.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "b449ffd6ceabee4b4e7af78b",
+      "label_nl": "Claim: Iran Conflict: Flights Disrupted, IRGC Announces Missile Barrage After Strikes | TOP UPDATES - News Mobile",
+      "headline_claim_ids": [
+        "6003cf6aba2671"
+      ],
+      "headline_claims": [
+        "Iran Conflict: Flights Disrupted, IRGC Announces Missile Barrage After Strikes | TOP UPDATES - News Mobile"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSGpQUlU5Ty15QmxlQThEMjd5T0ZoNmxMSllVS2NESFdOOEFKVnpPWi1SamlqcnBzTkJRWnljcXdVLW9DWXZLYnI1aEpyeVVXM3pJWWZYeGlPd1ctUzJsMktWRG5ZamN4X3F1NExQLWFNSkY2QXBNdHg0N1haNy1BLUhCVndiMGRDbjhtclVrVHlWa1FuaGRpM3l4UGxOY0ZkbGROZFBrNXcxaWNoVGE5U1BaYWdjSlVINXhsM0pzTUhnMFk?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -374,203 +417,74 @@
       "event_date_if_stated": null,
       "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p34",
-        "exact_excerpt": "we have taken the precautionary measure to temporarily withdraw UK staff from Iran",
-        "relation": "supports_specific_claim",
-        "reason_nl": "De passage bevestigt de tijdelijke terugtrekking van personeel uit Iran, wat de claim ondersteunt.",
-        "automatic_match_only": true
-      },
-      "research_status": "potential_primary_text_match_needs_review",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "7cc184d5b78237384744e1cc",
-      "label_nl": "Claim: More Than 20 US Warships Enforce Naval Blockade on Iran - صحيفة سبق الإلكترونية",
-      "headline_claim_ids": [
-        "724ba367e87c79"
-      ],
-      "headline_claims": [
-        "More Than 20 US Warships Enforce Naval Blockade on Iran - صحيفة سبق الإلكترونية"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOTdmWlllb3N2TXU5Nl9PeTRSQUZwczlZSlJzaGhETjM3YllMNXNKOFFFeURlMk95WnlfbktTZDdIVXdUUURoY2hnRVo0aF81S2dNdFJxTExvdG9YOHNHYjJ0SUNTcGRLNnZrbWJ0N3VmZ2xydTRiNlctbFMwc0sxU3lQNlMwMUlTc0NN?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "the risk of sudden escalation is high",
-        "relation": "related_only",
-        "reason_nl": "De passage verwijst naar de onvoorspelbaarheid in de regio, maar niet specifiek naar de blokkade.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "1fe9b88c7cf4ff9c9cb86448",
-      "label_nl": "Claim: Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz - Yahoo Finance",
-      "headline_claim_ids": [
-        "1a1ae1f304e561"
-      ],
-      "headline_claims": [
-        "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz - Yahoo Finance"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDUyc3E1TUVHQnVwLV9BdXVQRWpkY3BYQ0tEUUpybzd5SkxIYjhDbm9wYTViM3g3RGRXdnc3bl9YNWlraXA3bEFUYTF0cG53Sk9JbE54TXlNYWM2MVhFZHdidGxmR3luWGRPQmJCZnl0SWp5a3E0eVJiLUJlMzNnRnZNamd6dF9pNjdwTXRn?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "the risk of sudden escalation is high",
-        "relation": "related_only",
-        "reason_nl": "De passage verwijst naar de onvoorspelbaarheid in de regio, maar niet specifiek naar olieprijzen.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "a4f92871089fd897b8f2f458",
-      "label_nl": "Claim: Iran Strikes Kill Sailors as Hormuz Shipping Attacks Rise - BeritaJejaring.co.id",
-      "headline_claim_ids": [
-        "4839da12979265"
-      ],
-      "headline_claims": [
-        "Iran Strikes Kill Sailors as Hormuz Shipping Attacks Rise - BeritaJejaring.co.id"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE80cWtUM1M3SUN6WWRRcEtuVFkxenBBbUpyWkRTdW9wbHN1VmFJN2ZHcjFsNzFUaG9MMXUyUUJ0MzVkbjZXd003R1ZMQzRtUGx6dll0ZW95YUtQbFhOUVM0aVo0MUI0MUUzRllBYzhrMkg0ZzhxT1h3?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "the risk of sudden escalation is high",
-        "relation": "related_only",
-        "reason_nl": "De passage verwijst naar de onvoorspelbaarheid in de regio, maar niet specifiek naar aanvallen op schepen.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "6dbd24a122df175f0f8ae15b",
-      "label_nl": "Claim: 'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes - CBC",
-      "headline_claim_ids": [
-        "02518ca2521ff5",
-        "b389a59fb12cad",
-        "a4f9c1cf421d36"
-      ],
-      "headline_claims": [
-        "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes - CBC",
-        "Iran says it is ready for renewed war as Trump weighs resuming strikes - Daily Sun",
-        "Iran Warns It Is ‘Ready for War’ as Trump Weighs New Major Strikes - ClashReport"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nX21hLWVWT0o5VTNiYUsxa19DT2ZkX2VJMDBsSThrcmYtRk1GbmN2VThzNEN5YXh5VU5lTUhJLTE3RURGZzYzQkI1NUJvamZlVzZpQnBtblZ2TGphU2Z3S3h5ampwMGkwT1Z0TzZ2cw?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNci1nTnhhMXZELTlhNUVoMURBQ2lablNPOTBDcVRJSWxJWFNpZEtCS0VXd1dwMjBFWkU0cGoxZE91N053UGxKQmFrbEdYVFA4ZTAwcGFIQ296dGNmUXB2cTF4TkZTVlRxUWRRYzgyMUlrQnEzY1BTREd2aG44MjgtSFB0TkVRLVM0eXVHR0JENnRsWDE4UEJ2ZVgtWFAxLTlqOWRZ?oc=5",
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrWUwxRlBUS2R4eWlDdXByRk5oTmhpS04wNEZ1ZzVsZzZtMWJveWxmb2RGUWhHOThIaGVZd3lucVh2SlVqd0FzQlIxUnlqc1VKcFFudWl6d2tUQzdUZUFYVWZOMkJybUpQMVhmU09pMC1HUnozalM2aTdR0gF_QVVfeXFMUDVtRzlyeWF2VXJsYVloUzJodG5Md2o1YVBuRU5yc25Pd01PdkdraGFJZWZiSXdJeXBzRi0zaUJYSzh6Z1JTTjFUUXlHcnVmRTh5SzdjdVlnUTlQQlp1bGxEVU83Q2ZaSkt5ZXZtc1RtRHFGUU9lSXlCQUh3TjRWaw?oc=5",
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2Y3UjBfWW1ERUNPSWZMUU9jMWkwYkZvVHQySDFHOVRYTjlrMjVFQzgzTDZpRmVLZGpuanl2cXJMU0JFSHhTZTJ1eGl6bU43bmpYYTR0eUVqVmVlT2U2UDl3ekhLRWRiSmRPNWRqYXpHTW1DVVY5TnU3N1FFVm5YYVhnWkd5S0xDc29GMXNic3NablpiVXJLOVZFajVTZjZxNW1yV2xsSGZvZmZQNkE?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRDVkZHRZOGNQTWlWUmJ1RmRFTDlRaE1MaUVRRHJPcjMtX3BNaklpOEM1S2Fob3dfY2UxZUZ4VWdBQml2WEN4a3VfX2JhWV9vMHc4a0hfS2gtQXFjNTZYSmdBLVRld0U5aDRQeFJvQXFlY0ZhZEpGMmlla3VlTEF1dWxCeDM4ZXM?oc=5",
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZzgtSGp4Y204ZUE3Yk8ycDBvdUh3YTl4aVMxVVFNamFqalQtRWdubkhNR2h3RVdxRHlfSTV6Qnhvc3oyYm9BWFVpRWI3b19LcDBIT1BfZUpuUmdKMmhkRVFMNFBsZmhfTGlpZ1NlMmhmaTZfM0RTVFA3aW11T3o4SzBuZExCczNNenRMWVVHOUlLalFTQ3E4clFtNHZTWG5NOG96MWRYU3lJU3ZUTW9KdTRlaGg?oc=5"
-      ],
-      "article_group_count": 3,
-      "news_url_count": 7,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "high",
-      "clustering_reason": "AI koppelde vergelijkbare nieuwsclaims; inhoud nog onbevestigd.",
       "primary_evidence": null,
       "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
     {
-      "id": "4370b3fbf8f46bf6696d76dc",
-      "label_nl": "Claim: Iran says direct talks with US meaningless without addressing sanctions - Qatar Tribune",
+      "id": "d494b7dc6f9a6eecead48585",
+      "label_nl": "Claim: US and Israel launch major new round of strikes on Iran, raising prospect of renewed market disruption - Yahoo Finance",
       "headline_claim_ids": [
-        "c628743c71cd4e"
+        "2973aa12c071f0"
       ],
       "headline_claims": [
-        "Iran says direct talks with US meaningless without addressing sanctions - Qatar Tribune"
+        "US and Israel launch major new round of strikes on Iran, raising prospect of renewed market disruption - Yahoo Finance"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaGZ5d3E5cTZjWVZkbkZCQ0xXUjNaQ2N0aXFseFk3cHBia2JjbkJzczJoSzdRZkhLcWM4Vzhfa25MSmNOeVdMV0J5a3RiQ3Jqa2k1RlZjVFd3VlhWQmhLdUlWaElyQXppZUhFSDQ1NVBHa2tObElrdy0tRjRRMFhSSzNIV2JLdGprYkVkQ0I3U2hYaWdXMDI3N1lNZE1SREF5Y0RGNE8tazI0TWhta0xabmgxSjc2azd2Y2J1VnFrZw?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVFhIUkp6THJWc3ZzM21xdWFYTVJGYWpoWEctZDZ1bUNMM0dmZWgwdnNsR0VaMVp2S1JoQktSMGZ3TnNrRmRQVGlzZHVjS1U1WXNMYTRYTlA5dFRxMDNWR0I5WU1HbHg3cU1rZk1ka2k0QjI5S2M2VUFQN3RXa3NYbWhkX3lsa3VQTlg5c1BCZ0FfU2xfaFVVcWlINkpFRzVvUTdR?oc=5"
+        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNb3MyUkF3M1ptbmx5WVpDXzZlcVU0LWNFZEJXd0hKUlpaQWtPbHRzcTVDRnlZSnNqUGZtbGZJLV83SDFZQURJV09BQkl4MVFIWkZnWmF1Z3BVajRNajNkc1llM0VNX0pZNURvbjhSUVNfenI2RjEzTmFtdWk4LVRSTk9Wb21IOExSa2xob1otaUVkSU5Nc1pIMUdnV0p4S19oVHUtaVRha2tLLUhOS2ZfX0tMMmxHUGZ4bEUwY2hkUUVnRXJPNGp6d2lsdktFY0hXWHowRU01a3NzZ2VxZ05RZ0lNLWpJMFY5NWw0RlJESQ?oc=5"
       ],
       "article_group_count": 1,
-      "news_url_count": 2,
+      "news_url_count": 1,
       "independent_source_confirmation_count": null,
       "actor_if_stated": null,
       "action_if_stated": null,
       "place_if_stated": null,
       "event_date_if_stated": null,
-      "editorial_importance": "medium",
+      "editorial_importance": "high",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "Iran has stated its intention to target locations associated with the US and Israel",
-        "relation": "related_only",
-        "reason_nl": "De passage vermeldt de intenties van Iran, maar niet specifiek over directe gesprekken met de VS.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
     {
-      "id": "851544679def741615f3f88b",
-      "label_nl": "Claim: Iran to host 6-nation talks as Trump weighs strikes - Daily Times Of Bangladesh",
+      "id": "31c040a23e4ee5bb45c6727b",
+      "label_nl": "Claim: US-Iran War Resumes: Risks for Shipping, Oil and Aviation - Logistics Insider",
       "headline_claim_ids": [
-        "ed4813fd353307"
+        "6788161ff0becf"
       ],
       "headline_claims": [
-        "Iran to host 6-nation talks as Trump weighs strikes - Daily Times Of Bangladesh"
+        "US-Iran War Resumes: Risks for Shipping, Oil and Aviation - Logistics Insider"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nd3BYeHdnWXVwbUZDdzRwWUNxVm5hallWNlBPZjZndzM0MWNTZW1xX214LW9sUEFpREJNbkhOdkVrSFpIRFVoT3hGX1cwaHZvOFpPT3U3Y1Z2TGpqc2tyRWx1VWRkOVpxSUpkdXJrQVRJMzFacVExSw?oc=5"
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGl3a2xPLS1TZHhxdFpQbUlSaElQQ1ZnTFI2Nnl0N3BqLW5NM2F4ZFRUYTlfNktNSGNPTnV6SmNyUUpwN0Z2WDZqWXFRckhHSHhJUWtQUVVldTJpc1dRMzB3VUJSOTd1ek82MFJlVlhBRXRsLXo5dm5KQjNndzcyS1BR?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "high",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "03455b890811cb2c2a656e9d",
+      "label_nl": "Claim: Global Oil Prices Jump on Renewed Strikes on Iran; Will Brent Crude Top $100? - 매일경제",
+      "headline_claim_ids": [
+        "0ac6f32df2ad92"
+      ],
+      "headline_claims": [
+        "Global Oil Prices Jump on Renewed Strikes on Iran; Will Brent Crude Top $100? - 매일경제"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10WlFXcDltYU9scnI5THUwdGQ3a2NKeWE3Skd2V2kxZjVfNE5xNXBRY1l2b19XRnpUTVUzNS1aTFNOaGZfWEoyLUFYTWNzUU0?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -581,186 +495,8 @@
       "event_date_if_stated": null,
       "editorial_importance": "medium",
       "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "Iran has stated its intention to target locations associated with the US and Israel",
-        "relation": "related_only",
-        "reason_nl": "De passage vermeldt de intenties van Iran, maar niet specifiek over de gesprekken.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "e79ca36766f1193a49ecc25d",
-      "label_nl": "Claim: Trump downplays immediate Iran strikes as Tehran plans talks involving Pakistan - HUM News English",
-      "headline_claim_ids": [
-        "57465d2e1ee2eb"
-      ],
-      "headline_claims": [
-        "Trump downplays immediate Iran strikes as Tehran plans talks involving Pakistan - HUM News English"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaW1BdkFPS3kyZGxQeVlGUFBhT1VTdGkxb1RJSWZ5WjFmdWtuWGNfeFB6RVdMZ24wNXM1ZmxXeXZJRExVS1o5SFExelJsNEJCSHZVN1l3MGQ0SEdsZWVQUVlYRjRidjZnWU5vTDdKR0FIQzE3bFNhcWhtUVBvUVJxOUZ1enpSZWtybVZiZF9tNXdNMjFERW1ST0gxZkNuSXZ6WUxYQ0c5Zy1mbGF1dnh5MFZjb2N1SXk2NmNv0gFWQVVfeXFMUHRwNURWYU5OT2duM1hxWjljTkZMNFFpZ1NVYU1tWHlkWUhLYTJrSHFaZmx5U1BSSFY1Q3JkSHBsMUxiVkl6WlVuNy1iNTJHdEdoa01BZ3c?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "the risk of sudden escalation is high",
-        "relation": "related_only",
-        "reason_nl": "De passage verwijst naar de onvoorspelbaarheid in de regio, maar niet specifiek naar de uitspraken van Trump.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "2dc2c3386b1d601ea9d49a24",
-      "label_nl": "Claim: Oil Prices Steady as Hormuz Tanker Attacks Raise Supply Fears - Global Banking & Finance Review",
-      "headline_claim_ids": [
-        "a2865e73dfa7c4"
-      ],
-      "headline_claims": [
-        "Oil Prices Steady as Hormuz Tanker Attacks Raise Supply Fears - Global Banking & Finance Review"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVWRnNm43YzJlZWo1ZTR5dlJXSl9aeW91OGROWVNlaWRwOVFqRUdtRC1wY3dhWDFnZG1sV2xZNk5IaU82c0ZrSzdXLTU5QW91MmR2cTlDWEZOMHE2OU1yd1VBckp2ZUxmQVhwWnBMMXViYkhVRnhoV3BPYjRZSEpORHA2Q09SalBzbG5kY2pJS2dYRDg?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "the risk of sudden escalation is high",
-        "relation": "related_only",
-        "reason_nl": "De passage verwijst naar de onvoorspelbaarheid in de regio, maar niet specifiek naar olieprijzen.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "50920fbeda1f3d90bbfc31c2",
-      "label_nl": "Claim: US-Iran war: What UAE residents need to know today (Dec. 30, 2026) as tanker attacks spread - Gulf News",
-      "headline_claim_ids": [
-        "dd17c508c304ee"
-      ],
-      "headline_claims": [
-        "US-Iran war: What UAE residents need to know today (Dec. 30, 2026) as tanker attacks spread - Gulf News"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ2JrcW10XzlKQ2gzaDBBZHF1TVdjdDczMGFudElwRzRGQWsyZjJ6cW1wS1daOHdONUw1TUt3Qm1zUXM2MGROT0hnVGRTMXZ3TmFqemMwVjMtRjZLX3dZaHNyVTB4QXM4S3lEWFFpcnllUUNNaUc5SGNYamxqVHYyTmxhZXRYbVZxMWFwSk9Ga1FnS2QtZ0FQdXFkczY5bEhIUUtHVzFBVDVRWUF2WW55djFraHFDeVdfYndzcGdOdDZOMXFrY2ctelpR0gHcAUFVX3lxTE92Y042eXVfSzkyZW82N0lCcjVqcEt0Q3RwMXZHX3gtOU1Dd29xX09Hak5iYmVxQVBDTlNtN3BISm1VNnZqbTBXbU9sR1JxblNHcFpWVFowR2JEbGNsNE5rUkNyMXUtUHBKcjQxU0JGX2JzckhlelNlNFZSSE9sNXhabmxmRHdCTmxZVmVPelpYMzdJMG9aRWdCRDlhMm5uVTJELUEtdmttSERMblUtRW4xdF9IYVBvN1ZGSUhWUDZTdEg3X1E4VFNNTDUwUzU3QURqUXBzSWRXSEZ4TEE?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "the risk of sudden escalation is high",
-        "relation": "related_only",
-        "reason_nl": "De passage verwijst naar de onvoorspelbaarheid in de regio, maar niet specifiek naar de situatie in de VAE.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "ee1c0b50fabeb22abb8388ff",
-      "label_nl": "Claim: Israeli Defense Official: Decision on War With Iran Rests Entirely With Trump - Haaretz",
-      "headline_claim_ids": [
-        "9e48bc3dfdc355"
-      ],
-      "headline_claims": [
-        "Israeli Defense Official: Decision on War With Iran Rests Entirely With Trump - Haaretz"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMilAJBVV95cUxNRHA0Z280Qm1XakZnel9XNGVCRzRTWkN2V241MXMwejNTM1Y4Y1MwYnZ0bDFtblpWSE9rRVJBQ2Q2dkl6WTR0T3BwMFA4WG5naUN1SUk4MzdiY2hSaW8tOUVFUkg3WjdwWjRadmxFdVRPcVF6RFltYUw1VDRYdWZ0SnZVRE9oTXB4OXR3QXZaUkpXUkJEVUNqcTVkN3BFSGZpaEdLMXZ6VzVISG80RVNIcFN3RXdFM0Vzc1lIMFF0NURjQ0FLc280dTR1QkZ6eDVlTDR0QV9fbi1CeTBGSElWSFl4cmwtZUN2bHVobUhFWlJ6UjlhcmRqVVl0bXV2SHpsWjYyVTVhaWhKNWdiN1FCRGNpSUI?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "Iran has stated its intention to target locations associated with the US and Israel",
-        "relation": "related_only",
-        "reason_nl": "De passage vermeldt de intenties van Iran, maar niet specifiek over de uitspraken van Israëlische functionarissen.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
-      "verified_event": false,
-      "probability_estimate": null
-    },
-    {
-      "id": "a4e065645d67c5637e3df7dd",
-      "label_nl": "Claim: Iran War, Trump Tariffs, AI Bubble: Five Risks That Could Shake Global Economy In 2027 - ABP Live English",
-      "headline_claim_ids": [
-        "922eeb5d4034dd"
-      ],
-      "headline_claims": [
-        "Iran War, Trump Tariffs, AI Bubble: Five Risks That Could Shake Global Economy In 2027 - ABP Live English"
-      ],
-      "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM18tc3B5OHlJbnZmVHZCUDlsY3BldXVUVzU2NEF4Uy1OTV94UlFLQVBUZlZnVjlqMzZuMW9oOHFGR0pITFVzUjZwelk5eUJEVFR6NGVOaENPWUY1LVZjblNNOEdCVW1Nam5xR1I2dmswLUcxcE1ZUi1jMmNQTkVsSUNSWl9MZ2xFVFVLU25SZVBLVVRfMnpxeHJuMWVmYVV5MmFjVHp0emNHRUgwblFMOVB0WWhUU0I0eDhJM2Fza1l4cWPSAcgBQVVfeXFMT2ZvbFVONjRtYlNCY0FpemptSVQ2b1NuX0RHd0VjbjVHMllOWVZudkdSb09lM21EaE9kX1hfbm1DakpoSGtPYzNHZTBVOXFzT25LbkRMbzVWZlZMeF9sbHJOYzh5SThZaHFpQVR4QV96aXhJSEJzVThBb3MzR3EzMDNFNnVHTFNZSy1kb0FmRGh0RUNFel9ZYnlsakphMHJnYjlDUlhjUWgtZGdVZWR5dnhhNEVmYVUzSVExeTIzQWNiWGlDV0F0Sy0?oc=5"
-      ],
-      "article_group_count": 1,
-      "news_url_count": 1,
-      "independent_source_confirmation_count": null,
-      "actor_if_stated": null,
-      "action_if_stated": null,
-      "place_if_stated": null,
-      "event_date_if_stated": null,
-      "editorial_importance": "medium",
-      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
-      "primary_evidence": {
-        "official_url": "https://www.gov.uk/foreign-travel-advice/iran",
-        "authority": "UK Foreign, Commonwealth & Development Office",
-        "evidence_id": "uk_iran:p6",
-        "exact_excerpt": "the risk of sudden escalation is high",
-        "relation": "related_only",
-        "reason_nl": "De passage verwijst naar de onvoorspelbaarheid in de regio, maar niet specifiek naar economische risico's.",
-        "automatic_match_only": true
-      },
-      "research_status": "related_official_material_only",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
       "verified_event": false,
       "probability_estimate": null
     },
@@ -791,16 +527,16 @@
       "probability_estimate": null
     },
     {
-      "id": "d67fc1420f274a890e8c5e32",
-      "label_nl": "Claim: Houthis claim strikes on Saudi energy sites, issue port evacuation warning - Jagonews24",
+      "id": "24ca602685f4fcbf99e8df02",
+      "label_nl": "Claim: As US strikes Iran , White House claims Tehran assassination plot against Trump , senior officials",
       "headline_claim_ids": [
-        "b6a46fb5ee0f63"
+        "0d09cbc94647fe"
       ],
       "headline_claims": [
-        "Houthis claim strikes on Saudi energy sites, issue port evacuation warning - Jagonews24"
+        "As US strikes Iran , White House claims Tehran assassination plot against Trump , senior officials"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTUmZtZDZjQ1BtNHhUNmhrMC1KWVpNM3JHZG1nRTFTeVFrNEhrQWtiblA1bnY0elI1ODJJZGF4SVJxMVZpa25RRW5vWjlfOFJzNWY2UGl6TkdXbXZWeDF5dEk4SURPQQ?oc=5"
+        "http://www.jamaicantimes.com/news/279538326/as-us-strikes-iran-white-house-claims-tehran-assassination-plot-against-trump-senior-officials"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -817,16 +553,172 @@
       "probability_estimate": null
     },
     {
-      "id": "c5decba2751fd478a0a4f023",
-      "label_nl": "Claim: Yemen sends mass evacuation warning for Saudi ports · Near East News - Yakın Doğu Haber",
+      "id": "a8f436babb57a73b45448a90",
+      "label_nl": "Claim: US State Department Sets Level 4 Do Not Travel Advisories for Seven Middle East Countries - Travel And Tour World",
       "headline_claim_ids": [
-        "d93a02fe52a28b"
+        "77ce72cd87d9df"
       ],
       "headline_claims": [
-        "Yemen sends mass evacuation warning for Saudi ports · Near East News - Yakın Doğu Haber"
+        "US State Department Sets Level 4 Do Not Travel Advisories for Seven Middle East Countries - Travel And Tour World"
       ],
       "related_news_links": [
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdXoyQlh2TVBFZGE2cmt6S282MHlfSTVrQ29VaXpaSkdiOFJpSUJrbkU1cXZlQUdoREY2cTdSUGhmQzkxT1UzdzJrS1hoOURPWHhIanBNRHEteHI3SXlGajU5TlY5U04yeFNiV2pzVlRReWxzNTFEOHd6Ml9jT0M5VWxzdEJmR3ZY?oc=5"
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa2NTYlptQmFTS214SU5IVUdqb2JYS0l3VjhMU1NOc21GajBRaXZhSTI1R3V3U3ZIaGJ6UlRZWG5reUt0MUhHV0cyUjlMdEd4ckxkYXNMcXVTMnVtV2MtQXZpMUhYd3phTlZYT3dNNkhJS21Xc2NrZmlqajVhNUxQbDBKTlRWTEhqNE01bGFuS1B3Sl9NeGc5Y2NOcFFBam83R21zbUhtdVI3X3R0ZWc4eUNjNjNreFdlanUwSlZuVmhrMUdYdUdDd3JCSTFOUnBFYXhqbQ?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "50920fbeda1f3d90bbfc31c2",
+      "label_nl": "Claim: US-Iran war: What UAE residents need to know today (Dec. 30, 2026) as tanker attacks spread - Gulf News",
+      "headline_claim_ids": [
+        "dd17c508c304ee"
+      ],
+      "headline_claims": [
+        "US-Iran war: What UAE residents need to know today (Dec. 30, 2026) as tanker attacks spread - Gulf News"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ2JrcW10XzlKQ2gzaDBBZHF1TVdjdDczMGFudElwRzRGQWsyZjJ6cW1wS1daOHdONUw1TUt3Qm1zUXM2MGROT0hnVGRTMXZ3TmFqemMwVjMtRjZLX3dZaHNyVTB4QXM4S3lEWFFpcnllUUNNaUc5SGNYamxqVHYyTmxhZXRYbVZxMWFwSk9Ga1FnS2QtZ0FQdXFkczY5bEhIUUtHVzFBVDVRWUF2WW55djFraHFDeVdfYndzcGdOdDZOMXFrY2ctelpR0gHcAUFVX3lxTE92Y042eXVfSzkyZW82N0lCcjVqcEt0Q3RwMXZHX3gtOU1Dd29xX09Hak5iYmVxQVBDTlNtN3BISm1VNnZqbTBXbU9sR1JxblNHcFpWVFowR2JEbGNsNE5rUkNyMXUtUHBKcjQxU0JGX2JzckhlelNlNFZSSE9sNXhabmxmRHdCTmxZVmVPelpYMzdJMG9aRWdCRDlhMm5uVTJELUEtdmttSERMblUtRW4xdF9IYVBvN1ZGSUhWUDZTdEg3X1E4VFNNTDUwUzU3QURqUXBzSWRXSEZ4TEE?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "f8e6f7c5a251c2676eb13fdb",
+      "label_nl": "Claim: In the context of economic crisis and security threats: Iran's budget proposal for next year - Aurora Israel",
+      "headline_claim_ids": [
+        "4ab810328c3727"
+      ],
+      "headline_claims": [
+        "In the context of economic crisis and security threats: Iran's budget proposal for next year - Aurora Israel"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTlZ0VkNVOExSNlVJa1FXRi14S3ZfdWVQbWFaSkdMeUV6LXVKbEZXWXI5dTlNQWlMUVZPQWJBeS1NX1cxOXNmN3NiMGtXYjJBWWg0LWtmUDFqX1U4ZVFhV3hKcU1GT3Q5RmhSMEg0MXE1V3lfMUlxdUpNNldJREJYWkhtQkQ2YWxLaHZMTWdOREFIV19vbUx5RHFxUE1OblJVcV9BQTd2NTBQcVJna1lHZ0ZDRnBGYmlYRy1SVHVmV3RDRHE1VTBOM2ZuTTJ4THllQ2Y5Nk1YQkFvcXVGTnlKZXdIZ1dhQ28?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "ad35c8ff59880d46867e0df5",
+      "label_nl": "Claim: Saudi Arabia : Qatar - Pakistan mediation should be resumed",
+      "headline_claim_ids": [
+        "c4db75d1c33aa4"
+      ],
+      "headline_claims": [
+        "Saudi Arabia : Qatar - Pakistan mediation should be resumed"
+      ],
+      "related_news_links": [
+        "https://www.yeniasya.com/en/world/saudi-arabia-qatar-pakistan-mediation-should-be-resumed_731029"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "a49aa8439bef858ab78cf8f0",
+      "label_nl": "Claim: US-Iran two-week ceasefire nears expiration amid fresh negotiations - News On AIR",
+      "headline_claim_ids": [
+        "43d672304472bc"
+      ],
+      "headline_claims": [
+        "US-Iran two-week ceasefire nears expiration amid fresh negotiations - News On AIR"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWUg2cThrLV9KRDlGN3lUclpsN2xrNnFSbm8ycEVCREpVTm5jTmk4YmRXOTNkNGhIb2s0X1RYcFEwdDZxcTFtakVlSHNVbElVeTJzcDRCUlF2c0hQb3pKakRVU1BzczdlYzg0ZTA0aTY0VDUtdzNJT2JrUzVJaklMc21Da3VTMDRpUEdYaDhwaEp1NmZRWGxOQg?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "a02a0655e38f209c150f8fb7",
+      "label_nl": "Claim: Trump Vows Prolonged Iran Strikes, Warns Pickaxe Mountain Could Be Targeted | TOP UPDATES - News Mobile",
+      "headline_claim_ids": [
+        "33487bb4c932a7"
+      ],
+      "headline_claims": [
+        "Trump Vows Prolonged Iran Strikes, Warns Pickaxe Mountain Could Be Targeted | TOP UPDATES - News Mobile"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUjNZaEhOMWN0UGVDMGo0VG9vMEJBZ0U4bm5vQnp5eG13QV9oRlozWVVlR1d6OC1sYWRiUkk4NzVVVnRyM0lTVmg0eUtyZ3pnWmJLa210bGVXVzBBcnhKMllxS1FkbXgwbEtkNXk3azZOMXllX0g4b2lqWHJ4bEJGWGtBcWFTSGhsSk5nU05qVFdOZlc5RGRjejJ5Uk1LMWd1YXMwNkJtMUk2X3BoZFByZ1liQUVRejRwTkROeFRKYnk?oc=5"
+      ],
+      "article_group_count": 1,
+      "news_url_count": 1,
+      "independent_source_confirmation_count": null,
+      "actor_if_stated": null,
+      "action_if_stated": null,
+      "place_if_stated": null,
+      "event_date_if_stated": null,
+      "editorial_importance": "medium",
+      "clustering_reason": "Eén afzonderlijke nieuwsclaim; geen samenvoeging voorgesteld.",
+      "primary_evidence": null,
+      "research_status": "no_matching_primary_evidence",
+      "verified_event": false,
+      "probability_estimate": null
+    },
+    {
+      "id": "ee1c0b50fabeb22abb8388ff",
+      "label_nl": "Claim: Israeli Defense Official: Decision on War With Iran Rests Entirely With Trump - Haaretz",
+      "headline_claim_ids": [
+        "9e48bc3dfdc355"
+      ],
+      "headline_claims": [
+        "Israeli Defense Official: Decision on War With Iran Rests Entirely With Trump - Haaretz"
+      ],
+      "related_news_links": [
+        "https://news.google.com/rss/articles/CBMilAJBVV95cUxNRHA0Z280Qm1XakZnel9XNGVCRzRTWkN2V241MXMwejNTM1Y4Y1MwYnZ0bDFtblpWSE9rRVJBQ2Q2dkl6WTR0T3BwMFA4WG5naUN1SUk4MzdiY2hSaW8tOUVFUkg3WjdwWjRadmxFdVRPcVF6RFltYUw1VDRYdWZ0SnZVRE9oTXB4OXR3QXZaUkpXUkJEVUNqcTVkN3BFSGZpaEdLMXZ6VzVISG80RVNIcFN3RXdFM0Vzc1lIMFF0NURjQ0FLc280dTR1QkZ6eDVlTDR0QV9fbi1CeTBGSElWSFl4cmwtZUN2bHVobUhFWlJ6UjlhcmRqVVl0bXV2SHpsWjYyVTVhaWhKNWdiN1FCRGNpSUI?oc=5"
       ],
       "article_group_count": 1,
       "news_url_count": 1,
@@ -844,10 +736,6 @@
     }
   ],
   "usage_by_day": {
-    "2026-12-30": {
-      "requests": 6,
-      "total_tokens": 19823
-    },
     "2026-12-31": {
       "requests": 6,
       "total_tokens": 16813
@@ -855,6 +743,10 @@
     "2027-01-01": {
       "requests": 6,
       "total_tokens": 17165
+    },
+    "2027-01-02": {
+      "requests": 3,
+      "total_tokens": 9470
     }
   }
 }
